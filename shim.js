@@ -124,11 +124,25 @@ const BRAIN=(()=>{const W={};let seq=0,st={state:'none'};const subs=[];
 window.DyaBrain=BRAIN;
 const useLocal=()=>{const c=window.AREPA_CFG||{};return !!(BRAIN&&BRAIN.state().state==='ready'&&!(c.key&&c.provider&&c.provider!=='local'))};
 window.brainIsLocal=useLocal;
+/* Gemini: Google retires model names over time, so the default is its «latest flash» alias; if a name stops
+   existing (404), the app asks Google which models this key can use and keeps the best flash one. */
+const GEM='https://generativelanguage.googleapis.com/v1beta/';
+async function gemModels(key){const r=await fetch(GEM+'models?pageSize=200',{headers:{'x-goog-api-key':key}});if(!r.ok)return [];const j=await r.json();
+ return (j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes('generateContent')).map(m=>String(m.name||'').replace(/^models\//,''))}
+function gemBest(names){const f=names.filter(n=>/flash/.test(n)&&!/(image|tts|audio|live|thinking|exp|preview|lite)/.test(n));
+ const pick=f.find(n=>n==='gemini-flash-latest')||f.sort((a,b)=>b.localeCompare(a,undefined,{numeric:true}))[0];return pick||names.find(n=>/gemini/.test(n))||''}
+async function gemini(c,prompt,signal){
+ const key=String(c.key||'').trim().replace(/^["'\s]+|["'\s]+$/g,'');
+ const go=model=>fetch(GEM+'models/'+encodeURIComponent(model)+':generateContent',{method:'POST',signal,headers:{'content-type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',temperature:0.9}})});
+ let model=c.model||c.gemAuto||'gemini-flash-latest';let r=await go(model);
+ if(r.status===404||r.status===400&&/model/i.test(await r.clone().text())){const best=gemBest(await gemModels(key).catch(()=>[]));if(best&&best!==model){model=best;r=await go(model);if(r.ok){c.gemAuto=model;window.saveCfg&&window.saveCfg()}}}
+ if(!r.ok){const t=await r.text();let m=t;try{m=JSON.parse(t).error.message}catch(e){}throw {code:r.status===429?'rate_limited':'upstream_error',status:r.status,message:m}}
+ const j=await r.json();return (j.candidates&&j.candidates[0]&&j.candidates[0].content&&(j.candidates[0].content.parts||[]).map(p=>p.text||'').join(''))||''}
+window.__gemBest=gemBest;
 async function callAI(prompt,opts){const c=window.AREPA_CFG;
  if(useLocal()){const signal=opts&&opts.signal;return BRAIN.ask(prompt+'\n\nResponde SOLO con el JSON pedido, sin texto antes ni después.',(opts&&opts.modelTier)==='quick'?400:1600,true,signal)}
  if(!c.key)throw {code:'not_granted'};const signal=opts&&opts.signal;const tier=(opts&&opts.modelTier)||'default';
- if(c.provider==='gemini'){const model=c.model||'gemini-2.5-flash';const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{method:'POST',signal,headers:{'content-type':'application/json','x-goog-api-key':c.key},body:JSON.stringify({contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',temperature:0.9}})});
-  if(!r.ok)throw {code:r.status===429?'rate_limited':'upstream_error',message:await r.text()};const j=await r.json();return (j.candidates&&j.candidates[0]&&j.candidates[0].content.parts.map(p=>p.text||'').join(''))||''}
+ if(c.provider==='gemini')return gemini(c,prompt,signal);
  const model=c.model||(tier==='quick'?'claude-haiku-5-5':'claude-sonnet-5-5');
  const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',signal,headers:{'content-type':'application/json','x-api-key':c.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model,max_tokens:4000,messages:[{role:'user',content:prompt+'\n\nResponde SOLO con el JSON, sin texto adicional.'}]})});
  if(!r.ok)throw {code:r.status===429?'rate_limited':'upstream_error',message:await r.text()};const j=await r.json();return (j.content||[]).map(b=>b.text||'').join('')}

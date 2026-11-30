@@ -303,8 +303,18 @@ input[type=text]:focus,textarea:focus{border-color:var(--coral)}
   <section class="screen" id="s-set" hidden>
     <div class="lhead"><button class="x" id="setX" aria-label="Volver">×</button><h2 style="flex:1">Ajustes</h2></div>
     <div class="blob">
-      <label for="nm2"><h3>Tu nombre</h3></label>
+      <div id="driveBox" hidden><h3>Tu cuenta de Google</h3>
+      <p class="note" id="driveNote">Así llevas el mismo progreso en el celular y en el PC.</p>
+      <div class="row"><button class="btn sm mint" id="driveBtn">Entrar con Google</button><button class="btn sm alt" id="driveSyncBtn">Sincronizar ahora</button><button class="btn sm alt" id="driveOff" hidden>Desconectar</button></div></div>
+      <label for="nm2"><h3 style="margin-top:22px">Tu nombre</h3></label>
       <div style="margin:10px 0 18px"><input type="text" id="nm2"></div>
+      <div id="brainBox" hidden><h3 style="margin-top:22px">Profe inteligente (sin internet)</h3>
+      <p class="note" id="brainNote"></p>
+      <div id="brainBarW" hidden style="height:10px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:8px 0"><div id="brainBar" style="height:100%;width:0;background:#CBA35A;transition:width .4s"></div></div>
+      <div class="row"><button class="btn sm mint" id="brainBtn">Descargar</button><button class="btn sm alt" id="brainCancel" hidden>Cancelar</button><button class="btn sm alt" id="brainDel" hidden>Borrar del dispositivo</button></div></div>
+      <h3 style="margin-top:22px">Avisos del Profe Arepa</h3>
+      <p class="note" id="avNote">Un aviso al día, grosero y chistoso, a la hora que escojas. Si ese día ya practicaste, no llega.</p>
+      <div class="row"><button class="btn sm alt" id="notifBtn">Activar avisos</button><select id="avHour" aria-label="Hora del aviso" hidden></select><button class="btn sm alt" id="avTest" hidden>Probar ahora</button><span class="note" id="notifMsg"></span></div>
       <label class="switch"><input type="checkbox" id="roastSet"> Modo tóxico (insultos y groserías)</label>
       <h3 style="margin-top:22px">Intereses</h3>
       <div class="tags" id="intTags2"></div>
@@ -312,30 +322,22 @@ input[type=text]:focus,textarea:focus{border-color:var(--coral)}
       <div class="tags" id="goalTags"></div>
       <h3 style="margin-top:18px">Velocidad de la voz</h3>
       <div class="tags" id="rateTags"></div>
+      <details style="margin-top:22px"><summary style="cursor:pointer;font-weight:600">Más opciones</summary>
       <h3 style="margin-top:22px">Voz del profe</h3>
       <div class="row" style="margin-top:8px"><select id="vEn" class="sel"></select><button class="btn sm alt" id="vEnT">Probar</button></div>
       <div class="row" style="margin-top:8px"><select id="vEs" class="sel"></select><button class="btn sm alt" id="vEsT">Probar en español</button></div>
       <p class="note">El profe habla con su propia voz. Estas voces del celular o del PC solo se usan si la del profe no puede sonar.</p>
-      <div id="brainBox" hidden><h3 style="margin-top:22px">Profe inteligente (sin internet)</h3>
-      <p class="note" id="brainNote"></p>
-      <div id="brainBarW" hidden style="height:10px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:8px 0"><div id="brainBar" style="height:100%;width:0;background:#CBA35A;transition:width .4s"></div></div>
-      <div class="row"><button class="btn sm mint" id="brainBtn">Descargar</button><button class="btn sm alt" id="brainCancel" hidden>Cancelar</button><button class="btn sm alt" id="brainDel" hidden>Borrar del dispositivo</button></div></div>
-      <h3 style="margin-top:22px">Inteligencia artificial con clave (opcional)</h3>
-      <p class="note">Sin IA ya tienes todo el curso. Con IA se activan la conversación libre, los juegos de rol, la corrección de tus textos, los chismes nuevos y los insultos personalizados. La clave queda guardada solo en este dispositivo.</p>
+      <h3 style="margin-top:18px">Clave de IA (no hace falta)</h3>
+      <p class="note">No necesitas ninguna clave: el profe inteligente de arriba piensa dentro de tu celular o PC, gratis. Esto es solo para quien quiera usar Gemini o Claude con su propia clave. Sin IA ya tienes todo el curso. Con IA se activan la conversación libre, los juegos de rol, la corrección de tus textos, los chismes nuevos y los insultos personalizados. La clave queda guardada solo en este dispositivo.</p>
       <div class="tags" id="provTags"></div>
       <div style="margin:8px 0"><input type="text" id="aiKey" placeholder="Pega aquí tu clave (API key)" autocomplete="off" spellcheck="false"></div>
       <div style="margin:8px 0"><input type="text" id="aiModel" placeholder="Modelo (opcional, déjalo vacío)" autocomplete="off" spellcheck="false"></div>
       <div class="row"><button class="btn sm mint" id="aiTest">Probar la IA</button><span class="note" id="aiMsg"></span></div>
       <p class="note" id="aiHelp"></p>
-      <h3 style="margin-top:22px">Avisos del Profe Arepa</h3>
-      <p class="note" id="avNote">Un aviso al día, grosero y chistoso, a la hora que escojas. Si ese día ya practicaste, no llega.</p>
-      <div class="row"><button class="btn sm alt" id="notifBtn">Activar avisos</button><select id="avHour" aria-label="Hora del aviso" hidden></select><button class="btn sm alt" id="avTest" hidden>Probar ahora</button><span class="note" id="notifMsg"></span></div>
-      <div id="driveBox" hidden><h3 style="margin-top:22px">Tu cuenta de Google</h3>
-      <p class="note" id="driveNote">Así llevas el mismo progreso en el celular y en el PC.</p>
-      <div class="row"><button class="btn sm mint" id="driveBtn">Entrar con Google</button><button class="btn sm alt" id="driveSyncBtn">Sincronizar ahora</button><button class="btn sm alt" id="driveOff" hidden>Desconectar</button></div></div>
       <h3 style="margin-top:22px">Copia de seguridad</h3>
       <p class="note">Descarga una copia de tu progreso para guardarla o pasarla a otro equipo.</p>
       <div class="row"><button class="btn sm alt" id="bkOut">Descargar copia</button><label class="btn sm alt" style="cursor:pointer">Cargar copia<input type="file" id="bkIn" accept=".json,application/json" hidden></label></div>
+      </details>
       <div class="row" style="margin-top:22px"><button class="btn" id="setSave">Guardar</button><button class="btn alt" id="retest">Repetir examen de nivel</button></div>
       <p class="note" style="margin-top:16px" id="saveNote"></p>
     </div>
@@ -352,7 +354,7 @@ input[type=text]:focus,textarea:focus{border-color:var(--coral)}
 <script src="gaccount.js"></script>
 <script src="avisos.js"></script>
 <script>/* the live voice loads in the background in the installed apps (the model comes inside them) */
-if(window.DyaNative||/[?&](desktop|voz)\b/.test(location.search))setTimeout(()=>window.DyaVoz&&DyaVoz.start(),1200);</script>
+if((window.DyaNative&&!(DyaNative.vozOk&&!DyaNative.vozOk()))||/[?&](desktop|voz)\b/.test(location.search))setTimeout(()=>window.DyaVoz&&DyaVoz.start(),1200);</script>
 <script>
 {
 const LV=['A1','A2','B1','B2','C1','C2'];
@@ -901,16 +903,17 @@ async function trGo(text,from){text=String(text||'').trim();if(!text||TRB)return
 function trMic(from){if(!DIC){toast('Aquí no funciona el micrófono. Escribe el texto.');return}const b=$(from==='es'?'trMicEs':'trMicEn');b.disabled=true;$('trHeard').textContent=from==='es'?'Te escucho…':'Listening…';
  micStart(t=>{$('trHeard').textContent=t},(t,err)=>{b.disabled=false;$('trHeard').textContent=t||(err==='not_granted'?'Necesito permiso para usar el micrófono.':'No te escuché. Toca otra vez y habla.');if(t)trGo(t,from)},from==='es'?'es-CO':'en-US')}
 let EXAM_ITEMS=null;
-function aiLock(what){show('s-run');$('runBar').style.width='0';say('No brain, no chat.',S.roast?what+' necesitan cerebro de IA, y tú no me lo has puesto. Ve a Ajustes, mijo.':what+' necesitan una clave de IA. Configúrala en Ajustes.','mad');
- $('runBody').innerHTML=`<div class="blob" style="margin-top:10px"><h2>${esc(what)} necesitan IA</h2><p class="lead">Todo el curso funciona sin IA. Para conversar libremente, traducir o hacer juegos de rol, el profe necesita un cerebro.</p>${window.DyaBrain?'<p><b>Lo más fácil:</b> en Ajustes toca «Descargar el cerebro». Se baja una sola vez y después funciona sin internet y gratis.</p>':''}<p>También puedes pegar una clave de IA en Ajustes.</p><p><b>Opción gratis:</b> Google Gemini. Entra a aistudio.google.com, inicia sesión con tu cuenta de Google, toca "Get API key" y copia la clave.</p><p><b>Opción Claude:</b> console.anthropic.com → API Keys (se paga por uso).</p><div class="row"><button class="btn" id="toSet">Ir a Ajustes</button><button class="btn alt" id="back">Volver</button></div></div>`;
- $('toSet').onclick=settings;$('back').onclick=home}
+function aiLock(what){show('s-run');$('runBar').style.width='0';const hb=!!window.DyaBrain;say('No brain, no chat.',hb?(S.roast?what+' necesitan mi cerebro, y no me lo has descargado. Ve a Ajustes → «Profe inteligente» → Descargar, mijo.':what+' necesitan el profe inteligente. Ve a Ajustes y toca «Descargar» en «Profe inteligente».'):(S.roast?what+' no funcionan en esta versión web, mijo. Usa la app del celular Android o del PC.':what+' funcionan en la app del celular Android o del PC, donde el profe piensa dentro del aparato.'),'mad');
+ $('runBody').innerHTML=window.DyaBrain?`<div class="blob" style="margin-top:10px"><h2>${esc(what)} necesitan el profe inteligente</h2><p class="lead">No necesitas ninguna clave ni pagar nada. El profe se baja una sola vez (unos minutos con wifi) y después piensa dentro de este aparato, sin internet.</p><div class="row"><button class="btn" id="toSet">Descargar el profe inteligente</button><button class="btn alt" id="back">Volver</button></div></div>`
+  :`<div class="blob" style="margin-top:10px"><h2>${esc(what)} no están en la versión web</h2><p class="lead">Todo el curso funciona aquí. Para conversar libremente, traducir o hacer juegos de rol usa la app del celular Android o del PC: ahí el profe piensa dentro del aparato, gratis.</p><p class="note">Si tienes una clave propia de Gemini o Claude, puedes pegarla en Ajustes → Más opciones.</p><div class="row"><button class="btn" id="toSet">Ir a Ajustes</button><button class="btn alt" id="back">Volver</button></div></div>`;
+ $('toSet').onclick=()=>{settings();try{if(window.DyaBrain)DyaBrain.download()}catch(e){}setTimeout(()=>{const b=$('brainBox');if(b)b.scrollIntoView({behavior:'smooth'})},200)};$('back').onclick=home}
 let provSel='';
 function aiSettings(){const c=window.AREPA_CFG;provSel=c.provider||'gemini';
  const P=[['gemini','Gemini (gratis)'],['claude','Claude']];$('provTags').innerHTML=P.map(([k,n])=>`<button class="tag" aria-pressed="${provSel===k}" data-p="${k}">${n}</button>`).join('');
- const help=()=>{$('aiHelp').textContent=provSel==='gemini'?'Consíguela gratis en aistudio.google.com → Get API key. Modelo por defecto: gemini-2.5-flash.':'Consíguela en console.anthropic.com → API Keys. Se cobra por uso.'};help();
+ const help=()=>{$('aiHelp').textContent=provSel==='gemini'?'Consíguela gratis en aistudio.google.com → Get API key. El modelo se escoge solo.':'Consíguela en console.anthropic.com → API Keys. Se cobra por uso.'};help();
  $('provTags').querySelectorAll('.tag').forEach(b=>b.onclick=()=>{provSel=b.dataset.p;$('provTags').querySelectorAll('.tag').forEach(x=>x.setAttribute('aria-pressed',x===b));help()});
  $('aiKey').value=c.key||'';$('aiModel').value=c.model||'';$('aiMsg').textContent=window.aiReady()?'IA configurada':'';
- $('aiTest').onclick=async()=>{saveAI();if(!SAMPLE){$('aiMsg').textContent='Pega una clave primero';return}$('aiMsg').textContent='Probando…';try{const r=await window.testAI();$('aiMsg').textContent='¡Funciona! '+String(r.saludo||'')}catch(e){$('aiMsg').textContent='No funcionó: revisa la clave o el modelo'}};
+ $('aiTest').onclick=async()=>{saveAI();if(!SAMPLE){$('aiMsg').textContent='Pega una clave primero';return}$('aiMsg').textContent='Probando…';try{const r=await window.testAI();$('aiMsg').textContent='¡Funciona! '+String(r.saludo||'')}catch(e){const m=String((e&&e.message)||'');$('aiMsg').textContent=(e&&e.code==='rate_limited')?'La clave sirve, pero Google dice que por ahora llegaste al límite gratis. Espera un minuto.':/API key not valid|API_KEY_INVALID/i.test(m)?'Google dice que esa clave no es válida. Cópiala otra vez completa desde aistudio.google.com.':/location|region|country/i.test(m)?'Google no deja usar Gemini gratis desde este país con esa clave.':'No funcionó. Google dijo: '+(m.slice(0,160)||'sin respuesta (revisa el internet)')}};
  const fill=(sel,lang,key)=>{const vs=TTS&&TTS.voices?TTS.voices(lang):[];$(sel).innerHTML=vs.length?vs.map(v=>`<option value="${esc(v.name)}" ${c[key]===v.name?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join(''):'<option value="">Sin voces en este navegador</option>';$(sel).onchange=()=>{c[key]=$(sel).value;window.saveCfg()}};
  fill('vEn','en','voiceEn');fill('vEs','es','voiceEs');
  $('vEnT').onclick=()=>{c.voiceEn=$('vEn').value;window.saveCfg();speak("Hi, I'm Profe Arepa. Let's learn English.")};$('vEsT').onclick=()=>{c.voiceEs=$('vEs').value;window.saveCfg();speak('¿De qué parte del culo sacaste eso?','es')};
