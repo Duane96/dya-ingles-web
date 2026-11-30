@@ -1,0 +1,2303 @@
+{
+ "level": "C2",
+ "units": [
+  {
+   "id": "C2-1",
+   "stage": 0,
+   "title": "Matices de significado y sinónimos precisos",
+   "tip_es": "En el nivel C2 ya no basta con conocer una palabra: hay que elegir el sinónimo exacto según su connotación (positiva o negativa), su intensidad y su registro. Por ejemplo: slim (delgado, elogio) frente a scrawny (flacuchento, crítica); frugal (ahorrativo, virtud) frente a stingy (tacaño, defecto); glance (echar un vistazo), stare (mirar fijamente) y glare (fulminar con la mirada). Lo mismo pasa con renowned (célebre, por algo bueno) y notorious (tristemente célebre, por algo malo). Elegir mal no es un error gramatical, pero cambia por completo lo que piensas de la persona o la situación.",
+   "vocab": [
+    {
+     "en": "to glance",
+     "es": "echar un vistazo"
+    },
+    {
+     "en": "to glare",
+     "es": "fulminar con la mirada"
+    },
+    {
+     "en": "frugal",
+     "es": "ahorrativo"
+    },
+    {
+     "en": "stingy",
+     "es": "tacaño"
+    },
+    {
+     "en": "determined",
+     "es": "decidido"
+    },
+    {
+     "en": "stubborn",
+     "es": "terco"
+    },
+    {
+     "en": "to chuckle",
+     "es": "reírse por lo bajo"
+    },
+    {
+     "en": "to smirk",
+     "es": "sonreír con suficiencia"
+    },
+    {
+     "en": "notorious",
+     "es": "tristemente célebre"
+    },
+    {
+     "en": "renowned",
+     "es": "célebre, de renombre"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "She glared at the referee after the penalty was given.",
+     "options_es": [
+      "Ella le sonrió al árbitro después del penal.",
+      "Ella ignoró por completo al árbitro después del penal.",
+      "Ella miró de reojo al árbitro después de que pitaran el penal.",
+      "Ella fulminó con la mirada al árbitro después de que pitaran el penal."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "He's not stingy, he's just frugal: he saves every peso for travelling.",
+     "options_es": [
+      "No es barato, es caro: se gasta todo en viajes.",
+      "No es ahorrativo, solo es tacaño cuando viaja.",
+      "Es tacaño y no le gusta para nada viajar.",
+      "No es tacaño, solo es ahorrativo: guarda cada peso para viajar."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra tiene una connotación NEGATIVA?",
+     "options": [
+      "economical",
+      "thrifty",
+      "stingy",
+      "frugal"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra describe a alguien famoso por algo MALO?",
+     "options": [
+      "acclaimed",
+      "renowned",
+      "celebrated",
+      "notorious"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "I only ___ at the message, so I didn't notice the typo.",
+     "es": "Solo le eché un vistazo al mensaje, así que no noté el error.",
+     "options": [
+      "stared",
+      "gazed",
+      "glared",
+      "glanced"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "The ___ chef, famous for her Michelin stars, opened a restaurant in Bogotá.",
+     "es": "La reconocida chef, famosa por sus estrellas Michelin, abrió un restaurante en Bogotá.",
+     "options": [
+      "disreputable",
+      "renowned",
+      "infamous",
+      "notorious"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "She chuckled quietly at the awkward joke",
+     "es": "Ella se rió por lo bajo del chiste incómodo"
+    },
+    {
+     "type": "order",
+     "en": "He is determined rather than stubborn",
+     "es": "Él es decidido más que terco"
+    },
+    {
+     "type": "speak",
+     "en": "There's a fine line between confident and arrogant.",
+     "es": "Hay una línea muy delgada entre ser seguro y ser arrogante."
+    },
+    {
+     "type": "speak",
+     "en": "The hacker became notorious for leaking private photos.",
+     "es": "El hacker se volvió tristemente célebre por filtrar fotos privadas."
+    },
+    {
+     "type": "speak",
+     "en": "She didn't just look at him; she stared.",
+     "es": "No solo lo miró: se le quedó mirando fijamente."
+    },
+    {
+     "type": "dictation",
+     "en": "He smirked at the reporter.",
+     "es": "Le sonrió con suficiencia al periodista."
+    },
+    {
+     "type": "dictation",
+     "en": "That's frugal, not stingy.",
+     "es": "Eso es ser ahorrativo, no tacaño."
+    },
+    {
+     "type": "translate",
+     "es": "No es terco, es decidido.",
+     "accepted": [
+      "He's not stubborn, he's determined.",
+      "He isn't stubborn, he's determined.",
+      "He is not stubborn, he is determined.",
+      "He's not stubborn; he's determined."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Ella le echó un vistazo al reloj.",
+     "accepted": [
+      "She glanced at the clock.",
+      "She glanced at her watch.",
+      "She took a quick glance at the clock.",
+      "She glanced at the watch."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Lucas",
+       "en": "Your boss never pays for coffee. He's so cheap!"
+      }
+     ],
+     "you_es": "Matiza: dile que no es tacaño, sino ahorrativo, y que dona mucho a obras de caridad.",
+     "accepted": [
+      "He's not stingy, he's frugal, and he donates a lot to charity.",
+      "He isn't stingy, he's frugal. He gives a lot to charity.",
+      "He's not cheap, he's frugal, and he donates a lot to charity.",
+      "He's not stingy, just frugal, and he donates a lot to charity."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-2",
+   "stage": 0,
+   "title": "Modismos, refranes y slang actual",
+   "tip_es": "Un hablante C2 entiende tanto los refranes tradicionales como el slang que cambia cada año. Los refranes suelen tener un equivalente en español con otra imagen: The early bird catches the worm → al que madruga, Dios lo ayuda; Every cloud has a silver lining → no hay mal que por bien no venga. El slang actual viene sobre todo de redes sociales: no cap → en serio, sin mentiras; lowkey → la verdad, medio; it slaps → está buenísimo; to ghost someone → dejar de responderle sin explicación. Úsalo con amigos y en chats, nunca en un correo de trabajo.",
+   "vocab": [
+    {
+     "en": "no cap",
+     "es": "en serio, sin mentiras"
+    },
+    {
+     "en": "lowkey",
+     "es": "la verdad, medio"
+    },
+    {
+     "en": "to ghost someone",
+     "es": "dejar de responderle a alguien sin explicación"
+    },
+    {
+     "en": "salty",
+     "es": "ardido, resentido"
+    },
+    {
+     "en": "the GOAT",
+     "es": "el mejor de todos los tiempos"
+    },
+    {
+     "en": "it slaps",
+     "es": "está buenísimo (música)"
+    },
+    {
+     "en": "rizz",
+     "es": "carisma para coquetear"
+    },
+    {
+     "en": "don't count your chickens before they hatch",
+     "es": "no vendas la piel del oso antes de cazarlo"
+    },
+    {
+     "en": "every cloud has a silver lining",
+     "es": "no hay mal que por bien no venga"
+    },
+    {
+     "en": "to bite the bullet",
+     "es": "hacer de tripas corazón"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "No cap, that new Karol G track absolutely slaps.",
+     "options_es": [
+      "No sé si la canción nueva de Karol G ya salió.",
+      "La verdad, la canción nueva de Karol G es aburrida.",
+      "En serio, esa canción nueva de Karol G está buenísima.",
+      "Sin gorra, la canción nueva de Karol G suena muy duro."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "He's still salty about losing the final on penalties.",
+     "options_es": [
+      "Él sigue ardido por haber perdido la final en penales.",
+      "Él ya superó haber perdido la final en penales.",
+      "Él sigue triste porque la comida estaba muy salada.",
+      "Él sigue feliz por haber ganado la final en penales."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué refrán equivale a 'No hay mal que por bien no venga'?",
+     "options": [
+      "Actions speak louder than words.",
+      "The early bird catches the worm.",
+      "Don't count your chickens before they hatch.",
+      "Every cloud has a silver lining."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "Tu amiga dice: 'He totally ghosted me after the second date.' ¿Qué pasó?",
+     "options": [
+      "He cancelled the date at the last minute.",
+      "He told her he was seeing someone else.",
+      "He stopped replying without any explanation.",
+      "He scared her with a horror movie."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't count your ___ before they hatch; the deal isn't signed yet.",
+     "es": "No vendas la piel del oso antes de cazarlo; el trato todavía no está firmado.",
+     "options": [
+      "ducks",
+      "eggs",
+      "chickens",
+      "birds"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Messi is the ___; nobody even comes close.",
+     "es": "Messi es el mejor de todos los tiempos; nadie se le acerca siquiera.",
+     "options": [
+      "bull",
+      "GOAT",
+      "cow",
+      "horse"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "I had to bite the bullet and pay",
+     "es": "Tuve que hacer de tripas corazón y pagar"
+    },
+    {
+     "type": "order",
+     "en": "That song lowkey slaps",
+     "es": "La verdad, esa canción está buenísima"
+    },
+    {
+     "type": "speak",
+     "en": "Every cloud has a silver lining, right?",
+     "es": "No hay mal que por bien no venga, ¿cierto?"
+    },
+    {
+     "type": "speak",
+     "en": "I'm lowkey obsessed with this show.",
+     "es": "La verdad, estoy medio obsesionado con esta serie."
+    },
+    {
+     "type": "speak",
+     "en": "She ghosted the recruiter after the interview.",
+     "es": "Ella dejó de responderle al reclutador después de la entrevista."
+    },
+    {
+     "type": "dictation",
+     "en": "Stop being so salty.",
+     "es": "Deja de estar tan ardido."
+    },
+    {
+     "type": "dictation",
+     "en": "That beat slaps, no cap.",
+     "es": "Ese beat está buenísimo, en serio."
+    },
+    {
+     "type": "translate",
+     "es": "Al que madruga, Dios lo ayuda.",
+     "accepted": [
+      "The early bird catches the worm.",
+      "The early bird gets the worm.",
+      "Early bird catches the worm."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Me dejó de responder sin ninguna explicación.",
+     "accepted": [
+      "He ghosted me.",
+      "She ghosted me.",
+      "They ghosted me.",
+      "He just ghosted me.",
+      "She just ghosted me."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mia",
+       "en": "I can't believe Real Madrid lost again. My brother must be furious."
+      }
+     ],
+     "you_es": "Dile en slang que tu hermano sí está ardido, en serio.",
+     "accepted": [
+      "My brother is salty, no cap.",
+      "No cap, my brother is so salty.",
+      "My brother's really salty, no cap.",
+      "No cap, my brother's salty."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-3",
+   "stage": 0,
+   "title": "Vocabulario de prensa, leyes y ciencia",
+   "tip_es": "La prensa en inglés tiene su propio estilo. En los titulares se usan palabras cortas (slam = criticar duramente, probe = investigación, bid = intento, axe = recortar), el presente simple para hechos pasados y el infinitivo para el futuro: President to visit Japan → el presidente visitará Japón. En el lenguaje jurídico aparecen plaintiff (demandante), defendant (acusado o demandado), ruling (fallo) y appeal (apelar). En ciencia, fíjate en peer-reviewed (revisado por pares), sample size (tamaño de la muestra) y findings (hallazgos). Ejemplo: Minister slams plan → el ministro critica duramente el plan.",
+   "vocab": [
+    {
+     "en": "to slam",
+     "es": "criticar duramente"
+    },
+    {
+     "en": "probe",
+     "es": "investigación"
+    },
+    {
+     "en": "bid",
+     "es": "intento, oferta"
+    },
+    {
+     "en": "to axe",
+     "es": "recortar, eliminar"
+    },
+    {
+     "en": "plaintiff",
+     "es": "demandante"
+    },
+    {
+     "en": "defendant",
+     "es": "acusado, demandado"
+    },
+    {
+     "en": "ruling",
+     "es": "fallo"
+    },
+    {
+     "en": "to appeal",
+     "es": "apelar"
+    },
+    {
+     "en": "peer-reviewed",
+     "es": "revisado por pares"
+    },
+    {
+     "en": "sample size",
+     "es": "tamaño de la muestra"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "Tech giant faces antitrust probe over app store fees.",
+     "options_es": [
+      "Gigante tecnológico baja las comisiones de su tienda de aplicaciones.",
+      "Gigante tecnológico gana una demanda contra una tienda de aplicaciones.",
+      "Gigante tecnológico enfrenta una investigación antimonopolio por las comisiones de su tienda de aplicaciones.",
+      "Gigante tecnológico lanza una nueva tienda de aplicaciones."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "The defendant plans to appeal the ruling.",
+     "options_es": [
+      "El acusado ya perdió la apelación del fallo.",
+      "El demandante aceptó el fallo sin problemas.",
+      "El acusado planea apelar el fallo.",
+      "El juez planea anular la apelación."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "En un titular, 'Club to axe 200 jobs' significa...",
+     "options": [
+      "The club will cut 200 jobs.",
+      "The club cut 200 jobs last year.",
+      "The club is considering hiring 200 staff.",
+      "The club will create 200 jobs."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'revisado por pares'?",
+     "options": [
+      "peer-viewed",
+      "peer-reviewed",
+      "co-reviewed",
+      "pair-reviewed"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The study was criticized for its small ___ size.",
+     "es": "El estudio fue criticado por el tamaño pequeño de su muestra.",
+     "options": [
+      "simple",
+      "example",
+      "sample",
+      "test"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Opposition ___ new tax plan as 'robbery'.",
+     "es": "La oposición critica duramente el nuevo plan de impuestos y lo califica de 'robo'.",
+     "options": [
+      "slams",
+      "spins",
+      "swings",
+      "skips"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "The plaintiff is seeking millions in damages",
+     "es": "El demandante pide millones en daños y perjuicios"
+    },
+    {
+     "type": "order",
+     "en": "Scientists published their findings in Nature",
+     "es": "Los científicos publicaron sus hallazgos en Nature"
+    },
+    {
+     "type": "speak",
+     "en": "The findings have not yet been peer-reviewed.",
+     "es": "Los hallazgos todavía no han sido revisados por pares."
+    },
+    {
+     "type": "speak",
+     "en": "The court's ruling sets an important precedent.",
+     "es": "El fallo del tribunal sienta un precedente importante."
+    },
+    {
+     "type": "speak",
+     "en": "The striker's bid for a transfer collapsed.",
+     "es": "El intento del delantero de conseguir un traspaso fracasó."
+    },
+    {
+     "type": "dictation",
+     "en": "Senator slams new law.",
+     "es": "Senador critica duramente nueva ley."
+    },
+    {
+     "type": "dictation",
+     "en": "The jury reached a verdict.",
+     "es": "El jurado llegó a un veredicto."
+    },
+    {
+     "type": "translate",
+     "es": "El tribunal falló a favor del demandante.",
+     "accepted": [
+      "The court ruled in favor of the plaintiff.",
+      "The court ruled in favour of the plaintiff.",
+      "The court found in favor of the plaintiff.",
+      "The court ruled for the plaintiff."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "La hipótesis no fue confirmada.",
+     "accepted": [
+      "The hypothesis was not confirmed.",
+      "The hypothesis wasn't confirmed.",
+      "The hypothesis was not supported.",
+      "The hypothesis was not borne out."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Editor",
+       "en": "We need a headline: the president will visit Japan next week."
+      }
+     ],
+     "you_es": "Propón el titular al estilo de prensa: 'Presidente visitará Japón' (usa el infinitivo).",
+     "accepted": [
+      "President to visit Japan",
+      "President to visit Japan next week",
+      "President to visit Japan.",
+      "President to visit Japan next week."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-4",
+   "stage": 1,
+   "title": "Debatir con argumentos complejos",
+   "tip_es": "Debatir a nivel C2 implica conceder sin rendirse y detectar fallas lógicas. Para conceder y refutar: Granted, ..., but... (es cierto que..., pero...); While it's true that..., ... Para señalar errores de razonamiento: That doesn't necessarily follow (eso no se deduce necesariamente), That's a false dichotomy (es un falso dilema), That's a slippery slope (es una pendiente resbaladiza). Para sonar justo: To be fair... Para hipótesis: Even if that were the case... (aun si ese fuera el caso...). Ejemplo: Granted, prices rose, but wages rose faster → es cierto que los precios subieron, pero los salarios subieron más rápido.",
+   "vocab": [
+    {
+     "en": "granted",
+     "es": "es cierto, concedo"
+    },
+    {
+     "en": "that doesn't follow",
+     "es": "eso no se deduce"
+    },
+    {
+     "en": "false dichotomy",
+     "es": "falso dilema"
+    },
+    {
+     "en": "to be fair",
+     "es": "para ser justos"
+    },
+    {
+     "en": "even if that were the case",
+     "es": "aun si ese fuera el caso"
+    },
+    {
+     "en": "slippery slope",
+     "es": "pendiente resbaladiza"
+    },
+    {
+     "en": "by the same token",
+     "es": "de la misma manera"
+    },
+    {
+     "en": "to undermine",
+     "es": "socavar"
+    },
+    {
+     "en": "burden of proof",
+     "es": "carga de la prueba"
+    },
+    {
+     "en": "to play devil's advocate",
+     "es": "hacer de abogado del diablo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Rival",
+       "en": "Either we ban AI in schools or students will never learn to think."
+      }
+     ],
+     "you_es": "Responde que eso es un falso dilema: hay opciones intermedias.",
+     "accepted": [
+      "That's a false dichotomy; there are middle-ground options.",
+      "That's a false dichotomy. There are options in between.",
+      "That's a false dichotomy; there are other options in between.",
+      "That's a false dichotomy, there's a middle ground."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ana",
+       "en": "Crypto is a scam because some people lost money."
+      }
+     ],
+     "you_es": "Di que eso no se deduce necesariamente: perder plata no prueba que sea una estafa.",
+     "accepted": [
+      "That doesn't necessarily follow; losing money doesn't prove it's a scam.",
+      "That doesn't necessarily follow. Losing money doesn't prove it's a scam.",
+      "That doesn't follow; losing money doesn't prove it's a scam.",
+      "That doesn't necessarily follow, losing money doesn't prove it's a scam."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Professor",
+       "en": "Your claim is that streaming killed the music industry. Defend it."
+      }
+     ],
+     "you_es": "Concede que los ingresos se recuperaron, pero argumenta que los artistas ganan menos.",
+     "accepted": [
+      "Granted, revenues have recovered, but artists earn less.",
+      "Granted, revenue has recovered, but artists are earning less.",
+      "Granted, revenues recovered, but artists make less.",
+      "Granted, revenue has recovered, but artists earn less."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Tom",
+       "en": "If we allow remote work on Fridays, soon nobody will ever come to the office."
+      }
+     ],
+     "you_es": "Dile que ese es un argumento de pendiente resbaladiza.",
+     "accepted": [
+      "That's a slippery slope argument.",
+      "That's a slippery-slope argument.",
+      "That's a slippery slope.",
+      "That's a slippery slope fallacy."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Moderator",
+       "en": "Do you have any evidence for that?"
+      },
+      {
+       "who": "Opponent",
+       "en": "I don't need evidence. Prove me wrong."
+      }
+     ],
+     "you_es": "Responde que la carga de la prueba recae en quien hace la afirmación.",
+     "accepted": [
+      "The burden of proof is on the person making the claim.",
+      "The burden of proof lies with the person making the claim.",
+      "The burden of proof is on whoever makes the claim.",
+      "The burden of proof lies with whoever makes the claim."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Let me play devil's advocate for a moment",
+     "es": "Déjame hacer de abogado del diablo un momento"
+    },
+    {
+     "type": "speak",
+     "en": "Even if that were the case, it wouldn't justify the cost.",
+     "es": "Aun si ese fuera el caso, no justificaría el costo."
+    },
+    {
+     "type": "speak",
+     "en": "To be fair, your point about privacy is valid.",
+     "es": "Para ser justos, tu argumento sobre la privacidad es válido."
+    },
+    {
+     "type": "speak",
+     "en": "By the same token, we could ban social media entirely.",
+     "es": "De la misma manera, podríamos prohibir las redes sociales por completo."
+    },
+    {
+     "type": "translate",
+     "es": "Eso socava tu propio argumento.",
+     "accepted": [
+      "That undermines your own argument.",
+      "That undermines your own point.",
+      "That undercuts your own argument.",
+      "This undermines your own argument."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Es cierto, pero eso no se deduce.",
+     "accepted": [
+      "Granted, but that doesn't follow.",
+      "True, but that doesn't follow.",
+      "Granted, but that does not follow.",
+      "That's true, but it doesn't follow."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "While it's true that taxes fund public services, that doesn't mean higher is always better.",
+     "options_es": [
+      "Es falso que los impuestos financien los servicios públicos.",
+      "Si bien es cierto que los impuestos financian los servicios públicos, eso no significa que más altos siempre sea mejor.",
+      "Los impuestos no financian los servicios públicos, así que deberían bajar.",
+      "Como los impuestos financian los servicios públicos, siempre deberían ser más altos."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "___, the evidence is limited, but it's still worth considering.",
+     "es": "Es cierto que la evidencia es limitada, pero aun así vale la pena considerarla.",
+     "options": [
+      "Granting",
+      "Granted",
+      "Given",
+      "Grant"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Saying we must choose between growth and the environment is a false ___.",
+     "es": "Decir que debemos escoger entre crecimiento y medio ambiente es un falso dilema.",
+     "options": [
+      "dynasty",
+      "diagnosis",
+      "dichotomy",
+      "democracy"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "That argument doesn't hold water.",
+     "es": "Ese argumento no se sostiene."
+    },
+    {
+     "type": "dictation",
+     "en": "The burden of proof is on you.",
+     "es": "La carga de la prueba la tienes tú."
+    }
+   ]
+  },
+  {
+   "id": "C2-5",
+   "stage": 1,
+   "title": "Acentos y habla nativa rápida",
+   "tip_es": "En el habla nativa rápida las palabras se reducen y se unen. Reducciones típicas: going to → gonna, want to → wanna, got to → gotta, I don't know → dunno, let me → lemme, what are you → whatcha. También hay enlaces: an apple suena 'anapple'. Los acentos cambian mucho: en Estados Unidos la t entre vocales suena casi como d (water → 'wader'); en Londres a veces la t desaparece (bottle → 'bo'le') y se dice innit (¿cierto?); en el sur de EE. UU. se usa y'all (ustedes) y en Australia arvo (la tarde). Ejemplo: Did you eat yet? → 'Jeet yet?' (¿ya comiste?).",
+   "vocab": [
+    {
+     "en": "gonna",
+     "es": "voy a, vas a"
+    },
+    {
+     "en": "wanna",
+     "es": "querer"
+    },
+    {
+     "en": "gotta",
+     "es": "tener que"
+    },
+    {
+     "en": "dunno",
+     "es": "no sé"
+    },
+    {
+     "en": "innit",
+     "es": "¿cierto?, ¿o no?"
+    },
+    {
+     "en": "y'all",
+     "es": "ustedes"
+    },
+    {
+     "en": "mate",
+     "es": "parce, amigo"
+    },
+    {
+     "en": "kinda",
+     "es": "medio, como que"
+    },
+    {
+     "en": "lemme",
+     "es": "déjame"
+    },
+    {
+     "en": "whatcha",
+     "es": "qué estás (+ verbo)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Liam (London)",
+       "en": "Alright mate? Fancy a cuppa?"
+      }
+     ],
+     "you_es": "Responde que sí, que te encantaría un té, gracias.",
+     "accepted": [
+      "Yes, I'd love a cup of tea, thanks.",
+      "Yeah, I'd love a cuppa, thanks.",
+      "Sure, I'd love a cup of tea, thanks.",
+      "Yes please, I'd love a tea, thanks."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Jess (Texas)",
+       "en": "Y'all fixin' to head out soon?"
+      }
+     ],
+     "you_es": "Responde que sí, que se van a ir en unos diez minutos.",
+     "accepted": [
+      "Yeah, we're gonna leave in about ten minutes.",
+      "Yes, we're going to leave in about ten minutes.",
+      "Yeah, we're heading out in about ten minutes.",
+      "Yes, we'll leave in about ten minutes.",
+      "Yeah, we're leaving in about ten minutes."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ryan",
+       "en": "Whatcha doin' tonight? Wanna catch the game?"
+      }
+     ],
+     "you_es": "Di que no sabes, que tienes que trabajar hasta tarde.",
+     "accepted": [
+      "I dunno, I gotta work late.",
+      "I don't know, I have to work late.",
+      "Dunno, I've got to work late.",
+      "I don't know, I've got to work late.",
+      "I dunno, I have to work late."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Chloe (Sydney)",
+       "en": "No worries, mate. See ya this arvo!"
+      }
+     ],
+     "you_es": "Ella dijo 'this arvo'. Confírmale que la verás esta tarde.",
+     "accepted": [
+      "See you this afternoon!",
+      "Okay, see you this afternoon!",
+      "Sure, see you this afternoon.",
+      "Great, see you this afternoon!"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Danny (London)",
+       "en": "It's well cold today, innit?"
+      }
+     ],
+     "you_es": "Responde que sí, que está haciendo muchísimo frío.",
+     "accepted": [
+      "Yeah, it's freezing.",
+      "Yes, it's really cold.",
+      "Yeah, it's so cold.",
+      "Yeah, it's absolutely freezing.",
+      "Yes, it's very cold."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Lemme know if you wanna come",
+     "es": "Avísame si quieres venir"
+    },
+    {
+     "type": "speak",
+     "en": "I'm gonna grab a coffee, d'you want one?",
+     "es": "Voy a tomarme un café, ¿quieres uno?"
+    },
+    {
+     "type": "speak",
+     "en": "We gotta go, the Uber's here.",
+     "es": "Tenemos que irnos, ya llegó el Uber."
+    },
+    {
+     "type": "speak",
+     "en": "I kinda wanna watch it again.",
+     "es": "Como que quiero volver a verla."
+    },
+    {
+     "type": "translate",
+     "es": "No sé, como que estoy cansado.",
+     "accepted": [
+      "I dunno, I'm kinda tired.",
+      "I don't know, I'm kind of tired.",
+      "Dunno, I'm kinda tired.",
+      "I don't know, I'm kinda tired.",
+      "I dunno, I'm kind of tired."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Me tengo que ir, parce.",
+     "accepted": [
+      "I gotta go, mate.",
+      "I've got to go, mate.",
+      "I have to go, mate.",
+      "I gotta go, bro.",
+      "I've gotta go, man."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Jeet yet? I'm starving.",
+     "options_es": [
+      "¿Ya llegaste? Tengo mucho frío.",
+      "¿Ya te fuiste? Estoy aburrido.",
+      "¿Ya comiste? Me muero de hambre.",
+      "¿Ya viste el partido? Estoy emocionado."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I ___, man. Ask someone else.",
+     "es": "No sé, hermano. Pregúntale a otro.",
+     "options": [
+      "gonna",
+      "dunno",
+      "wanna",
+      "gotta"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "You ___ see this video, it's hilarious!",
+     "es": "¡Tienes que ver este video, es comiquísimo!",
+     "options": [
+      "gotta",
+      "dunno",
+      "innit",
+      "lemme"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "Whatcha gonna do?",
+     "es": "¿Qué vas a hacer?"
+    },
+    {
+     "type": "dictation",
+     "en": "Lemme see that.",
+     "es": "Déjame ver eso."
+    }
+   ]
+  },
+  {
+   "id": "C2-6",
+   "stage": 1,
+   "title": "Juegos de palabras y referencias culturales",
+   "tip_es": "Los juegos de palabras (puns) se basan en palabras que suenan igual o tienen dos significados. Ejemplo: I used to be a banker, but I lost interest → antes era banquero, pero perdí el interés (interest = interés y también intereses bancarios). Las referencias culturales vienen de la mitología, la literatura, el cine o la historia: Achilles' heel → talón de Aquiles; a Catch-22 → un callejón sin salida (por la novela de Joseph Heller); Groundhog Day → algo que se repite sin parar; to jump the shark → cuando una serie pierde la calidad. Entenderlas es clave para captar el humor y la ironía de los nativos.",
+   "vocab": [
+    {
+     "en": "pun",
+     "es": "juego de palabras"
+    },
+    {
+     "en": "Achilles' heel",
+     "es": "talón de Aquiles"
+    },
+    {
+     "en": "Catch-22",
+     "es": "callejón sin salida"
+    },
+    {
+     "en": "Cinderella story",
+     "es": "historia de Cenicienta (éxito inesperado)"
+    },
+    {
+     "en": "to jump the shark",
+     "es": "perder la calidad (una serie)"
+    },
+    {
+     "en": "Big Brother",
+     "es": "el Gran Hermano (vigilancia)"
+    },
+    {
+     "en": "Trojan horse",
+     "es": "caballo de Troya"
+    },
+    {
+     "en": "Pandora's box",
+     "es": "caja de Pandora"
+    },
+    {
+     "en": "Groundhog Day",
+     "es": "el Día de la Marmota (repetición sin fin)"
+    },
+    {
+     "en": "the elephant in the room",
+     "es": "el elefante en la sala (tema incómodo que se evita)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sam",
+       "en": "Why did the scarecrow win an award?"
+      }
+     ],
+     "you_es": "Responde el chiste: 'Porque era sobresaliente en su campo' (juego de palabras con 'outstanding in his field').",
+     "accepted": [
+      "Because he was outstanding in his field.",
+      "Because he was outstanding in his field!",
+      "He was outstanding in his field.",
+      "Because he's outstanding in his field."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Coworker",
+       "en": "Every day is the same: same meetings, same emails, same problems."
+      }
+     ],
+     "you_es": "Dile que es como el Día de la Marmota.",
+     "accepted": [
+      "It's like Groundhog Day.",
+      "It's just like Groundhog Day.",
+      "It's Groundhog Day all over again.",
+      "It feels like Groundhog Day."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Isa",
+       "en": "I need experience to get a job, but I need a job to get experience!"
+      }
+     ],
+     "you_es": "Dile que es un Catch-22 clásico.",
+     "accepted": [
+      "It's a classic Catch-22.",
+      "That's a classic Catch-22.",
+      "It's a real Catch-22.",
+      "That's a total Catch-22."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Fan",
+       "en": "The last season of that show was so bad. When did it go wrong?"
+      }
+     ],
+     "you_es": "Di que la serie perdió la calidad en la quinta temporada (usa 'jump the shark').",
+     "accepted": [
+      "The show jumped the shark in season five.",
+      "It jumped the shark in season 5.",
+      "The series jumped the shark in season five.",
+      "It jumped the shark in season five."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Manager",
+       "en": "Let's talk about the budget, the schedule, the new logo..."
+      }
+     ],
+     "you_es": "Di que nadie está hablando del elefante en la sala: los despidos.",
+     "accepted": [
+      "Nobody is talking about the elephant in the room: the layoffs.",
+      "No one is talking about the elephant in the room: the layoffs.",
+      "Nobody's talking about the elephant in the room: the layoffs.",
+      "No one's addressing the elephant in the room: the layoffs."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Leicester's title was a real Cinderella story",
+     "es": "El título del Leicester fue una verdadera historia de Cenicienta"
+    },
+    {
+     "type": "speak",
+     "en": "I used to be a banker, but I lost interest.",
+     "es": "Antes era banquero, pero perdí el interés."
+    },
+    {
+     "type": "speak",
+     "en": "Penalties have always been our Achilles' heel.",
+     "es": "Los penales siempre han sido nuestro talón de Aquiles."
+    },
+    {
+     "type": "speak",
+     "en": "Changing the law could open Pandora's box.",
+     "es": "Cambiar la ley podría abrir la caja de Pandora."
+    },
+    {
+     "type": "translate",
+     "es": "Esa app es un caballo de Troya.",
+     "accepted": [
+      "That app is a Trojan horse.",
+      "This app is a Trojan horse.",
+      "That app's a Trojan horse.",
+      "That app is a Trojan Horse."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Su talón de Aquiles es la defensa.",
+     "accepted": [
+      "Their Achilles' heel is the defense.",
+      "Their Achilles' heel is their defense.",
+      "Its Achilles' heel is the defence.",
+      "Their Achilles heel is the defense.",
+      "Defense is their Achilles' heel."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "With all these cameras in the office, it feels like Big Brother is watching.",
+     "options_es": [
+      "Mi hermano mayor instaló cámaras en la oficina.",
+      "Con todas estas cámaras en la oficina, se siente como si el Gran Hermano nos estuviera vigilando.",
+      "Con estas cámaras, la oficina parece un reality muy divertido.",
+      "Las cámaras de la oficina no funcionan desde hace semanas."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The free download was a Trojan ___ that installed spyware.",
+     "es": "La descarga gratuita era un caballo de Troya que instalaba software espía.",
+     "options": [
+      "house",
+      "hero",
+      "horse",
+      "war"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Asking about salaries opened a real Pandora's ___.",
+     "es": "Preguntar por los salarios abrió una verdadera caja de Pandora.",
+     "options": [
+      "bag",
+      "case",
+      "door",
+      "box"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "That's a terrible pun.",
+     "es": "Ese juego de palabras es malísimo."
+    },
+    {
+     "type": "dictation",
+     "en": "It's Groundhog Day again.",
+     "es": "Otra vez es el Día de la Marmota."
+    }
+   ]
+  },
+  {
+   "id": "C2-7",
+   "stage": 2,
+   "title": "Estilo literario y figuras retóricas",
+   "tip_es": "Los textos literarios y los grandes discursos usan figuras retóricas para crear imágenes y ritmo. Metáfora: Time is a thief → el tiempo es un ladrón. Símil (con like o as): as cold as ice → frío como el hielo. Personificación: The wind whispered → el viento susurró. Hipérbole: I've told you a million times. Oxímoron: a deafening silence → un silencio ensordecedor. Anáfora: repetir el comienzo de varias frases, como el famoso I have a dream de Martin Luther King. También importan la ironía, la atenuación (understatement) y el presagio (foreshadowing). Reconocerlas te permite leer entre líneas y escribir con más estilo.",
+   "vocab": [
+    {
+     "en": "metaphor",
+     "es": "metáfora"
+    },
+    {
+     "en": "simile",
+     "es": "símil"
+    },
+    {
+     "en": "personification",
+     "es": "personificación"
+    },
+    {
+     "en": "hyperbole",
+     "es": "hipérbole"
+    },
+    {
+     "en": "alliteration",
+     "es": "aliteración"
+    },
+    {
+     "en": "oxymoron",
+     "es": "oxímoron"
+    },
+    {
+     "en": "anaphora",
+     "es": "anáfora"
+    },
+    {
+     "en": "irony",
+     "es": "ironía"
+    },
+    {
+     "en": "understatement",
+     "es": "atenuación"
+    },
+    {
+     "en": "foreshadowing",
+     "es": "presagio, anticipación"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The city woke slowly that Sunday, as if it had a hangover. Shutters yawned open one by one, and the first buses coughed their way up the hill, dragging a long tail of grey smoke behind them. Marta stood at the window with a cup of coffee that had gone cold an hour ago, watching the mountains shrug off the clouds. She had not slept. The letter lay on the kitchen table where she had left it, a small white rectangle that seemed to take up the entire room. She had read it a thousand times, or perhaps only twice; by now the words had burned themselves into the back of her eyes. Downstairs, a radio was playing an old bolero, the kind her grandmother used to hum while she cooked, and the melody climbed the stairs and knocked gently at her door. Marta did not open it. Instead, she counted the cars, the pigeons, the seconds. Somewhere across the valley, a church bell began to ring, patient and indifferent, as though nothing in the world had changed. It had, of course. Everything had. But the bell did not know that, and neither, yet, did anyone else. She finished the cold coffee in one bitter swallow, folded the letter into her pocket and, for the first time in years, decided not to be careful.",
+     "q": "Which literary device dominates the descriptions of the shutters, the buses and the mountains?",
+     "options": [
+      "Personification",
+      "Onomatopoeia",
+      "Anaphora",
+      "Alliteration"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Few opening lines in world literature are as famous as the first sentence of One Hundred Years of Solitude: \"Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon when his father took him to discover ice.\" In a single breath, Gabriel García Márquez compresses past, present and future, foreshadowing a death that the novel will postpone for hundreds of pages. Published in 1967, the book became a phenomenon across Latin America and, eventually, the world, and in 1982 its author received the Nobel Prize in Literature. Much of its power comes from a style that critics labelled magical realism. Extraordinary events, such as a young woman ascending to heaven while folding sheets or a rain that lasts for nearly five years, are narrated in the same calm, matter-of-fact tone as a description of breakfast. García Márquez himself often said that he had learned this technique from his grandmother, who told the most incredible stories with a completely straight face. The effect is a kind of deliberate understatement: the narrator never winks at the reader, never signals that something is impossible. Combined with hyperbole, long rhythmic sentences and recurring names that blur the generations together, this restraint turns the fictional town of Macondo, inspired by his native Aracataca, into a mirror of Colombian and Latin American history.",
+     "q": "According to the text, what is a key feature of the novel's narrative tone?",
+     "options": [
+      "Impossible events are described calmly, as if they were ordinary.",
+      "Every chapter ends with an obvious joke.",
+      "The narrator constantly warns the reader that events are imaginary.",
+      "The story is told in short, simple sentences."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "On 28 August 1963, standing on the steps of the Lincoln Memorial in Washington, Martin Luther King Jr. delivered one of the most quoted speeches in modern history. Much of its enduring power lies in its rhetorical architecture. The most celebrated section relies on anaphora, the repetition of a phrase at the beginning of successive sentences: \"I have a dream that one day...\" returns again and again, each time building on the image before it, until the audience is carried along by the rhythm as much as by the meaning. Interestingly, that passage was not part of the prepared text. Accounts of the day report that the gospel singer Mahalia Jackson called out to him to tell the crowd about the dream, and King departed from his notes. Earlier in the speech, he had used an extended metaphor of a bad cheque: America, he argued, had given its Black citizens a promissory note that had come back marked \"insufficient funds\". The image transforms an abstract injustice into something concrete and almost commercial, a debt that any listener could understand. King also drew heavily on allusion, echoing the Bible, the Declaration of Independence and Lincoln's Gettysburg Address, thereby placing his demands within a tradition his audience already revered. The result is a text that works simultaneously as a political argument, a sermon and a poem.",
+     "q": "According to the text, what does the 'bad cheque' metaphor achieve?",
+     "options": [
+      "It makes an abstract injustice feel concrete and easy to grasp.",
+      "It shows that King was mainly interested in economics.",
+      "It repeats the same phrase at the start of each sentence.",
+      "It was the part improvised after Mahalia Jackson called out."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "'The wind whispered through the trees.' ¿Qué figura es?",
+     "options": [
+      "alliteration",
+      "hyperbole",
+      "simile",
+      "personification"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de estas expresiones es un oxímoron?",
+     "options": [
+      "the silence was golden",
+      "as quiet as a mouse",
+      "a silent night",
+      "a deafening silence"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "'I've told you a million times!' ¿Qué figura es?",
+     "options": [
+      "understatement",
+      "metaphor",
+      "hyperbole",
+      "oxymoron"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her voice was ___ honey: warm, sweet and slow.",
+     "es": "Su voz era como miel: cálida, dulce y lenta.",
+     "options": [
+      "such",
+      "so",
+      "as",
+      "like"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Calling a hurricane 'a bit of wind' is a classic example of ___.",
+     "es": "Llamar a un huracán 'un poco de viento' es un ejemplo clásico de atenuación.",
+     "options": [
+      "onomatopoeia",
+      "alliteration",
+      "understatement",
+      "overstatement"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "The city never sleeps; it hums all night long.",
+     "es": "La ciudad nunca duerme; zumba toda la noche."
+    },
+    {
+     "type": "speak",
+     "en": "Peter Piper picked a peck of pickled peppers.",
+     "es": "Peter Piper recogió un montón de pimientos encurtidos."
+    },
+    {
+     "type": "speak",
+     "en": "Her silence spoke louder than any words.",
+     "es": "Su silencio habló más fuerte que cualquier palabra."
+    },
+    {
+     "type": "dictation",
+     "en": "Time is a thief.",
+     "es": "El tiempo es un ladrón."
+    },
+    {
+     "type": "dictation",
+     "en": "He was as brave as a lion.",
+     "es": "Era tan valiente como un león."
+    },
+    {
+     "type": "translate",
+     "es": "Un silencio ensordecedor llenó la sala.",
+     "accepted": [
+      "A deafening silence filled the room.",
+      "The deafening silence filled the room.",
+      "Deafening silence filled the room.",
+      "A deafening silence filled the hall."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Las estrellas bailaban en el cielo.",
+     "accepted": [
+      "The stars were dancing in the sky.",
+      "The stars danced in the sky.",
+      "Stars were dancing in the sky.",
+      "The stars danced across the sky."
+     ]
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un párrafo descriptivo (mínimo 120 palabras) sobre una ciudad colombiana de noche. Usa al menos una metáfora, un símil, una personificación y una hipérbole.",
+     "min_words": 120,
+     "model": "At night, Medellín stops pretending to be a city and becomes a constellation. Thousands of lights climb the mountains like fireflies that refuse to go to sleep, and the valley breathes slowly, exhaling the warm smell of arepas and diesel. The metro slides through the darkness, a silver snake carrying tired workers home. On every corner, music spills out of tiny bars, each one louder than the last, until it feels as if a million speakers are arguing about which song is best. Old men play dominoes as seriously as generals planning a war, while teenagers laugh at their phones. Above it all, the mountains stand guard, silent and patient, watching over a city that has learned, after so many difficult years, to dance through the night."
+    }
+   ]
+  },
+  {
+   "id": "C2-8",
+   "stage": 2,
+   "title": "Textos técnicos y académicos densos",
+   "tip_es": "Los textos académicos densos usan nominalización (convertir verbos en sustantivos: analyze → analysis, fail → failure), voz pasiva, cadenas largas de sustantivos y conectores formales. Estrategia: busca primero el verbo principal y luego 'desempaca' los grupos de sustantivos de derecha a izquierda: user data retention policy → la política de retención de los datos de los usuarios. Conectores clave: hence (por lo tanto), thereby (de ese modo), whereby (mediante el cual), notwithstanding (no obstante, a pesar de). Ejemplo: The implementation of the policy resulted in a reduction of costs → cuando se implementó la política, los costos bajaron.",
+   "vocab": [
+    {
+     "en": "notwithstanding",
+     "es": "no obstante, a pesar de"
+    },
+    {
+     "en": "thereby",
+     "es": "de ese modo"
+    },
+    {
+     "en": "hence",
+     "es": "por lo tanto"
+    },
+    {
+     "en": "whereby",
+     "es": "mediante el cual"
+    },
+    {
+     "en": "to mitigate",
+     "es": "mitigar"
+    },
+    {
+     "en": "robust",
+     "es": "sólido, robusto"
+    },
+    {
+     "en": "underlying",
+     "es": "subyacente"
+    },
+    {
+     "en": "latency",
+     "es": "latencia"
+    },
+    {
+     "en": "scalability",
+     "es": "escalabilidad"
+    },
+    {
+     "en": "framework",
+     "es": "marco (de trabajo)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Abstract. The proliferation of latency-sensitive mobile applications has intensified demand for caching strategies capable of operating under highly variable network conditions. Conventional approaches, whereby frequently requested content is stored on edge servers according to static popularity metrics, exhibit limited robustness when user behaviour shifts abruptly, as occurs during live sporting events or viral social media trends. This paper proposes an adaptive framework in which cache allocation decisions are informed by short-term demand forecasts generated by a lightweight neural model deployed at the edge. The model is retrained incrementally on locally observed request patterns, thereby obviating the need for continuous synchronisation with a central server and mitigating the associated bandwidth costs. Evaluation was conducted using request logs collected over a twelve-week period from a regional streaming provider, encompassing approximately forty million requests. Relative to a least-recently-used baseline, the proposed framework reduced median response latency by 23 per cent and increased the cache hit ratio from 0.61 to 0.74. Notwithstanding these gains, performance degraded during the first hours following the release of entirely novel content, for which no historical signal was available. Hence, the integration of external signals, such as pre-release marketing activity, constitutes a promising avenue for future work. The scalability of the approach to larger, multi-region deployments likewise remains to be established.",
+     "q": "What limitation of the proposed framework do the authors acknowledge?",
+     "options": [
+      "It performs worse just after completely new content is released.",
+      "It requires constant synchronisation with a central server.",
+      "It increased latency compared to the baseline.",
+      "It was tested on only a few hundred requests."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "The intensification of extreme weather events across the Andean region has prompted renewed scrutiny of the vulnerability of smallholder agriculture to climate variability. Existing assessments, however, have tended to rely on aggregate national indicators, thereby obscuring substantial heterogeneity in exposure and adaptive capacity at the municipal level. The present study addresses this gap through the construction of a composite vulnerability index for coffee-producing municipalities, integrating meteorological records, soil characteristics, household income data and access to credit. Particular attention is given to the interaction between biophysical and socioeconomic factors, the underlying assumption being that comparable climatic shocks generate markedly divergent outcomes depending on the institutional context in which they occur. Results indicate that the municipalities exhibiting the highest vulnerability scores are not necessarily those subject to the greatest temperature increases, but rather those characterised by limited diversification of income sources and weak access to formal financial services. Notwithstanding certain data constraints, notably the incomplete coverage of informal lending, the findings suggest that policies focused exclusively on agronomic interventions, such as the distribution of drought-resistant varieties, are unlikely to be sufficient. Hence, the authors advocate an integrated approach whereby technical assistance is coupled with mechanisms for financial inclusion and income diversification, particularly in municipalities with minimal banking presence.",
+     "q": "According to the findings, which municipalities are the most vulnerable?",
+     "options": [
+      "Those with the most complete weather records.",
+      "Those that have received drought-resistant seeds.",
+      "Those with the largest temperature increases.",
+      "Those with few income sources and poor access to formal credit."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "A substantial body of evidence now supports the hypothesis that sleep plays an active, rather than merely passive, role in the consolidation of declarative memory. According to the prevailing model, information initially encoded in the hippocampus is progressively reactivated during slow-wave sleep and gradually integrated into long-term neocortical networks. This reactivation is thought to be coordinated by the temporal coupling of slow oscillations, sleep spindles and hippocampal sharp-wave ripples, whereby communication between brain regions is facilitated at precisely timed intervals. Experimental manipulation of these rhythms has yielded particularly compelling results. In several studies, the presentation of auditory cues associated with previously learned material during non-rapid eye movement sleep, a technique known as targeted memory reactivation, led to measurable improvements in subsequent recall. Conversely, the selective disruption of slow-wave activity has been associated with diminished memory retention. Notwithstanding the robustness of these findings, considerable uncertainty persists regarding the generalisability of laboratory paradigms to naturalistic learning, which typically involves complex, emotionally salient and temporally extended experiences. Moreover, the majority of studies have been conducted with young, healthy adults, hence limiting the extent to which conclusions may be extrapolated to older populations or clinical groups, in whom sleep architecture is frequently altered. Future research should therefore prioritise more diverse samples.",
+     "q": "Which limitation is mentioned in the text?",
+     "options": [
+      "The hippocampus plays no role in memory.",
+      "Most of the research has been done with young, healthy adults.",
+      "Sleep has been shown to have no effect on memory.",
+      "Targeted memory reactivation always damages recall."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué conector es sinónimo de 'hence'?",
+     "options": [
+      "however",
+      "whereas",
+      "therefore",
+      "moreover"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Desempaca la frase 'user data retention policy changes'. ¿Qué significa?",
+     "options": [
+      "changes to the policy on keeping user data",
+      "users who change data retention policies",
+      "data about users who retain policy changes",
+      "a policy that changes user data"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la nominalización de 'to fail'?",
+     "options": [
+      "failure",
+      "failingly",
+      "failed",
+      "fallible"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The model is ___ enough to handle noisy data.",
+     "es": "El modelo es lo suficientemente robusto como para manejar datos con ruido.",
+     "options": [
+      "rustic",
+      "brittle",
+      "robbed",
+      "robust"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ these limitations, the findings remain significant.",
+     "es": "No obstante estas limitaciones, los hallazgos siguen siendo significativos.",
+     "options": [
+      "Hence",
+      "Notwithstanding",
+      "Nevertheless",
+      "Whereby"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Caching reduces latency, thereby improving the user experience.",
+     "es": "El almacenamiento en caché reduce la latencia, mejorando así la experiencia del usuario."
+    },
+    {
+     "type": "speak",
+     "en": "The underlying mechanism remains poorly understood.",
+     "es": "El mecanismo subyacente todavía se entiende poco."
+    },
+    {
+     "type": "speak",
+     "en": "Further research is needed to mitigate these risks.",
+     "es": "Se necesita más investigación para mitigar estos riesgos."
+    },
+    {
+     "type": "dictation",
+     "en": "Hence, the hypothesis was rejected.",
+     "es": "Por lo tanto, la hipótesis fue rechazada."
+    },
+    {
+     "type": "dictation",
+     "en": "Scalability remains a key concern.",
+     "es": "La escalabilidad sigue siendo una preocupación clave."
+    },
+    {
+     "type": "translate",
+     "es": "Por lo tanto, los resultados no son concluyentes.",
+     "accepted": [
+      "Hence, the results are inconclusive.",
+      "Therefore, the results are inconclusive.",
+      "Hence, the results are not conclusive.",
+      "Thus, the results are inconclusive.",
+      "Therefore, the results are not conclusive."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Proponemos un marco para mitigar el sesgo.",
+     "accepted": [
+      "We propose a framework to mitigate bias.",
+      "We propose a framework for mitigating bias.",
+      "We propose a framework to mitigate the bias.",
+      "We propose a framework for mitigating the bias."
+     ]
+    },
+    {
+     "type": "write",
+     "task_es": "Explica en inglés académico (mínimo 120 palabras) cómo funciona un proceso técnico que conozcas, por ejemplo una app de pagos. Usa nominalizaciones, voz pasiva y al menos dos conectores formales (hence, thereby, notwithstanding, whereby).",
+     "min_words": 120,
+     "model": "Digital payment applications enable the transfer of funds between users through a sequence of authenticated requests. Upon initiation of a transaction, the user's identity is verified by means of multi-factor authentication, whereby a password is combined with a biometric check or a one-time code. The request is subsequently encrypted and transmitted to the provider's servers, where it is validated against the available balance and screened by fraud-detection algorithms. These algorithms assess deviations from the user's typical behaviour, such as unusual locations or amounts, thereby reducing the incidence of unauthorised transactions. Upon approval, the records of both parties are updated in near real time. Notwithstanding the efficiency of this process, its reliance on continuous connectivity remains a significant limitation in rural areas. Hence, offline payment mechanisms constitute an important area for further development."
+    }
+   ]
+  },
+  {
+   "id": "C2-9",
+   "stage": 2,
+   "title": "Escritura persuasiva de alto nivel",
+   "tip_es": "La escritura persuasiva combina tres apelaciones clásicas: ethos (credibilidad), pathos (emoción) y logos (lógica). Recursos clave: el tricolon o regla de tres (We can, we must, we will → podemos, debemos y lo haremos); la pregunta retórica (Can we really afford to do nothing? → ¿de verdad podemos darnos el lujo de no hacer nada?); anticipar la objeción y refutarla (Some will argue that... Yet... → algunos dirán que... sin embargo...); y cerrar con un llamado a la acción claro. Usa verbos fuertes, frases cortas para el impacto y ejemplos concretos. La clave es sonar convincente sin caer en la exageración.",
+   "vocab": [
+    {
+     "en": "compelling",
+     "es": "convincente"
+    },
+    {
+     "en": "to preempt",
+     "es": "anticiparse a"
+    },
+    {
+     "en": "call to action",
+     "es": "llamado a la acción"
+    },
+    {
+     "en": "tricolon",
+     "es": "tricolon, regla de tres"
+    },
+    {
+     "en": "rhetorical question",
+     "es": "pregunta retórica"
+    },
+    {
+     "en": "to galvanize",
+     "es": "movilizar, impulsar"
+    },
+    {
+     "en": "cogent",
+     "es": "contundente"
+    },
+    {
+     "en": "to rebut",
+     "es": "refutar"
+    },
+    {
+     "en": "at stake",
+     "es": "en juego"
+    },
+    {
+     "en": "it is imperative that",
+     "es": "es imprescindible que"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Every Sunday and on public holidays, something extraordinary happens in Bogotá. More than a hundred kilometres of main roads are closed to cars, and the city belongs, for a few hours, to cyclists, runners, skaters and families pushing prams. The Ciclovía, which began in the 1970s, has been copied by cities around the world. So here is my question: if we can do it on Sunday, why can't we do it, at least partly, on Monday? Critics will say that permanent bike lanes slow down traffic and hurt local businesses. It is a serious objection, and it deserves a serious answer. Yet study after study from cities that have built protected lanes suggests the opposite: cyclists stop more often, shop more locally and, over a month, frequently spend as much as drivers. Meanwhile, every car taken off the road means less noise, less pollution and fewer hours wasted in traffic jams. This is not a war on drivers. It is an invitation to imagine a city designed for people rather than for machines. We have the infrastructure, we have the culture, and we have the proof. What we lack is political will. So write to your councillor, join a community ride, and vote for candidates who take this seriously. The Sunday city is already here. Let's make it a weekday city too.",
+     "q": "Which technique is used in 'We have the infrastructure, we have the culture, and we have the proof'?",
+     "options": [
+      "A tricolon with repetition",
+      "A rhetorical question",
+      "A statistic",
+      "An anticipated objection"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Dear neighbour, close your eyes for a moment and picture the first book you ever loved. Perhaps it had dragons in it, or a detective, or a girl who could talk to animals. Now imagine never having held it. For hundreds of children in our neighbourhood, that is not an exercise of imagination; it is daily life. Our community library has served this area for over thirty years, offering free books, homework support and a safe place to spend the afternoon. Last year alone, more than two thousand children walked through its doors. But the roof is leaking, the computers belong to another decade, and without urgent repairs the building may have to close before the end of the year. Some people will tell you that libraries are obsolete in the age of smartphones. I understand the argument, but ask any teacher here and they will tell you the same thing: a phone can give a child information, but it rarely gives them a quiet table, a patient adult and a shelf full of stories chosen just for them. That is what is at stake. A donation of just twenty thousand pesos buys three new books. Fifty thousand covers a week of homework club. Every contribution, however small, keeps the doors open. Please give today, so that the next child who walks in finds a library waiting for them. With gratitude, The Friends of the Library",
+     "q": "What is the main purpose of the opening sentences ('close your eyes... picture the first book you ever loved')?",
+     "options": [
+      "To explain how the donations will be spent.",
+      "To rebut the argument that libraries are obsolete.",
+      "To present statistical evidence about reading.",
+      "To create an emotional connection with the reader."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Friends, let me begin with a simple question. If a stranger followed you all day, writing down every shop you entered, every friend you called and every article you read, would you call that a service? Of course not. You would call it stalking, and you would call the police. And yet, every single day, that is precisely what happens to us online, and we have been taught to call it personalisation. I am not here to tell you that technology is evil. I use it, you use it, and our economy depends on it. Nor am I naive about the cost of regulation; some will warn that stricter privacy laws will slow innovation and drive companies away. But that argument has been made against almost every protection we now take for granted, from seatbelts to food safety standards, and innovation survived every time. The real question is not whether we can afford to protect our data. It is whether we can afford not to. Because what is being collected is not just information about what we buy. It is information about who we are, what we fear and how we might be persuaded. In the wrong hands, that is not a marketing tool; it is a weapon. So tonight I am asking you for three things: demand transparency, demand consent and demand accountability. Our privacy was never a gift from these companies, and it is not theirs to take.",
+     "q": "How does the speaker respond to the claim that privacy laws slow innovation?",
+     "options": [
+      "By asking the audience to stop using the internet.",
+      "By admitting that innovation will certainly stop.",
+      "By claiming that all technology is evil.",
+      "By pointing out that similar warnings about past regulations proved wrong."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué ejemplo usa un tricolon?",
+     "options": [
+      "Is it really any faster?",
+      "It is faster than the old system.",
+      "It is faster, but it is expensive.",
+      "It is faster, cheaper and fairer."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase anticipa una objeción y la refuta?",
+     "options": [
+      "Some will argue that this is too expensive; yet the cost of doing nothing is far higher.",
+      "Imagine a world without plastic.",
+      "This is simply the best plan ever proposed.",
+      "Please sign the petition today."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué es un 'call to action'?",
+     "options": [
+      "A story that introduces the topic.",
+      "A sentence that tells readers what to do next.",
+      "A statistic that supports the main claim.",
+      "A question that doesn't expect an answer."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "It is ___ that we act before it's too late.",
+     "es": "Es imprescindible que actuemos antes de que sea demasiado tarde.",
+     "options": [
+      "imperial",
+      "imperative",
+      "impressive",
+      "impatient"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her argument was so ___ that even her critics changed their minds.",
+     "es": "Su argumento fue tan convincente que hasta sus críticos cambiaron de opinión.",
+     "options": [
+      "compelling",
+      "compulsive",
+      "complying",
+      "competing"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "What is at stake is nothing less than our future.",
+     "es": "Lo que está en juego es nada menos que nuestro futuro."
+    },
+    {
+     "type": "speak",
+     "en": "Some will call this naive. I call it necessary.",
+     "es": "Algunos dirán que esto es ingenuo. Yo digo que es necesario."
+    },
+    {
+     "type": "speak",
+     "en": "Sign today, share tomorrow, change everything.",
+     "es": "Firma hoy, comparte mañana, cámbialo todo."
+    },
+    {
+     "type": "dictation",
+     "en": "The time to act is now.",
+     "es": "El momento de actuar es ahora."
+    },
+    {
+     "type": "dictation",
+     "en": "Let me rebut that claim.",
+     "es": "Permítanme refutar esa afirmación."
+    },
+    {
+     "type": "translate",
+     "es": "¿De verdad podemos darnos el lujo de no hacer nada?",
+     "accepted": [
+      "Can we really afford to do nothing?",
+      "Can we really afford not to do anything?",
+      "Can we truly afford to do nothing?",
+      "Can we really afford not to act?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Lo que está en juego es enorme.",
+     "accepted": [
+      "What is at stake is enormous.",
+      "What's at stake is enormous.",
+      "What is at stake is huge.",
+      "What's at stake is huge.",
+      "The stakes are enormous."
+     ]
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un texto persuasivo (mínimo 150 palabras) para convencer a tu ciudad de construir más ciclorrutas o de hacer otro cambio que te importe. Incluye una pregunta retórica, un tricolon, una objeción anticipada con su refutación y un llamado a la acción.",
+     "min_words": 150,
+     "model": "Imagine crossing your city in twenty minutes, breathing clean air, without spending a single peso on petrol. That city is not a fantasy; it is a choice. Today I am asking our council to build a network of protected bike lanes connecting every neighbourhood to the centre. Why? Because bike lanes are cheaper than highways, healthier than traffic jams and fairer to those who cannot afford a car. Some will argue that cyclists will steal space from drivers and hurt local shops. Yet cities from Bogotá to Paris have shown that when people cycle, they stop more often, buy locally and keep commercial streets alive. Fewer cars also mean fewer accidents, less noise and faster journeys for the buses that so many of us depend on. How many more hours are we willing to lose sitting in traffic? The cost of acting is modest; the cost of doing nothing is enormous. So sign the petition, attend the next public hearing and tell your representatives that you want a city built for people. The road to a better city is already drawn. All we have to do is ride it."
+    }
+   ]
+  }
+ ],
+ "chismes": [
+  {
+   "topic": "Series y cine",
+   "title": "El sobre equivocado: el minuto más caótico de los Óscar",
+   "text": "Okay, so... I've got some tea for you, and it's the most chaotic minute in the history of the Oscars. It's February 2017, the 89th Academy Awards, and the night is almost over. All that's left is the biggest prize: Best Picture. Out walk two Hollywood legends, Warren Beatty and Faye Dunaway, celebrating the fiftieth anniversary of Bonnie and Clyde. Beatty opens the envelope, stares at the card, pauses for what feels like an eternity and hands it to Dunaway, who, understandably assuming he's just milking the drama, reads out: \"La La Land!\" The music swells, the cast and crew of the musical flood onto the stage, and the producers start their acceptance speeches. Hugs, tears, thank-yous to their mums. Then things get weird. Men with headsets start wandering across the stage. People look confused. And in the middle of the speeches, La La Land producer Jordan Horowitz grabs the microphone and announces that there has been a mistake: Moonlight has won Best Picture. \"This is not a joke,\" he says, holding up the correct card to the cameras. Talk about a plot twist. So what on earth happened? It turned out that Beatty had been handed the wrong envelope, a duplicate of the Best Actress card, which read \"Emma Stone, La La Land\". That's why he hesitated: the card made no sense. The envelopes were the responsibility of two accountants from the firm PwC, and one of them had reportedly been busy posting a backstage photo of Emma Stone on social media just minutes before. Unsurprisingly, the pair were never invited back. The real heroes of the night? Horowitz, for his incredible grace, and the Moonlight team, behind a small, deeply personal film directed by Barry Jenkins, who got their moment in the strangest way imaginable. As the host, Jimmy Kimmel, joked on stage, he had always known he would screw this show up. Honestly, nobody could have scripted it better.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es el minuto más caótico de la historia de los Óscar. Es febrero de 2017, la 89.ª ceremonia de los Premios de la Academia, y la noche está a punto de terminar. Solo queda el premio más grande: Mejor Película. Salen dos leyendas de Hollywood, Warren Beatty y Faye Dunaway, para celebrar los cincuenta años de Bonnie y Clyde. Beatty abre el sobre, se queda mirando la tarjeta, hace una pausa que parece eterna y se la pasa a Dunaway, quien, suponiendo con toda lógica que él solo está alargando el suspenso, lee en voz alta: \"¡La La Land!\". La música sube, el elenco y el equipo del musical inundan el escenario y los productores empiezan sus discursos de agradecimiento. Abrazos, lágrimas, gracias a sus mamás. Entonces las cosas se ponen raras. Unos señores con audífonos empiezan a caminar por el escenario. La gente se ve confundida. Y en medio de los discursos, el productor de La La Land Jordan Horowitz agarra el micrófono y anuncia que hubo un error: Moonlight ganó Mejor Película. \"Esto no es un chiste\", dice, mostrando la tarjeta correcta a las cámaras. Hablando de giros inesperados. ¿Y qué diablos pasó? Resultó que a Beatty le habían entregado el sobre equivocado, un duplicado de la tarjeta de Mejor Actriz, que decía \"Emma Stone, La La Land\". Por eso dudó: la tarjeta no tenía sentido. Los sobres eran responsabilidad de dos contadores de la firma PwC, y según se informó, uno de ellos estaba ocupado publicando en redes una foto de Emma Stone tras bambalinas apenas unos minutos antes. Como era de esperarse, nunca los volvieron a invitar. ¿Los verdaderos héroes de la noche? Horowitz, por su elegancia increíble, y el equipo de Moonlight, una película pequeña y profundamente personal dirigida por Barry Jenkins, que tuvo su momento de la forma más extraña posible. Como bromeó en el escenario el presentador, Jimmy Kimmel, él siempre supo que iba a dañar el show. Sinceramente, nadie lo habría podido escribir mejor.",
+   "keywords": [
+    {
+     "en": "milking the drama",
+     "es": "alargando el suspenso"
+    },
+    {
+     "en": "flood onto the stage",
+     "es": "inundan el escenario"
+    },
+    {
+     "en": "Talk about a plot twist",
+     "es": "hablando de giros inesperados"
+    },
+    {
+     "en": "the wrong envelope",
+     "es": "el sobre equivocado"
+    },
+    {
+     "en": "Unsurprisingly",
+     "es": "como era de esperarse"
+    },
+    {
+     "en": "grace",
+     "es": "elegancia"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Por qué dudó Warren Beatty al leer la tarjeta?",
+     "options": [
+      "The card was completely blank.",
+      "He wanted to make a joke about Bonnie and Clyde.",
+      "He couldn't read without his glasses.",
+      "The card said 'Emma Stone, La La Land', which made no sense for Best Picture."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Quién anunció en el escenario que la verdadera ganadora era Moonlight?",
+     "options": [
+      "Barry Jenkins",
+      "Jimmy Kimmel, the host",
+      "Jordan Horowitz, a producer of La La Land",
+      "Faye Dunaway"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Dunaway, understandably assuming he's just milking the drama, reads out: \"La La Land!\"",
+     "q": "What did Dunaway think Beatty was doing?",
+     "options": [
+      "Reading the card in another language.",
+      "Deliberately pausing to build suspense.",
+      "Trying to hide the real winner.",
+      "Waiting for the audience to guess."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "It turned out that Beatty had been handed the wrong envelope.",
+     "es": "Resultó que a Beatty le habían entregado el sobre equivocado."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Who do you think handled the situation best?"
+      }
+     ],
+     "you_es": "Opina: di que sin duda Horowitz, porque manejó el momento con una elegancia increíble.",
+     "accepted": [
+      "Without a doubt, Horowitz, because he handled the moment with incredible grace.",
+      "Definitely Horowitz, because he handled the moment with incredible grace.",
+      "Horowitz, without a doubt. He handled the moment with incredible grace.",
+      "Undoubtedly Horowitz, since he handled the moment with incredible grace."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Videojuegos",
+   "title": "E.T.: el videojuego que terminó enterrado en el desierto",
+   "text": "Okay, so... I've got some tea for you, and it involves a desert, a landfill and what is often called the worst video game ever made. Rewind to 1982. Steven Spielberg's E.T. is the biggest film on the planet, and Atari, the king of home consoles, wants a game out in time for Christmas. The company reportedly pays a fortune for the licence and then hands the job to a young designer, Howard Scott Warshaw, with a deadline that sounds like a bad joke: roughly five weeks. For context, games back then usually took months. Warshaw, who had already made the hit Raiders of the Lost Ark game, somehow delivers on time. But the result is, let's say, divisive. Players spend ages falling into pits and floating back out, and plenty of kids unwrap it on Christmas morning with absolutely no idea what they're supposed to do. Atari had manufactured millions of cartridges, betting on a smash hit. Sales were nowhere near enough, and unsold copies came back by the truckload. Then, in 1983, local newspapers in New Mexico reported that Atari was dumping huge quantities of cartridges into a landfill in the city of Alamogordo and covering them with concrete. For decades, the story was treated almost like an urban legend: did Atari really bury millions of E.T. games in the desert? Gamers argued about it endlessly. Finally, in April 2014, a film crew making a documentary got permission to dig. And there they were: crushed boxes, manuals and cartridges, with E.T. among plenty of other titles. A former Atari manager said that around 728,000 cartridges had been buried, which is a lot, but far fewer than the millions of the legend. The game's failure became a symbol of the great video game crash of 1983. As for Warshaw? He later retrained as a psychotherapist, and he talks about the whole saga with a sense of humour you have to admire. Iconic, honestly.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y tiene que ver con un desierto, un relleno sanitario y lo que muchos llaman el peor videojuego de la historia. Retrocedamos a 1982. E.T., de Steven Spielberg, es la película más grande del planeta, y Atari, el rey de las consolas caseras, quiere un juego listo para Navidad. Según se dice, la empresa paga una fortuna por la licencia y luego le encarga el trabajo a un diseñador joven, Howard Scott Warshaw, con un plazo que suena a chiste malo: más o menos cinco semanas. Para que te hagas una idea, en esa época los juegos solían tardar meses. Warshaw, que ya había hecho el exitoso juego de Raiders of the Lost Ark, de alguna manera lo entrega a tiempo. Pero el resultado es, digamos, polémico. Los jugadores pasan horas cayendo en huecos y flotando para salir, y muchísimos niños lo abren la mañana de Navidad sin tener ni idea de qué se supone que deben hacer. Atari había fabricado millones de cartuchos, apostando a un éxito rotundo. Las ventas no alcanzaron ni de cerca, y las copias sin vender volvieron por montones. Luego, en 1983, periódicos locales de Nuevo México informaron que Atari estaba botando cantidades enormes de cartuchos en un relleno sanitario de la ciudad de Alamogordo y cubriéndolos con concreto. Durante décadas, la historia se trató casi como una leyenda urbana: ¿de verdad Atari enterró millones de juegos de E.T. en el desierto? Los gamers discutían sobre eso sin parar. Por fin, en abril de 2014, un equipo que estaba haciendo un documental consiguió permiso para excavar. Y ahí estaban: cajas aplastadas, manuales y cartuchos, con E.T. entre muchos otros títulos. Un exgerente de Atari dijo que se habían enterrado unos 728.000 cartuchos, que es muchísimo, pero bastante menos que los millones de la leyenda. El fracaso del juego se volvió un símbolo de la gran crisis de los videojuegos de 1983. ¿Y Warshaw? Después se reconvirtió en psicoterapeuta, y habla de toda la historia con un sentido del humor que hay que admirar. Icónico, la verdad.",
+   "keywords": [
+    {
+     "en": "reportedly",
+     "es": "según se dice"
+    },
+    {
+     "en": "divisive",
+     "es": "polémico, que divide opiniones"
+    },
+    {
+     "en": "by the truckload",
+     "es": "por montones"
+    },
+    {
+     "en": "urban legend",
+     "es": "leyenda urbana"
+    },
+    {
+     "en": "got permission to dig",
+     "es": "consiguió permiso para excavar"
+    },
+    {
+     "en": "retrained",
+     "es": "se reconvirtió profesionalmente"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuánto tiempo tuvo aproximadamente Warshaw para crear el juego?",
+     "options": [
+      "About five weeks",
+      "Ten days",
+      "Two years",
+      "About five months"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué se encontró en la excavación de 2014?",
+     "options": [
+      "Nothing at all, because it was a myth",
+      "The original E.T. film reels",
+      "Only an empty concrete box",
+      "Buried cartridges, including E.T. and other titles"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "For decades, the story was treated almost like an urban legend: did Atari really bury millions of E.T. games in the desert?",
+     "q": "Why is the story described as 'almost like an urban legend'?",
+     "options": [
+      "Everyone knew the exact number of cartridges buried.",
+      "It was a story invented by Steven Spielberg.",
+      "Many people had heard it, but it hadn't been confirmed.",
+      "It was a famous level inside the game."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Sales were nowhere near enough, and unsold copies came back by the truckload.",
+     "es": "Las ventas no alcanzaron ni de cerca, y las copias sin vender volvieron por montones."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "So, was E.T. really the worst game ever, or just a victim of its deadline?"
+      }
+     ],
+     "you_es": "Opina con matiz: di que, más que el peor juego, fue víctima de un plazo absurdo.",
+     "accepted": [
+      "Rather than the worst game ever, it was a victim of an absurd deadline.",
+      "More than the worst game ever, it was the victim of a ridiculous deadline.",
+      "It wasn't so much the worst game ever as a victim of an absurd deadline.",
+      "I'd say it was less the worst game ever and more a victim of an absurd deadline."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Ciencia",
+   "title": "Plutón: la ruptura más dramática del sistema solar",
+   "text": "Okay, so... I've got some tea for you, and it's about the most dramatic breakup in the solar system. For seventy-six years, Pluto was the ninth planet. Kids memorised it, textbooks printed it, and everyone loved the little guy at the edge of the family. It was discovered in 1930 by Clyde Tombaugh, a young man from a farming family in Kansas who had built his own telescopes before landing a job at the Lowell Observatory in Arizona. And the name? It was suggested by Venetia Burney, an eleven-year-old schoolgirl in Oxford who was into classical mythology. Adorable. But there was always something a bit off about Pluto. It's tiny, smaller than our own Moon, and its orbit is weirdly tilted and stretched. Then, from the 1990s onwards, astronomers started finding lots of other icy objects in the same distant region, known as the Kuiper Belt. The real drama began in 2005, when a team led by Mike Brown at Caltech announced the discovery of Eris, an object roughly the same size as Pluto and actually more massive. So, awkward question: if Pluto is a planet, is Eris one too? And what about the next ten, or the next hundred? In August 2006, the International Astronomical Union met in Prague and voted on an official definition. To be a planet, an object has to orbit the Sun, be round, and have cleared its neighbourhood of other debris. Pluto fails the third test, so it was reclassified as a dwarf planet. People were furious. There were protests, angry letters and T-shirts. The word \"plutoed\", meaning demoted, was even chosen as Word of the Year by the American Dialect Society. Mike Brown later wrote a book called How I Killed Pluto and Why It Had It Coming, which is honestly the pettiest title ever. And the happy ending? In 2015, NASA's New Horizons probe flew past Pluto and revealed a giant heart-shaped plain on its surface. Even demoted, Pluto still knew how to steal the show.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es sobre la ruptura más dramática del sistema solar. Durante setenta y seis años, Plutón fue el noveno planeta. Los niños se lo aprendían de memoria, los libros lo imprimían y todo el mundo quería al pequeñito del borde de la familia. Lo descubrió en 1930 Clyde Tombaugh, un muchacho de una familia de agricultores de Kansas que había construido sus propios telescopios antes de conseguir trabajo en el Observatorio Lowell, en Arizona. ¿Y el nombre? Lo propuso Venetia Burney, una colegiala de once años de Oxford a la que le encantaba la mitología clásica. Qué ternura. Pero Plutón siempre tuvo algo un poco raro. Es diminuto, más pequeño que nuestra propia Luna, y su órbita es extrañamente inclinada y alargada. Luego, a partir de los noventa, los astrónomos empezaron a encontrar muchos otros objetos helados en esa misma región lejana, conocida como el cinturón de Kuiper. El verdadero drama empezó en 2005, cuando un equipo dirigido por Mike Brown, del Caltech, anunció el descubrimiento de Eris, un objeto más o menos del mismo tamaño que Plutón y, de hecho, con más masa. Entonces, pregunta incómoda: si Plutón es un planeta, ¿Eris también lo es? ¿Y los diez siguientes, o los cien siguientes? En agosto de 2006, la Unión Astronómica Internacional se reunió en Praga y votó una definición oficial. Para ser planeta, un objeto tiene que orbitar el Sol, ser redondo y haber limpiado su vecindario de otros escombros. Plutón no pasa la tercera prueba, así que fue reclasificado como planeta enano. La gente se puso furiosa. Hubo protestas, cartas indignadas y camisetas. La palabra \"plutoed\", que significa degradado, hasta fue elegida palabra del año por la American Dialect Society. Mike Brown después escribió un libro llamado Cómo maté a Plutón y por qué se lo tenía merecido, que sinceramente es el título más mezquino de la historia. ¿Y el final feliz? En 2015, la sonda New Horizons de la NASA pasó cerca de Plutón y reveló en su superficie una llanura gigante en forma de corazón. Incluso degradado, Plutón todavía sabía cómo robarse el show.",
+   "keywords": [
+    {
+     "en": "memorised",
+     "es": "se aprendían de memoria"
+    },
+    {
+     "en": "a bit off",
+     "es": "un poco raro"
+    },
+    {
+     "en": "awkward question",
+     "es": "pregunta incómoda"
+    },
+    {
+     "en": "reclassified",
+     "es": "reclasificado"
+    },
+    {
+     "en": "plutoed",
+     "es": "degradado (como Plutón)"
+    },
+    {
+     "en": "steal the show",
+     "es": "robarse el show"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Por qué Plutón dejó de ser considerado un planeta?",
+     "options": [
+      "It doesn't orbit the Sun.",
+      "It was hit and destroyed by a comet.",
+      "It is not round.",
+      "It hasn't cleared its orbital neighbourhood of other objects."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Quién propuso el nombre 'Pluto'?",
+     "options": [
+      "Clyde Tombaugh's mother",
+      "Mike Brown",
+      "An eleven-year-old schoolgirl from Oxford",
+      "The International Astronomical Union"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "The word \"plutoed\", meaning demoted, was even chosen as Word of the Year by the American Dialect Society.",
+     "q": "What does 'plutoed' mean?",
+     "options": [
+      "Sent into space.",
+      "Named after a Roman god.",
+      "Reduced to a lower rank or status.",
+      "Discovered by accident."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Even demoted, Pluto still knew how to steal the show.",
+     "es": "Incluso degradado, Plutón todavía sabía cómo robarse el show."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Be honest: should Pluto get its planet status back?"
+      }
+     ],
+     "you_es": "Argumenta con matiz: concede que es un tema nostálgico, pero di que científicamente la definición tiene sentido.",
+     "accepted": [
+      "Granted, it's nostalgic, but scientifically the definition makes sense.",
+      "Granted, it's a nostalgic issue, but the definition makes scientific sense.",
+      "I get the nostalgia, but scientifically speaking the definition makes sense.",
+      "Granted, there's nostalgia, but from a scientific point of view the definition makes sense."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Comida",
+   "title": "Los hermanos McDonald y el vendedor que se quedó con su apellido",
+   "text": "Okay, so... I've got some tea for you, and it's about the brothers who invented fast food and the salesman who ended up with their name. Back in 1940, two brothers originally from New Hampshire, Richard and Maurice McDonald, known as Dick and Mac, opened a barbecue drive-in in San Bernardino, California. It did fine, but in 1948 they did something radical: they shut the place down, slashed the menu to a handful of items like burgers, fries and shakes, and redesigned the kitchen like a factory assembly line. They called it the Speedee Service System. A hamburger cost fifteen cents and arrived in seconds. Genius. Enter Ray Kroc, a fifty-something salesman flogging milkshake mixers called Multimixers. In 1954 he noticed that this one little restaurant in California had ordered eight of his machines, so he flew out to see what on earth was going on. He was blown away: the queues, the speed, the efficiency. Kroc persuaded the brothers to let him franchise the concept, and in 1955 he opened his own McDonald's in Des Plaines, Illinois. But the relationship soured fast. Kroc wanted to expand aggressively, while the brothers were cautious and insisted on the strict rules of their contract. In 1961, Kroc bought them out for 2.7 million dollars, a lot of money then, but peanuts compared to what the company would become. And here comes the brutal part. The original San Bernardino restaurant wasn't part of the deal, but it could no longer use the McDonald's name, so it was renamed The Big M. Kroc then opened a McDonald's nearby, and the Big M eventually closed. Ouch. Kroc went on to turn McDonald's into a global empire, and for years he presented himself as its founder. If this sounds like a movie, that's because it is: The Founder, released in 2016, with Michael Keaton as Kroc. Watching it, you'll find yourself asking the same question as everyone else: visionary or villain? Probably a bit of both.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es sobre los hermanos que inventaron la comida rápida y el vendedor que terminó quedándose con su apellido. En 1940, dos hermanos originarios de New Hampshire, Richard y Maurice McDonald, conocidos como Dick y Mac, abrieron un restaurante de barbacoa para autos en San Bernardino, California. Le iba bien, pero en 1948 hicieron algo radical: cerraron el local, recortaron el menú a unos pocos productos como hamburguesas, papas fritas y malteadas, y rediseñaron la cocina como una línea de ensamblaje de fábrica. Lo llamaron el Speedee Service System. Una hamburguesa costaba quince centavos y salía en segundos. Genial. Entonces aparece Ray Kroc, un vendedor de cincuenta y tantos años que andaba ofreciendo unas batidoras de malteadas llamadas Multimixers. En 1954 notó que un restaurantico de California le había pedido ocho de sus máquinas, así que viajó para ver qué diablos estaba pasando. Quedó boquiabierto: las filas, la velocidad, la eficiencia. Kroc convenció a los hermanos de que lo dejaran franquiciar el concepto, y en 1955 abrió su propio McDonald's en Des Plaines, Illinois. Pero la relación se dañó rápido. Kroc quería expandirse agresivamente, mientras que los hermanos eran prudentes e insistían en las reglas estrictas de su contrato. En 1961, Kroc les compró su parte por 2,7 millones de dólares, mucha plata para la época, pero una miseria comparado con lo que llegaría a ser la empresa. Y aquí viene la parte brutal. El restaurante original de San Bernardino no entraba en el negocio, pero ya no podía usar el nombre McDonald's, así que lo rebautizaron The Big M. Entonces Kroc abrió un McDonald's cerca, y el Big M terminó cerrando. Auch. Kroc convirtió McDonald's en un imperio mundial, y durante años se presentó como su fundador. Si esto suena a película, es porque lo es: Hambre de poder (The Founder), estrenada en 2016, con Michael Keaton como Kroc. Al verla, te vas a hacer la misma pregunta que todo el mundo: ¿visionario o villano? Probablemente un poco de las dos cosas.",
+   "keywords": [
+    {
+     "en": "slashed the menu",
+     "es": "recortaron el menú"
+    },
+    {
+     "en": "assembly line",
+     "es": "línea de ensamblaje"
+    },
+    {
+     "en": "flogging",
+     "es": "vendiendo, ofreciendo"
+    },
+    {
+     "en": "blown away",
+     "es": "boquiabierto, impresionado"
+    },
+    {
+     "en": "bought them out",
+     "es": "les compró su parte"
+    },
+    {
+     "en": "peanuts",
+     "es": "una miseria"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Por qué viajó Ray Kroc a California en 1954?",
+     "options": [
+      "A small restaurant had ordered eight of his milkshake machines.",
+      "He wanted to buy a barbecue restaurant.",
+      "The brothers had invited him to become their partner.",
+      "He was looking for a location for a movie."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué le pasó al restaurante original después del acuerdo de 1961?",
+     "options": [
+      "It could no longer use the McDonald's name and was renamed The Big M.",
+      "It was sold to Michael Keaton.",
+      "Kroc turned it into a museum.",
+      "It became the company's headquarters."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "In 1961, Kroc bought them out for 2.7 million dollars, a lot of money then, but peanuts compared to what the company would become.",
+     "q": "What does 'peanuts' mean here?",
+     "options": [
+      "A type of food on the menu.",
+      "A generous and fair price.",
+      "A secret ingredient.",
+      "A very small amount of money."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Kroc persuaded the brothers to let him franchise the concept.",
+     "es": "Kroc convenció a los hermanos de que lo dejaran franquiciar el concepto."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "So, was Ray Kroc a visionary or a villain?"
+      }
+     ],
+     "you_es": "Da una opinión matizada: di que fue un visionario, pero que la forma en que trató a los hermanos fue despiadada.",
+     "accepted": [
+      "He was a visionary, but the way he treated the brothers was ruthless.",
+      "He was a visionary, but the way he treated the brothers was merciless.",
+      "He was a true visionary, but how he treated the brothers was ruthless.",
+      "A visionary, sure, but the way he treated the brothers was ruthless."
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "items": [
+   {
+    "type": "listen",
+    "en": "Lowkey, the sequel was a bit of a letdown, but I wouldn't go as far as calling it a flop.",
+    "options_es": [
+     "La secuela fue mucho mejor de lo que esperaba.",
+     "La secuela fue un fracaso total y nadie fue a verla.",
+     "La verdad, la secuela decepcionó un poco, pero no llegaría a decir que fue un fracaso.",
+     "No he visto la secuela, pero dicen que fue un fracaso."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "The ruling, which is expected to be appealed, could set a precedent for gig-economy workers.",
+    "options_es": [
+     "El fallo no tendrá ningún efecto sobre los trabajadores de plataformas.",
+     "El fallo ya fue apelado y anulado por un tribunal superior.",
+     "Se espera que el fallo sea apelado, y podría sentar un precedente para los trabajadores de plataformas.",
+     "Los trabajadores de plataformas ganaron una apelación sin precedentes."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "Dunno 'bout you, but I'm kinda over this whole debate, innit?",
+    "options_es": [
+     "Me encanta este debate y quiero seguir discutiendo.",
+     "No sé nada del debate, ¿me lo explicas?",
+     "No sé si vas a ir al debate esta noche.",
+     "No sé tú, pero yo ya estoy medio cansado de todo este debate, ¿o no?"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "read",
+    "text": "In 2023, a song featuring what sounded like the voices of two global superstars racked up millions of plays before most listeners realised that neither artist had sung a single note. The track had been generated with artificial intelligence, and it was eventually pulled from streaming platforms. Many people shrugged. If it sounds good, they asked, what difference does it make? It makes all the difference. Music is not merely a pleasant arrangement of sounds; it is a message from one human being to another, a record of joy, heartbreak and rage that someone actually lived through. Strip away the person, and what remains is a very convincing echo. Defenders of the technology argue, not unreasonably, that every new tool, from the electric guitar to Auto-Tune, was once accused of killing authenticity. Granted. But those tools amplified human voices; they did not replace them, nor did they borrow a living artist's identity without permission. The question is not whether AI can make music. Clearly, it can. The question is whether we are willing to let our ears be fooled and our artists be impersonated without consent. Labels must disclose, platforms must verify and lawmakers must protect a performer's voice as firmly as they protect a trademark. Otherwise, the next number one might be a ghost.",
+    "q": "How does the author respond to the comparison with the electric guitar and Auto-Tune?",
+    "options": [
+     "By ignoring the comparison and changing the subject.",
+     "By claiming that the electric guitar destroyed authentic music.",
+     "By conceding the point but arguing that those tools enhanced rather than replaced human artists.",
+     "By agreeing that AI is simply another instrument like any other."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "read",
+    "text": "The accelerated circulation of misinformation on digital platforms has generated considerable concern regarding its potential to erode public trust in scientific institutions. Interventions designed to counter this phenomenon have conventionally prioritised the correction of false claims after their dissemination, an approach whose efficacy is constrained by the so-called continued influence effect, whereby retracted information continues to shape reasoning even after it has been explicitly corrected. An alternative paradigm, frequently termed prebunking or inoculation, seeks instead to confer resistance in advance by exposing individuals to weakened forms of manipulative techniques, such as false dichotomies, scapegoating or emotionally charged language, accompanied by explanations of how these techniques operate. The present review synthesises findings from experimental and field studies conducted over the past decade. The evidence indicates that technique-based inoculation produces modest but consistent improvements in participants' ability to identify manipulative content, and that such effects can be achieved through brief, scalable formats, including short videos and online games. Notwithstanding these encouraging results, the durability of the effect appears limited, with measurable decay over a period of weeks, hence underscoring the potential value of periodic reinforcement. Furthermore, the extent to which improved discernment translates into changes in actual sharing behaviour remains insufficiently established.",
+    "q": "What limitation of prebunking does the review highlight?",
+    "options": [
+     "It has never been tested outside the laboratory.",
+     "It only works when delivered in long lectures.",
+     "Its effects tend to fade after a few weeks.",
+     "It makes people believe more false claims."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "fill",
+    "en_blank": "His ___ grin made it clear that he knew something we didn't.",
+    "es": "Su sonrisa de suficiencia dejó claro que sabía algo que nosotros no.",
+    "options": [
+     "renowned",
+     "smug",
+     "stubborn",
+     "frugal"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "___ the absence of long-term data, the authors remain cautiously optimistic.",
+    "es": "No obstante la ausencia de datos a largo plazo, los autores siguen siendo cautelosamente optimistas.",
+    "options": [
+     "Notwithstanding",
+     "Whereby",
+     "Hence",
+     "Thereby"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "fill",
+    "en_blank": "That reboot has well and truly jumped the ___.",
+    "es": "Ese reboot ya perdió por completo la calidad.",
+    "options": [
+     "whale",
+     "gun",
+     "fence",
+     "shark"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "translate",
+    "es": "Aun si ese fuera el caso, la carga de la prueba seguiría recayendo en ustedes.",
+    "accepted": [
+     "Even if that were the case, the burden of proof would still lie with you.",
+     "Even if that were the case, the burden of proof would still be on you.",
+     "Even if that were so, the burden of proof would still lie with you.",
+     "Even if that were the case, the burden of proof would still rest with you."
+    ]
+   },
+   {
+    "type": "dialog",
+    "context": [
+     {
+      "who": "Opponent",
+      "en": "Social media has destroyed democracy. End of story."
+     }
+    ],
+    "you_es": "Concede parte del argumento y refútalo: es cierto que ha polarizado el debate, pero decir que destruyó la democracia es una hipérbole.",
+    "accepted": [
+     "Granted, it has polarized the debate, but saying it destroyed democracy is hyperbole.",
+     "Granted, it has polarised debate, but saying it has destroyed democracy is hyperbole.",
+     "Granted, it has polarized the debate, but claiming it destroyed democracy is hyperbolic.",
+     "It's true that it has polarized the debate, but saying it destroyed democracy is hyperbole."
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "What is at stake is not merely our privacy, but our capacity to think for ourselves.",
+    "es": "Lo que está en juego no es solo nuestra privacidad, sino nuestra capacidad de pensar por nosotros mismos."
+   },
+   {
+    "type": "write",
+    "task_es": "Escribe un artículo de opinión persuasivo (mínimo 180 palabras) sobre si la inteligencia artificial debería poder ganar premios artísticos. Usa recursos retóricos (pregunta retórica, tricolon, metáfora), anticipa y refuta una objeción y termina con un llamado a la acción.",
+    "min_words": 180,
+    "model": "Should a machine be allowed to win an art prize? Imagine a painter who has spent forty years perfecting her craft, losing a national competition to a program that produced its entry in forty seconds. Would we call that progress, or would we call it theft dressed up as innovation? Art is not simply an attractive image; it is a bridge between one consciousness and another. Prizes exist to celebrate that human effort, that vision and that vulnerability. Supporters of AI art will argue that the technology is just another tool, like the camera or Photoshop, and that the human who writes the prompt is the true artist. It is a fair point, up to a point. Yet a photographer still chooses the moment, frames the light and stands in the rain waiting for it. Typing a sentence is not the same as living a life. Nor should we forget that these systems are trained on millions of works by artists who were never asked for permission. The solution is not to ban the technology but to separate the categories clearly. Let AI have its own awards, its own galleries and its own critics. Write to competition organisers, support human artists and insist on transparency. Creativity deserves nothing less."
+   }
+  ]
+ }
+}

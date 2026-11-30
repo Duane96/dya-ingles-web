@@ -1,0 +1,2321 @@
+{
+ "level": "B1",
+ "units": [
+  {
+   "id": "B1-1",
+   "stage": 0,
+   "title": "Present perfect vs. pasado simple (for / since)",
+   "tip_es": "Usa el present perfect (have/has + participio) para experiencias sin fecha exacta o acciones que empezaron en el pasado y siguen hasta hoy: I have lived here for five years → llevo cinco años viviendo aquí. Usa el pasado simple cuando dices cuándo pasó algo terminado: I moved here in 2019 → me mudé aquí en 2019. For indica duración (for two weeks → durante dos semanas) y since indica el punto de inicio (since Monday → desde el lunes). Ojo: nunca digas 'I have seen him yesterday'; con yesterday, last week o ago siempre va el pasado simple: I saw him yesterday → lo vi ayer.",
+   "vocab": [
+    {
+     "en": "ever",
+     "es": "alguna vez"
+    },
+    {
+     "en": "never",
+     "es": "nunca"
+    },
+    {
+     "en": "already",
+     "es": "ya"
+    },
+    {
+     "en": "yet",
+     "es": "todavía / ya (en preguntas)"
+    },
+    {
+     "en": "just",
+     "es": "acabar de"
+    },
+    {
+     "en": "since",
+     "es": "desde"
+    },
+    {
+     "en": "for",
+     "es": "durante / desde hace"
+    },
+    {
+     "en": "ago",
+     "es": "hace (tiempo)"
+    },
+    {
+     "en": "so far",
+     "es": "hasta ahora"
+    },
+    {
+     "en": "lately",
+     "es": "últimamente"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I've known my best friend since 2010.",
+     "options_es": [
+      "Voy a conocer a mi mejor amigo en 2010.",
+      "No veo a mi mejor amigo desde 2010.",
+      "Conozco a mi mejor amigo desde 2010.",
+      "Conocí a mi mejor amigo hace diez años."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Have you ever been to a Shakira concert?",
+     "options_es": [
+      "¿Alguna vez has ido a un concierto de Shakira?",
+      "¿Fuiste ayer a un concierto de Shakira?",
+      "¿Cuándo fue el concierto de Shakira?",
+      "¿Vas a ir a un concierto de Shakira?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta?",
+     "options": [
+      "I've saw that movie last weekend.",
+      "I have seen that movie last weekend.",
+      "I saw that movie last weekend.",
+      "I seen that movie last weekend."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'llevo tres años trabajando aquí'?",
+     "options": [
+      "I've worked here for three years.",
+      "I worked here since three years.",
+      "I've worked here three years ago.",
+      "I work here since three years."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "We've lived in Medellín ___ 2018.",
+     "es": "Vivimos en Medellín desde 2018.",
+     "options": [
+      "ago",
+      "for",
+      "since",
+      "during"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ her phone two days ago.",
+     "es": "Ella perdió su celular hace dos días.",
+     "options": [
+      "has lost",
+      "have lost",
+      "lost",
+      "loses"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I haven't played FIFA ___ months.",
+     "es": "No juego FIFA desde hace meses.",
+     "options": [
+      "for",
+      "ago",
+      "yet",
+      "since"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "Have you finished the new season yet",
+     "es": "¿Ya terminaste la nueva temporada?"
+    },
+    {
+     "type": "order",
+     "en": "He has played for the team since 2021",
+     "es": "Él juega en el equipo desde 2021."
+    },
+    {
+     "type": "speak",
+     "en": "I've never eaten sushi in my life.",
+     "es": "Nunca he comido sushi en mi vida."
+    },
+    {
+     "type": "speak",
+     "en": "How long have you had that car?",
+     "es": "¿Cuánto tiempo hace que tienes ese carro?"
+    },
+    {
+     "type": "speak",
+     "en": "I bought it three years ago.",
+     "es": "Lo compré hace tres años."
+    },
+    {
+     "type": "dictation",
+     "en": "She has just called me.",
+     "es": "Ella me acaba de llamar."
+    },
+    {
+     "type": "dictation",
+     "en": "We met in 2015.",
+     "es": "Nos conocimos en 2015."
+    },
+    {
+     "type": "translate",
+     "es": "He vivido en Bogotá durante diez años.",
+     "accepted": [
+      "I have lived in Bogotá for ten years.",
+      "I've lived in Bogotá for ten years.",
+      "I've lived in Bogota for ten years.",
+      "I have lived in Bogota for 10 years.",
+      "I've been living in Bogotá for ten years."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "Have you ever been to Cartagena?"
+      }
+     ],
+     "you_es": "Dile que sí, que fuiste el año pasado.",
+     "accepted": [
+      "Yes, I have. I went last year.",
+      "Yes, I went there last year.",
+      "Yes, I have. I went there last year.",
+      "Yes, I've been there. I went last year."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-2",
+   "stage": 0,
+   "title": "Primer y segundo condicional",
+   "tip_es": "El primer condicional habla de situaciones reales o probables: If + presente, will + verbo. If it rains, I'll stay home → si llueve, me quedo en casa. El segundo condicional habla de situaciones imaginarias o poco probables en el presente o el futuro: If + pasado simple, would + verbo. If I won the lottery, I would travel → si me ganara la lotería, viajaría. Con el verbo be se suele usar were para todas las personas: If I were you, I'd call her → yo que tú, la llamaría. Regla de oro: nunca pongas will ni would justo después de if.",
+   "vocab": [
+    {
+     "en": "unless",
+     "es": "a menos que"
+    },
+    {
+     "en": "if I were you",
+     "es": "yo que tú"
+    },
+    {
+     "en": "lottery",
+     "es": "lotería"
+    },
+    {
+     "en": "afford",
+     "es": "tener con qué pagar"
+    },
+    {
+     "en": "in case",
+     "es": "por si acaso"
+    },
+    {
+     "en": "as long as",
+     "es": "siempre y cuando"
+    },
+    {
+     "en": "otherwise",
+     "es": "de lo contrario"
+    },
+    {
+     "en": "likely",
+     "es": "probable"
+    },
+    {
+     "en": "imagine",
+     "es": "imaginar"
+    },
+    {
+     "en": "raise",
+     "es": "aumento de sueldo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "If I had more money, I would buy a PlayStation.",
+     "options_es": [
+      "Si hubiera tenido más plata, habría comprado un PlayStation.",
+      "Cuando tuve más plata, compré un PlayStation.",
+      "Si tuviera más plata, compraría un PlayStation.",
+      "Si tengo más plata, compraré un PlayStation."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "If you don't hurry, we'll miss the bus.",
+     "options_es": [
+      "Si no te apuras, vamos a perder el bus.",
+      "Si te apuras, alcanzamos el bus.",
+      "Si no te hubieras apurado, habríamos perdido el bus.",
+      "Como no te apuraste, perdimos el bus."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta?",
+     "options": [
+      "If it rains tomorrow, we watched a movie.",
+      "If it would rain tomorrow, we'll watch a movie.",
+      "If it rains tomorrow, we'll watch a movie.",
+      "If it will rain tomorrow, we'll watch a movie."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Quieres dar un consejo: 'Yo que tú, aceptaría el trabajo.' ¿Cómo lo dices?",
+     "options": [
+      "If I would be you, I took the job.",
+      "If I was you, I take the job.",
+      "If I were you, I'd take the job.",
+      "If I am you, I'll take the job."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "If I ___ the lottery, I'd quit my job.",
+     "es": "Si me ganara la lotería, renunciaría a mi trabajo.",
+     "options": [
+      "won",
+      "would win",
+      "win",
+      "will win"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "If you call me later, I ___ tell you everything.",
+     "es": "Si me llamas más tarde, te contaré todo.",
+     "options": [
+      "would",
+      "am",
+      "did",
+      "will"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "What would you do if you ___ famous?",
+     "es": "¿Qué harías si fueras famoso?",
+     "options": [
+      "are",
+      "were",
+      "will be",
+      "have been"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "I will tell him if I see him",
+     "es": "Se lo diré si lo veo."
+    },
+    {
+     "type": "order",
+     "en": "I would travel more if I had time",
+     "es": "Viajaría más si tuviera tiempo."
+    },
+    {
+     "type": "speak",
+     "en": "If Colombia wins tonight, we'll celebrate all weekend.",
+     "es": "Si Colombia gana esta noche, celebraremos todo el fin de semana."
+    },
+    {
+     "type": "speak",
+     "en": "If I were rich, I'd buy a house by the beach.",
+     "es": "Si fuera rico, compraría una casa en la playa."
+    },
+    {
+     "type": "speak",
+     "en": "What will you do if they offer you the job?",
+     "es": "¿Qué harás si te ofrecen el trabajo?"
+    },
+    {
+     "type": "dictation",
+     "en": "If it's sunny, we'll go out.",
+     "es": "Si hace sol, saldremos."
+    },
+    {
+     "type": "dictation",
+     "en": "I'd help you if I could.",
+     "es": "Te ayudaría si pudiera."
+    },
+    {
+     "type": "translate",
+     "es": "Si tuviera un carro, iría a la finca todos los fines de semana.",
+     "accepted": [
+      "If I had a car, I would go to the farm every weekend.",
+      "If I had a car, I'd go to the farm every weekend.",
+      "If I had a car, I'd go to the country house every weekend.",
+      "I'd go to the farm every weekend if I had a car."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "I'm thinking of quitting my job to start a YouTube channel."
+      }
+     ],
+     "you_es": "Dale un consejo: yo que tú, ahorraría plata primero.",
+     "accepted": [
+      "If I were you, I'd save some money first.",
+      "If I were you, I would save money first.",
+      "If I were you, I'd save money first.",
+      "If I was you, I'd save some money first."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-3",
+   "stage": 0,
+   "title": "Phrasal verbs del día a día",
+   "tip_es": "Un phrasal verb es un verbo + una partícula (up, out, off, on...) que cambia el significado: wake up → despertarse, give up → rendirse, find out → enterarse, turn off → apagar. Muchos son separables: turn off the TV o turn the TV off. Pero si usas un pronombre, este va en el medio: turn it off (nunca 'turn off it'). Otros no se separan: look after the kids → cuidar a los niños. Apréndelos en frases completas, porque los nativos los usan todo el tiempo en lugar de verbos más formales: find out suena mucho más natural que discover en una conversación.",
+   "vocab": [
+    {
+     "en": "wake up",
+     "es": "despertarse"
+    },
+    {
+     "en": "get up",
+     "es": "levantarse"
+    },
+    {
+     "en": "give up",
+     "es": "rendirse / dejar"
+    },
+    {
+     "en": "find out",
+     "es": "enterarse / averiguar"
+    },
+    {
+     "en": "turn off",
+     "es": "apagar"
+    },
+    {
+     "en": "look after",
+     "es": "cuidar"
+    },
+    {
+     "en": "run out of",
+     "es": "quedarse sin"
+    },
+    {
+     "en": "pick up",
+     "es": "recoger"
+    },
+    {
+     "en": "look for",
+     "es": "buscar"
+    },
+    {
+     "en": "put off",
+     "es": "aplazar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I ran out of battery, so I couldn't call you.",
+     "options_es": [
+      "Compré una batería para llamarte.",
+      "Cargué la batería y te llamé.",
+      "Me quedé sin batería, entonces no te pude llamar.",
+      "Salí corriendo y no te pude llamar."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Can you pick me up at the airport?",
+     "options_es": [
+      "¿Me puedes llamar desde el aeropuerto?",
+      "¿Me puedes recoger en el aeropuerto?",
+      "¿Me puedes esperar en el aeropuerto?",
+      "¿Me puedes dejar en el aeropuerto?"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta?",
+     "options": [
+      "Off turn it, please.",
+      "Turn it off, please.",
+      "Turn off it, please.",
+      "Turn it of, please."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase significa 'me enteré de la verdad'?",
+     "options": [
+      "I gave up the truth.",
+      "I looked for the truth.",
+      "I put off the truth.",
+      "I found out the truth."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't ___ up! You can do it.",
+     "es": "¡No te rindas! Tú puedes.",
+     "options": [
+      "give",
+      "wake",
+      "pick",
+      "get"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Who looks ___ your dog when you travel?",
+     "es": "¿Quién cuida a tu perro cuando viajas?",
+     "options": [
+      "up",
+      "for",
+      "out",
+      "after"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "We've run out ___ coffee.",
+     "es": "Se nos acabó el café.",
+     "options": [
+      "with",
+      "off",
+      "of",
+      "from"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "I usually wake up at six",
+     "es": "Normalmente me despierto a las seis."
+    },
+    {
+     "type": "order",
+     "en": "They put off the meeting until Friday",
+     "es": "Aplazaron la reunión hasta el viernes."
+    },
+    {
+     "type": "speak",
+     "en": "I'm looking for my keys. Have you seen them?",
+     "es": "Estoy buscando mis llaves. ¿Las has visto?"
+    },
+    {
+     "type": "speak",
+     "en": "She gave up sugar last month.",
+     "es": "Ella dejó el azúcar el mes pasado."
+    },
+    {
+     "type": "speak",
+     "en": "Please turn the music down, I'm working.",
+     "es": "Por favor, bájale a la música, estoy trabajando."
+    },
+    {
+     "type": "dictation",
+     "en": "I get up early on Mondays.",
+     "es": "Me levanto temprano los lunes."
+    },
+    {
+     "type": "dictation",
+     "en": "Turn off the lights, please.",
+     "es": "Apaga las luces, por favor."
+    },
+    {
+     "type": "translate",
+     "es": "Me enteré de que mi ex se casó.",
+     "accepted": [
+      "I found out that my ex got married.",
+      "I found out my ex got married.",
+      "I found out that my ex had gotten married.",
+      "I found out my ex had got married."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "I'm so tired. I want to quit the gym."
+      }
+     ],
+     "you_es": "Dile que no se rinda, que siga intentando.",
+     "accepted": [
+      "Don't give up! Keep trying.",
+      "Don't give up, keep trying.",
+      "Don't give up. Keep going.",
+      "Don't give up! Keep at it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-4",
+   "stage": 1,
+   "title": "Futuro: will, going to y presente continuo",
+   "tip_es": "Usa will para decisiones del momento, promesas y predicciones sin pruebas: I'll call you later → te llamo más tarde. Usa going to para planes ya decididos y para predicciones con evidencia: I'm going to study tonight → voy a estudiar esta noche; Look at those clouds, it's going to rain → va a llover. Usa el presente continuo para citas y planes fijos, con hora o lugar acordados: I'm meeting Ana at 7 → me veo con Ana a las 7. En la conversación diaria, going to y el presente continuo son muy comunes; will suena más espontáneo.",
+   "vocab": [
+    {
+     "en": "plan",
+     "es": "plan"
+    },
+    {
+     "en": "appointment",
+     "es": "cita"
+    },
+    {
+     "en": "tonight",
+     "es": "esta noche"
+    },
+    {
+     "en": "next week",
+     "es": "la próxima semana"
+    },
+    {
+     "en": "promise",
+     "es": "prometer"
+    },
+    {
+     "en": "probably",
+     "es": "probablemente"
+    },
+    {
+     "en": "I'm thinking of",
+     "es": "estoy pensando en"
+    },
+    {
+     "en": "book",
+     "es": "reservar"
+    },
+    {
+     "en": "on the way",
+     "es": "en camino"
+    },
+    {
+     "en": "soon",
+     "es": "pronto"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "The phone is ringing and my hands are full!"
+      }
+     ],
+     "you_es": "Ofrécete a contestarlo (decisión del momento).",
+     "accepted": [
+      "I'll get it.",
+      "Don't worry, I'll get it.",
+      "I'll answer it.",
+      "I'll pick it up.",
+      "Don't worry, I'll answer it."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "What are you doing this weekend?"
+      }
+     ],
+     "you_es": "Dile que el sábado vas a ver el partido con tus primos (plan fijo).",
+     "accepted": [
+      "I'm watching the game with my cousins on Saturday.",
+      "I'm going to watch the match with my cousins on Saturday.",
+      "I'm watching the match with my cousins on Saturday.",
+      "I'm going to watch the game with my cousins on Saturday."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Boss",
+       "en": "Can you send me the report?"
+      },
+      {
+       "who": "Boss",
+       "en": "I need it before lunch."
+      }
+     ],
+     "you_es": "Prométele que se lo mandas en diez minutos.",
+     "accepted": [
+      "I'll send it to you in ten minutes.",
+      "Sure, I'll send it in ten minutes.",
+      "I'll send it to you in 10 minutes.",
+      "No problem, I'll send it in ten minutes."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valentina",
+       "en": "Look at the sky! It's so dark."
+      },
+      {
+       "who": "Valentina",
+       "en": "Should we go to the park?"
+      }
+     ],
+     "you_es": "Dile que va a llover, que mejor no.",
+     "accepted": [
+      "It's going to rain. Let's not go.",
+      "I think it's going to rain, so better not.",
+      "It's going to rain, so maybe not.",
+      "No, it's going to rain."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Julián",
+       "en": "Do you have plans for your vacation?"
+      }
+     ],
+     "you_es": "Dile que estás pensando en ir a México, pero todavía no has reservado nada.",
+     "accepted": [
+      "I'm thinking of going to Mexico, but I haven't booked anything yet.",
+      "I'm thinking about going to Mexico, but I haven't booked anything yet.",
+      "I'm thinking of going to Mexico but I haven't booked anything yet.",
+      "I'm thinking of going to Mexico, but I haven't booked anything so far."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "I'm meeting my friends at the mall tonight",
+     "es": "Me voy a ver con mis amigos en el centro comercial esta noche."
+    },
+    {
+     "type": "speak",
+     "en": "I'm going to start learning the guitar next month.",
+     "es": "Voy a empezar a aprender guitarra el próximo mes."
+    },
+    {
+     "type": "speak",
+     "en": "Don't worry, I'll be there on time.",
+     "es": "Tranquilo, llegaré a tiempo."
+    },
+    {
+     "type": "speak",
+     "en": "We're flying to Cartagena on Friday morning.",
+     "es": "Volamos a Cartagena el viernes por la mañana."
+    },
+    {
+     "type": "translate",
+     "es": "Creo que el Real Madrid va a ganar la Champions.",
+     "accepted": [
+      "I think Real Madrid will win the Champions League.",
+      "I think Real Madrid is going to win the Champions League.",
+      "I think Real Madrid will win the Champions.",
+      "I think Real Madrid are going to win the Champions League.",
+      "I think Real Madrid's going to win the Champions League."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "I'm having dinner with my parents on Sunday.",
+     "options_es": [
+      "Cenaría con mis papás el domingo.",
+      "Ceno con mis papás todos los días.",
+      "Voy a cenar con mis papás el domingo.",
+      "Cené con mis papás el domingo."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Wait, I'll help you with those bags.",
+     "options_es": [
+      "Espera, te ayudo con esas bolsas.",
+      "Espera, ¿me ayudas con esas bolsas?",
+      "Espera, te ayudé con esas bolsas.",
+      "Espera, te ayudaría con esas bolsas."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Look out! You're ___ to fall!",
+     "es": "¡Cuidado! ¡Te vas a caer!",
+     "options": [
+      "will",
+      "going",
+      "go",
+      "being"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "I ___ my dentist at 4 p.m. tomorrow.",
+     "es": "Tengo cita con el dentista mañana a las 4 p. m.",
+     "options": [
+      "saw",
+      "am seeing",
+      "have seen",
+      "see"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "I'll text you when I arrive.",
+     "es": "Te escribo cuando llegue."
+    },
+    {
+     "type": "dictation",
+     "en": "They're getting married in June.",
+     "es": "Se casan en junio."
+    }
+   ]
+  },
+  {
+   "id": "B1-5",
+   "stage": 1,
+   "title": "Dar opiniones, estar de acuerdo y discrepar",
+   "tip_es": "Para dar tu opinión usa I think..., In my opinion..., I feel that... o If you ask me... Para estar de acuerdo: I agree, Exactly!, That's true o I couldn't agree more (estoy totalmente de acuerdo). Para discrepar con cortesía, suaviza la frase: I'm not sure about that, I see your point, but... (entiendo tu punto, pero...) o I don't really agree. Ojo con el error típico: en inglés se dice I agree, nunca 'I am agree'. Ejemplos: I think it's too expensive → creo que es muy caro; I see your point, but I disagree → te entiendo, pero no estoy de acuerdo.",
+   "vocab": [
+    {
+     "en": "agree",
+     "es": "estar de acuerdo"
+    },
+    {
+     "en": "disagree",
+     "es": "no estar de acuerdo"
+    },
+    {
+     "en": "point",
+     "es": "punto / argumento"
+    },
+    {
+     "en": "in my opinion",
+     "es": "en mi opinión"
+    },
+    {
+     "en": "exactly",
+     "es": "exacto"
+    },
+    {
+     "en": "overrated",
+     "es": "sobrevalorado"
+    },
+    {
+     "en": "fair",
+     "es": "justo"
+    },
+    {
+     "en": "I'd say",
+     "es": "yo diría"
+    },
+    {
+     "en": "it depends",
+     "es": "depende"
+    },
+    {
+     "en": "to be honest",
+     "es": "para ser honesto"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Nico",
+       "en": "I think Messi is better than Ronaldo."
+      }
+     ],
+     "you_es": "Di que estás totalmente de acuerdo.",
+     "accepted": [
+      "I couldn't agree more.",
+      "I totally agree.",
+      "I completely agree.",
+      "Totally, I agree with you.",
+      "Exactly, I completely agree."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Paula",
+       "en": "Pineapple on pizza is delicious."
+      }
+     ],
+     "you_es": "Discrepa con cortesía: entiendes su punto, pero a ti no te gusta.",
+     "accepted": [
+      "I see your point, but I don't like it.",
+      "I see what you mean, but I don't like it.",
+      "I see your point, but I'm not a fan.",
+      "I get your point, but I don't like it."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Tomás",
+       "en": "What do you think about the new iPhone?"
+      }
+     ],
+     "you_es": "Di que en tu opinión es muy caro.",
+     "accepted": [
+      "In my opinion, it's too expensive.",
+      "In my opinion, it's very expensive.",
+      "I think it's too expensive.",
+      "In my opinion it's too expensive."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Lina",
+       "en": "Streaming services are getting too expensive."
+      },
+      {
+       "who": "Lina",
+       "en": "Don't you think?"
+      }
+     ],
+     "you_es": "Di que es verdad y que vas a cancelar uno.",
+     "accepted": [
+      "That's true. I'm going to cancel one.",
+      "That's true, I'm going to cancel one.",
+      "True. I'm going to cancel one of them.",
+      "That's so true. I'm going to cancel one."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Diego",
+       "en": "Is it better to live in a big city or a small town?"
+      }
+     ],
+     "you_es": "Di que depende, pero que para ser honesto prefieres las ciudades grandes.",
+     "accepted": [
+      "It depends, but to be honest, I prefer big cities.",
+      "It depends, but to be honest I prefer big cities.",
+      "It depends. To be honest, I prefer big cities.",
+      "Well, it depends, but to be honest, I prefer big cities."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "I don't really agree with you on that",
+     "es": "La verdad, no estoy de acuerdo contigo en eso."
+    },
+    {
+     "type": "speak",
+     "en": "If you ask me, that series is totally overrated.",
+     "es": "Si me preguntas, esa serie está súper sobrevalorada."
+    },
+    {
+     "type": "speak",
+     "en": "I see your point, but I don't think it's fair.",
+     "es": "Entiendo tu punto, pero no creo que sea justo."
+    },
+    {
+     "type": "speak",
+     "en": "That's exactly what I was thinking!",
+     "es": "¡Eso es exactamente lo que estaba pensando!"
+    },
+    {
+     "type": "translate",
+     "es": "Estoy de acuerdo contigo.",
+     "accepted": [
+      "I agree with you.",
+      "I agree.",
+      "I'm with you on that.",
+      "I'm with you."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "I'm not sure about that.",
+     "options_es": [
+      "No sé nada de eso.",
+      "No estoy seguro de eso.",
+      "No me importa eso.",
+      "Estoy seguro de eso."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "I couldn't agree more.",
+     "options_es": [
+      "No pude estar de acuerdo.",
+      "No podría estar de acuerdo.",
+      "No estoy nada de acuerdo.",
+      "Estoy totalmente de acuerdo."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "I ___ with you. It's a great idea.",
+     "es": "Estoy de acuerdo contigo. Es una gran idea.",
+     "options": [
+      "am agreeing",
+      "am agree",
+      "agree",
+      "agreed with"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "In my ___, the movie was too long.",
+     "es": "En mi opinión, la película fue muy larga.",
+     "options": [
+      "believe",
+      "agree",
+      "think",
+      "opinion"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "To be honest, I don't like it.",
+     "es": "Para ser honesto, no me gusta."
+    },
+    {
+     "type": "dictation",
+     "en": "That's a fair point.",
+     "es": "Ese es un argumento válido."
+    }
+   ]
+  },
+  {
+   "id": "B1-6",
+   "stage": 1,
+   "title": "El trabajo: entrevistas y responsabilidades",
+   "tip_es": "En una entrevista de trabajo en inglés se usa mucho el present perfect para hablar de experiencia: I've worked in sales for five years → llevo cinco años trabajando en ventas. Para tus funciones usa be in charge of o be responsible for + verbo con -ing: I'm in charge of managing the team → estoy a cargo de manejar el equipo. Para tus fortalezas di I'm good at + -ing: I'm good at solving problems → soy bueno resolviendo problemas. Recuerda también: apply for a job (postularse a un trabajo) y work for a company (trabajar para una empresa).",
+   "vocab": [
+    {
+     "en": "apply for",
+     "es": "postularse a"
+    },
+    {
+     "en": "resume / CV",
+     "es": "hoja de vida"
+    },
+    {
+     "en": "salary",
+     "es": "salario"
+    },
+    {
+     "en": "skills",
+     "es": "habilidades"
+    },
+    {
+     "en": "be in charge of",
+     "es": "estar a cargo de"
+    },
+    {
+     "en": "deadline",
+     "es": "fecha límite"
+    },
+    {
+     "en": "hire",
+     "es": "contratar"
+    },
+    {
+     "en": "strength",
+     "es": "fortaleza"
+    },
+    {
+     "en": "weakness",
+     "es": "debilidad"
+    },
+    {
+     "en": "team",
+     "es": "equipo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Interviewer",
+       "en": "Thanks for coming. Can you tell me a little about yourself?"
+      }
+     ],
+     "you_es": "Di que eres desarrollador web y que llevas cuatro años trabajando en una startup.",
+     "accepted": [
+      "I'm a web developer, and I've worked at a startup for four years.",
+      "I'm a web developer and I've been working at a startup for four years.",
+      "I'm a web developer. I've worked for a startup for four years.",
+      "I'm a web developer and I've worked at a startup for four years."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Interviewer",
+       "en": "What are your main responsibilities in your current job?"
+      }
+     ],
+     "you_es": "Di que estás a cargo de manejar las redes sociales de la empresa.",
+     "accepted": [
+      "I'm in charge of managing the company's social media.",
+      "I'm in charge of managing the company's social media accounts.",
+      "I'm responsible for managing the company's social media.",
+      "I am in charge of managing the company's social media."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Interviewer",
+       "en": "What's your biggest strength?"
+      }
+     ],
+     "you_es": "Di que eres bueno resolviendo problemas bajo presión.",
+     "accepted": [
+      "I'm good at solving problems under pressure.",
+      "I'm really good at solving problems under pressure.",
+      "I am good at solving problems under pressure.",
+      "My biggest strength is solving problems under pressure."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Interviewer",
+       "en": "Why do you want to work for us?"
+      }
+     ],
+     "you_es": "Di que admiras sus productos y que quieres crecer profesionalmente.",
+     "accepted": [
+      "I admire your products and I want to grow professionally.",
+      "I admire your products, and I want to grow professionally.",
+      "Because I admire your products and want to grow professionally.",
+      "I really admire your products and I'd like to grow professionally."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Interviewer",
+       "en": "Do you have any questions for us?"
+      }
+     ],
+     "you_es": "Pregunta cuál es el salario para el puesto.",
+     "accepted": [
+      "What's the salary for the position?",
+      "What is the salary for this position?",
+      "What's the salary for this role?",
+      "Could you tell me the salary for the position?"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "I applied for the job last week",
+     "es": "Me postulé al trabajo la semana pasada."
+    },
+    {
+     "type": "speak",
+     "en": "I've been responsible for the sales team since 2022.",
+     "es": "He sido responsable del equipo de ventas desde 2022."
+    },
+    {
+     "type": "speak",
+     "en": "I always meet my deadlines.",
+     "es": "Siempre cumplo con mis fechas límite."
+    },
+    {
+     "type": "speak",
+     "en": "One of my weaknesses is that I'm a perfectionist.",
+     "es": "Una de mis debilidades es que soy perfeccionista."
+    },
+    {
+     "type": "translate",
+     "es": "Me contrataron hace dos meses.",
+     "accepted": [
+      "They hired me two months ago.",
+      "I was hired two months ago.",
+      "I got hired two months ago.",
+      "They hired me 2 months ago."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "She's in charge of hiring new people.",
+     "options_es": [
+      "A ella la contrataron hace poco.",
+      "Ella está buscando un trabajo nuevo.",
+      "Ella quiere conocer gente nueva.",
+      "Ella está a cargo de contratar gente nueva."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "Please send us your CV by Friday.",
+     "options_es": [
+      "Le enviaremos su hoja de vida el viernes.",
+      "Por favor, traiga su hoja de vida a la entrevista.",
+      "Por favor, envíenos su hoja de vida después del lunes.",
+      "Por favor, envíenos su hoja de vida a más tardar el viernes."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "I'm really good ___ working in a team.",
+     "es": "Soy muy bueno trabajando en equipo.",
+     "options": [
+      "in",
+      "on",
+      "for",
+      "at"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ for a company that makes video games.",
+     "es": "Ella trabaja para una empresa que hace videojuegos.",
+     "options": [
+      "working",
+      "work",
+      "is work",
+      "works"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "What are your main skills?",
+     "es": "¿Cuáles son tus principales habilidades?"
+    },
+    {
+     "type": "dictation",
+     "en": "The deadline is next Monday.",
+     "es": "La fecha límite es el próximo lunes."
+    }
+   ]
+  },
+  {
+   "id": "B1-7",
+   "stage": 2,
+   "title": "Voz pasiva básica",
+   "tip_es": "La voz pasiva se forma con be + participio y se usa cuando importa más la acción o el objeto que la persona que la hace. En presente: English is spoken here → aquí se habla inglés. En pasado: The phone was invented in 1876 → el teléfono fue inventado en 1876. Si quieres decir quién lo hizo, usa by: The song was written by Shakira → la canción fue escrita por Shakira. Muchas veces el 'se' impersonal del español se traduce con pasiva: Coffee is grown in Colombia → en Colombia se cultiva café.",
+   "vocab": [
+    {
+     "en": "be made of",
+     "es": "estar hecho de"
+    },
+    {
+     "en": "invented",
+     "es": "inventado"
+    },
+    {
+     "en": "built",
+     "es": "construido"
+    },
+    {
+     "en": "grown",
+     "es": "cultivado"
+    },
+    {
+     "en": "produced",
+     "es": "producido"
+    },
+    {
+     "en": "released",
+     "es": "lanzado / estrenado"
+    },
+    {
+     "en": "founded",
+     "es": "fundado"
+    },
+    {
+     "en": "written by",
+     "es": "escrito por"
+    },
+    {
+     "en": "sold",
+     "es": "vendido"
+    },
+    {
+     "en": "designed",
+     "es": "diseñado"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Colombia is famous for its coffee. Coffee was brought to the country in the 18th century, probably by Jesuit priests, and today it is grown in many regions, especially in the Coffee Axis: Caldas, Quindío and Risaralda. Most Colombian coffee is produced on small family farms. The beans are usually picked by hand because the plants grow on steep mountains where machines can't be used. After that, the coffee is washed, dried and exported to countries all over the world. In 2011, the Coffee Cultural Landscape of Colombia was declared a World Heritage Site by UNESCO. So the next time you drink a tinto, remember how much work was done to make it.",
+     "q": "Why are the coffee beans picked by hand?",
+     "options": [
+      "Because UNESCO doesn't allow machines.",
+      "Because the farms are too big.",
+      "Because machines damage the flavor.",
+      "Because machines can't be used on the steep mountains."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "The first iPhone was presented by Steve Jobs in January 2007, and it was released in the United States in June of that year. At that time, most phones had small screens and physical keyboards, so the iPhone was seen as something completely new. It was designed in California, but, like many electronic devices, it was assembled in China. A year later, the App Store was launched, and millions of apps were downloaded in the first few days. Since then, more than a billion iPhones have been sold around the world. Today, smartphones are used for almost everything: banking, ordering food, watching series and even finding a partner.",
+     "q": "Where was the first iPhone assembled?",
+     "options": [
+      "In California.",
+      "In Japan.",
+      "In South Korea.",
+      "In China."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "The FIFA World Cup is watched by millions of people every four years. The first tournament was played in Uruguay in 1930, and it was won by the home team. Only thirteen countries took part, and most European teams didn't travel because the trip by ship took around two weeks. Since then, the tournament has grown a lot. In 2022, the World Cup was held in Qatar, and for the first time it was played in November and December, because summer temperatures there are extremely high. The 2026 edition is hosted by three countries, the United States, Mexico and Canada, and 48 teams are included for the first time.",
+     "q": "Why was the 2022 World Cup played in November and December?",
+     "options": [
+      "Because summer temperatures in Qatar are extremely high.",
+      "Because the trip by ship took two weeks.",
+      "Because Uruguay asked for it.",
+      "Because 48 teams were included."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un párrafo (mínimo 60 palabras) sobre un producto típico de tu ciudad o de tu país: dónde se produce, cómo se hace y dónde se vende. Usa al menos tres verbos en voz pasiva.",
+     "min_words": 60,
+     "model": "Arepas are eaten all over Colombia, but my favorite ones are made in Medellín. They are made of corn flour, water and salt. First, the dough is mixed by hand, and then it is shaped into small circles. After that, the arepas are cooked on a hot grill. They are usually served with cheese, butter or eggs. Today, frozen arepas are also sold in supermarkets in the United States and Spain."
+    },
+    {
+     "type": "speak",
+     "en": "This bridge was built more than a hundred years ago.",
+     "es": "Este puente fue construido hace más de cien años."
+    },
+    {
+     "type": "speak",
+     "en": "The new album will be released next Friday.",
+     "es": "El nuevo álbum será lanzado el próximo viernes."
+    },
+    {
+     "type": "speak",
+     "en": "Spanish is spoken in more than twenty countries.",
+     "es": "El español se habla en más de veinte países."
+    },
+    {
+     "type": "dictation",
+     "en": "My phone was stolen yesterday.",
+     "es": "Me robaron el celular ayer."
+    },
+    {
+     "type": "dictation",
+     "en": "The tickets were sold in one hour.",
+     "es": "Las boletas se vendieron en una hora."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The Mona Lisa was painted ___ Leonardo da Vinci.",
+     "es": "La Mona Lisa fue pintada por Leonardo da Vinci.",
+     "options": [
+      "for",
+      "with",
+      "by",
+      "from"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "These shoes ___ made in Italy.",
+     "es": "Estos zapatos están hechos en Italia.",
+     "options": [
+      "are",
+      "is",
+      "been",
+      "be"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The match ___ cancelled because of the rain.",
+     "es": "El partido fue cancelado por la lluvia.",
+     "options": [
+      "were",
+      "was",
+      "has",
+      "did"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "En Colombia se cultivan muchas flores.",
+     "accepted": [
+      "A lot of flowers are grown in Colombia.",
+      "Many flowers are grown in Colombia.",
+      "Lots of flowers are grown in Colombia.",
+      "In Colombia, many flowers are grown.",
+      "In Colombia a lot of flowers are grown."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "La película fue dirigida por una mujer.",
+     "accepted": [
+      "The movie was directed by a woman.",
+      "The film was directed by a woman.",
+      "The movie was directed by a female director."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración está en voz pasiva?",
+     "options": [
+      "She sells houses.",
+      "They sold the house last month.",
+      "We are selling the house.",
+      "The house was sold last month."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'Google fue fundado en 1998'?",
+     "options": [
+      "Google founded in 1998.",
+      "Google was founded in 1998.",
+      "Google is founded in 1998.",
+      "Google was found in 1998."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B1-8",
+   "stage": 2,
+   "title": "Estilo indirecto (reported speech)",
+   "tip_es": "El estilo indirecto sirve para contar lo que otra persona dijo. Normalmente el verbo 'retrocede' un tiempo: 'I am tired' → She said (that) she was tired (dijo que estaba cansada). 'I will call you' → He said he would call me (dijo que me llamaría). 'I saw it' → She said she had seen it. Con say no se nombra a quien escucha (He said that...); con tell sí: He told me that... (me dijo que...). En las preguntas desaparece el orden de pregunta: 'Where do you live?' → She asked me where I lived. También cambian expresiones de tiempo: tomorrow → the next day.",
+   "vocab": [
+    {
+     "en": "say",
+     "es": "decir"
+    },
+    {
+     "en": "tell",
+     "es": "decirle a alguien / contar"
+    },
+    {
+     "en": "ask",
+     "es": "preguntar / pedir"
+    },
+    {
+     "en": "explain",
+     "es": "explicar"
+    },
+    {
+     "en": "promise",
+     "es": "prometer"
+    },
+    {
+     "en": "mention",
+     "es": "mencionar"
+    },
+    {
+     "en": "admit",
+     "es": "admitir"
+    },
+    {
+     "en": "the next day",
+     "es": "al día siguiente"
+    },
+    {
+     "en": "the day before",
+     "es": "el día anterior"
+    },
+    {
+     "en": "whether",
+     "es": "si (en preguntas indirectas)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Yesterday I had lunch with my friend Daniela, and she told me some big news. She said she had quit her job at the bank. I asked her why, and she explained that she was tired of working twelve hours a day. Then she told me that she was going to open a small coffee shop in Laureles. I was surprised, so I asked her whether she had enough money. She said her parents would help her and that she had been saving for three years. She also promised that I would get free coffee for a month. I told her I would be her first customer.",
+     "q": "Why did Daniela quit her job?",
+     "options": [
+      "She wanted free coffee.",
+      "The bank closed.",
+      "She was tired of working very long hours.",
+      "Her parents asked her to."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Last week, a famous footballer gave an interview on a sports podcast. The host asked him how he felt about leaving his old club. He said that it had been the hardest decision of his life, but that he needed a new challenge. He explained that he had talked to his family for weeks before signing. When the host asked whether he would ever return, he said he couldn't promise anything. He also admitted that he missed the fans and the food. At the end, he told listeners that they would see a different player this season and asked them to be patient with the team.",
+     "q": "What did the player say about returning to his old club?",
+     "options": [
+      "He would return next year.",
+      "He couldn't promise anything.",
+      "He would never return.",
+      "His family didn't want him to return."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "This morning my boss called me into her office. She told me that the client had loved our presentation and that they wanted to sign a contract for two years. She said the project would start the following month and asked me if I could lead the team. I told her I was very excited, but that I needed more people. She explained that the company was going to hire two new designers. Then she asked me when I could send her a plan. I promised I would send it by Friday. Finally, she said that if everything went well, I would get a raise.",
+     "q": "What did the writer say he or she needed?",
+     "options": [
+      "A new office.",
+      "More people for the team.",
+      "A raise.",
+      "A two-year contract."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un mensaje (mínimo 60 palabras) a un amigo contándole una conversación interesante que tuviste esta semana. Usa said, told y asked en estilo indirecto.",
+     "min_words": 60,
+     "model": "Hey! You won't believe what happened on Tuesday. My neighbor knocked on my door and asked me if I had seen her cat. I told her I hadn't, but I promised I would help her look for it. Two hours later, she called me and said that the cat had been inside her closet the whole time! She told me she felt so embarrassed and said she would bake me a cake to say thank you."
+    },
+    {
+     "type": "speak",
+     "en": "She told me she was moving to Canada.",
+     "es": "Ella me dijo que se iba a vivir a Canadá."
+    },
+    {
+     "type": "speak",
+     "en": "He said he would call me the next day.",
+     "es": "Él dijo que me llamaría al día siguiente."
+    },
+    {
+     "type": "speak",
+     "en": "They asked me where I worked.",
+     "es": "Me preguntaron dónde trabajaba."
+    },
+    {
+     "type": "dictation",
+     "en": "She said she was tired.",
+     "es": "Ella dijo que estaba cansada."
+    },
+    {
+     "type": "dictation",
+     "en": "He asked me if I liked football.",
+     "es": "Me preguntó si me gustaba el fútbol."
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ me that he had lost his wallet.",
+     "es": "Me dijo que había perdido la billetera.",
+     "options": [
+      "asked",
+      "spoke",
+      "said",
+      "told"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She said she ___ come to the party.",
+     "es": "Ella dijo que vendría a la fiesta.",
+     "options": [
+      "has",
+      "does",
+      "would",
+      "is"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "They asked me where I ___.",
+     "es": "Me preguntaron dónde vivía.",
+     "options": [
+      "living",
+      "lived",
+      "do live",
+      "did live"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Ella me dijo que estaba enamorada.",
+     "accepted": [
+      "She told me she was in love.",
+      "She told me that she was in love.",
+      "She said she was in love.",
+      "She said that she was in love."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Me preguntó si yo tenía hambre.",
+     "accepted": [
+      "He asked me if I was hungry.",
+      "She asked me if I was hungry.",
+      "He asked me whether I was hungry.",
+      "She asked me whether I was hungry."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "Estilo indirecto de: 'I am happy,' she said.",
+     "options": [
+      "She said me she was happy.",
+      "She said she was happy.",
+      "She said she were happy.",
+      "She told she was happy."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "Estilo indirecto de: 'Where do you live?' he asked.",
+     "options": [
+      "He said me where I lived.",
+      "He asked me where I lived.",
+      "He asked me where do I live.",
+      "He asked me where did I live."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B1-9",
+   "stage": 2,
+   "title": "Oraciones de relativo (who, which, that, where)",
+   "tip_es": "Las oraciones de relativo dan más información sobre un sustantivo. Usa who para personas (the girl who sings → la muchacha que canta), which para cosas (the phone which I bought → el celular que compré), that para personas o cosas en un estilo más informal, y where para lugares (the bar where we met → el bar donde nos conocimos). Si el relativo es el objeto de la oración, lo puedes omitir: the movie (that) I saw → la película que vi. Cuando la información es extra y va entre comas, no se usa that: My brother, who lives in Cali, is a chef.",
+   "vocab": [
+    {
+     "en": "who",
+     "es": "que / quien (personas)"
+    },
+    {
+     "en": "which",
+     "es": "que / el cual (cosas)"
+    },
+    {
+     "en": "that",
+     "es": "que"
+    },
+    {
+     "en": "where",
+     "es": "donde"
+    },
+    {
+     "en": "whose",
+     "es": "cuyo"
+    },
+    {
+     "en": "neighborhood",
+     "es": "barrio"
+    },
+    {
+     "en": "owner",
+     "es": "dueño"
+    },
+    {
+     "en": "coworker",
+     "es": "compañero de trabajo"
+    },
+    {
+     "en": "app",
+     "es": "aplicación"
+    },
+    {
+     "en": "recipe",
+     "es": "receta"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Medellín is a city that has changed a lot in the last thirty years. In the 1990s, it was known as one of the most dangerous cities in the world, but today it attracts tourists who come from everywhere. One of the places which visitors love most is Comuna 13, a neighborhood where you can see colorful graffiti and outdoor escalators. The escalators, which opened in 2011, helped people who lived on the steep hills get to the city center more easily. Many guides who work there grew up in the area, so they can tell stories that you won't find in any book.",
+     "q": "Why were the escalators important?",
+     "options": [
+      "They were painted by famous artists.",
+      "They were built by the tour guides.",
+      "They brought tourists in the 1990s.",
+      "They helped people who lived on the hills move around more easily."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "My cousin Felipe is a programmer who works from home. Last year he created an app that helps people find street food near them. The idea came from a night when he was hungry and couldn't find an empanada stand that was still open. The app, which is free for users, shows a map where you can see the food carts that are open right now. People who sell food can register for a small monthly fee. At first, only his friends used it, but then an influencer whose videos have millions of views talked about it. Now Felipe has a team of five people.",
+     "q": "Who pays to use the app?",
+     "options": [
+      "People who are hungry.",
+      "The influencer.",
+      "Felipe's friends.",
+      "People who sell food."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Carlos Vives is a Colombian singer who became famous in the 1990s by mixing vallenato with rock and pop. Before that, he was an actor who appeared in several telenovelas. In 1991, he played Rafael Escalona, a famous vallenato composer, in a series that made him very popular. The album which changed his career was Clásicos de la Provincia, released in 1993. It included classic vallenato songs that many young people had never listened to before. Santa Marta, the city where he was born, is very important in his music, and he often sings about the Caribbean coast.",
+     "q": "What was Carlos Vives before he became a famous singer?",
+     "options": [
+      "A music producer.",
+      "A vallenato composer called Rafael Escalona.",
+      "A rock guitarist in Bogotá.",
+      "An actor in telenovelas."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "write",
+     "task_es": "Describe tu barrio o tu ciudad (mínimo 60 palabras). Usa al menos cuatro oraciones de relativo con who, which, that o where.",
+     "min_words": 60,
+     "model": "I live in Chapinero, a neighborhood in Bogotá where there are lots of restaurants and bars. My favorite place is a small café that serves the best coffee in the city. The owner, who is from Huila, knows all his customers by name. There's also a park where people walk their dogs on Sundays. The only thing which I don't like is the traffic, which is terrible at rush hour. Still, it's a place that I really love."
+    },
+    {
+     "type": "speak",
+     "en": "That's the guy who won the talent show.",
+     "es": "Ese es el tipo que ganó el concurso de talentos."
+    },
+    {
+     "type": "speak",
+     "en": "This is the restaurant where we had our first date.",
+     "es": "Este es el restaurante donde tuvimos nuestra primera cita."
+    },
+    {
+     "type": "speak",
+     "en": "I need an app that can edit videos quickly.",
+     "es": "Necesito una aplicación que pueda editar videos rápido."
+    },
+    {
+     "type": "dictation",
+     "en": "She's the girl who lives next door.",
+     "es": "Ella es la muchacha que vive al lado."
+    },
+    {
+     "type": "dictation",
+     "en": "The book that I read was amazing.",
+     "es": "El libro que leí era increíble."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The woman ___ lives upstairs is a doctor.",
+     "es": "La mujer que vive arriba es médica.",
+     "options": [
+      "where",
+      "who",
+      "which",
+      "whose"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "That's the stadium ___ Colombia played its last match.",
+     "es": "Ese es el estadio donde Colombia jugó su último partido.",
+     "options": [
+      "which",
+      "who",
+      "where",
+      "whose"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I have a friend ___ brother plays for Millonarios.",
+     "es": "Tengo un amigo cuyo hermano juega en Millonarios.",
+     "options": [
+      "who",
+      "who's",
+      "which",
+      "whose"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "El celular que compré ayer ya no funciona.",
+     "accepted": [
+      "The phone I bought yesterday doesn't work anymore.",
+      "The phone that I bought yesterday doesn't work anymore.",
+      "The phone which I bought yesterday doesn't work anymore.",
+      "The cell phone I bought yesterday doesn't work anymore.",
+      "The phone I bought yesterday isn't working anymore."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Conozco a una chica que habla cinco idiomas.",
+     "accepted": [
+      "I know a girl who speaks five languages.",
+      "I know a girl that speaks five languages.",
+      "I know a woman who speaks five languages.",
+      "I know a girl who can speak five languages."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta?",
+     "options": [
+      "My sister, which lives in Cali, is a chef.",
+      "My sister, that lives in Cali, is a chef.",
+      "My sister, where lives in Cali, is a chef.",
+      "My sister, who lives in Cali, is a chef."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿En cuál oración se puede omitir el pronombre relativo?",
+     "options": [
+      "The app that helps you save money is free.",
+      "The dog that bit me was huge.",
+      "The man who called you is here.",
+      "The movie that we watched was boring."
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ],
+ "chismes": [
+  {
+   "topic": "Tecnología",
+   "title": "El día que echaron a Steve Jobs de Apple",
+   "text": "Okay, so... I've got some tea for you. Did you know that Steve Jobs was fired from his own company? It's true! He started Apple in 1976 with his friend Steve Wozniak, in a garage in California. The company grew really fast, and in 1983 Jobs hired John Sculley, a top executive from Pepsi, to help him run it. Jobs famously asked him: 'Do you want to sell sugared water for the rest of your life, or do you want to come with me and change the world?' But guess what? They had huge fights, and in 1985 the board took Sculley's side, so Jobs had to leave. He was only thirty. Instead of giving up, he started a new company called NeXT and bought Pixar, which later made Toy Story. Then, at the end of 1996, Apple bought NeXT, and Jobs came back. A few years later, he presented the iPod and the iPhone. What a comeback, right?",
+   "es": "Bueno, entonces... tengo un chisme para ti. ¿Sabías que a Steve Jobs lo echaron de su propia empresa? ¡Es verdad! Fundó Apple en 1976 con su amigo Steve Wozniak, en un garaje en California. La empresa creció rapidísimo y, en 1983, Jobs contrató a John Sculley, un alto ejecutivo de Pepsi, para que lo ayudara a dirigirla. Jobs le hizo una pregunta que se volvió famosa: '¿Quieres vender agua azucarada el resto de tu vida o quieres venir conmigo y cambiar el mundo?'. Pero adivina qué: tuvieron peleas enormes y, en 1985, la junta directiva se puso del lado de Sculley, así que Jobs tuvo que irse. Tenía apenas treinta años. En vez de rendirse, fundó una nueva empresa llamada NeXT y compró Pixar, que después hizo Toy Story. Luego, a finales de 1996, Apple compró NeXT y Jobs volvió. Unos años después, presentó el iPod y el iPhone. ¡Qué regreso, ¿no?!",
+   "keywords": [
+    {
+     "en": "fired",
+     "es": "despedido / echado"
+    },
+    {
+     "en": "garage",
+     "es": "garaje"
+    },
+    {
+     "en": "hired",
+     "es": "contrató"
+    },
+    {
+     "en": "took Sculley's side",
+     "es": "se puso del lado de Sculley"
+    },
+    {
+     "en": "giving up",
+     "es": "rendirse"
+    },
+    {
+     "en": "comeback",
+     "es": "regreso"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿En qué año tuvo que irse Jobs de Apple?",
+     "options": [
+      "In 1983.",
+      "In 1976.",
+      "In 1985.",
+      "In 1997."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué empresa compró Apple y así trajo de vuelta a Jobs?",
+     "options": [
+      "Pepsi",
+      "NeXT",
+      "Microsoft",
+      "Pixar"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Instead of giving up, he started a new company called NeXT and bought Pixar, which later made Toy Story.",
+     "q": "What did Jobs do after he left Apple?",
+     "options": [
+      "He retired and traveled.",
+      "He started NeXT and bought Pixar.",
+      "He went to work for Pepsi.",
+      "He made Toy Story by himself."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Steve Jobs was fired from the company he started.",
+     "es": "A Steve Jobs lo echaron de la empresa que él fundó."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Can you believe they fired Steve Jobs? Do you think it was a mistake?"
+      }
+     ],
+     "you_es": "Da tu opinión: crees que fue un error, pero que lo hizo más fuerte.",
+     "accepted": [
+      "I think it was a mistake, but it made him stronger.",
+      "In my opinion it was a mistake, but it made him stronger.",
+      "I think it was a mistake, but it made him a stronger person.",
+      "It was a mistake, I think, but it made him stronger."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Fútbol y deportes",
+   "title": "La Mano de Dios de Maradona",
+   "text": "Okay, so... I've got some tea for you, and it's about the most famous goal ever scored with a hand. It was June 22, 1986, at the World Cup in Mexico. Argentina was playing England in the quarter-finals, and the atmosphere was super tense because the two countries had fought a war over the Falkland Islands four years before. In the 51st minute, Diego Maradona jumped for the ball with the English goalkeeper, Peter Shilton, and hit it into the net with his hand. The referee didn't see it, so the goal counted! After the game, Maradona said it was scored 'a little with the head of Maradona and a little with the hand of God.' But here's the crazy part: just four minutes later, he dribbled past half the English team and scored a goal that fans later voted the Goal of the Century. Argentina won 2-1 and then won the whole tournament.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es sobre el gol más famoso jamás anotado con la mano. Fue el 22 de junio de 1986, en el Mundial de México. Argentina jugaba contra Inglaterra en los cuartos de final, y el ambiente era tensísimo porque los dos países habían peleado una guerra por las islas Malvinas cuatro años antes. En el minuto 51, Diego Maradona saltó por el balón con el arquero inglés, Peter Shilton, y lo metió en la red con la mano. ¡El árbitro no lo vio, así que el gol valió! Después del partido, Maradona dijo que lo había marcado 'un poco con la cabeza de Maradona y otro poco con la mano de Dios'. Pero aquí viene lo loco: apenas cuatro minutos después, gambeteó a medio equipo inglés y anotó un gol que los aficionados votaron después como el Gol del Siglo. Argentina ganó 2-1 y luego ganó todo el torneo.",
+   "keywords": [
+    {
+     "en": "scored",
+     "es": "anotado / marcado"
+    },
+    {
+     "en": "quarter-finals",
+     "es": "cuartos de final"
+    },
+    {
+     "en": "goalkeeper",
+     "es": "arquero"
+    },
+    {
+     "en": "referee",
+     "es": "árbitro"
+    },
+    {
+     "en": "dribbled past",
+     "es": "gambeteó a"
+    },
+    {
+     "en": "the whole tournament",
+     "es": "todo el torneo"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Contra qué selección fue el gol con la mano?",
+     "options": [
+      "England",
+      "Brazil",
+      "Mexico",
+      "Germany"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuánto tiempo después anotó Maradona el Gol del Siglo?",
+     "options": [
+      "Four minutes later.",
+      "Fifty-one minutes later.",
+      "In the next match.",
+      "Two days later."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "The referee didn't see it, so the goal counted!",
+     "q": "Why did the first goal count?",
+     "options": [
+      "Because it was the Goal of the Century.",
+      "Because the fans voted for it.",
+      "Because Shilton touched the ball last.",
+      "Because the referee didn't see the hand."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "The referee didn't see the hand, so the goal counted.",
+     "es": "El árbitro no vio la mano, así que el gol valió."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Honestly, I think the Hand of God was cheating. What do you think?"
+      }
+     ],
+     "you_es": "Di que estás de acuerdo, pero que el segundo gol fue increíble.",
+     "accepted": [
+      "I agree, but the second goal was amazing.",
+      "I agree with you, but the second goal was incredible.",
+      "You're right, but the second goal was amazing.",
+      "I agree, but the second goal was incredible."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Música",
+   "title": "A Shakira la sacaron del coro",
+   "text": "Okay, so... I've got some tea for you about our Shakira. Before she became a global superstar, things weren't easy for her. When she was a little girl in Barranquilla, she wanted to sing in the school choir, but the music teacher rejected her. Why? Because, according to Shakira herself, the teacher said her voice sounded like a goat! Can you imagine? But she didn't give up. At thirteen, she signed with Sony Music Colombia, and in 1991 she released her first album, Magia. Guess how many copies it sold? Only around a thousand! Her second album didn't do well either. Then, in 1995, she released Pies Descalzos, and everything changed: songs like 'Estoy Aquí' became hits all over Latin America. Years later, she sang 'Waka Waka' at the 2010 World Cup in South Africa. Not bad for a girl with a 'goat voice,' right?",
+   "es": "Bueno, entonces... tengo un chisme para ti sobre nuestra Shakira. Antes de convertirse en una superestrella mundial, las cosas no fueron fáciles para ella. Cuando era niña en Barranquilla, quería cantar en el coro del colegio, pero el profesor de música la rechazó. ¿Por qué? Porque, según la misma Shakira, ¡el profesor dijo que su voz sonaba como una cabra! ¿Te imaginas? Pero ella no se rindió. A los trece años firmó con Sony Music Colombia y, en 1991, lanzó su primer álbum, Magia. ¿Adivina cuántas copias vendió? ¡Apenas unas mil! Su segundo álbum tampoco le fue bien. Luego, en 1995, sacó Pies Descalzos y todo cambió: canciones como 'Estoy Aquí' se volvieron éxitos en toda América Latina. Años después, cantó 'Waka Waka' en el Mundial de 2010 en Sudáfrica. Nada mal para una niña con 'voz de cabra', ¿no?",
+   "keywords": [
+    {
+     "en": "choir",
+     "es": "coro"
+    },
+    {
+     "en": "rejected",
+     "es": "rechazó"
+    },
+    {
+     "en": "sounded like a goat",
+     "es": "sonaba como una cabra"
+    },
+    {
+     "en": "give up",
+     "es": "rendirse"
+    },
+    {
+     "en": "copies",
+     "es": "copias"
+    },
+    {
+     "en": "hits",
+     "es": "éxitos"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se llamó el primer álbum de Shakira?",
+     "options": [
+      "Pies Descalzos",
+      "Peligro",
+      "Magia",
+      "Waka Waka"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Por qué no la aceptaron en el coro?",
+     "options": [
+      "She didn't go to that school.",
+      "She was too young to sing.",
+      "The teacher said her voice sounded like a goat.",
+      "She sang too loud."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "At thirteen, she signed with Sony Music Colombia, and in 1991 she released her first album, Magia.",
+     "q": "How old was Shakira when she signed with Sony?",
+     "options": [
+      "Eleven.",
+      "Nineteen.",
+      "Fifteen.",
+      "Thirteen."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "She didn't give up, even when her teacher rejected her.",
+     "es": "No se rindió, aunque su profesor la rechazó."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Imagine telling Shakira she can't sing! If you were that teacher, how would you feel now?"
+      }
+     ],
+     "you_es": "Di que si fueras ese profesor, te sentirías muy avergonzado.",
+     "accepted": [
+      "If I were that teacher, I'd feel really embarrassed.",
+      "If I were that teacher, I would feel very embarrassed.",
+      "If I was that teacher, I'd feel so embarrassed.",
+      "I'd feel really embarrassed if I were that teacher."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Negocios y plata",
+   "title": "Blockbuster pudo comprar Netflix",
+   "text": "Okay, so... I've got some tea for you, and it's a business story you'll love. In 2000, Netflix was a tiny company that sent DVDs to people by mail, and it was losing money. Its founders, Reed Hastings and Marc Randolph, flew to Dallas to meet the boss of Blockbuster, the giant video rental chain with thousands of stores. Their offer? Blockbuster could buy Netflix for fifty million dollars. According to Randolph, the Blockbuster CEO was trying hard not to laugh. They thought Netflix was a small, unimportant business. Big mistake! Netflix kept growing, started streaming in 2007 and later began producing its own series, like House of Cards. Meanwhile, Blockbuster couldn't compete, and in 2010 it filed for bankruptcy. Today there's only one Blockbuster store left in the world, in Bend, Oregon, and it's a tourist attraction. Talk about a bad decision!",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es una historia de negocios que te va a encantar. En el año 2000, Netflix era una empresa pequeñita que enviaba DVD por correo, y estaba perdiendo plata. Sus fundadores, Reed Hastings y Marc Randolph, volaron a Dallas para reunirse con el jefe de Blockbuster, la gigantesca cadena de alquiler de películas con miles de tiendas. ¿Su oferta? Blockbuster podía comprar Netflix por cincuenta millones de dólares. Según Randolph, el director de Blockbuster estaba haciendo un gran esfuerzo para no reírse. Pensaban que Netflix era un negocio pequeño y sin importancia. ¡Gran error! Netflix siguió creciendo, empezó con el streaming en 2007 y después comenzó a producir sus propias series, como House of Cards. Mientras tanto, Blockbuster no pudo competir y en 2010 se declaró en quiebra. Hoy solo queda una tienda Blockbuster en el mundo, en Bend, Oregón, y es una atracción turística. ¡Eso sí fue una mala decisión!",
+   "keywords": [
+    {
+     "en": "by mail",
+     "es": "por correo"
+    },
+    {
+     "en": "losing money",
+     "es": "perdiendo plata"
+    },
+    {
+     "en": "rental",
+     "es": "alquiler"
+    },
+    {
+     "en": "trying hard not to laugh",
+     "es": "haciendo un gran esfuerzo para no reírse"
+    },
+    {
+     "en": "filed for bankruptcy",
+     "es": "se declaró en quiebra"
+    },
+    {
+     "en": "left",
+     "es": "que queda"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Por cuánto ofrecieron vender Netflix?",
+     "options": [
+      "$500 million",
+      "$50 million",
+      "$5 million",
+      "$50 billion"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué le pasó a Blockbuster en 2010?",
+     "options": [
+      "It filed for bankruptcy.",
+      "It opened a store in Dallas.",
+      "It started streaming.",
+      "It bought Netflix."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Their offer? Blockbuster could buy Netflix for fifty million dollars.",
+     "q": "What did the Netflix founders offer Blockbuster?",
+     "options": [
+      "To buy Blockbuster.",
+      "To make a series together.",
+      "To sell Netflix to them.",
+      "To open stores in Oregon."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Netflix was a tiny company that sent DVDs by mail.",
+     "es": "Netflix era una empresa pequeñita que enviaba DVD por correo."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "If you had fifty million dollars in 2000, would you buy Netflix?"
+      }
+     ],
+     "you_es": "Di que sí, que lo comprarías sin pensarlo dos veces.",
+     "accepted": [
+      "Yes, I would buy it without thinking twice.",
+      "Yes, I'd buy it without thinking twice.",
+      "Of course, I'd buy it without thinking twice.",
+      "Definitely, I'd buy it without a second thought."
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "items": [
+   {
+    "type": "listen",
+    "en": "I've been a fan of that band since I was a teenager.",
+    "options_es": [
+     "Dejé de ser fan de esa banda cuando era adolescente.",
+     "Soy fan de esa banda desde que era adolescente.",
+     "Fui fan de esa banda cuando era adolescente.",
+     "Voy a ser fan de esa banda toda la vida."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "en": "If I were you, I wouldn't sign that contract.",
+    "options_es": [
+     "Si no firmas ese contrato, te vas a arrepentir.",
+     "Si fuera tú, firmaría ese contrato.",
+     "Yo que tú, no firmaría ese contrato.",
+     "No firmé ese contrato porque era tuyo."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "She told me the concert had been cancelled.",
+    "options_es": [
+     "Ella me dijo que el concierto no se iba a cancelar.",
+     "Ella me dijo que habían cancelado el concierto.",
+     "Ella me preguntó si habían cancelado el concierto.",
+     "Ella me dijo que iba a cancelar el concierto."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "read",
+    "text": "Hi Marta, I just wanted to tell you how my interview went. I was really nervous, but I think it went well. The manager, who was very friendly, asked me about my experience. I told her I had worked in customer service for six years and that I was good at solving problems. She said the company was going to open a new office in Medellín next year and that they needed someone who could speak English. I'm meeting the team on Thursday, so I'll find out more then. If they offer me the job, I'll accept it immediately. Fingers crossed! Love, Sofía",
+    "q": "What is Sofía doing on Thursday?",
+    "options": [
+     "Moving to Medellín.",
+     "Meeting the team.",
+     "Starting the job.",
+     "Opening a new office."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "read",
+    "text": "Video games are often seen as a waste of time, but I don't really agree. In my opinion, many games teach useful skills. For example, Minecraft, which was created by a Swedish programmer and later bought by Microsoft, is used in thousands of schools to teach design and teamwork. Some people say gamers are lazy, but I see things differently. My brother, who plays online every weekend, has improved his English a lot because he talks to players from other countries. Of course, playing for ten hours a day isn't healthy. But if parents set clear limits, games can be a great tool. I think the problem isn't the games; it's how we use them.",
+    "q": "What is the writer's opinion about video games?",
+    "options": [
+     "They can be useful if people set limits.",
+     "They make people lazy.",
+     "They should only be used in schools.",
+     "They are a waste of time."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "fill",
+    "en_blank": "I've ___ to Cartagena three times.",
+    "es": "He ido a Cartagena tres veces.",
+    "options": [
+     "go",
+     "been",
+     "going",
+     "went"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "The new stadium ___ built in 2020.",
+    "es": "El nuevo estadio fue construido en 2020.",
+    "options": [
+     "has",
+     "did",
+     "is",
+     "was"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "Can you turn ___ the TV? I'm trying to sleep.",
+    "es": "¿Puedes apagar el televisor? Estoy tratando de dormir.",
+    "options": [
+     "of",
+     "out",
+     "away",
+     "off"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "translate",
+    "es": "Si llueve mañana, nos quedaremos en casa viendo series.",
+    "accepted": [
+     "If it rains tomorrow, we'll stay home watching series.",
+     "If it rains tomorrow, we will stay at home watching series.",
+     "If it rains tomorrow, we'll stay at home watching series.",
+     "If it rains tomorrow, we'll stay home and watch series.",
+     "If it rains tomorrow, we will stay home watching TV shows."
+    ]
+   },
+   {
+    "type": "dialog",
+    "context": [
+     {
+      "who": "Coworker",
+      "en": "I think we should work from home every day. What's your opinion?"
+     }
+    ],
+    "you_es": "Di que entiendes su punto, pero que prefieres ir a la oficina dos días a la semana.",
+    "accepted": [
+     "I see your point, but I prefer to go to the office two days a week.",
+     "I see your point, but I'd rather go to the office two days a week.",
+     "I see what you mean, but I prefer going to the office two days a week.",
+     "I get your point, but I prefer to go to the office twice a week."
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "The woman who interviewed me said she would call me soon.",
+    "es": "La mujer que me entrevistó dijo que me llamaría pronto."
+   },
+   {
+    "type": "write",
+    "task_es": "Escribe un correo (mínimo 80 palabras) a un amigo contándole un cambio importante en tu vida: qué ha pasado, qué vas a hacer y qué harías si todo sale bien. Usa present perfect, futuro y al menos un condicional.",
+    "min_words": 80,
+    "model": "Hi Juan, I hope you're doing well. I have some big news: I've just got a new job! I've worked at the same company for five years, so it was time for a change. The new company, which makes mobile apps, is in El Poblado, near my apartment. I'm starting next Monday, and I'm going to be in charge of a small team. I'm a bit nervous, but I'm also really excited. If everything goes well, I'll buy a car next year. And if I earned enough money, I would travel to Japan. Let's meet soon to celebrate! Hugs, Andrés"
+   }
+  ]
+ }
+}

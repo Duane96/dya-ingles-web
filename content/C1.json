@@ -1,0 +1,2310 @@
+{
+ "level": "C1",
+ "units": [
+  {
+   "id": "C1-1",
+   "stage": 0,
+   "title": "Inversión para dar énfasis (Never have I...)",
+   "tip_es": "Cuando una oración empieza con una expresión negativa o restrictiva (Never, Rarely, Seldom, Not only, No sooner, Hardly, Little, Under no circumstances), el orden cambia como en una pregunta: auxiliar + sujeto + verbo. Si no hay auxiliar, se usa do/does/did. Ejemplos: I have never seen this → Never have I seen this (nunca había visto algo así); She not only sings, she dances → Not only does she sing, but she also dances; We had just arrived when it rained → No sooner had we arrived than it started raining. Suena enfático y algo dramático: úsalo para destacar una idea, no en cada frase.",
+   "vocab": [
+    {
+     "en": "never have I",
+     "es": "nunca he / nunca había"
+    },
+    {
+     "en": "rarely",
+     "es": "rara vez"
+    },
+    {
+     "en": "seldom",
+     "es": "pocas veces"
+    },
+    {
+     "en": "not only... but also",
+     "es": "no solo... sino también"
+    },
+    {
+     "en": "no sooner... than",
+     "es": "apenas... cuando"
+    },
+    {
+     "en": "hardly... when",
+     "es": "apenas... cuando"
+    },
+    {
+     "en": "under no circumstances",
+     "es": "bajo ninguna circunstancia"
+    },
+    {
+     "en": "little did I know",
+     "es": "poco sabía yo / no tenía ni idea"
+    },
+    {
+     "en": "only then",
+     "es": "solo entonces"
+    },
+    {
+     "en": "at no time",
+     "es": "en ningún momento"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "Never have I seen a crowd go that wild at a concert.",
+     "options_es": [
+      "Nunca había visto a un público enloquecerse así en un concierto.",
+      "No vi al público porque había demasiada gente.",
+      "Quiero ver a un público así de loco en un concierto.",
+      "Nunca he ido a un concierto con tanta gente."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "Little did she know that the video would go viral overnight.",
+     "options_es": [
+      "Ella sabía poco sobre cómo hacer videos virales.",
+      "Ella sabía que el video se haría viral esa noche.",
+      "Ella no tenía ni idea de que el video se volvería viral de la noche a la mañana.",
+      "Poco a poco el video se fue volviendo viral."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración usa la inversión correctamente?",
+     "options": [
+      "Rarely do we get a chance like this.",
+      "Rarely we do get a chance like this.",
+      "Rarely get we a chance like this.",
+      "Rarely we get a chance like this."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra completa 'No sooner had the match started ___ it began to pour'?",
+     "options": [
+      "than",
+      "that",
+      "then",
+      "when"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Not only ___ he score twice, but he also assisted the third goal.",
+     "es": "No solo marcó dos goles, sino que también dio la asistencia del tercero.",
+     "options": [
+      "had",
+      "was",
+      "does",
+      "did"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Under no circumstances ___ you share your password with anyone.",
+     "es": "Bajo ninguna circunstancia debes compartir tu contraseña con nadie.",
+     "options": [
+      "must to",
+      "have",
+      "should",
+      "are"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "Seldom have I eaten such amazing food",
+     "es": "Pocas veces he comido algo tan increíble"
+    },
+    {
+     "type": "order",
+     "en": "Only then did I realize my mistake",
+     "es": "Solo entonces me di cuenta de mi error"
+    },
+    {
+     "type": "speak",
+     "en": "Never before have I felt so nervous on stage.",
+     "es": "Nunca antes me había sentido tan nervioso en el escenario."
+    },
+    {
+     "type": "speak",
+     "en": "Hardly had I logged in when the server crashed.",
+     "es": "Apenas había iniciado sesión cuando el servidor se cayó."
+    },
+    {
+     "type": "speak",
+     "en": "At no time did the company admit it was wrong.",
+     "es": "En ningún momento la empresa admitió que estaba equivocada."
+    },
+    {
+     "type": "dictation",
+     "en": "Rarely does a sequel beat the original.",
+     "es": "Rara vez una secuela supera a la original."
+    },
+    {
+     "type": "dictation",
+     "en": "Not once did he say thank you.",
+     "es": "Ni una sola vez dio las gracias."
+    },
+    {
+     "type": "translate",
+     "es": "Nunca había visto un partido tan emocionante.",
+     "accepted": [
+      "Never have I seen such an exciting match.",
+      "Never had I seen such an exciting match.",
+      "Never have I seen such an exciting game.",
+      "I had never seen such an exciting match.",
+      "I've never seen such an exciting game."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "No solo es barato, sino que también es rápido.",
+     "accepted": [
+      "Not only is it cheap, but it's also fast.",
+      "Not only is it cheap, but it is also fast.",
+      "Not only is it cheap, it's also fast.",
+      "It's not only cheap but also fast."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "So, how was the new Marvel movie? Worth the hype?"
+      }
+     ],
+     "you_es": "Dile que nunca habías visto efectos tan malos (usa inversión con 'Never').",
+     "accepted": [
+      "Never have I seen such bad effects.",
+      "Never have I seen such terrible effects.",
+      "Never have I seen such bad special effects.",
+      "Never had I seen such bad effects.",
+      "Never have I seen effects that bad."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-2",
+   "stage": 0,
+   "title": "Expresiones idiomáticas frecuentes",
+   "tip_es": "Los idioms son expresiones cuyo significado no se deduce palabra por palabra, así que hay que aprenderlos como bloques completos. Muchos tienen un equivalente en español con otra imagen, por eso nunca los traduzcas literalmente. Ejemplos: It's a piece of cake → es pan comido; It costs an arm and a leg → cuesta un ojo de la cara; to spill the beans → soltar la sopa (contar un secreto). Ojo con el tiempo verbal: el idiom se conjuga normalmente (She spilled the beans). Úsalos en conversación y correos informales; en textos muy formales suenan demasiado coloquiales.",
+   "vocab": [
+    {
+     "en": "a piece of cake",
+     "es": "pan comido"
+    },
+    {
+     "en": "to break the ice",
+     "es": "romper el hielo"
+    },
+    {
+     "en": "to cost an arm and a leg",
+     "es": "costar un ojo de la cara"
+    },
+    {
+     "en": "to hit the nail on the head",
+     "es": "dar en el clavo"
+    },
+    {
+     "en": "to spill the beans",
+     "es": "soltar la sopa"
+    },
+    {
+     "en": "under the weather",
+     "es": "indispuesto, un poco enfermo"
+    },
+    {
+     "en": "once in a blue moon",
+     "es": "muy de vez en cuando"
+    },
+    {
+     "en": "to call it a day",
+     "es": "dejarlo hasta ahí por hoy"
+    },
+    {
+     "en": "the ball is in your court",
+     "es": "la pelota está en tu cancha"
+    },
+    {
+     "en": "to beat around the bush",
+     "es": "andarse con rodeos"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "Tickets for the final cost an arm and a leg.",
+     "options_es": [
+      "Perdí las boletas de la final.",
+      "Para entrar a la final hay que pagar con el cuerpo.",
+      "Las boletas para la final cuestan un ojo de la cara.",
+      "Las boletas para la final son muy baratas."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Stop beating around the bush and tell me what happened.",
+     "options_es": [
+      "Deja de pelear y cuéntame qué pasó.",
+      "Deja de buscar entre los arbustos y dime qué pasó.",
+      "Deja de andarte con rodeos y cuéntame qué pasó.",
+      "No me cuentes lo que pasó, ya lo sé."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión significa 'contar un secreto que debía guardarse'?",
+     "options": [
+      "break the ice",
+      "call it a day",
+      "spill the beans",
+      "hit the nail on the head"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Tu amigo dice: 'I'm feeling a bit under the weather.' ¿Qué quiere decir?",
+     "options": [
+      "He feels a little sick.",
+      "He's angry about the news.",
+      "He's worried about the rain.",
+      "He's very excited about his trip."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "We only go out for sushi once in a ___ moon because it's so expensive.",
+     "es": "Solo salimos a comer sushi muy de vez en cuando porque es carísimo.",
+     "options": [
+      "new",
+      "red",
+      "blue",
+      "full"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "You hit the ___ on the head: the app is just too slow.",
+     "es": "Diste en el clavo: la app simplemente es demasiado lenta.",
+     "options": [
+      "nail",
+      "point",
+      "ball",
+      "hammer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "I think we should call it a day",
+     "es": "Creo que deberíamos dejarlo hasta aquí por hoy"
+    },
+    {
+     "type": "order",
+     "en": "The ball is in your court now",
+     "es": "Ahora la pelota está en tu cancha"
+    },
+    {
+     "type": "speak",
+     "en": "That exam was a piece of cake.",
+     "es": "Ese examen fue pan comido."
+    },
+    {
+     "type": "speak",
+     "en": "He told a joke to break the ice.",
+     "es": "Contó un chiste para romper el hielo."
+    },
+    {
+     "type": "speak",
+     "en": "Don't spill the beans about the surprise party.",
+     "es": "No sueltes la sopa sobre la fiesta sorpresa."
+    },
+    {
+     "type": "dictation",
+     "en": "It costs an arm and a leg.",
+     "es": "Cuesta un ojo de la cara."
+    },
+    {
+     "type": "dictation",
+     "en": "I'm a bit under the weather today.",
+     "es": "Hoy estoy un poco enfermo."
+    },
+    {
+     "type": "translate",
+     "es": "Ese videojuego fue pan comido.",
+     "accepted": [
+      "That video game was a piece of cake.",
+      "That videogame was a piece of cake.",
+      "That game was a piece of cake.",
+      "That video game was a breeze."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Ahora la pelota está en tu cancha.",
+     "accepted": [
+      "The ball is in your court now.",
+      "Now the ball is in your court.",
+      "The ball's in your court now.",
+      "Now the ball's in your court."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sofía",
+       "en": "I heard Camila found out about the surprise trip. Did you tell her?"
+      }
+     ],
+     "you_es": "Dile que no, que fue Andrés el que soltó la sopa.",
+     "accepted": [
+      "No, Andrés was the one who spilled the beans.",
+      "No, it was Andrés who spilled the beans.",
+      "No, Andrés spilled the beans.",
+      "No, it was Andrés who spilt the beans.",
+      "Nope, Andrés spilled the beans."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-3",
+   "stage": 0,
+   "title": "Vocabulario académico y de negocios",
+   "tip_es": "En contextos académicos y de negocios se prefieren palabras más formales y precisas en lugar de phrasal verbs: get → obtain, look into → investigate, find out → determine. También importan las colocaciones: conduct research (no 'make a research'), meet a deadline, reach an agreement. Cuidado con los falsos amigos: actually significa 'en realidad' (no 'actualmente', que es currently) y eventually significa 'al final' (no 'eventualmente'). Ejemplos: We need to assess the risks → necesitamos evaluar los riesgos; Revenue increased → los ingresos aumentaron.",
+   "vocab": [
+    {
+     "en": "stakeholder",
+     "es": "parte interesada"
+    },
+    {
+     "en": "revenue",
+     "es": "ingresos"
+    },
+    {
+     "en": "deadline",
+     "es": "fecha límite"
+    },
+    {
+     "en": "to leverage",
+     "es": "aprovechar"
+    },
+    {
+     "en": "outcome",
+     "es": "resultado"
+    },
+    {
+     "en": "to implement",
+     "es": "implementar"
+    },
+    {
+     "en": "to assess",
+     "es": "evaluar"
+    },
+    {
+     "en": "feasible",
+     "es": "viable"
+    },
+    {
+     "en": "benchmark",
+     "es": "punto de referencia"
+    },
+    {
+     "en": "to streamline",
+     "es": "optimizar, simplificar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "We need to assess the feasibility of the project before Friday.",
+     "options_es": [
+      "Necesitamos aprobar el presupuesto del proyecto antes del viernes.",
+      "Necesitamos evaluar la viabilidad del proyecto antes del viernes.",
+      "Debemos presentarles el proyecto a los accionistas el viernes.",
+      "Tenemos que terminar el proyecto antes del viernes."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "Revenue grew by twelve percent, mainly driven by streaming subscriptions.",
+     "options_es": [
+      "Los ingresos crecieron un doce por ciento, impulsados principalmente por las suscripciones de streaming.",
+      "Las ganancias bajaron un doce por ciento por culpa de las suscripciones.",
+      "Los gastos en suscripciones de streaming crecieron un doce por ciento.",
+      "El doce por ciento de los ingresos viene de la publicidad."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'actualmente' en inglés?",
+     "options": [
+      "eventually",
+      "really",
+      "actually",
+      "currently"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la colocación correcta en un contexto académico?",
+     "options": [
+      "do researches",
+      "realize a research",
+      "make a research",
+      "conduct research"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "We have to ___ the deadline, or the client will walk away.",
+     "es": "Tenemos que cumplir con la fecha límite, o el cliente se irá.",
+     "options": [
+      "meet",
+      "make",
+      "do",
+      "win"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The new software will help us ___ the hiring process.",
+     "es": "El nuevo software nos ayudará a optimizar el proceso de contratación.",
+     "options": [
+      "outline",
+      "undermine",
+      "overflow",
+      "streamline"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "Key stakeholders must approve the budget first",
+     "es": "Las partes interesadas clave deben aprobar primero el presupuesto"
+    },
+    {
+     "type": "order",
+     "en": "The outcome exceeded all our expectations",
+     "es": "El resultado superó todas nuestras expectativas"
+    },
+    {
+     "type": "speak",
+     "en": "We should leverage our social media presence.",
+     "es": "Deberíamos aprovechar nuestra presencia en redes sociales."
+    },
+    {
+     "type": "speak",
+     "en": "The study's findings are not yet conclusive.",
+     "es": "Los hallazgos del estudio aún no son concluyentes."
+    },
+    {
+     "type": "speak",
+     "en": "Let's benchmark our prices against the competition.",
+     "es": "Comparemos nuestros precios con los de la competencia."
+    },
+    {
+     "type": "dictation",
+     "en": "The plan is not financially feasible.",
+     "es": "El plan no es viable financieramente."
+    },
+    {
+     "type": "dictation",
+     "en": "We will implement the changes next quarter.",
+     "es": "Implementaremos los cambios el próximo trimestre."
+    },
+    {
+     "type": "translate",
+     "es": "En realidad, los ingresos aumentaron este trimestre.",
+     "accepted": [
+      "Actually, revenue increased this quarter.",
+      "Actually, revenue went up this quarter.",
+      "In fact, revenue increased this quarter.",
+      "Actually, revenues increased this quarter.",
+      "Actually, revenue rose this quarter."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Necesitamos evaluar los riesgos antes de invertir.",
+     "accepted": [
+      "We need to assess the risks before investing.",
+      "We need to evaluate the risks before investing.",
+      "We need to assess the risks before we invest.",
+      "We need to evaluate the risks before we invest."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "The investors want an update. How did the pilot go?"
+      }
+     ],
+     "you_es": "Dile que el resultado fue positivo y que los ingresos superaron las expectativas.",
+     "accepted": [
+      "The outcome was positive and revenue exceeded expectations.",
+      "The outcome was positive, and revenue exceeded our expectations.",
+      "The result was positive and revenue exceeded expectations.",
+      "It was a positive outcome and revenue beat expectations.",
+      "The outcome was positive and revenues exceeded expectations."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-4",
+   "stage": 1,
+   "title": "Hedging: suavizar y matizar opiniones",
+   "tip_es": "Hedging es suavizar lo que dices para sonar educado, prudente y preciso, algo muy típico del inglés profesional y académico. Recursos: modales (might, could, may), verbos (seem, appear, tend to, suggest), adverbios (perhaps, arguably, somewhat, slightly) y frases (I'd say, to some extent, it could be argued that). Ejemplos: This is wrong → I'm not sure this is entirely right (no estoy seguro de que esto sea del todo correcto); Prices will rise → Prices are likely to rise (es probable que los precios suban); Your plan is bad → Your plan might need some work.",
+   "vocab": [
+    {
+     "en": "arguably",
+     "es": "se podría decir que"
+    },
+    {
+     "en": "to some extent",
+     "es": "hasta cierto punto"
+    },
+    {
+     "en": "it seems that",
+     "es": "parece que"
+    },
+    {
+     "en": "to tend to",
+     "es": "tender a, soler"
+    },
+    {
+     "en": "somewhat",
+     "es": "un tanto, algo"
+    },
+    {
+     "en": "I'd say",
+     "es": "yo diría"
+    },
+    {
+     "en": "likely",
+     "es": "probable"
+    },
+    {
+     "en": "it could be argued that",
+     "es": "se podría argumentar que"
+    },
+    {
+     "en": "not entirely",
+     "es": "no del todo"
+    },
+    {
+     "en": "as far as I know",
+     "es": "hasta donde sé"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Manager",
+       "en": "So, what do you think of Tom's proposal?"
+      }
+     ],
+     "you_es": "Di, suavizando, que es interesante pero que quizás es un poco cara.",
+     "accepted": [
+      "It's interesting, but it might be a bit expensive.",
+      "It's interesting, but perhaps it's a little expensive.",
+      "It's interesting, but it may be slightly expensive.",
+      "It's an interesting idea, but it might be a bit pricey.",
+      "I think it's interesting, but it could be a bit expensive."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Nico",
+       "en": "Messi is the best player in history, period."
+      }
+     ],
+     "you_es": "Responde que se podría decir que sí, pero que hasta cierto punto depende de la época.",
+     "accepted": [
+      "Arguably, yes, but to some extent it depends on the era.",
+      "Arguably, but to some extent it depends on the era.",
+      "It could be argued, but to some extent it depends on the era.",
+      "Arguably yes, but it depends on the era to some extent."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Client",
+       "en": "Will the app be ready by Monday?"
+      }
+     ],
+     "you_es": "Di que es probable que esté lista, pero que no puedes garantizarlo.",
+     "accepted": [
+      "It's likely to be ready, but I can't guarantee it.",
+      "It'll likely be ready, but I can't guarantee it.",
+      "It will probably be ready, but I can't guarantee it.",
+      "It's likely to be ready, but I cannot guarantee it."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valentina",
+       "en": "Did you like the last season of the show?"
+      },
+      {
+       "who": "Valentina",
+       "en": "Everyone says it was a disaster."
+      }
+     ],
+     "you_es": "Dile que no fue del todo mala, aunque el final pareció un poco apresurado.",
+     "accepted": [
+      "It wasn't entirely bad, although the ending seemed a bit rushed.",
+      "It wasn't entirely bad, though the ending seemed a little rushed.",
+      "It wasn't entirely bad, but the ending seemed a bit rushed.",
+      "It wasn't entirely bad, although the ending felt a bit rushed."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Colleague",
+       "en": "Is Bitcoin going to crash again?"
+      }
+     ],
+     "you_es": "Di que hasta donde sabes, los precios tienden a subir y bajar mucho.",
+     "accepted": [
+      "As far as I know, prices tend to go up and down a lot.",
+      "As far as I know, prices tend to rise and fall a lot.",
+      "As far as I know, prices tend to fluctuate a lot.",
+      "As far as I know, the prices tend to go up and down a lot."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "It seems that the data is incomplete",
+     "es": "Parece que los datos están incompletos"
+    },
+    {
+     "type": "speak",
+     "en": "I'd say the results are somewhat disappointing.",
+     "es": "Yo diría que los resultados son un tanto decepcionantes."
+    },
+    {
+     "type": "speak",
+     "en": "It could be argued that the referee made a mistake.",
+     "es": "Se podría argumentar que el árbitro se equivocó."
+    },
+    {
+     "type": "speak",
+     "en": "This approach may not be entirely effective.",
+     "es": "Este enfoque podría no ser del todo efectivo."
+    },
+    {
+     "type": "translate",
+     "es": "Parece que el nuevo iPhone es un poco más lento.",
+     "accepted": [
+      "It seems that the new iPhone is a bit slower.",
+      "It seems the new iPhone is a little slower.",
+      "The new iPhone seems to be a bit slower.",
+      "It appears that the new iPhone is slightly slower.",
+      "The new iPhone seems a bit slower."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Hasta cierto punto, tienes razón.",
+     "accepted": [
+      "To some extent, you're right.",
+      "To some extent, you are right.",
+      "You're right to some extent.",
+      "To a certain extent, you're right.",
+      "You are right to some extent."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Sales appear to have dropped slightly, although it's hard to say why.",
+     "options_es": [
+      "Las ventas parecen estables, aunque es difícil saberlo.",
+      "Las ventas subieron un poco, pero nadie sabe por qué.",
+      "Las ventas bajaron muchísimo y sabemos exactamente por qué.",
+      "Parece que las ventas bajaron un poco, aunque es difícil decir por qué."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Young people ___ to prefer streaming over cable TV.",
+     "es": "Los jóvenes tienden a preferir el streaming a la televisión por cable.",
+     "options": [
+      "use",
+      "like",
+      "tend",
+      "are"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The plan is ___ ambitious, but I think it can work.",
+     "es": "El plan es un tanto ambicioso, pero creo que puede funcionar.",
+     "options": [
+      "somewhat",
+      "somehow",
+      "someway",
+      "sometimes"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "I'm not entirely sure about that.",
+     "es": "No estoy del todo seguro de eso."
+    },
+    {
+     "type": "dictation",
+     "en": "This might be a slight problem.",
+     "es": "Esto podría ser un pequeño problema."
+    }
+   ]
+  },
+  {
+   "id": "C1-5",
+   "stage": 1,
+   "title": "Presentaciones y reuniones",
+   "tip_es": "En presentaciones y reuniones en inglés se usan frases fijas para organizar lo que dices. Para empezar: Today I'd like to walk you through... (hoy quiero explicarles paso a paso...). Para cambiar de tema: Moving on to..., Let me turn to... Para señalar una diapositiva: As you can see on this slide... En reuniones: Could we circle back to...? (¿podemos retomar...?), Let's take this offline (hablemos de esto aparte), Sorry to interrupt, but... Para cerrar: To wrap up... (para concluir) y repasar los action items (tareas pendientes). Estas frases te hacen sonar seguro y profesional.",
+   "vocab": [
+    {
+     "en": "to walk someone through",
+     "es": "explicarle algo paso a paso a alguien"
+    },
+    {
+     "en": "moving on to",
+     "es": "pasando a"
+    },
+    {
+     "en": "to wrap up",
+     "es": "para concluir, cerrar"
+    },
+    {
+     "en": "agenda",
+     "es": "orden del día"
+    },
+    {
+     "en": "to circle back",
+     "es": "retomar un tema"
+    },
+    {
+     "en": "to take it offline",
+     "es": "hablarlo aparte"
+    },
+    {
+     "en": "action items",
+     "es": "tareas pendientes"
+    },
+    {
+     "en": "to chair a meeting",
+     "es": "presidir una reunión"
+    },
+    {
+     "en": "slide",
+     "es": "diapositiva"
+    },
+    {
+     "en": "follow-up",
+     "es": "seguimiento"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Host",
+       "en": "Thanks for joining us today. The floor is yours."
+      }
+     ],
+     "you_es": "Agradece y di que hoy te gustaría explicarles paso a paso la nueva estrategia.",
+     "accepted": [
+      "Thank you. Today I'd like to walk you through our new strategy.",
+      "Thanks. Today I'd like to walk you through the new strategy.",
+      "Thank you. Today I would like to walk you through the new strategy.",
+      "Thanks, today I'd like to walk you through our new strategy."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ben",
+       "en": "...and that's why the budget should double. Oh, and about the logo colors, I think—"
+      }
+     ],
+     "you_es": "Interrumpe con cortesía y pide que hablen de los colores del logo aparte.",
+     "accepted": [
+      "Sorry to interrupt, but could we take the logo colors offline?",
+      "Sorry to interrupt, but can we take the logo colors offline?",
+      "Sorry to interrupt, but could we discuss the logo colors separately?",
+      "Sorry to interrupt, but let's take the logo colours offline."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Priya",
+       "en": "Before we finish, does anyone have anything else?"
+      }
+     ],
+     "you_es": "Pide retomar el tema del presupuesto.",
+     "accepted": [
+      "Could we circle back to the budget?",
+      "Can we circle back to the budget?",
+      "Could we circle back to the budget issue?",
+      "I'd like to circle back to the budget, if that's okay."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Audience member",
+       "en": "Sorry, could you go back to the previous slide?"
+      }
+     ],
+     "you_es": "Di 'claro' y explica que, como pueden ver, las ventas se duplicaron.",
+     "accepted": [
+      "Sure. As you can see, sales doubled.",
+      "Of course. As you can see, sales have doubled.",
+      "Sure, as you can see, sales have doubled.",
+      "Of course, as you can see, sales doubled."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Manager",
+       "en": "We're almost out of time. Can you summarize the action items?"
+      }
+     ],
+     "you_es": "Di que para concluir, Ana enviará el informe y tú harás el seguimiento con el cliente.",
+     "accepted": [
+      "To wrap up, Ana will send the report and I'll follow up with the client.",
+      "To wrap up, Ana will send the report, and I will follow up with the client.",
+      "To wrap things up, Ana will send the report and I'll follow up with the client.",
+      "So, to wrap up, Ana will send the report and I'll follow up with the client."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Let's move on to the next point",
+     "es": "Pasemos al siguiente punto"
+    },
+    {
+     "type": "speak",
+     "en": "Moving on to the next slide, let's look at the numbers.",
+     "es": "Pasando a la siguiente diapositiva, veamos las cifras."
+    },
+    {
+     "type": "speak",
+     "en": "Who's going to chair the meeting tomorrow?",
+     "es": "¿Quién va a presidir la reunión de mañana?"
+    },
+    {
+     "type": "speak",
+     "en": "I'll send a follow-up email with the action items.",
+     "es": "Enviaré un correo de seguimiento con las tareas pendientes."
+    },
+    {
+     "type": "translate",
+     "es": "¿Podemos retomar ese punto más tarde?",
+     "accepted": [
+      "Can we circle back to that point later?",
+      "Could we circle back to that later?",
+      "Can we come back to that point later?",
+      "Could we return to that point later?",
+      "Can we circle back to that later?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Como pueden ver en esta diapositiva, los costos bajaron.",
+     "accepted": [
+      "As you can see on this slide, costs went down.",
+      "As you can see on this slide, costs have gone down.",
+      "As you can see on this slide, costs dropped.",
+      "As you can see in this slide, costs went down.",
+      "As you can see on this slide, costs decreased."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Let's stick to the agenda; we can take the other issues offline.",
+     "options_es": [
+      "Ya no quedan más temas en el orden del día.",
+      "Cambiemos el orden del día para hablar de los otros temas.",
+      "Sigamos el orden del día; los otros temas los podemos hablar aparte.",
+      "Hablemos de los otros temas por internet más tarde."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Today I'd like to walk you ___ our quarterly results.",
+     "es": "Hoy me gustaría explicarles paso a paso nuestros resultados trimestrales.",
+     "options": [
+      "across",
+      "along",
+      "through",
+      "around"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "To ___ up, I'd like to thank the whole team.",
+     "es": "Para concluir, me gustaría agradecerle a todo el equipo.",
+     "options": [
+      "take",
+      "set",
+      "cut",
+      "wrap"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "Please mute your microphone.",
+     "es": "Por favor, silencia tu micrófono."
+    },
+    {
+     "type": "dictation",
+     "en": "Let's take this offline.",
+     "es": "Hablemos de esto aparte."
+    }
+   ]
+  },
+  {
+   "id": "C1-6",
+   "stage": 1,
+   "title": "Registro formal vs. informal",
+   "tip_es": "El registro es el nivel de formalidad. En inglés formal se usan palabras de origen latino, frases completas sin contracciones y peticiones indirectas: I would appreciate it if you could... (le agradecería si pudiera...). En inglés informal abundan los phrasal verbs, las contracciones y el slang: gonna, wanna, Hey guys. Ejemplos: get → receive/obtain; find out → inquire; Can you send me the file? → Could you kindly send me the file?; Hi guys → Dear all; Thanks! → Thank you for your assistance. Equivocarse de registro puede sonar grosero o, al contrario, demasiado rígido con tus amigos.",
+   "vocab": [
+    {
+     "en": "I would appreciate it if",
+     "es": "le agradecería si"
+    },
+    {
+     "en": "regarding",
+     "es": "con respecto a"
+    },
+    {
+     "en": "to inquire",
+     "es": "consultar, preguntar"
+    },
+    {
+     "en": "kindly",
+     "es": "amablemente, por favor"
+    },
+    {
+     "en": "please find attached",
+     "es": "adjunto encontrará"
+    },
+    {
+     "en": "gonna",
+     "es": "voy a (informal)"
+    },
+    {
+     "en": "to reach out",
+     "es": "contactar, escribir"
+    },
+    {
+     "en": "to look forward to",
+     "es": "esperar con interés"
+    },
+    {
+     "en": "Dear all",
+     "es": "estimados compañeros"
+    },
+    {
+     "en": "cheers",
+     "es": "gracias, saludos (informal)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Boss (email)",
+       "en": "Please confirm whether you can attend Monday's meeting."
+      }
+     ],
+     "you_es": "Responde formalmente que asistirás con mucho gusto.",
+     "accepted": [
+      "I would be delighted to attend.",
+      "I would be pleased to attend.",
+      "I would be happy to attend the meeting.",
+      "I would be glad to attend Monday's meeting."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Juan",
+       "en": "Yo, wanna grab some food after the game?"
+      }
+     ],
+     "you_es": "Responde informalmente: '¡Claro, de una! Me muero de hambre.'",
+     "accepted": [
+      "Sure, totally! I'm starving.",
+      "Yeah, for sure! I'm starving.",
+      "Sure thing! I'm starving.",
+      "Definitely! I'm starving.",
+      "Yeah, totally! I'm starving."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Receptionist",
+       "en": "Good afternoon, Grand Hotel. How may I help you?"
+      }
+     ],
+     "you_es": "Di formalmente que llamas para consultar sobre la disponibilidad de habitaciones.",
+     "accepted": [
+      "I'm calling to inquire about room availability.",
+      "I am calling to inquire about room availability.",
+      "I'm calling to enquire about room availability.",
+      "I'm calling to inquire about the availability of rooms.",
+      "Good afternoon, I'm calling to inquire about room availability."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Rewrite this for your boss: 'Hey, send me the file ASAP.'"
+      }
+     ],
+     "you_es": "Reescríbelo de forma formal: 'Le agradecería si pudiera enviarme el archivo lo antes posible.'",
+     "accepted": [
+      "I would appreciate it if you could send me the file as soon as possible.",
+      "I'd appreciate it if you could send me the file as soon as possible.",
+      "I would be grateful if you could send me the file as soon as possible.",
+      "I would appreciate it if you could send me the file at your earliest convenience."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Daniela",
+       "en": "Dude, did you see that Bad Bunny is touring again?"
+      }
+     ],
+     "you_es": "Responde informalmente que vas a ir sí o sí.",
+     "accepted": [
+      "I'm gonna go no matter what.",
+      "I'm going no matter what.",
+      "I'm totally going, no matter what.",
+      "I'm gonna be there no matter what.",
+      "I'm going for sure."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "I look forward to hearing from you",
+     "es": "Quedo atento a su respuesta"
+    },
+    {
+     "type": "speak",
+     "en": "Please find attached the signed contract.",
+     "es": "Adjunto encontrará el contrato firmado."
+    },
+    {
+     "type": "speak",
+     "en": "Regarding your request, we will contact you shortly.",
+     "es": "Con respecto a su solicitud, lo contactaremos pronto."
+    },
+    {
+     "type": "speak",
+     "en": "Thanks for reaching out, I'll get back to you soon.",
+     "es": "Gracias por escribir, te respondo pronto."
+    },
+    {
+     "type": "translate",
+     "es": "Con respecto a su correo, le agradecería más información.",
+     "accepted": [
+      "Regarding your email, I would appreciate more information.",
+      "Regarding your email, I would appreciate further information.",
+      "With regard to your email, I would appreciate more information.",
+      "Regarding your email, I'd appreciate more information."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Quedo atento a su respuesta.",
+     "accepted": [
+      "I look forward to hearing from you.",
+      "I look forward to your reply.",
+      "I look forward to your response.",
+      "I am looking forward to hearing from you."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "We regret to inform you that your application has not been successful.",
+     "options_es": [
+      "Lamentamos informarle que su solicitud no fue aceptada.",
+      "Nos alegra informarle que su solicitud fue aceptada.",
+      "Le informamos que su solicitud todavía está en revisión.",
+      "Lamentamos no haber recibido su solicitud a tiempo."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "I am writing to ___ about the job opening.",
+     "es": "Le escribo para consultar sobre la vacante.",
+     "options": [
+      "demand",
+      "wonder",
+      "request",
+      "inquire"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ all, the meeting has been moved to Thursday.",
+     "es": "Estimados compañeros, la reunión se pasó para el jueves.",
+     "options": [
+      "Respected",
+      "Dear",
+      "Sir",
+      "Darling"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "Kindly confirm your attendance.",
+     "es": "Por favor, confirme su asistencia."
+    },
+    {
+     "type": "dictation",
+     "en": "Cheers, see you tomorrow.",
+     "es": "Gracias, nos vemos mañana."
+    }
+   ]
+  },
+  {
+   "id": "C1-7",
+   "stage": 2,
+   "title": "Cleft sentences (What I need is...)",
+   "tip_es": "Las cleft sentences dividen una oración en dos partes para destacar una información. Con What: What I need is more time → Lo que necesito es más tiempo. Con It + be: It was Carlos who broke the TV → Fue Carlos quien rompió el televisor. Otras estructuras útiles: All I want is... (lo único que quiero es...), The reason why... is that... (la razón por la que...), What happened was that... (lo que pasó fue que...). Ojo: después de la parte con What, el verbo suele ir en singular (What I need is...), y con It se usa who para personas y that para todo lo demás.",
+   "vocab": [
+    {
+     "en": "what I need is",
+     "es": "lo que necesito es"
+    },
+    {
+     "en": "it was... who",
+     "es": "fue... quien"
+    },
+    {
+     "en": "all I want is",
+     "es": "lo único que quiero es"
+    },
+    {
+     "en": "the thing is",
+     "es": "el asunto es"
+    },
+    {
+     "en": "what happened was",
+     "es": "lo que pasó fue"
+    },
+    {
+     "en": "the reason why",
+     "es": "la razón por la que"
+    },
+    {
+     "en": "it's not that... it's that",
+     "es": "no es que... es que"
+    },
+    {
+     "en": "what really matters",
+     "es": "lo que realmente importa"
+    },
+    {
+     "en": "the place where",
+     "es": "el lugar donde"
+    },
+    {
+     "en": "the last thing I need",
+     "es": "lo último que necesito"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "What most people get wrong about remote work is the idea that it's all about freedom. It isn't. What remote work really demands is discipline, and plenty of it. When my company sent everyone home in 2020, I thought I had won the lottery: no commute, no dress code, no awkward small talk by the coffee machine. What actually happened was that my working day quietly expanded until it swallowed my evenings. It was my sister, of all people, who pointed it out. She noticed that I was answering Slack messages at eleven at night and asked me a simple question: \"When exactly do you stop working?\" I didn't have an answer. The reason why so many remote workers burn out is not the workload itself; it's the lack of boundaries. All I needed, it turned out, was a few rules: a fixed finishing time, a separate laptop for personal stuff, and a walk around the block at lunch. What surprised me most was how quickly my productivity improved once I stopped trying to be available all the time. Remote work is not the problem. The way we do it often is.",
+     "q": "According to the writer, what is the main reason remote workers burn out?",
+     "options": [
+      "They don't set clear boundaries between work and personal life.",
+      "They simply have too much work to do.",
+      "They miss chatting with colleagues at the office.",
+      "Their companies don't pay them enough."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "It wasn't the coach who lost the final on Saturday; it was the board. That's the uncomfortable truth that nobody at the club wants to hear. What the fans saw was a tired team running out of ideas after sixty minutes. What they didn't see was a summer in which the directors sold three key players and replaced them with cheap loan signings. The thing is, you can't build a champion on bargains. It was in August, not in the final, that the trophy slipped away. To be fair, the coach made mistakes too. What he should have done was bring on the young winger earlier, when the opponents were clearly exhausted. But all he had on the bench were two injured veterans and a teenager who had played four minutes all season. The reason why the board keeps blaming coaches is simple: firing a coach is cheaper than admitting your own errors. In the last five years, the club has had six different managers. What it hasn't had is a coherent plan. Until that changes, the name on the coach's office door won't matter. What matters is who signs the cheques.",
+     "q": "What is the writer's main argument?",
+     "options": [
+      "The coach should be fired immediately.",
+      "The young winger played badly in the final.",
+      "The club's directors are mainly responsible for the defeat.",
+      "The opponents were simply a much better team."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "What makes this phone different isn't the camera, although the camera is excellent. It's the battery. After a week of testing, what impressed me most was that I never once went looking for a charger before bedtime. That's rare for a flagship. Most premium phones look gorgeous and die by dinner. The reason why this one lasts so long is a new chip that switches to low-power cores whenever you're just scrolling or texting. What you lose is a little speed in heavy games: if you play demanding titles at maximum settings, you'll notice the occasional stutter. It was also during long gaming sessions that the back of the phone got noticeably warm. Still, all most people really want from a phone is that it gets them through the day, and this one does that with hours to spare. What I don't love is the price. At almost 1,200 dollars, it's hard to recommend to students or casual users. The thing is, if you're the kind of person who's always hunting for a plug at the airport, this might be exactly what you've been waiting for.",
+     "q": "Apart from the price, what weakness does the reviewer mention?",
+     "options": [
+      "The battery dies before dinner.",
+      "The camera is disappointing.",
+      "Performance drops slightly in demanding games.",
+      "The screen is too small for gaming."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es una cleft sentence correcta?",
+     "options": [
+      "That I need is a long vacation.",
+      "What I need is a long vacation.",
+      "What I need it is a long vacation.",
+      "What I need are a long vacation."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "Quieres enfatizar que fue Shakira (y no otra artista) quien abrió el show del medio tiempo del Super Bowl de 2020. ¿Qué dices?",
+     "options": [
+      "It is Shakira what opened the 2020 Super Bowl halftime show.",
+      "Shakira was who it opened the 2020 Super Bowl halftime show.",
+      "It was Shakira who opened the 2020 Super Bowl halftime show.",
+      "Was Shakira who opened the 2020 Super Bowl halftime show."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué opción completa mejor: '___ is that the game keeps crashing.'?",
+     "options": [
+      "What the problem",
+      "The problem",
+      "It the problem",
+      "The problem what"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ I want is a quiet weekend at home.",
+     "es": "Lo único que quiero es un fin de semana tranquilo en casa.",
+     "options": [
+      "All",
+      "That",
+      "Only",
+      "Which"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "It was in Medellín ___ I first heard reggaeton live.",
+     "es": "Fue en Medellín donde escuché reguetón en vivo por primera vez.",
+     "options": [
+      "that",
+      "what",
+      "who",
+      "which"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "What really matters is how you treat people.",
+     "es": "Lo que realmente importa es cómo tratas a la gente."
+    },
+    {
+     "type": "speak",
+     "en": "It's not that I don't like you, it's that I'm busy.",
+     "es": "No es que no me caigas bien, es que estoy ocupado."
+    },
+    {
+     "type": "speak",
+     "en": "The reason why I left was the salary.",
+     "es": "La razón por la que me fui fue el salario."
+    },
+    {
+     "type": "dictation",
+     "en": "What happened was a total disaster.",
+     "es": "Lo que pasó fue un desastre total."
+    },
+    {
+     "type": "dictation",
+     "en": "The last thing I need is more meetings.",
+     "es": "Lo último que necesito es más reuniones."
+    },
+    {
+     "type": "translate",
+     "es": "Lo que necesito es un café.",
+     "accepted": [
+      "What I need is a coffee.",
+      "What I need is coffee.",
+      "What I need is a cup of coffee.",
+      "All I need is a coffee."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Fue mi hermana quien me recomendó la serie.",
+     "accepted": [
+      "It was my sister who recommended the series to me.",
+      "It was my sister who recommended the show to me.",
+      "It was my sister that recommended the series to me.",
+      "It was my sister who recommended the series."
+     ]
+    },
+    {
+     "type": "write",
+     "task_es": "Escríbele un mensaje a tu jefe (mínimo 80 palabras) explicando qué necesitas para terminar un proyecto. Usa al menos tres cleft sentences (What I need is..., It was... that..., The reason why... is...).",
+     "min_words": 80,
+     "model": "Hi Daniel, I wanted to give you a quick update on the app project. What I need most right now is two more days for testing. It was during yesterday's review that we found a serious bug in the payment screen, and fixing it properly will take time. The reason why I'm asking for an extension is that I don't want to launch something unstable. What would also help is access to the new test devices. All I want is to deliver a product we can all be proud of. Thanks for understanding, Laura"
+    }
+   ]
+  },
+  {
+   "id": "C1-8",
+   "stage": 2,
+   "title": "Participios y oraciones reducidas",
+   "tip_es": "Con participios puedes acortar oraciones y sonar más fluido. Present participle (-ing) para acción activa: The man who is sitting there → The man sitting there. Past participle para sentido pasivo: The film, which was directed by Ciro Guerra, ... → The film, directed by Ciro Guerra, ... Perfect participle para una acción anterior: After I finished the report, I went home → Having finished the report, I went home. En negativo: Because I didn't know what to say... → Not knowing what to say... Cuidado: el sujeto de las dos partes debe ser el mismo, o la frase queda ilógica (dangling participle).",
+   "vocab": [
+    {
+     "en": "having finished",
+     "es": "habiendo terminado"
+    },
+    {
+     "en": "based on",
+     "es": "basado en"
+    },
+    {
+     "en": "not knowing",
+     "es": "sin saber"
+    },
+    {
+     "en": "compared to",
+     "es": "comparado con"
+    },
+    {
+     "en": "given",
+     "es": "dado, teniendo en cuenta"
+    },
+    {
+     "en": "generally speaking",
+     "es": "en términos generales"
+    },
+    {
+     "en": "considering",
+     "es": "teniendo en cuenta"
+    },
+    {
+     "en": "released in",
+     "es": "lanzado en"
+    },
+    {
+     "en": "known as",
+     "es": "conocido como"
+    },
+    {
+     "en": "left unchecked",
+     "es": "si no se controla"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Directed by a first-time filmmaker and shot in just twenty-five days, the movie was never expected to succeed. Made on a tiny budget, it had no famous actors and no marketing campaign worth mentioning. Yet, released quietly in a handful of cinemas, it slowly became the talk of the festival season. Having seen it twice, I can understand why. Set in a small fishing town on the Pacific coast, the story follows a teenage girl trying to save her family's restaurant. Told almost entirely from her point of view, the film feels intimate without becoming sentimental. The dialogue, written partly in Spanish and partly in English, captures the way bilingual families actually talk. Compared to the glossy blockbusters dominating the box office, it looks modest, even rough in places. But that roughness is part of its charm. Not having a big studio behind it, the director was free to take risks: long silent scenes, a non-professional cast and an ending left deliberately open. Considering what it cost, the result is remarkable. Generally speaking, small films like this disappear within weeks. Given the word of mouth it's getting, this one might just survive.",
+     "q": "According to the review, why was the director able to take risks?",
+     "options": [
+      "Because the film had a huge marketing budget.",
+      "Because the film was shot over several years.",
+      "Because the cast was full of famous actors.",
+      "Because no big studio was controlling the project."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Grown on steep mountain slopes and picked largely by hand, Colombian coffee has a reputation built over more than a century. Known around the world for its mild, balanced flavour, it remains one of the country's most important exports. But behind the familiar image of the smiling farmer with his mule lies a more complicated reality. Faced with rising costs and unpredictable weather, many small producers are struggling to make a profit. Prices, set largely on international markets, can fall dramatically in a matter of weeks, leaving families with little room for planning. Having worked the same land for generations, some farmers are reluctant to change, while others are experimenting with new strategies. Encouraged by the growth of specialty coffee, a younger generation is selling directly to roasters abroad, often at much higher prices. Others, attracted by tourism, are turning their farms into destinations where visitors can pick beans and taste the final product. Compared to traditional bulk exports, these models require more marketing skills and better internet access. Left unsupported, however, rural communities risk losing their young people to the cities. The future of the bean, it seems, depends on much more than the harvest.",
+     "q": "What problem do small producers face, according to the text?",
+     "options": [
+      "Their income is unstable because international prices can change quickly.",
+      "The government has banned direct sales to foreign roasters.",
+      "Colombian coffee has lost its international reputation.",
+      "Tourists are damaging the coffee farms."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Launched in 2017 and free to download, Fortnite changed the way the video game industry makes money. Instead of charging players upfront, Epic Games earned its profits by selling skins, dances and other cosmetic items. Copied by dozens of competitors, this free-to-play model quickly became the norm. Having grown up with these games, many teenagers today find the idea of paying seventy dollars for a title strange. Compared to the old model, free-to-play has clear advantages: anyone with a decent phone or console can join, and games can stay popular for years, updated with new seasons and events. Critics, however, point to a darker side. Designed to keep players engaged for as long as possible, some games rely on limited-time offers and loot boxes that look suspiciously like gambling. Concerned about children spending money without understanding it, several countries have introduced regulations. Belgium, for example, effectively banned paid loot boxes in 2018. Generally speaking, the industry insists that most players never spend a cent. That may be true, but the business depends heavily on a small group of big spenders, sometimes called whales. Left unregulated, the model could keep pushing the limits.",
+     "q": "Why have some countries introduced regulations?",
+     "options": [
+      "Fortnite stopped releasing new seasons.",
+      "They worry that children spend money on mechanics similar to gambling.",
+      "Free games are illegal in most of Europe.",
+      "Game prices rose to seventy dollars."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la versión reducida correcta de 'The guy who is wearing the red cap is my cousin'?",
+     "options": [
+      "The guy who wearing the red cap is my cousin.",
+      "The guy wearing the red cap is my cousin.",
+      "The guy is wearing the red cap is my cousin.",
+      "The guy worn the red cap is my cousin."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración usa el participio de forma lógica (sin dangling participle)?",
+     "options": [
+      "Driving to work, the radio played my song.",
+      "Having eaten dinner, the dishes were washed.",
+      "Walking home, an accident happened in front of me.",
+      "Walking home, I saw an accident."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "Reduce: 'Because she didn't know the answer, she stayed quiet.'",
+     "options": [
+      "Knowing not the answer, she stayed quiet.",
+      "Not known the answer, she stayed quiet.",
+      "Don't knowing the answer, she stayed quiet.",
+      "Not knowing the answer, she stayed quiet."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ in 2017, the game still has millions of players.",
+     "es": "Lanzado en 2017, el juego todavía tiene millones de jugadores.",
+     "options": [
+      "Having release",
+      "Release",
+      "Released",
+      "Releasing"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ finished the report, she logged off and went to the gym.",
+     "es": "Habiendo terminado el informe, se desconectó y se fue al gimnasio.",
+     "options": [
+      "Has",
+      "Had",
+      "Having",
+      "Being"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Based on the data, we should change our strategy.",
+     "es": "Con base en los datos, deberíamos cambiar nuestra estrategia."
+    },
+    {
+     "type": "speak",
+     "en": "Compared to last year, prices are much higher.",
+     "es": "Comparados con el año pasado, los precios están mucho más altos."
+    },
+    {
+     "type": "speak",
+     "en": "Left unchecked, the problem will only get worse.",
+     "es": "Si no se controla, el problema solo va a empeorar."
+    },
+    {
+     "type": "dictation",
+     "en": "Not knowing what to say, he smiled.",
+     "es": "Sin saber qué decir, él sonrió."
+    },
+    {
+     "type": "dictation",
+     "en": "The singer known as Karol G is from Medellín.",
+     "es": "La cantante conocida como Karol G es de Medellín."
+    },
+    {
+     "type": "translate",
+     "es": "Teniendo en cuenta el precio, el hotel es excelente.",
+     "accepted": [
+      "Considering the price, the hotel is excellent.",
+      "Given the price, the hotel is excellent.",
+      "Considering the price, the hotel's excellent.",
+      "Taking the price into account, the hotel is excellent."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Habiendo perdido el vuelo, tuvimos que dormir en el aeropuerto.",
+     "accepted": [
+      "Having missed the flight, we had to sleep at the airport.",
+      "Having missed our flight, we had to sleep at the airport.",
+      "Having missed the flight, we had to sleep in the airport.",
+      "Having missed our flight, we had to sleep in the airport."
+     ]
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe una reseña (mínimo 90 palabras) de una película o serie que hayas visto. Usa al menos cuatro participios u oraciones reducidas (Directed by..., Having watched..., Set in..., Compared to...).",
+     "min_words": 90,
+     "model": "Directed by Ciro Guerra and shot in black and white, Embrace of the Serpent is one of the most beautiful Colombian films I have ever seen. Set in the Amazon, it follows a shaman guiding two scientists who are searching for a sacred plant. Having watched it twice, I noticed new details each time. Compared to typical adventure movies, it is slow and quiet, but never boring. Told through two timelines, the story shows the damage caused by colonization. Nominated for an Oscar in 2016, the film deserves a much bigger audience. Considering its small budget, the result is truly impressive."
+    }
+   ]
+  },
+  {
+   "id": "C1-9",
+   "stage": 2,
+   "title": "Leer y resumir artículos de opinión",
+   "tip_es": "Para entender un artículo de opinión, identifica cuatro partes: la tesis (qué defiende el autor), los argumentos, el contraargumento que reconoce y la conclusión. Al resumir, no copies frases: parafrasea, mantén un tono neutral y usa el presente con verbos de reporte. Ejemplos: The author argues that... → el autor sostiene que...; She acknowledges that... → ella reconoce que...; He concludes that... → él concluye que... Otros verbos útiles: claim (afirmar), contend (sostener), concede (conceder), dismiss (descartar). No metas tu propia opinión en el resumen, a menos que te la pidan.",
+   "vocab": [
+    {
+     "en": "the author argues",
+     "es": "el autor sostiene"
+    },
+    {
+     "en": "to claim",
+     "es": "afirmar"
+    },
+    {
+     "en": "to acknowledge",
+     "es": "reconocer"
+    },
+    {
+     "en": "to contend",
+     "es": "sostener"
+    },
+    {
+     "en": "to concede",
+     "es": "conceder, admitir"
+    },
+    {
+     "en": "main point",
+     "es": "idea principal"
+    },
+    {
+     "en": "counterargument",
+     "es": "contraargumento"
+    },
+    {
+     "en": "to dismiss",
+     "es": "descartar"
+    },
+    {
+     "en": "in a nutshell",
+     "es": "en resumen"
+    },
+    {
+     "en": "bias",
+     "es": "sesgo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Schools should ban smartphones during the school day. Not limit them, not \"manage\" them: ban them. I know this sounds old-fashioned, and I acknowledge that phones can be useful tools. Students use them to look up information, to translate words and, occasionally, to call their parents in an emergency. But the evidence is increasingly hard to ignore. Teachers report that students struggle to concentrate for more than a few minutes, and many say constant notifications make classroom discussion almost impossible. Supporters of phones in class claim that a ban is unrealistic, because teenagers will always find a way around the rules. That may be partly true, yet nobody argues that we should abolish speed limits just because some drivers break them. Others contend that young people need to learn self-control rather than have it imposed on them. It's a fair point, but self-control is a skill that develops gradually, and we don't teach children to swim by throwing them into the ocean. In a nutshell, a ban isn't a punishment; it's protection. Schools that have tried it often report calmer breaks and more conversation. The phones will still be waiting at three o'clock.",
+     "q": "Which counterargument does the author answer with a comparison to speed limits?",
+     "options": [
+      "That young people need to learn self-control.",
+      "That phones are useful for translating words.",
+      "That students will always find ways to break the ban.",
+      "That parents need to call their children in emergencies."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Video assistant referees were supposed to make football fairer. Instead, they have made it slower, more confusing and, frankly, less fun. Let me concede one thing at the start: VAR has corrected some terrible mistakes. Nobody wants to see a World Cup decided by a goal that was clearly offside or by a penalty that never happened. On those occasions, technology has done exactly what its supporters promised. The problem is everything else. Fans in the stadium now wait for minutes while officials study replays they cannot see, and the spontaneous joy of celebrating a goal has been replaced by nervous glances at the big screen. Offside decisions are measured in millimetres, as if a player's armpit could give him a real advantage. Defenders of the system claim these delays are a small price to pay for accuracy. But accuracy was never the only point of the game. Football is an emotional experience, and emotion depends on rhythm. I am not calling for VAR to be scrapped. I am arguing that it should be limited to clear and obvious errors, reviewed in under a minute and explained to the crowd. Otherwise, we risk winning the argument and losing the sport.",
+     "q": "What does the author concede?",
+     "options": [
+      "Fans enjoy waiting for replays.",
+      "VAR should be scrapped completely.",
+      "VAR has fixed some serious refereeing errors.",
+      "Offside decisions should be measured more precisely."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "The four-day working week has become the darling of business magazines, and the enthusiasm is understandable. Trials in several countries, including a large pilot in the United Kingdom in 2022, reported that many employees felt less stressed and that most participating companies chose to continue with the scheme. I am not against the idea. However, I want to push back on the claim that it will work for everyone. Most trials have involved office-based companies that volunteered to take part, which means they were already open to change. A hospital, a restaurant or a bus company cannot simply close on Fridays. For them, a shorter week means hiring more staff, and someone has to pay for that. Advocates argue that productivity gains will cover the cost. Sometimes they will. But it would be naive to assume that what works for a marketing agency in London will automatically work for a factory in Medellín. My point is not that we should dismiss the four-day week, but that we should stop selling it as a universal solution. Policies should be tested sector by sector, with honest data about the failures as well as the successes.",
+     "q": "Which sentence best summarizes the author's position?",
+     "options": [
+      "The four-day week can work, but it shouldn't be presented as a solution for every sector.",
+      "Factories are more productive than marketing agencies.",
+      "The four-day week is a failure and should be abandoned.",
+      "All companies should adopt a four-day week immediately."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué verbo usarías para decir que el autor admite un punto en contra de su propia opinión?",
+     "options": [
+      "insists",
+      "acknowledges",
+      "denies",
+      "claims"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el mejor inicio para un resumen neutral?",
+     "options": [
+      "In this article, the author argues that...",
+      "The author is completely wrong because...",
+      "Everyone knows that the author...",
+      "I totally agree with the author that..."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'sesgo' en inglés?",
+     "options": [
+      "bias",
+      "buyout",
+      "basis",
+      "bypass"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The author ___ that social media harms democracy.",
+     "es": "El autor sostiene que las redes sociales perjudican la democracia.",
+     "options": [
+      "contains",
+      "contacts",
+      "contends",
+      "contents"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ the criticism as politically motivated.",
+     "es": "Ella descartó las críticas por considerarlas motivadas políticamente.",
+     "options": [
+      "missed",
+      "displaced",
+      "dismissed",
+      "discussed"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "The author concedes that the policy has some benefits.",
+     "es": "El autor admite que la política tiene algunos beneficios."
+    },
+    {
+     "type": "speak",
+     "en": "In a nutshell, the article calls for stricter regulation.",
+     "es": "En resumen, el artículo pide una regulación más estricta."
+    },
+    {
+     "type": "speak",
+     "en": "The writer's main point is clear but poorly supported.",
+     "es": "La idea principal del autor es clara, pero está mal sustentada."
+    },
+    {
+     "type": "dictation",
+     "en": "The article shows a clear bias.",
+     "es": "El artículo muestra un sesgo claro."
+    },
+    {
+     "type": "dictation",
+     "en": "She dismisses the main counterargument.",
+     "es": "Ella descarta el principal contraargumento."
+    },
+    {
+     "type": "translate",
+     "es": "El autor reconoce que el tema es complejo.",
+     "accepted": [
+      "The author acknowledges that the issue is complex.",
+      "The author acknowledges the issue is complex.",
+      "The author recognizes that the issue is complex.",
+      "The author admits that the topic is complex.",
+      "The author acknowledges that the topic is complex."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "En resumen, el artículo critica a los bancos.",
+     "accepted": [
+      "In a nutshell, the article criticizes the banks.",
+      "In short, the article criticizes the banks.",
+      "In a nutshell, the article criticises banks.",
+      "In summary, the article criticizes the banks.",
+      "In a nutshell, the article criticizes banks."
+     ]
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un resumen neutral (mínimo 100 palabras) del artículo sobre prohibir los celulares en los colegios: tesis, argumentos, contraargumentos y conclusión. Usa verbos como argues, claims, acknowledges, concedes y concludes.",
+     "min_words": 100,
+     "model": "In this opinion piece, the author argues that schools should completely ban smartphones during the school day. The writer acknowledges that phones can be useful, for example for looking up information or contacting parents in an emergency. However, the author claims that constant notifications damage students' concentration and make classroom discussion difficult. The article also responds to two counterarguments. First, it rejects the idea that a ban is unrealistic, comparing it to speed limits that some drivers ignore. Second, the author concedes that self-control matters but contends that it develops gradually. The piece concludes that a ban should be seen as protection rather than punishment."
+    }
+   ]
+  }
+ ],
+ "chismes": [
+  {
+   "topic": "Tecnología",
+   "title": "El tercer fundador de Apple que vendió su parte por 800 dólares",
+   "text": "Okay, so... I've got some tea for you, and it's about the worst financial decision in tech history. Everybody knows that Steve Jobs and Steve Wozniak founded Apple in 1976, right? What hardly anyone remembers is that there was a third co-founder: a guy called Ronald Wayne. He was much older than the two Steves, he had worked with Jobs at Atari, and he was basically there to be the grown-up in the room. On April 1, 1976 (yes, April Fools' Day, you can't make this up) the three of them signed the partnership agreement. Wayne actually wrote it himself, and he even drew Apple's very first logo, a super old-fashioned picture of Isaac Newton sitting under a tree. Jobs and Wozniak got 45 percent each, and Wayne got the other ten. But here's the twist. Just twelve days later, Wayne got cold feet. He was worried about debts, because the partners were personally liable, and Jobs was borrowing money to buy parts like there was no tomorrow. So Wayne sold his stake back for 800 dollars. Eight hundred! A bit later he received another 1,500 dollars to give up any future claims. Little did he know that Apple would one day become one of the most valuable companies on the planet, worth trillions. That ten percent would be worth an absolutely ridiculous fortune today. The craziest part? In interviews, Wayne has said he doesn't regret it, because he didn't think he could handle the stress. Honestly, I'd be crying every single day.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es sobre la peor decisión financiera de la historia de la tecnología. Todo el mundo sabe que Steve Jobs y Steve Wozniak fundaron Apple en 1976, ¿cierto? Lo que casi nadie recuerda es que hubo un tercer cofundador: un señor llamado Ronald Wayne. Era mucho mayor que los dos Steves, había trabajado con Jobs en Atari y básicamente estaba ahí para ser el adulto responsable del grupo. El 1 de abril de 1976 (sí, el Día de los Inocentes en Estados Unidos, no me lo estoy inventando) los tres firmaron el acuerdo de sociedad. De hecho, Wayne lo redactó él mismo, y hasta dibujó el primer logo de Apple, una imagen súper anticuada de Isaac Newton sentado debajo de un árbol. Jobs y Wozniak se quedaron con el 45 por ciento cada uno, y Wayne con el diez restante. Pero aquí viene el giro. Apenas doce días después, a Wayne le dio miedo y se echó para atrás. Le preocupaban las deudas, porque los socios respondían personalmente, y Jobs estaba pidiendo plata prestada para comprar piezas como si no hubiera mañana. Así que Wayne vendió su parte por 800 dólares. ¡Ochocientos! Un poco después recibió otros 1.500 dólares por renunciar a cualquier reclamo futuro. Poco sabía él que Apple algún día se convertiría en una de las empresas más valiosas del planeta, con un valor de billones. Ese diez por ciento valdría hoy una fortuna absolutamente ridícula. ¿Lo más loco? En entrevistas, Wayne ha dicho que no se arrepiente, porque no creía que pudiera manejar el estrés. Sinceramente, yo estaría llorando todos los días.",
+   "keywords": [
+    {
+     "en": "co-founder",
+     "es": "cofundador"
+    },
+    {
+     "en": "the grown-up in the room",
+     "es": "el adulto responsable del grupo"
+    },
+    {
+     "en": "got cold feet",
+     "es": "le dio miedo y se echó para atrás"
+    },
+    {
+     "en": "stake",
+     "es": "participación, parte"
+    },
+    {
+     "en": "Little did he know",
+     "es": "poco sabía él"
+    },
+    {
+     "en": "regret",
+     "es": "arrepentirse"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Por cuánto vendió Ronald Wayne su participación al principio?",
+     "options": [
+      "1,500 dollars",
+      "45 percent",
+      "10 million dollars",
+      "800 dollars"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Por qué decidió vender Wayne?",
+     "options": [
+      "Atari offered him a better job.",
+      "He had a fight with Wozniak about the logo.",
+      "He wanted to start his own computer company.",
+      "He was worried about being personally responsible for the debts."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Just twelve days later, Wayne got cold feet and sold his stake back for 800 dollars.",
+     "q": "What does 'got cold feet' mean here?",
+     "options": [
+      "He became more excited about the project.",
+      "He got sick because it was winter.",
+      "He became nervous and changed his mind.",
+      "He lost his shoes at the office."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Little did he know that Apple would become one of the most valuable companies on the planet.",
+     "es": "Poco sabía él que Apple se convertiría en una de las empresas más valiosas del planeta."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Would you have sold your stake like Wayne did?"
+      }
+     ],
+     "you_es": "Da tu opinión con hedging: di que probablemente no, pero que hasta cierto punto lo entiendes.",
+     "accepted": [
+      "Probably not, but to some extent I understand him.",
+      "Probably not, but I understand him to some extent.",
+      "I probably wouldn't have, but to some extent I get it.",
+      "Probably not, although to some extent I understand why he did it."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Fútbol y deportes",
+   "title": "Maradona: la mano de Dios y el gol del siglo en cuatro minutos",
+   "text": "Okay, so... I've got some tea for you, and it's football history at its messiest. It's June 22, 1986, at the Estadio Azteca in Mexico City. Argentina are playing England in the quarter-finals of the World Cup, and the atmosphere is tense, because only four years earlier the two countries had fought a war over the Falkland Islands. The first half ends 0-0. Then, six minutes into the second half, Diego Maradona jumps for a high ball with the English goalkeeper, Peter Shilton, who is about twenty centimetres taller. And Maradona... punches it into the net with his left hand. The referee, a Tunisian official named Ali Bin Nasser, doesn't see it, and the goal stands. The English players are going crazy, but there's no VAR, obviously. After the match, Maradona says the goal was scored \"a little with the head of Maradona and a little with the hand of God.\" Iconic, right? But wait, it gets better. Just four minutes after that scandal, Maradona picks up the ball in his own half, dribbles past half the English team, goes round Shilton and scores what many people still call the greatest goal ever. In 2002, fans voted it the Goal of the Century in a FIFA online poll. So in the space of four minutes he gave the world the most infamous goal in history and the most beautiful one. Argentina won 2-1 and went on to lift the trophy. Never has one player been a villain and a hero in the same afternoon quite like that.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es la historia del fútbol en su versión más polémica. Es el 22 de junio de 1986, en el Estadio Azteca de Ciudad de México. Argentina juega contra Inglaterra en los cuartos de final del Mundial, y el ambiente está tenso, porque solo cuatro años antes los dos países habían tenido una guerra por las islas Malvinas. El primer tiempo termina 0-0. Entonces, seis minutos después de empezar el segundo tiempo, Diego Maradona salta a buscar un balón alto con el arquero inglés, Peter Shilton, que es unos veinte centímetros más alto. Y Maradona... la mete en el arco de un golpe con la mano izquierda. El árbitro, un tunecino llamado Ali Bin Nasser, no lo ve, y el gol vale. Los jugadores ingleses están furiosos, pero obviamente no hay VAR. Después del partido, Maradona dice que el gol lo hizo \"un poco la cabeza de Maradona y otro poco la mano de Dios\". Icónico, ¿cierto? Pero espera, que se pone mejor. Apenas cuatro minutos después de ese escándalo, Maradona recibe el balón en su propio campo, se le va a medio equipo inglés, elude a Shilton y marca lo que muchos todavía llaman el mejor gol de la historia. En 2002, los aficionados lo eligieron como el Gol del Siglo en una encuesta en línea de la FIFA. Así que en cuatro minutos le dio al mundo el gol más polémico de la historia y el más hermoso. Argentina ganó 2-1 y terminó levantando el trofeo. Nunca un jugador había sido villano y héroe en la misma tarde como ese día.",
+   "keywords": [
+    {
+     "en": "quarter-finals",
+     "es": "cuartos de final"
+    },
+    {
+     "en": "punches it into the net",
+     "es": "la mete en el arco de un golpe"
+    },
+    {
+     "en": "the goal stands",
+     "es": "el gol vale"
+    },
+    {
+     "en": "the hand of God",
+     "es": "la mano de Dios"
+    },
+    {
+     "en": "dribbles past",
+     "es": "se le va a, elude"
+    },
+    {
+     "en": "went on to lift the trophy",
+     "es": "terminó levantando el trofeo"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Qué pasó cuatro minutos después del gol con la mano?",
+     "options": [
+      "England equalized with a penalty.",
+      "Maradona scored a famous solo goal.",
+      "The referee cancelled the first goal.",
+      "Maradona was sent off."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Por qué el ambiente era tenso antes del partido?",
+     "options": [
+      "England had never lost a World Cup match.",
+      "The two countries had fought a war four years earlier.",
+      "The referee was from Argentina.",
+      "The match was played in London."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "The referee, a Tunisian official named Ali Bin Nasser, doesn't see it, and the goal stands.",
+     "q": "What does 'the goal stands' mean?",
+     "options": [
+      "The goal has to be repeated.",
+      "The goal is cancelled.",
+      "The players stand still after the goal.",
+      "The goal is allowed to count."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Never has one player been a villain and a hero in the same afternoon.",
+     "es": "Nunca un jugador había sido villano y héroe en la misma tarde."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Do you think Maradona's first goal should have counted?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que no debería haber contado, pero que el segundo gol fue una obra maestra.",
+     "accepted": [
+      "It shouldn't have counted, but the second goal was a masterpiece.",
+      "No, it shouldn't have counted, but his second goal was a masterpiece.",
+      "It should not have counted, but the second goal was a masterpiece.",
+      "Honestly, it shouldn't have counted, but the second one was a masterpiece."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Música",
+   "title": "Milli Vanilli: el Grammy que tuvieron que devolver",
+   "text": "Okay, so... I've got some tea for you, and it's one of the most embarrassing scandals in pop history. Picture the late eighties. A duo called Milli Vanilli, two gorgeous guys named Rob Pilatus and Fab Morvan, with long braids, tight outfits and incredible dance moves, are absolutely everywhere. Their album sells millions of copies, songs like \"Girl You Know It's True\" are all over the radio, and in 1990 they win the Grammy for Best New Artist. Iconic. But there were rumours. People noticed that the guys' accents in interviews didn't quite match the voices on the records. Then, during a live show in Connecticut in 1989, filmed for MTV, the backing track jammed and started repeating the same line over and over: \"Girl, you know it's... girl, you know it's...\" Rob and Fab ran off the stage. Awkward doesn't even begin to describe it. The full truth came out in November 1990, when their producer, Frank Farian, admitted that Rob and Fab had never sung on the records at all. The real voices belonged to other session singers. The reaction was brutal. Their Grammy was withdrawn, something that had never happened before, and angry fans filed lawsuits demanding refunds for albums and concert tickets. What makes the story sad rather than just funny is that Rob and Fab were young, ambitious and, by their own account, trapped in a deal they didn't know how to get out of. Years later, a documentary told their side of the story. Still, the lip-sync scandal of the century? That title is all theirs.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es uno de los escándalos más vergonzosos de la historia del pop. Imagínate el final de los ochenta. Un dúo llamado Milli Vanilli, dos tipos guapísimos llamados Rob Pilatus y Fab Morvan, con trenzas largas, ropa ajustada y unos pasos de baile increíbles, están absolutamente en todas partes. Su álbum vende millones de copias, canciones como \"Girl You Know It's True\" suenan por todas las emisoras, y en 1990 ganan el Grammy a Mejor Artista Nuevo. Icónico. Pero había rumores. La gente notaba que el acento de los muchachos en las entrevistas no coincidía mucho con las voces de los discos. Entonces, durante un show en vivo en Connecticut en 1989, grabado para MTV, la pista pregrabada se trabó y empezó a repetir la misma frase una y otra vez: \"Girl, you know it's... girl, you know it's...\" Rob y Fab salieron corriendo del escenario. Decir que fue incómodo se queda corto. Toda la verdad salió a la luz en noviembre de 1990, cuando su productor, Frank Farian, admitió que Rob y Fab nunca habían cantado en los discos. Las voces reales eran de otros cantantes de estudio. La reacción fue brutal. Les retiraron el Grammy, algo que nunca había pasado, y fans furiosos pusieron demandas exigiendo que les devolvieran la plata de los álbumes y las boletas de los conciertos. Lo que hace que la historia sea triste y no solo chistosa es que Rob y Fab eran jóvenes, ambiciosos y, según ellos mismos, estaban atrapados en un contrato del que no sabían cómo salir. Años después, un documental contó su versión de la historia. Aun así, ¿el escándalo de playback del siglo? Ese título es todo suyo.",
+   "keywords": [
+    {
+     "en": "everywhere",
+     "es": "en todas partes"
+    },
+    {
+     "en": "rumours",
+     "es": "rumores"
+    },
+    {
+     "en": "the backing track jammed",
+     "es": "la pista pregrabada se trabó"
+    },
+    {
+     "en": "Awkward doesn't even begin to describe it",
+     "es": "decir que fue incómodo se queda corto"
+    },
+    {
+     "en": "session singers",
+     "es": "cantantes de estudio"
+    },
+    {
+     "en": "lawsuits",
+     "es": "demandas"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Qué admitió el productor Frank Farian en 1990?",
+     "options": [
+      "Rob and Fab had never sung on the records.",
+      "The Grammy judges had made a mistake.",
+      "The concert in Connecticut had been cancelled.",
+      "The duo had written all their own songs."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué pasó con el Grammy de Milli Vanilli?",
+     "options": [
+      "They gave it to Frank Farian as a gift.",
+      "They sold it at an auction.",
+      "They won a second one in 1991.",
+      "It was withdrawn."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "During a live show in Connecticut, the backing track jammed and started repeating the same line over and over.",
+     "q": "What went wrong at the concert?",
+     "options": [
+      "The singers forgot the lyrics.",
+      "The recorded music got stuck and kept repeating.",
+      "The lights went out in the middle of the show.",
+      "The audience started singing a different song."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "What makes the story sad is that they were young and ambitious.",
+     "es": "Lo que hace triste la historia es que eran jóvenes y ambiciosos."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Who do you think was most to blame: the singers or the producer?"
+      }
+     ],
+     "you_es": "Da tu opinión con una cleft sentence: di que el que tuvo más culpa fue el productor.",
+     "accepted": [
+      "It was the producer who was most to blame.",
+      "It was the producer who was the most to blame.",
+      "The one who was most to blame was the producer.",
+      "I think it was the producer who was most to blame."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Negocios y plata",
+   "title": "Cuando Blockbuster se rió de Netflix",
+   "text": "Okay, so... I've got some tea for you, and it's the business story every startup founder loves to tell. The year is 2000. Netflix is a tiny company that rents DVDs by mail, and it's losing money. Blockbuster, on the other hand, is a giant, with thousands of video stores and millions of customers who pay those famously annoying late fees. So Reed Hastings and Marc Randolph, the founders of Netflix, fly to Dallas to meet Blockbuster's CEO, John Antioco. Their pitch? Buy Netflix for fifty million dollars, and we'll run your online business for you. According to Randolph, who later wrote about it in his book, the Blockbuster team could barely keep a straight face. They basically laughed them out of the room. Netflix was seen as a small niche business, and Blockbuster didn't think it needed any help. Fast forward a few years. Netflix keeps growing, launches streaming in 2007 and starts producing its own shows, like House of Cards. Meanwhile, Blockbuster struggles to adapt and files for bankruptcy in 2010. Ouch. Today Netflix is worth hundreds of billions of dollars and has more than two hundred million subscribers around the world. And Blockbuster? There's literally one store left, in Bend, Oregon, and it has become a tourist attraction. People travel there just to take selfies. To be fair, hindsight is twenty-twenty: in 2000, almost nobody imagined that we'd be watching everything on our phones. But still, what Blockbuster lost that day wasn't just a deal. It was the future.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es la historia de negocios que a todo fundador de startup le encanta contar. Es el año 2000. Netflix es una empresa pequeñita que alquila DVD por correo, y está perdiendo plata. Blockbuster, en cambio, es un gigante, con miles de tiendas de video y millones de clientes que pagan esas famosas y odiosas multas por devolver tarde. Entonces Reed Hastings y Marc Randolph, los fundadores de Netflix, vuelan a Dallas para reunirse con el director ejecutivo de Blockbuster, John Antioco. ¿Su propuesta? Compren Netflix por cincuenta millones de dólares y nosotros les manejamos el negocio en línea. Según Randolph, que después lo contó en su libro, el equipo de Blockbuster casi no podía aguantarse la risa. Básicamente los sacaron de la oficina a carcajadas. Netflix era visto como un negocio pequeño y de nicho, y Blockbuster no creía que necesitara ayuda. Unos años después, Netflix sigue creciendo, lanza el streaming en 2007 y empieza a producir sus propias series, como House of Cards. Mientras tanto, Blockbuster no logra adaptarse y se declara en bancarrota en 2010. Auch. Hoy Netflix vale cientos de miles de millones de dólares y tiene más de doscientos millones de suscriptores en todo el mundo. ¿Y Blockbuster? Queda literalmente una sola tienda, en Bend, Oregón, y se convirtió en atracción turística. La gente viaja hasta allá solo para tomarse selfis. Para ser justos, después de que pasan las cosas es fácil verlas: en el 2000 casi nadie se imaginaba que veríamos todo en el celular. Pero aun así, lo que Blockbuster perdió ese día no fue solo un negocio. Fue el futuro.",
+   "keywords": [
+    {
+     "en": "late fees",
+     "es": "multas por devolver tarde"
+    },
+    {
+     "en": "pitch",
+     "es": "propuesta"
+    },
+    {
+     "en": "keep a straight face",
+     "es": "aguantarse la risa"
+    },
+    {
+     "en": "laughed them out of the room",
+     "es": "los sacaron a carcajadas"
+    },
+    {
+     "en": "files for bankruptcy",
+     "es": "se declara en bancarrota"
+    },
+    {
+     "en": "hindsight is twenty-twenty",
+     "es": "después de que pasan las cosas es fácil verlas"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Por cuánto le ofreció Netflix venderse a Blockbuster en el año 2000?",
+     "options": [
+      "Five million dollars",
+      "Fifty billion dollars",
+      "Fifty million dollars",
+      "Two hundred million dollars"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué le pasó a Blockbuster en 2010?",
+     "options": [
+      "It opened a new store in Oregon.",
+      "It launched a streaming service in Dallas.",
+      "It filed for bankruptcy.",
+      "It bought Netflix."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "According to Randolph, the Blockbuster team could barely keep a straight face.",
+     "q": "What does this sentence suggest?",
+     "options": [
+      "The Blockbuster team was very impressed.",
+      "The Blockbuster team accepted the offer immediately.",
+      "The Blockbuster team found the offer almost funny.",
+      "The Blockbuster team was angry and shouted."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Hindsight is twenty-twenty, but they missed a huge opportunity.",
+     "es": "Después de que pasan las cosas es fácil verlas, pero perdieron una oportunidad enorme."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Honestly, was Blockbuster stupid, or just unlucky?"
+      }
+     ],
+     "you_es": "Opina con hedging: di que no fueron del todo tontos, pero que tal vez fueron un poco arrogantes.",
+     "accepted": [
+      "They weren't entirely stupid, but they might have been a bit arrogant.",
+      "They weren't entirely stupid, but perhaps they were a bit arrogant.",
+      "They weren't completely stupid, but they may have been a little arrogant.",
+      "I wouldn't say they were stupid, but they might have been somewhat arrogant."
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "items": [
+   {
+    "type": "listen",
+    "en": "Not only did the band cancel the tour, but they also refused to refund the tickets.",
+    "options_es": [
+     "La banda canceló la gira, pero devolvió la plata de las boletas.",
+     "La banda no solo canceló la gira, sino que además se negó a devolver la plata de las boletas.",
+     "La banda se negó a cancelar la gira a pesar de las quejas.",
+     "La banda solo canceló algunos conciertos de la gira."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "en": "It could be argued that we're somewhat behind schedule, so let's circle back to the timeline.",
+    "options_es": [
+     "Hablemos del cronograma aparte porque vamos bien.",
+     "Definitivamente vamos muy atrasados y hay que cancelar el proyecto.",
+     "Vamos adelantados, así que podemos olvidarnos del cronograma.",
+     "Se podría decir que vamos un poco atrasados, así que retomemos el cronograma."
+    ],
+    "answer": 3
+   },
+   {
+    "type": "listen",
+    "en": "I would appreciate it if you could kindly confirm receipt of the attached documents.",
+    "options_es": [
+     "Le agradecería que tuviera la amabilidad de confirmar que recibió los documentos adjuntos.",
+     "Confirmo que recibí los documentos que me envió.",
+     "Por favor, envíeme otra vez los documentos.",
+     "Le agradezco por enviarme los documentos adjuntos."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "read",
+    "text": "Influencer marketing is often presented as the future of advertising, and brands are spending accordingly. What worries me is not the money itself but how little of it is properly disclosed. Many followers, especially teenagers, simply cannot tell the difference between a genuine recommendation and a paid post. Regulators in several countries now require labels such as \"ad\" or \"sponsored\", and I acknowledge that the biggest names have largely complied. The problem lies further down the chain. Thousands of smaller creators, each with a few thousand followers, receive free products in exchange for posts that look entirely spontaneous. Individually, their influence is tiny; collectively, it is enormous. Defenders of the industry claim that audiences are smarter than critics assume. Perhaps, to some extent, they are. But it is precisely because these posts feel personal that they work so well. Rarely does a traditional advert achieve that level of trust. In a nutshell, transparency rules should apply to everyone who is paid, regardless of audience size. Otherwise, we are protecting consumers only from the influencers they are least likely to believe.",
+    "q": "What is the author's main concern?",
+    "options": [
+     "Traditional adverts are more honest than influencer posts.",
+     "Big influencers earn far too much money.",
+     "Teenagers spend too much time on social media.",
+     "Small creators often promote products without saying they are being paid."
+    ],
+    "answer": 3
+   },
+   {
+    "type": "read",
+    "text": "Founded in Bogotá in 2015, Rappi began as a simple app for delivering groceries. Backed by major international investors, it soon expanded across Latin America and added everything from restaurant meals to financial services. Compared to its early days, the company now operates in a very different market. Faced with tough competition and pressure to become profitable, delivery platforms throughout the region have had to rethink their strategies. Generally speaking, the era of cheap growth funded by investors is over. Having spent years subsidising deliveries to attract users, companies are now raising fees and focusing on their most profitable cities. Couriers, meanwhile, remain at the centre of a heated debate. Classified as independent contractors rather than employees, most of them have traditionally had no paid holidays or health insurance provided by the platforms. Several governments, including Colombia's, have proposed labour reforms that could change this. Supporters argue that such reforms would protect vulnerable workers; critics contend that they could raise prices and reduce the number of available jobs. Given these tensions, the next few years are likely to be decisive for the sector.",
+    "q": "What does the text say about couriers?",
+    "options": [
+     "Colombia has already banned delivery apps.",
+     "Most have been treated as contractors without benefits such as paid holidays.",
+     "They earn more now that delivery fees have risen.",
+     "They are all employees with full health insurance."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "Seldom ___ a rookie made such an impact in his first season.",
+    "es": "Pocas veces un novato ha tenido tanto impacto en su primera temporada.",
+    "options": [
+     "have",
+     "was",
+     "did",
+     "has"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "What we need ___ a clear plan, not more meetings.",
+    "es": "Lo que necesitamos es un plan claro, no más reuniones.",
+    "options": [
+     "are",
+     "it's",
+     "is",
+     "be"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "fill",
+    "en_blank": "___ by thousands of fans, the team landed in Bogotá with the trophy.",
+    "es": "Recibido por miles de aficionados, el equipo aterrizó en Bogotá con el trofeo.",
+    "options": [
+     "Having greet",
+     "Greeting",
+     "Greeted",
+     "Greets"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "translate",
+    "es": "Fue el director quien tomó la decisión, no yo.",
+    "accepted": [
+     "It was the director who made the decision, not me.",
+     "It was the director that made the decision, not me.",
+     "It was the director who took the decision, not me.",
+     "The director was the one who made the decision, not me."
+    ]
+   },
+   {
+    "type": "dialog",
+    "context": [
+     {
+      "who": "Interviewer",
+      "en": "What would you say is your biggest weakness?"
+     }
+    ],
+    "you_es": "Responde con hedging y una cleft sentence: 'Lo que a veces me cuesta es delegar, pero estoy mejorando.'",
+    "accepted": [
+     "What I sometimes find difficult is delegating, but I'm improving.",
+     "What I sometimes struggle with is delegating, but I'm getting better.",
+     "What I sometimes find hard is delegating, but I'm improving.",
+     "What I sometimes find difficult is delegating, but I'm getting better."
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "Under no circumstances should the data be shared without consent.",
+    "es": "Bajo ninguna circunstancia se deben compartir los datos sin consentimiento."
+   },
+   {
+    "type": "write",
+    "task_es": "Escribe un correo formal (mínimo 120 palabras) a un cliente explicando el retraso de un proyecto. Usa registro formal, hedging, al menos una inversión y una cleft sentence.",
+    "min_words": 120,
+    "model": "Dear Mr. Ramírez, I am writing to inform you that the delivery of the new platform will unfortunately be delayed by approximately two weeks. What caused the delay was an unexpected problem with the payment provider's security certificates, which our team detected during final testing. Never before have we encountered an issue of this kind, and we have decided that it would be irresponsible to launch without resolving it fully. It seems likely that the new version will be ready by 20 March, although we will confirm the exact date as soon as possible. I would like to assure you that this delay will not affect the agreed budget. Please do not hesitate to contact me should you have any questions. I sincerely apologise for the inconvenience. Kind regards, Andrea Gómez, Project Manager"
+   }
+  ]
+ }
+}

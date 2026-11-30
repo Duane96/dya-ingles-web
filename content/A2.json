@@ -1,0 +1,2295 @@
+{
+ "level": "A2",
+ "units": [
+  {
+   "id": "A2-1",
+   "stage": 0,
+   "title": "Pasado simple: verbos regulares e irregulares",
+   "tip_es": "El pasado simple cuenta acciones terminadas: yesterday, last week, in 2020. Los verbos regulares agregan -ed: work → worked, play → played, study → studied. Los irregulares hay que aprenderlos: go → went, see → saw, buy → bought, have → had. La buena noticia: la forma es igual para todas las personas. Para negar y preguntar se usa did y el verbo vuelve a su forma base: I didn't go (no 'didn't went'); Did you see the game? Ejemplos: I watched a movie → vi una película; She went to Cartagena → ella fue a Cartagena; We didn't buy it → no lo compramos.",
+   "vocab": [
+    {
+     "en": "went",
+     "es": "fue / fui (go)"
+    },
+    {
+     "en": "saw",
+     "es": "vio / vi (see)"
+    },
+    {
+     "en": "bought",
+     "es": "compró / compré (buy)"
+    },
+    {
+     "en": "had",
+     "es": "tuvo / tuve (have)"
+    },
+    {
+     "en": "came back",
+     "es": "volvió / volví"
+    },
+    {
+     "en": "got",
+     "es": "consiguió / recibió"
+    },
+    {
+     "en": "lost",
+     "es": "perdió / perdí"
+    },
+    {
+     "en": "won",
+     "es": "ganó / gané"
+    },
+    {
+     "en": "last year",
+     "es": "el año pasado"
+    },
+    {
+     "en": "didn't",
+     "es": "no (en pasado)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "We went to the beach last weekend.",
+     "options_es": [
+      "Vamos a la playa este fin de semana.",
+      "Fuimos a la playa el fin de semana pasado.",
+      "Fuimos a la playa la semana pasada.",
+      "Fueron a la playa el fin de semana pasado."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "I didn't see the game yesterday.",
+     "options_es": [
+      "Vi el partido ayer.",
+      "No veo el partido hoy.",
+      "No vimos el partido ayer.",
+      "No vi el partido ayer."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "She bought a new laptop.",
+     "options_es": [
+      "Ella quiere comprar un portátil nuevo.",
+      "Ella vendió su portátil nuevo.",
+      "Ella compra un portátil nuevo.",
+      "Ella compró un portátil nuevo."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el pasado de 'go'?",
+     "options": [
+      "goed",
+      "gone",
+      "went",
+      "wented"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "Did you watched the final?",
+      "Do you watched the final?",
+      "Did you watch the final?",
+      "You did watch the final?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Colombia ___ the game 2-1 last night.",
+     "es": "Colombia ganó el partido 2-1 anoche.",
+     "options": [
+      "win",
+      "winned",
+      "won",
+      "wins"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I ___ go to work yesterday. I was sick.",
+     "es": "Ayer no fui a trabajar. Estaba enfermo.",
+     "options": [
+      "didn't",
+      "don't",
+      "wasn't",
+      "not"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "My brother lost his phone at the concert",
+     "es": "Mi hermano perdió el celular en el concierto"
+    },
+    {
+     "type": "order",
+     "en": "Did you have a good time in Medellín",
+     "es": "¿La pasaste bien en Medellín?"
+    },
+    {
+     "type": "speak",
+     "en": "I studied English for two hours last night.",
+     "es": "Anoche estudié inglés durante dos horas."
+    },
+    {
+     "type": "speak",
+     "en": "We didn't go out. We stayed at home.",
+     "es": "No salimos. Nos quedamos en casa."
+    },
+    {
+     "type": "speak",
+     "en": "She came back from Spain last month.",
+     "es": "Ella volvió de España el mes pasado."
+    },
+    {
+     "type": "dictation",
+     "en": "I saw a great movie.",
+     "es": "Vi una película muy buena."
+    },
+    {
+     "type": "dictation",
+     "en": "What did you do on Saturday?",
+     "es": "¿Qué hiciste el sábado?"
+    },
+    {
+     "type": "translate",
+     "es": "Compré unas boletas para el concierto de Karol G.",
+     "accepted": [
+      "I bought some tickets for the Karol G concert.",
+      "I bought tickets for the Karol G concert.",
+      "I bought some tickets for Karol G's concert.",
+      "I got tickets for the Karol G concert."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ryan",
+       "en": "Hey! What did you do last weekend?"
+      }
+     ],
+     "you_es": "Dile que fuiste a Guatapé con tu familia.",
+     "accepted": [
+      "I went to Guatapé with my family.",
+      "I went to Guatape with my family.",
+      "My family and I went to Guatapé.",
+      "I went to Guatapé with my family. It was great!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-2",
+   "stage": 0,
+   "title": "Comparativos y superlativos",
+   "tip_es": "Para comparar dos cosas, con adjetivos cortos agrega -er + than: cheap → cheaper than. Con adjetivos largos usa more + than: expensive → more expensive than. Para decir 'el más' usa the + -est o the most: the cheapest, the most expensive. Ojo con los irregulares: good → better → the best; bad → worse → the worst; far → farther → the farthest. Si termina en -y cambia a -ier: easy → easier. Ejemplos: Bogotá is colder than Cali → Bogotá es más fría que Cali; Messi is the best → Messi es el mejor; This phone is more expensive → este celular es más caro.",
+   "vocab": [
+    {
+     "en": "cheaper",
+     "es": "más barato"
+    },
+    {
+     "en": "more expensive",
+     "es": "más caro"
+    },
+    {
+     "en": "better",
+     "es": "mejor"
+    },
+    {
+     "en": "worse",
+     "es": "peor"
+    },
+    {
+     "en": "the best",
+     "es": "el mejor"
+    },
+    {
+     "en": "the worst",
+     "es": "el peor"
+    },
+    {
+     "en": "bigger",
+     "es": "más grande"
+    },
+    {
+     "en": "faster",
+     "es": "más rápido"
+    },
+    {
+     "en": "than",
+     "es": "que (al comparar)"
+    },
+    {
+     "en": "the most popular",
+     "es": "el más popular"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "Cali is hotter than Bogotá.",
+     "options_es": [
+      "Bogotá es más caliente que Cali.",
+      "Cali es tan caliente como Bogotá.",
+      "Cali es la ciudad más caliente.",
+      "Cali es más caliente que Bogotá."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "This is the worst movie of the year.",
+     "options_es": [
+      "Esta es la mejor película del año.",
+      "Esta película es peor que la del año pasado.",
+      "Esta es la película más larga del año.",
+      "Esta es la peor película del año."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "My new phone is faster than my old one.",
+     "options_es": [
+      "Mi celular viejo es más rápido que el nuevo.",
+      "Mi celular nuevo es más barato que el viejo.",
+      "Mi celular nuevo es más rápido que el viejo.",
+      "Mi celular nuevo es el más rápido."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el comparativo de 'good'?",
+     "options": [
+      "better",
+      "gooder",
+      "more good",
+      "best"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "The iPhone is more expensive than this phone.",
+      "The iPhone is expensiver than this phone.",
+      "The iPhone is more expensive that this phone.",
+      "The iPhone is the more expensive than this phone."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Real Madrid is ___ than my local team.",
+     "es": "El Real Madrid es mejor que el equipo de mi ciudad.",
+     "options": [
+      "better",
+      "good",
+      "best",
+      "more good"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Bad Bunny is one of ___ popular artists in the world.",
+     "es": "Bad Bunny es uno de los artistas más populares del mundo.",
+     "options": [
+      "more",
+      "most than",
+      "the most",
+      "the more"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "The metro is faster than the bus",
+     "es": "El metro es más rápido que el bus"
+    },
+    {
+     "type": "order",
+     "en": "This is the biggest mall in the city",
+     "es": "Este es el centro comercial más grande de la ciudad"
+    },
+    {
+     "type": "speak",
+     "en": "My sister is older than me.",
+     "es": "Mi hermana es mayor que yo."
+    },
+    {
+     "type": "speak",
+     "en": "PlayStation is better than Xbox for me.",
+     "es": "Para mí, PlayStation es mejor que Xbox."
+    },
+    {
+     "type": "speak",
+     "en": "It was the happiest day of my life.",
+     "es": "Fue el día más feliz de mi vida."
+    },
+    {
+     "type": "dictation",
+     "en": "English is easier than Chinese.",
+     "es": "El inglés es más fácil que el chino."
+    },
+    {
+     "type": "dictation",
+     "en": "This is the cheapest hotel.",
+     "es": "Este es el hotel más barato."
+    },
+    {
+     "type": "translate",
+     "es": "Medellín es más grande que Pereira.",
+     "accepted": [
+      "Medellín is bigger than Pereira.",
+      "Medellin is bigger than Pereira.",
+      "Medellín is larger than Pereira.",
+      "Medellín's bigger than Pereira."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Zoe",
+       "en": "Which is better, Netflix or Disney+?"
+      }
+     ],
+     "you_es": "Dile que para ti Netflix es mejor porque tiene más series.",
+     "accepted": [
+      "For me, Netflix is better because it has more series.",
+      "I think Netflix is better because it has more shows.",
+      "Netflix is better for me because it has more series.",
+      "Netflix is better because it has more series."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-3",
+   "stage": 0,
+   "title": "Compras, precios, how much / how many",
+   "tip_es": "How much y how many significan '¿cuánto?' o '¿cuántos?', pero no son iguales. How much se usa con cosas que no se cuentan (money, time, water) y para preguntar precios: How much is this shirt? → ¿cuánto vale esta camisa? How much are these shoes? → ¿cuánto valen estos zapatos? How many se usa con cosas que se cuentan, en plural: How many apples do you need? → ¿cuántas manzanas necesitas? En una tienda también sirven: Can I try it on? (¿me lo puedo medir?), Do you have it in a medium? (¿lo tiene en talla M?) y I'll take it (me lo llevo).",
+   "vocab": [
+    {
+     "en": "price",
+     "es": "precio"
+    },
+    {
+     "en": "discount",
+     "es": "descuento"
+    },
+    {
+     "en": "size",
+     "es": "talla"
+    },
+    {
+     "en": "try on",
+     "es": "medirse (ropa)"
+    },
+    {
+     "en": "cash",
+     "es": "efectivo"
+    },
+    {
+     "en": "credit card",
+     "es": "tarjeta de crédito"
+    },
+    {
+     "en": "receipt",
+     "es": "recibo / factura"
+    },
+    {
+     "en": "on sale",
+     "es": "en promoción / rebaja"
+    },
+    {
+     "en": "I'll take it",
+     "es": "me lo llevo"
+    },
+    {
+     "en": "change",
+     "es": "cambio / vueltas"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "How much is this jacket?",
+     "options_es": [
+      "¿Cuánto vale esta chaqueta?",
+      "¿Cuántas chaquetas tiene?",
+      "¿De qué talla es esta chaqueta?",
+      "¿Me puedo medir esta chaqueta?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "These shoes are on sale.",
+     "options_es": [
+      "Estos zapatos están en promoción.",
+      "Estos zapatos están agotados.",
+      "Estos zapatos son muy caros.",
+      "Estos zapatos no son de mi talla."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "Can I pay by credit card?",
+     "options_es": [
+      "¿Puedo pagar en efectivo?",
+      "¿Me da el recibo?",
+      "¿Puedo pagar con tarjeta de crédito?",
+      "¿Puedo pagar después?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Quieres saber cuántas personas vienen. ¿Qué preguntas?",
+     "options": [
+      "How much people are coming?",
+      "How many people is coming?",
+      "How many people are coming?",
+      "How much persons are coming?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo preguntas si te puedes medir una camisa?",
+     "options": [
+      "Can I try on me?",
+      "Can I wear it in?",
+      "Can I try it on?",
+      "Can I put me it?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "How ___ money do you have?",
+     "es": "¿Cuánta plata tienes?",
+     "options": [
+      "much",
+      "many",
+      "lot",
+      "more"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "How ___ are these headphones?",
+     "es": "¿Cuánto valen estos audífonos?",
+     "options": [
+      "many",
+      "much",
+      "price",
+      "cost"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "How many eggs do we need for the cake",
+     "es": "¿Cuántos huevos necesitamos para la torta?"
+    },
+    {
+     "type": "order",
+     "en": "Do you have this shirt in a medium",
+     "es": "¿Tiene esta camisa en talla M?"
+    },
+    {
+     "type": "speak",
+     "en": "It's a great price. I'll take it.",
+     "es": "Es muy buen precio. Me lo llevo."
+    },
+    {
+     "type": "speak",
+     "en": "Is there a discount if I pay in cash?",
+     "es": "¿Hay descuento si pago en efectivo?"
+    },
+    {
+     "type": "speak",
+     "en": "Can I have the receipt, please?",
+     "es": "¿Me da el recibo, por favor?"
+    },
+    {
+     "type": "dictation",
+     "en": "How much is it?",
+     "es": "¿Cuánto vale?"
+    },
+    {
+     "type": "dictation",
+     "en": "I'm looking for a small size.",
+     "es": "Estoy buscando una talla pequeña."
+    },
+    {
+     "type": "translate",
+     "es": "¿Cuántos celulares vendieron ayer?",
+     "accepted": [
+      "How many phones did they sell yesterday?",
+      "How many cell phones did they sell yesterday?",
+      "How many phones did you sell yesterday?",
+      "How many mobile phones did they sell yesterday?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Shop assistant",
+       "en": "Hi! Can I help you?"
+      }
+     ],
+     "you_es": "Dile que estás buscando unos tenis para correr.",
+     "accepted": [
+      "I'm looking for some running shoes.",
+      "Yes, I'm looking for running shoes.",
+      "I'm looking for some sneakers for running.",
+      "Yes, please. I'm looking for running shoes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-4",
+   "stage": 1,
+   "title": "Futuro con going to: tus planes",
+   "tip_es": "Usamos be going to + verbo para hablar de planes e intenciones que ya decidiste: I'm going to travel to Mexico → voy a viajar a México. También sirve para predicciones cuando ves evidencia: Look at those clouds! It's going to rain → va a llover. La estructura es am / is / are + going to + verbo base. Negativo: She isn't going to come → ella no va a venir. Pregunta: Are you going to watch the final? → ¿vas a ver la final? En conversación rápida muchas personas dicen 'gonna': I'm gonna call you. Expresiones útiles: tonight, tomorrow, next week, next year, this weekend.",
+   "vocab": [
+    {
+     "en": "going to",
+     "es": "ir a (planes)"
+    },
+    {
+     "en": "tomorrow",
+     "es": "mañana"
+    },
+    {
+     "en": "next week",
+     "es": "la próxima semana"
+    },
+    {
+     "en": "this weekend",
+     "es": "este fin de semana"
+    },
+    {
+     "en": "plan",
+     "es": "plan"
+    },
+    {
+     "en": "save money",
+     "es": "ahorrar plata"
+    },
+    {
+     "en": "move",
+     "es": "mudarse"
+    },
+    {
+     "en": "quit",
+     "es": "renunciar / dejar"
+    },
+    {
+     "en": "book",
+     "es": "reservar"
+    },
+    {
+     "en": "tonight",
+     "es": "esta noche"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Jake",
+       "en": "What are you going to do this weekend?"
+      }
+     ],
+     "you_es": "Dile que vas a visitar a tus abuelos.",
+     "accepted": [
+      "I'm going to visit my grandparents.",
+      "I am going to visit my grandparents.",
+      "I'm gonna visit my grandparents.",
+      "I'm going to visit my grandparents this weekend."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ella",
+       "en": "Are you going to watch the final tonight?"
+      }
+     ],
+     "you_es": "Dile que sí, que la vas a ver con tus amigos.",
+     "accepted": [
+      "Yes, I'm going to watch it with my friends.",
+      "Yes! I'm going to watch it with my friends.",
+      "Yes, I'm gonna watch it with my friends.",
+      "Yes, I am going to watch it with my friends."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Noah",
+       "en": "Do you have plans for next year?"
+      }
+     ],
+     "you_es": "Dile que vas a ahorrar plata para viajar a Europa.",
+     "accepted": [
+      "I'm going to save money to travel to Europe.",
+      "Yes, I'm going to save money to travel to Europe.",
+      "I'm going to save money for a trip to Europe.",
+      "I'm gonna save money to travel to Europe."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Grace",
+       "en": "Look at the sky. It's so dark!"
+      }
+     ],
+     "you_es": "Dile que sí, que va a llover.",
+     "accepted": [
+      "Yes, it's going to rain.",
+      "Yeah, it's going to rain.",
+      "Yes, it's gonna rain.",
+      "You're right. It's going to rain."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ethan",
+       "en": "Is your sister going to come to the party?"
+      }
+     ],
+     "you_es": "Dile que no, que ella no va a venir porque tiene que trabajar.",
+     "accepted": [
+      "No, she isn't going to come because she has to work.",
+      "No, she's not going to come because she has to work.",
+      "No, she isn't going to come. She has to work.",
+      "No, she's not gonna come because she has to work."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "We are going to book the hotel tomorrow",
+     "es": "Vamos a reservar el hotel mañana"
+    },
+    {
+     "type": "speak",
+     "en": "I'm going to quit my job next month.",
+     "es": "Voy a renunciar a mi trabajo el próximo mes."
+    },
+    {
+     "type": "speak",
+     "en": "They're going to move to Canada.",
+     "es": "Ellos se van a mudar a Canadá."
+    },
+    {
+     "type": "speak",
+     "en": "What are you going to cook tonight?",
+     "es": "¿Qué vas a cocinar esta noche?"
+    },
+    {
+     "type": "translate",
+     "es": "No voy a comprar el nuevo iPhone.",
+     "accepted": [
+      "I'm not going to buy the new iPhone.",
+      "I am not going to buy the new iPhone.",
+      "I'm not gonna buy the new iPhone.",
+      "I'm not going to get the new iPhone."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "She's going to start a new course.",
+     "options_es": [
+      "Ella empezó un curso nuevo.",
+      "Ella no va a empezar un curso nuevo.",
+      "Ella va a empezar un curso nuevo.",
+      "Ella quiere terminar un curso."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "My parents ___ going to sell their car.",
+     "es": "Mis papás van a vender el carro.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "go"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Are you going ___ the game tonight?",
+     "es": "¿Vas a ver el partido esta noche?",
+     "options": [
+      "watch",
+      "watching",
+      "to watching",
+      "to watch"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "I'm going to call you later.",
+     "es": "Te voy a llamar más tarde."
+    },
+    {
+     "type": "dictation",
+     "en": "It's going to be a great year.",
+     "es": "Va a ser un año muy bueno."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "He's going to play tomorrow.",
+      "He going to play tomorrow.",
+      "He's going play tomorrow.",
+      "He's going to plays tomorrow."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "A2-5",
+   "stage": 1,
+   "title": "Pedir y dar direcciones, transporte",
+   "tip_es": "Para pedir direcciones de forma amable empieza con Excuse me: Excuse me, how do I get to the station? → disculpe, ¿cómo llego a la estación? o Is there an ATM near here? Para dar direcciones usa el imperativo (el verbo solo): go straight (siga derecho), turn left / turn right (gire a la izquierda / derecha), take the second street (tome la segunda calle). Para el transporte usa by: by bus, by metro, by taxi, pero on foot (a pie). Para tiempo y distancia: How long does it take? It takes twenty minutes → se demora veinte minutos.",
+   "vocab": [
+    {
+     "en": "go straight",
+     "es": "siga derecho"
+    },
+    {
+     "en": "turn left",
+     "es": "gire a la izquierda"
+    },
+    {
+     "en": "turn right",
+     "es": "gire a la derecha"
+    },
+    {
+     "en": "corner",
+     "es": "esquina"
+    },
+    {
+     "en": "block",
+     "es": "cuadra"
+    },
+    {
+     "en": "traffic light",
+     "es": "semáforo"
+    },
+    {
+     "en": "station",
+     "es": "estación"
+    },
+    {
+     "en": "get off",
+     "es": "bajarse"
+    },
+    {
+     "en": "on foot",
+     "es": "a pie"
+    },
+    {
+     "en": "How long does it take?",
+     "es": "¿cuánto se demora?"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Tourist",
+       "en": "Excuse me, how do I get to the museum?"
+      }
+     ],
+     "you_es": "Dile que siga derecho y gire a la izquierda en el semáforo.",
+     "accepted": [
+      "Go straight and turn left at the traffic light.",
+      "Go straight, then turn left at the traffic light.",
+      "Go straight ahead and turn left at the traffic lights.",
+      "Just go straight and turn left at the traffic light."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Woman",
+       "en": "Is the station far from here?"
+      }
+     ],
+     "you_es": "Dile que no, que está a dos cuadras.",
+     "accepted": [
+      "No, it's two blocks from here.",
+      "No, it's two blocks away.",
+      "No, it's only two blocks away.",
+      "No, it is two blocks from here."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Driver",
+       "en": "Where do you want to go?"
+      }
+     ],
+     "you_es": "Dile al conductor que vas para el aeropuerto, por favor.",
+     "accepted": [
+      "To the airport, please.",
+      "I'm going to the airport, please.",
+      "The airport, please.",
+      "I want to go to the airport, please."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "How long does it take by metro?"
+      }
+     ],
+     "you_es": "Dile que se demora más o menos veinte minutos.",
+     "accepted": [
+      "It takes about twenty minutes.",
+      "It takes about 20 minutes.",
+      "About twenty minutes.",
+      "It takes around twenty minutes."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Man",
+       "en": "Excuse me, which bus goes downtown?"
+      }
+     ],
+     "you_es": "Dile que tome el bus número 10 y se baje en la tercera parada.",
+     "accepted": [
+      "Take bus number 10 and get off at the third stop.",
+      "Take the number 10 bus and get off at the third stop.",
+      "You can take bus 10 and get off at the third stop.",
+      "Take bus 10 and get off at the third stop."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Get off the bus at the next stop",
+     "es": "Bájese del bus en la próxima parada"
+    },
+    {
+     "type": "speak",
+     "en": "Turn right at the corner and go straight.",
+     "es": "Gire a la derecha en la esquina y siga derecho."
+    },
+    {
+     "type": "speak",
+     "en": "I usually go to work by metro.",
+     "es": "Normalmente voy al trabajo en metro."
+    },
+    {
+     "type": "speak",
+     "en": "Excuse me, where is the nearest pharmacy?",
+     "es": "Disculpe, ¿dónde queda la farmacia más cercana?"
+    },
+    {
+     "type": "translate",
+     "es": "¿Cómo llego al estadio?",
+     "accepted": [
+      "How do I get to the stadium?",
+      "How can I get to the stadium?",
+      "How do I get to the stadium from here?",
+      "How can I get to the stadium from here?"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "The bank is across from the church.",
+     "options_es": [
+      "El banco queda al lado de la iglesia.",
+      "El banco queda detrás de la iglesia.",
+      "El banco queda enfrente de la iglesia.",
+      "La iglesia queda enfrente del parque."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I walk to work. I go on ___.",
+     "es": "Camino al trabajo. Voy a pie.",
+     "options": [
+      "feet",
+      "foot",
+      "walk",
+      "legs"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "We usually travel ___ bus.",
+     "es": "Normalmente viajamos en bus.",
+     "options": [
+      "by",
+      "in the",
+      "with",
+      "on a"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "Take the second street on the left.",
+     "es": "Tome la segunda calle a la izquierda."
+    },
+    {
+     "type": "dictation",
+     "en": "It takes ten minutes on foot.",
+     "es": "Se demora diez minutos a pie."
+    },
+    {
+     "type": "choose",
+     "q_es": "Te perdiste. ¿Cómo pides ayuda?",
+     "options": [
+      "Excuse me, I'm losing.",
+      "Sorry me, can you help? I'm lose.",
+      "Excuse me, can you help me? I'm lost.",
+      "Excuse, you help me? I'm lost."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "A2-6",
+   "stage": 1,
+   "title": "Salud, el médico y consejos con should",
+   "tip_es": "Para decir qué te duele usa I have a + problema: I have a headache (me duele la cabeza), I have a sore throat (me duele la garganta), I have a fever (tengo fiebre). También: My back hurts → me duele la espalda. Para dar consejos usamos should + verbo base, igual para todas las personas: You should rest → deberías descansar. Negativo: shouldn't: You shouldn't drink so much coffee → no deberías tomar tanto café. Para preguntar: Should I go to the doctor? → ¿debería ir al médico? El médico pregunta: What's the matter? o How long have you felt like this?",
+   "vocab": [
+    {
+     "en": "headache",
+     "es": "dolor de cabeza"
+    },
+    {
+     "en": "sore throat",
+     "es": "dolor de garganta"
+    },
+    {
+     "en": "fever",
+     "es": "fiebre"
+    },
+    {
+     "en": "cough",
+     "es": "tos"
+    },
+    {
+     "en": "cold",
+     "es": "resfriado / gripa"
+    },
+    {
+     "en": "medicine",
+     "es": "medicamento / remedio"
+    },
+    {
+     "en": "appointment",
+     "es": "cita"
+    },
+    {
+     "en": "rest",
+     "es": "descansar"
+    },
+    {
+     "en": "hurts",
+     "es": "duele"
+    },
+    {
+     "en": "should",
+     "es": "debería"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Doctor",
+       "en": "Good morning. What's the matter?"
+      }
+     ],
+     "you_es": "Dile al médico que te duele la cabeza y tienes fiebre.",
+     "accepted": [
+      "I have a headache and a fever.",
+      "I've got a headache and a fever.",
+      "I have a headache and I have a fever.",
+      "My head hurts and I have a fever."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "I'm so tired. I only sleep five hours every night."
+      }
+     ],
+     "you_es": "Aconséjale que debería dormir más.",
+     "accepted": [
+      "You should sleep more.",
+      "You should get more sleep.",
+      "I think you should sleep more.",
+      "You should go to bed earlier."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Coworker",
+       "en": "My back hurts a lot."
+      }
+     ],
+     "you_es": "Aconséjale que debería ir al médico.",
+     "accepted": [
+      "You should go to the doctor.",
+      "You should see a doctor.",
+      "I think you should go to the doctor.",
+      "You should see the doctor."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Receptionist",
+       "en": "Hello, City Clinic. How can I help you?"
+      }
+     ],
+     "you_es": "Dile que quisieras pedir una cita con el médico.",
+     "accepted": [
+      "I'd like to make an appointment with the doctor.",
+      "I would like to make an appointment with the doctor.",
+      "I'd like to make a doctor's appointment.",
+      "I'd like an appointment with the doctor, please."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Doctor",
+       "en": "You have a bad cold. Take this medicine three times a day."
+      }
+     ],
+     "you_es": "Pregúntale si deberías quedarte en casa.",
+     "accepted": [
+      "Should I stay at home?",
+      "Should I stay home?",
+      "Should I stay at home, doctor?",
+      "Do you think I should stay at home?"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "You shouldn't eat so much fast food",
+     "es": "No deberías comer tanta comida rápida"
+    },
+    {
+     "type": "speak",
+     "en": "I have a sore throat and a cough.",
+     "es": "Me duele la garganta y tengo tos."
+    },
+    {
+     "type": "speak",
+     "en": "You should drink a lot of water.",
+     "es": "Deberías tomar mucha agua."
+    },
+    {
+     "type": "speak",
+     "en": "My stomach hurts. I feel terrible.",
+     "es": "Me duele el estómago. Me siento fatal."
+    },
+    {
+     "type": "translate",
+     "es": "No deberías trabajar cuando estás enfermo.",
+     "accepted": [
+      "You shouldn't work when you're sick.",
+      "You should not work when you are sick.",
+      "You shouldn't work when you are sick.",
+      "You shouldn't work when you're ill."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "You should take a break.",
+     "options_es": [
+      "Tienes que tomar un descanso.",
+      "No deberías tomar un descanso.",
+      "Tomaste un descanso.",
+      "Deberías tomar un descanso."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "You ___ go to bed late. You have an exam tomorrow.",
+     "es": "No deberías acostarte tarde. Tienes un examen mañana.",
+     "options": [
+      "shouldn't",
+      "should",
+      "don't should",
+      "not should"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "I have a terrible ___. My head hurts.",
+     "es": "Tengo un dolor de cabeza terrible. Me duele la cabeza.",
+     "options": [
+      "stomach",
+      "fever",
+      "backache",
+      "headache"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "I have a bad cold.",
+     "es": "Tengo una gripa fuerte."
+    },
+    {
+     "type": "dictation",
+     "en": "Should I take this medicine?",
+     "es": "¿Debería tomar este remedio?"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "She should to see a doctor.",
+      "She should see a doctor.",
+      "She shoulds see a doctor.",
+      "She should sees a doctor."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "A2-7",
+   "stage": 2,
+   "title": "Pasado continuo: contar una historia",
+   "tip_es": "El pasado continuo describe algo que estaba pasando en un momento del pasado: was / were + verbo con -ing. I was sleeping at midnight → a medianoche estaba durmiendo. Se usa mucho para poner la escena de una historia: It was raining and everybody was waiting for the bus. Lo más útil es combinarlo con el pasado simple: la acción larga va en pasado continuo y la interrupción en pasado simple. I was watching TV when the lights went out → estaba viendo tele cuando se fue la luz. While significa 'mientras': While I was cooking, my phone rang.",
+   "vocab": [
+    {
+     "en": "was sleeping",
+     "es": "estaba durmiendo"
+    },
+    {
+     "en": "were waiting",
+     "es": "estaban esperando"
+    },
+    {
+     "en": "while",
+     "es": "mientras"
+    },
+    {
+     "en": "when",
+     "es": "cuando"
+    },
+    {
+     "en": "suddenly",
+     "es": "de repente"
+    },
+    {
+     "en": "rang",
+     "es": "sonó"
+    },
+    {
+     "en": "happened",
+     "es": "pasó / ocurrió"
+    },
+    {
+     "en": "the lights went out",
+     "es": "se fue la luz"
+    },
+    {
+     "en": "fell",
+     "es": "se cayó"
+    },
+    {
+     "en": "at that moment",
+     "es": "en ese momento"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Last Friday I had a crazy night. I was walking home from work and it was raining a lot. Suddenly my phone rang. It was my friend Laura. She was waiting for me at a restaurant! I completely forgot about our dinner. I ran there, but when I arrived, she was paying the bill. She wasn't angry, though. We laughed a lot and ordered dessert.",
+     "q": "Why was Laura at the restaurant?",
+     "options": [
+      "She was waiting for the writer.",
+      "She was working there.",
+      "She was celebrating her birthday.",
+      "She was hiding from the rain."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "It was the World Cup final. My whole family was watching the game at my uncle's house. My cousins were singing, my grandmother was cooking empanadas and my dad was very nervous. In the last minute, while everybody was shouting, the lights went out! We missed the winning goal. We only heard the neighbors celebrating. My dad still talks about that night.",
+     "q": "What happened in the last minute?",
+     "options": [
+      "The grandmother fell.",
+      "The dad left the house.",
+      "The cousins stopped singing.",
+      "The lights went out."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "I met my wife in a strange way. I was traveling to Bogotá by plane and I was reading a book about football. The woman next to me was reading the same book! We started talking and we didn't stop for the whole trip. When the plane landed, we were already planning our first date. Two years later, we got married in Villa de Leyva.",
+     "q": "What was the woman doing?",
+     "options": [
+      "Sleeping on the plane.",
+      "Watching a football game.",
+      "Reading the same book.",
+      "Talking on the phone."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Estaba cocinando cuando llegaste.",
+     "accepted": [
+      "I was cooking when you arrived.",
+      "I was cooking when you came.",
+      "I was cooking when you got here.",
+      "I was cooking when you got home."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "¿Qué estaban haciendo ustedes a las ocho?",
+     "accepted": [
+      "What were you doing at eight?",
+      "What were you doing at 8?",
+      "What were you guys doing at eight?",
+      "What were you doing at eight o'clock?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I was taking a shower when the phone rang.",
+     "es": "Me estaba bañando cuando sonó el teléfono."
+    },
+    {
+     "type": "speak",
+     "en": "While we were driving, it started to rain.",
+     "es": "Mientras manejábamos, empezó a llover."
+    },
+    {
+     "type": "speak",
+     "en": "What were you doing last night at ten?",
+     "es": "¿Qué estabas haciendo anoche a las diez?"
+    },
+    {
+     "type": "fill",
+     "en_blank": "They ___ playing video games when I arrived.",
+     "es": "Estaban jugando videojuegos cuando llegué.",
+     "options": [
+      "was",
+      "were",
+      "are",
+      "did"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "She was running when she ___.",
+     "es": "Ella estaba corriendo cuando se cayó.",
+     "options": [
+      "was fall",
+      "falls",
+      "falling",
+      "fell"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "It was raining all day.",
+     "es": "Estuvo lloviendo todo el día."
+    },
+    {
+     "type": "dictation",
+     "en": "I was sleeping when you called.",
+     "es": "Estaba durmiendo cuando llamaste."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "I was watching TV when the lights went out.",
+      "I watched TV when the lights were going out.",
+      "I was watch TV when the lights went out.",
+      "I were watching TV when the lights went out."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa 'while'?",
+     "options": [
+      "cuando de repente",
+      "después",
+      "todavía",
+      "mientras"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "We were waiting for the bus for an hour.",
+     "options_es": [
+      "Vamos a esperar el bus una hora.",
+      "Estuvimos esperando el bus durante una hora.",
+      "Esperamos el bus hace una hora.",
+      "Estábamos en el bus durante una hora."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "He was talking on the phone while he was driving",
+     "es": "Él estaba hablando por teléfono mientras manejaba"
+    }
+   ]
+  },
+  {
+   "id": "A2-8",
+   "stage": 2,
+   "title": "Present perfect: experiencias (ever / never)",
+   "tip_es": "El present perfect sirve para hablar de experiencias de tu vida sin decir cuándo: have / has + participio. I have been to Mexico → he estado en México. Muchos participios son como el pasado (worked, bought), pero otros cambian: be → been, see → seen, eat → eaten, do → done. Para preguntar por experiencias usa ever: Have you ever tried sushi? → ¿alguna vez has probado el sushi? Para decir 'nunca' usa never: I've never seen snow → nunca he visto nieve. Ojo: si dices cuándo pasó (yesterday, in 2019), usa el pasado simple: I went to Mexico in 2019.",
+   "vocab": [
+    {
+     "en": "have you ever",
+     "es": "¿alguna vez has...?"
+    },
+    {
+     "en": "never",
+     "es": "nunca"
+    },
+    {
+     "en": "been to",
+     "es": "estado en (un lugar)"
+    },
+    {
+     "en": "tried",
+     "es": "probado"
+    },
+    {
+     "en": "seen",
+     "es": "visto"
+    },
+    {
+     "en": "eaten",
+     "es": "comido"
+    },
+    {
+     "en": "met",
+     "es": "conocido (a alguien)"
+    },
+    {
+     "en": "flown",
+     "es": "volado"
+    },
+    {
+     "en": "once",
+     "es": "una vez"
+    },
+    {
+     "en": "twice",
+     "es": "dos veces"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Have you ever been to a Bad Bunny concert? I have, and it was incredible. I've been to many concerts in my life, but this was the best. I've also seen Shakira twice and Karol G once. But I've never seen a rock band live. My brother says I should go to Rock al Parque this year. Maybe I will!",
+     "q": "What kind of concert has the writer never been to?",
+     "options": [
+      "A Bad Bunny concert.",
+      "A Shakira concert.",
+      "A Karol G concert.",
+      "A rock concert."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "My grandmother is 82 and she has done so many things. She has lived in three countries and she has learned to speak French and Italian. She has never flown in a plane because she's afraid, so she always travels by ship. Last year she tried sushi for the first time. She said it was delicious! Now she wants to try Korean food.",
+     "q": "Why has the grandmother never flown?",
+     "options": [
+      "She is afraid.",
+      "It's too expensive.",
+      "She gets sick.",
+      "She doesn't have a passport."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Hi everyone! I'm Andrés and I'm a gamer. I've played video games since I was six. I've finished every Zelda game, and I've won two small online tournaments. I've never met a famous streamer, but I've talked to some of them online. My dream is to go to a big gaming event in Japan. I've never been to Asia.",
+     "q": "What has Andrés done?",
+     "options": [
+      "He has met a famous streamer.",
+      "He has been to Japan.",
+      "He has never played Zelda.",
+      "He has won two online tournaments."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "¿Alguna vez has visto nieve?",
+     "accepted": [
+      "Have you ever seen snow?",
+      "Have you seen snow?",
+      "Have you ever seen the snow?",
+      "Have you ever seen snow before?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Nunca he comido sushi.",
+     "accepted": [
+      "I've never eaten sushi.",
+      "I have never eaten sushi.",
+      "I've never had sushi.",
+      "I've never tried sushi.",
+      "I have never tried sushi."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I've been to Cartagena twice.",
+     "es": "He estado en Cartagena dos veces."
+    },
+    {
+     "type": "speak",
+     "en": "Have you ever met a famous person?",
+     "es": "¿Alguna vez has conocido a una persona famosa?"
+    },
+    {
+     "type": "speak",
+     "en": "She has never flown in a plane.",
+     "es": "Ella nunca ha volado en avión."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Have you ___ tried arepa de huevo?",
+     "es": "¿Alguna vez has probado la arepa de huevo?",
+     "options": [
+      "never",
+      "already",
+      "ever",
+      "yet"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "My brother has ___ to the United States three times.",
+     "es": "Mi hermano ha estado en Estados Unidos tres veces.",
+     "options": [
+      "gone",
+      "was",
+      "been",
+      "be"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "I've never seen that movie.",
+     "es": "Nunca he visto esa película."
+    },
+    {
+     "type": "dictation",
+     "en": "Has she ever been to Europe?",
+     "es": "¿Ella alguna vez ha estado en Europa?"
+    },
+    {
+     "type": "choose",
+     "q_es": "Ya dijiste cuándo pasó. ¿Cuál es correcto?",
+     "options": [
+      "I have seen that movie last week.",
+      "I saw that movie last week.",
+      "I have saw that movie last week.",
+      "I've seeing that movie last week."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el participio de 'eat'?",
+     "options": [
+      "eaten",
+      "ate",
+      "eated",
+      "eat"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "We've never lost a game this year.",
+     "options_es": [
+      "Perdimos un partido este año.",
+      "No hemos perdido ningún partido este año.",
+      "Nunca hemos ganado un partido este año.",
+      "No vamos a perder ningún partido este año."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "Have you ever played this video game",
+     "es": "¿Alguna vez has jugado este videojuego?"
+    }
+   ]
+  },
+  {
+   "id": "A2-9",
+   "stage": 2,
+   "title": "Mensajes y correos informales",
+   "tip_es": "Un mensaje o correo informal a un amigo es corto y relajado. Para empezar: Hi Ana!, Hey guys! o Dear Ana (un poco más formal). Luego una frase amable: How are you? Hope you're doing well → espero que estés bien. Para el motivo: I'm writing to tell you... o Just a quick message to... Para invitar: Do you want to...? o Why don't we...? Para despedirte: See you soon!, Take care (cuídate), Talk soon, Love (con familia y amigos cercanos). En chats se usan abreviaturas como btw (by the way, por cierto), lol (me muero de risa) y thx (gracias), pero no en correos de trabajo.",
+   "vocab": [
+    {
+     "en": "Hope you're doing well",
+     "es": "espero que estés bien"
+    },
+    {
+     "en": "by the way",
+     "es": "por cierto"
+    },
+    {
+     "en": "Take care",
+     "es": "cuídate"
+    },
+    {
+     "en": "See you soon",
+     "es": "nos vemos pronto"
+    },
+    {
+     "en": "Let me know",
+     "es": "avísame"
+    },
+    {
+     "en": "Just a quick message",
+     "es": "solo un mensajito"
+    },
+    {
+     "en": "Guess what?",
+     "es": "¿adivina qué?"
+    },
+    {
+     "en": "Can't wait!",
+     "es": "¡no veo la hora!"
+    },
+    {
+     "en": "invite",
+     "es": "invitar"
+    },
+    {
+     "en": "reply",
+     "es": "responder"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Hi Sofi! Hope you're doing well. Guess what? I got the job at the tech company! I start next Monday. I'm so excited but also a little nervous. Do you want to celebrate on Saturday? We could go to that new Peruvian restaurant in Chapinero. Let me know if you're free. Btw, say hi to your mom for me! Love, Caro",
+     "q": "Why is Caro writing?",
+     "options": [
+      "To share good news and invite Sofi to celebrate.",
+      "To ask Sofi for a job.",
+      "To say she can't go on Saturday.",
+      "To recommend a Peruvian chef."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Hey Mateo, just a quick message. I'm so sorry, but I can't come to your birthday party tonight. My little brother is sick and my parents are working late, so I have to stay with him. I bought you a present, though! I'm going to give it to you tomorrow at work. I hope you like it. Have a great night. Talk soon, Juli",
+     "q": "Why can't Juli go to the party?",
+     "options": [
+      "She has to stay with her sick brother.",
+      "She is sick.",
+      "She has to work late.",
+      "She didn't buy a present."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Dear Aunt Marta, thank you so much for the beautiful shirt you sent for my birthday! It fits perfectly and the color is great. We had a small party at home with pizza and a cake. Everybody asked about you. When are you going to visit us in Cali? We really miss you, and Mom wants to cook her famous sancocho for you. Take care, Andrés",
+     "q": "What did Aunt Marta send?",
+     "options": [
+      "A shirt.",
+      "A cake.",
+      "A pizza.",
+      "A plane ticket."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "Espero que estés bien. ¡Nos vemos pronto!",
+     "accepted": [
+      "Hope you're doing well. See you soon!",
+      "I hope you're well. See you soon!",
+      "I hope you're doing well. See you soon!",
+      "Hope you're well. See you soon!"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Por cierto, ¿quieres ir a cine el viernes?",
+     "accepted": [
+      "By the way, do you want to go to the movies on Friday?",
+      "Btw, do you want to go to the movies on Friday?",
+      "By the way, do you want to see a movie on Friday?",
+      "By the way, do you wanna go to the movies on Friday?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Just a quick message to say thank you.",
+     "es": "Solo un mensajito para darte las gracias."
+    },
+    {
+     "type": "speak",
+     "en": "Let me know if you can come.",
+     "es": "Avísame si puedes venir."
+    },
+    {
+     "type": "speak",
+     "en": "Guess what? I'm going to Spain in May!",
+     "es": "¿Adivina qué? ¡Me voy para España en mayo!"
+    },
+    {
+     "type": "fill",
+     "en_blank": "Hi Laura! Hope you're doing ___.",
+     "es": "¡Hola, Laura! Espero que estés bien.",
+     "options": [
+      "goodly",
+      "fine to",
+      "better than",
+      "well"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Take ___ and talk soon!",
+     "es": "¡Cuídate y hablamos pronto!",
+     "options": [
+      "time",
+      "easy",
+      "care",
+      "a care"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "Thanks for your message.",
+     "es": "Gracias por tu mensaje."
+    },
+    {
+     "type": "dictation",
+     "en": "Can't wait to see you!",
+     "es": "¡No veo la hora de verte!"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es una buena despedida para un amigo?",
+     "options": [
+      "Yours faithfully,",
+      "To whom it may concern,",
+      "See you soon!",
+      "Dear Sir or Madam,"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa 'btw' en un chat?",
+     "options": [
+      "por cierto",
+      "entre semana",
+      "te veo después",
+      "gracias otra vez"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "Sorry for the late reply.",
+     "options_es": [
+      "Perdón por llegar tarde.",
+      "Perdón por responder tarde.",
+      "Gracias por tu respuesta.",
+      "Perdón, no puedo responder."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "Do you want to come to my house on Sunday",
+     "es": "¿Quieres venir a mi casa el domingo?"
+    }
+   ]
+  }
+ ],
+ "chismes": [
+  {
+   "topic": "Series y cine",
+   "title": "El dibujo secreto de Titanic",
+   "text": "Okay, so... I've got some tea for you. Remember the famous scene in Titanic when Jack draws Rose? Well, Leonardo DiCaprio didn't draw that picture. The director, James Cameron, drew it himself! And in the close-up shots of Jack's hands, those are Cameron's hands too. Crazy, right? The movie came out in 1997 and it was a monster hit. It won eleven Oscars, including Best Picture, and for years it was the highest-grossing movie in history. But fans are still angry about one thing: that door. Was there really no space for Jack? People are still fighting about it online.",
+   "es": "Bueno, te tengo un chisme. ¿Te acuerdas de la escena famosa de Titanic cuando Jack dibuja a Rose? Pues Leonardo DiCaprio no hizo ese dibujo. ¡Lo hizo el director, James Cameron, él mismo! Y en los primeros planos de las manos de Jack, esas también son las manos de Cameron. Una locura, ¿no? La película salió en 1997 y fue un éxito tremendo. Ganó once premios Óscar, incluido Mejor Película, y durante años fue la película más taquillera de la historia. Pero los fans siguen bravos por una cosa: esa puerta. ¿De verdad no había espacio para Jack? La gente todavía pelea por eso en internet.",
+   "keywords": [
+    {
+     "en": "draws",
+     "es": "dibuja"
+    },
+    {
+     "en": "drew it himself",
+     "es": "lo dibujó él mismo"
+    },
+    {
+     "en": "close-up shots",
+     "es": "primeros planos"
+    },
+    {
+     "en": "monster hit",
+     "es": "éxito tremendo"
+    },
+    {
+     "en": "highest-grossing movie",
+     "es": "película más taquillera"
+    },
+    {
+     "en": "that door",
+     "es": "esa puerta"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Quién dibujó a Rose en la película?",
+     "options": [
+      "James Cameron.",
+      "Leonardo DiCaprio.",
+      "Kate Winslet.",
+      "A famous painter."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuántos premios Óscar ganó Titanic?",
+     "options": [
+      "Seven.",
+      "Two.",
+      "Twelve.",
+      "Eleven."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "The director, James Cameron, drew it himself!",
+     "q": "Who made the drawing?",
+     "options": [
+      "Leonardo DiCaprio.",
+      "A fan.",
+      "Rose.",
+      "The director."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Titanic won eleven Oscars, including Best Picture.",
+     "es": "Titanic ganó once premios Óscar, incluido Mejor Película."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Do you think there was space for Jack on the door?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que sí, que crees que había espacio para los dos.",
+     "accepted": [
+      "Yes, I think there was space for both of them.",
+      "Yes! I think there was room for both of them.",
+      "I think there was space for both.",
+      "Yes, there was definitely space for both of them."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Negocios y plata",
+   "title": "Las pizzas más caras de la historia",
+   "text": "Okay, so... I've got some tea for you. Have you heard about the most expensive pizzas in history? On May 22, 2010, a programmer in Florida called Laszlo Hanyecz wanted to try something new. He offered 10,000 bitcoins to anyone who could get him two pizzas. Someone accepted, ordered two Papa John's pizzas and sent them to his house. At that time, those bitcoins were worth about forty dollars. Years later, they were worth hundreds of millions of dollars! Today crypto fans celebrate May 22 as Bitcoin Pizza Day. Can you imagine eating the most expensive dinner ever and not knowing it?",
+   "es": "Bueno, te tengo un chisme. ¿Has oído de las pizzas más caras de la historia? El 22 de mayo de 2010, un programador en Florida llamado Laszlo Hanyecz quiso probar algo nuevo. Ofreció 10.000 bitcoins a quien le consiguiera dos pizzas. Alguien aceptó, pidió dos pizzas de Papa John's y se las mandó a la casa. En ese momento, esos bitcoins valían unos cuarenta dólares. ¡Años después valían cientos de millones de dólares! Hoy los fans de las criptomonedas celebran el 22 de mayo como el Día de la Pizza Bitcoin. ¿Te imaginas comerte la cena más cara de la historia sin saberlo?",
+   "keywords": [
+    {
+     "en": "most expensive",
+     "es": "más caras"
+    },
+    {
+     "en": "programmer",
+     "es": "programador"
+    },
+    {
+     "en": "offered",
+     "es": "ofreció"
+    },
+    {
+     "en": "accepted",
+     "es": "aceptó"
+    },
+    {
+     "en": "were worth",
+     "es": "valían"
+    },
+    {
+     "en": "hundreds of millions",
+     "es": "cientos de millones"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuántos bitcoins pagó Laszlo por las pizzas?",
+     "options": [
+      "10,000.",
+      "100.",
+      "40.",
+      "1,000,000."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué se celebra el 22 de mayo?",
+     "options": [
+      "World Pizza Day.",
+      "Laszlo's birthday.",
+      "The first bitcoin.",
+      "Bitcoin Pizza Day."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "At that time, those bitcoins were worth about forty dollars.",
+     "q": "How much were the bitcoins worth in 2010?",
+     "options": [
+      "Hundreds of millions of dollars.",
+      "Ten thousand dollars.",
+      "Nothing.",
+      "About forty dollars."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "He paid ten thousand bitcoins for two pizzas.",
+     "es": "Pagó diez mil bitcoins por dos pizzas."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Should Laszlo feel bad about those pizzas?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que no, que él no sabía y que fue parte de la historia.",
+     "accepted": [
+      "No, he didn't know. He was part of history.",
+      "No, because he didn't know. It was part of history.",
+      "I don't think so. He didn't know and he made history.",
+      "No, he didn't know it. It's part of history now."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Farándula",
+   "title": "La canción de Shakira con Bizarrap",
+   "text": "Okay, so... I've got some tea for you. In January 2023, Shakira released a song with the Argentinian producer Bizarrap, and the internet went crazy. The song was about her breakup with the football player Gerard Piqué. She talked about a Ferrari and a Twingo, and a Rolex and a Casio. The video got more than sixty million views on YouTube in just one day, and the song broke several Guinness World Records. Even the brands answered: Casio and Twingo made jokes on social media. One line became famous everywhere: women don't cry anymore, women make money.",
+   "es": "Bueno, te tengo un chisme. En enero de 2023, Shakira lanzó una canción con el productor argentino Bizarrap y el internet enloqueció. La canción hablaba de su ruptura con el futbolista Gerard Piqué. Habló de un Ferrari y un Twingo, y de un Rolex y un Casio. El video tuvo más de sesenta millones de reproducciones en YouTube en un solo día, y la canción rompió varios récords Guinness. Hasta las marcas respondieron: Casio y Twingo hicieron chistes en redes sociales. Una frase se hizo famosa en todas partes: las mujeres ya no lloran, las mujeres facturan.",
+   "keywords": [
+    {
+     "en": "released",
+     "es": "lanzó"
+    },
+    {
+     "en": "went crazy",
+     "es": "enloqueció"
+    },
+    {
+     "en": "breakup",
+     "es": "ruptura"
+    },
+    {
+     "en": "views",
+     "es": "reproducciones"
+    },
+    {
+     "en": "broke",
+     "es": "rompió"
+    },
+    {
+     "en": "social media",
+     "es": "redes sociales"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Con quién hizo Shakira la canción?",
+     "options": [
+      "Piqué.",
+      "Karol G.",
+      "Bad Bunny.",
+      "Bizarrap."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿De qué hablaba la canción?",
+     "options": [
+      "Her new Ferrari.",
+      "Her life in Barranquilla.",
+      "A football final.",
+      "Her breakup with Gerard Piqué."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "The video got more than sixty million views on YouTube in just one day.",
+     "q": "How many views did the video get in one day?",
+     "options": [
+      "About six million.",
+      "Sixteen million.",
+      "One million.",
+      "More than sixty million."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Women don't cry anymore. Women make money.",
+     "es": "Las mujeres ya no lloran. Las mujeres facturan."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Was it a good idea to write a song about her ex?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que sí, que la música es una buena forma de expresar sentimientos.",
+     "accepted": [
+      "Yes, music is a good way to express feelings.",
+      "Yes, I think music is a good way to express your feelings.",
+      "Yes! Music is a great way to express feelings.",
+      "I think so. Music is a good way to express feelings."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Comida",
+   "title": "La ensalada César no es de Italia",
+   "text": "Okay, so... I've got some tea for you. Do you think Caesar salad comes from Italy or from Julius Caesar? Wrong! According to his family, it was created in Tijuana, Mexico, in 1924 by an Italian immigrant called Caesar Cardini. He had a restaurant there. Many Americans crossed the border to eat and drink, because alcohol was illegal in the United States at that time. One busy day, the kitchen didn't have much food left, so Cardini mixed lettuce, cheese, eggs, lemon and bread. People loved it! Today you can find Caesar salad on menus all over the world.",
+   "es": "Bueno, te tengo un chisme. ¿Crees que la ensalada César viene de Italia o de Julio César? ¡Error! Según su familia, la creó en Tijuana, México, en 1924 un inmigrante italiano llamado César Cardini. Tenía un restaurante allá. Muchos estadounidenses cruzaban la frontera para comer y beber, porque el alcohol era ilegal en Estados Unidos en esa época. Un día de mucho trabajo, en la cocina no quedaba mucha comida, entonces Cardini mezcló lechuga, queso, huevos, limón y pan. ¡A la gente le encantó! Hoy puedes encontrar la ensalada César en las cartas de todo el mundo.",
+   "keywords": [
+    {
+     "en": "comes from",
+     "es": "viene de"
+    },
+    {
+     "en": "According to",
+     "es": "según"
+    },
+    {
+     "en": "immigrant",
+     "es": "inmigrante"
+    },
+    {
+     "en": "crossed the border",
+     "es": "cruzaban la frontera"
+    },
+    {
+     "en": "illegal",
+     "es": "ilegal"
+    },
+    {
+     "en": "lettuce",
+     "es": "lechuga"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Dónde se creó la ensalada César, según la familia de Cardini?",
+     "options": [
+      "In Rome, Italy.",
+      "In New York.",
+      "In Tijuana, Mexico.",
+      "In Madrid, Spain."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Por qué muchos estadounidenses iban a Tijuana?",
+     "options": [
+      "Food was free in Mexico.",
+      "They wanted to meet Julius Caesar.",
+      "Alcohol was illegal in the United States.",
+      "Cardini was a famous actor."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Many Americans crossed the border to eat and drink, because alcohol was illegal in the United States at that time.",
+     "q": "Why did Americans cross the border?",
+     "options": [
+      "To eat and drink.",
+      "To work in restaurants.",
+      "To buy lettuce.",
+      "To visit family."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Caesar salad was created in Tijuana, Mexico.",
+     "es": "La ensalada César se creó en Tijuana, México."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Have you ever tried Caesar salad? Do you like it?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que sí, que la has probado y te encanta.",
+     "accepted": [
+      "Yes, I've tried it and I love it.",
+      "Yes, I have. I love it!",
+      "Yes, I've tried it. I really love it.",
+      "Yes, I have tried it and I love it."
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "items": [
+   {
+    "type": "listen",
+    "en": "I didn't go to the party because I was sick.",
+    "options_es": [
+     "No fui a la fiesta porque estaba enfermo.",
+     "Fui a la fiesta aunque estaba enfermo.",
+     "No voy a ir a la fiesta porque estoy enfermo.",
+     "No fui a la fiesta porque estaba cansado."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "en": "Have you ever been to Brazil?",
+    "options_es": [
+     "¿Vas a ir a Brasil?",
+     "¿Estuviste en Brasil el año pasado?",
+     "¿Alguna vez has estado en Brasil?",
+     "¿Nunca has estado en Brasil?"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "Turn left at the second traffic light.",
+    "options_es": [
+     "Gire a la derecha en el segundo semáforo.",
+     "Gire a la izquierda en la segunda esquina.",
+     "Gire a la izquierda en el segundo semáforo.",
+     "Siga derecho hasta el segundo semáforo."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "read",
+    "text": "Hi Pablo! Guess what? I'm going to move to Medellín next month. I found a new job there. The apartment is smaller than my place in Bogotá, but it's cheaper and the weather is much better. I was looking for a new job for a year! Have you ever been to Medellín? You should visit me. Take care, Dani",
+    "q": "Why is Dani moving to Medellín?",
+    "options": [
+     "The apartment is bigger.",
+     "Dani's family lives there.",
+     "Pablo lives there.",
+     "Dani found a new job there."
+    ],
+    "answer": 3
+   },
+   {
+    "type": "read",
+    "text": "Yesterday was a strange day. While I was waiting for the metro, a man started singing really loudly. Everybody was looking at him. Then I saw a famous actor in the same train car! I've never been so close to a celebrity. I wanted to take a photo, but my phone battery was dead. I told all my friends, but nobody believes me now.",
+    "q": "Why didn't the writer take a photo?",
+    "options": [
+     "The actor said no.",
+     "The phone battery was dead.",
+     "The man was singing.",
+     "The train was too crowded."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "This phone is ___ than the old one.",
+    "es": "Este celular es más caro que el viejo.",
+    "options": [
+     "expensiver",
+     "most expensive",
+     "more expensive",
+     "more expensiver"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "fill",
+    "en_blank": "You ___ drink more water. It's very hot.",
+    "es": "Deberías tomar más agua. Hace mucho calor.",
+    "options": [
+     "should to",
+     "shoulds",
+     "are should",
+     "should"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "How ___ people came to the concert?",
+    "es": "¿Cuántas personas vinieron al concierto?",
+    "options": [
+     "much",
+     "lot",
+     "more",
+     "many"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "translate",
+    "es": "Estaba viendo el partido cuando se fue la luz.",
+    "accepted": [
+     "I was watching the game when the lights went out.",
+     "I was watching the match when the lights went out.",
+     "I was watching the game when the power went out.",
+     "I was watching the match when the power went out."
+    ]
+   },
+   {
+    "type": "dialog",
+    "context": [
+     {
+      "who": "Shop assistant",
+      "en": "These sneakers are on sale today."
+     }
+    ],
+    "you_es": "Pregunta cuánto valen y si puedes pagar con tarjeta.",
+    "accepted": [
+     "How much are they? Can I pay by card?",
+     "How much are they? Can I pay with a card?",
+     "How much are they, and can I pay by card?",
+     "How much do they cost? Can I pay by credit card?"
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "We're going to travel to Cartagena next week.",
+    "es": "Vamos a viajar a Cartagena la próxima semana."
+   },
+   {
+    "type": "write",
+    "task_es": "Escríbele un mensaje informal a un amigo: cuéntale qué hiciste el fin de semana pasado (pasado simple) y qué vas a hacer el próximo (going to). Despídete de forma amigable.",
+    "min_words": 40,
+    "model": "Hi Juan! How are you? Last weekend I went to a concert with my sister. It was amazing and we danced all night. On Sunday I stayed at home and watched a series. Next weekend I'm going to visit my grandparents in Tunja. Do you want to come? Let me know. Take care!"
+   }
+  ]
+ }
+}

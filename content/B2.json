@@ -1,0 +1,2333 @@
+{
+ "level": "B2",
+ "units": [
+  {
+   "id": "B2-1",
+   "stage": 0,
+   "title": "Tercer condicional y condicionales mixtos",
+   "tip_es": "El tercer condicional habla de un pasado imaginario y su consecuencia en el pasado: If + had + participio, would have + participio. If I had studied, I would have passed → si hubiera estudiado, habría pasado. Los condicionales mixtos combinan tiempos: un pasado imaginario con un resultado en el presente (If I had taken that job, I would be rich now → si hubiera aceptado ese trabajo, ahora sería rico) o una condición presente con un resultado pasado (If I were more organized, I wouldn't have missed the flight → si fuera más organizado, no habría perdido el vuelo). Al hablar se contrae mucho: I'd have, I would've.",
+   "vocab": [
+    {
+     "en": "regret",
+     "es": "arrepentirse"
+    },
+    {
+     "en": "miss",
+     "es": "perder / dejar pasar"
+    },
+    {
+     "en": "opportunity",
+     "es": "oportunidad"
+    },
+    {
+     "en": "on time",
+     "es": "a tiempo"
+    },
+    {
+     "en": "turn down",
+     "es": "rechazar"
+    },
+    {
+     "en": "by now",
+     "es": "a estas alturas"
+    },
+    {
+     "en": "otherwise",
+     "es": "de lo contrario"
+    },
+    {
+     "en": "luckily",
+     "es": "por suerte"
+    },
+    {
+     "en": "make it",
+     "es": "lograrlo / llegar a tiempo"
+    },
+    {
+     "en": "have known",
+     "es": "haber sabido"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "If I had left earlier, I wouldn't have missed the flight.",
+     "options_es": [
+      "Si saliera más temprano, no perdería el vuelo.",
+      "Como salí temprano, no perdí el vuelo.",
+      "Si hubiera salido más temprano, no habría perdido el vuelo.",
+      "Si salgo más temprano, no pierdo el vuelo."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "If she hadn't moved to London, she wouldn't be a famous chef now.",
+     "options_es": [
+      "Si no se hubiera mudado a Londres, ahora no sería una chef famosa.",
+      "Si no se muda a Londres, no será una chef famosa.",
+      "Si no se mudara a Londres, no sería una chef famosa.",
+      "Como no se mudó a Londres, no es una chef famosa."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta?",
+     "options": [
+      "If I had known, I will tell you.",
+      "If I would have known, I had told you.",
+      "If I had known, I would have told you.",
+      "If I have known, I would told you."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Condicional mixto: 'Si hubiera estudiado ingeniería, ahora ganaría más.'",
+     "options": [
+      "If I had studied engineering, I would earn more now.",
+      "If I had studied engineering, I would have earn more now.",
+      "If I would have studied engineering, I earn more now.",
+      "If I studied engineering, I would have earned more now."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "If we ___ the penalty, we would have won the final.",
+     "es": "Si hubiéramos metido el penal, habríamos ganado la final.",
+     "options": [
+      "would score",
+      "scored",
+      "had scored",
+      "have scored"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I would have called you if I ___ your number.",
+     "es": "Te habría llamado si hubiera tenido tu número.",
+     "options": [
+      "have",
+      "would have",
+      "had had",
+      "has had"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "If he weren't so lazy, he ___ the job last year.",
+     "es": "Si no fuera tan perezoso, habría conseguido el trabajo el año pasado.",
+     "options": [
+      "would have gotten",
+      "will get",
+      "had gotten",
+      "would get"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "We would have won if the referee had been fair",
+     "es": "Habríamos ganado si el árbitro hubiera sido justo."
+    },
+    {
+     "type": "order",
+     "en": "If I had saved money I'd be in Europe now",
+     "es": "Si hubiera ahorrado plata, ahora estaría en Europa."
+    },
+    {
+     "type": "speak",
+     "en": "If I'd known about the party, I would've come.",
+     "es": "Si hubiera sabido de la fiesta, habría venido."
+    },
+    {
+     "type": "speak",
+     "en": "If she hadn't turned down that offer, she'd be a millionaire by now.",
+     "es": "Si no hubiera rechazado esa oferta, a estas alturas sería millonaria."
+    },
+    {
+     "type": "speak",
+     "en": "What would you have done if you'd lost your passport?",
+     "es": "¿Qué habrías hecho si hubieras perdido el pasaporte?"
+    },
+    {
+     "type": "dictation",
+     "en": "I wouldn't have bought it if I'd seen the reviews.",
+     "es": "No lo habría comprado si hubiera visto las reseñas."
+    },
+    {
+     "type": "dictation",
+     "en": "If we had taken a taxi, we'd be there by now.",
+     "es": "Si hubiéramos cogido un taxi, ya estaríamos allá."
+    },
+    {
+     "type": "translate",
+     "es": "Si no hubiera conocido a mi esposa, no viviría en Cali.",
+     "accepted": [
+      "If I hadn't met my wife, I wouldn't live in Cali.",
+      "If I hadn't met my wife, I wouldn't be living in Cali.",
+      "If I had not met my wife, I would not live in Cali.",
+      "If I hadn't met my wife, I wouldn't live in Cali now."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mariana",
+       "en": "I can't believe I failed the exam by two points."
+      },
+      {
+       "who": "Mariana",
+       "en": "I went out partying the night before."
+      }
+     ],
+     "you_es": "Dile que si no hubiera salido, probablemente habría pasado.",
+     "accepted": [
+      "If you hadn't gone out, you probably would have passed.",
+      "If you hadn't gone out, you'd probably have passed.",
+      "If you hadn't gone out, you would probably have passed.",
+      "You'd probably have passed if you hadn't gone out."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-2",
+   "stage": 0,
+   "title": "Wish / if only: deseos y arrepentimientos",
+   "tip_es": "Para deseos sobre el presente usa wish o if only + pasado simple: I wish I had more time → ojalá tuviera más tiempo. Para arrepentimientos sobre el pasado usa wish + past perfect: I wish I had studied more → ojalá hubiera estudiado más. Para quejarte de algo que otra persona hace y que quieres que cambie, usa wish + would: I wish you would stop texting while we eat → ojalá dejaras de chatear mientras comemos. If only es más dramático: If only I hadn't said that! → ¡si tan solo no hubiera dicho eso! Con be se prefiere were: I wish I were taller.",
+   "vocab": [
+    {
+     "en": "wish",
+     "es": "desear / ojalá"
+    },
+    {
+     "en": "if only",
+     "es": "si tan solo"
+    },
+    {
+     "en": "regret",
+     "es": "arrepentimiento"
+    },
+    {
+     "en": "I'd rather",
+     "es": "preferiría"
+    },
+    {
+     "en": "should have",
+     "es": "debería haber"
+    },
+    {
+     "en": "it's high time",
+     "es": "ya es hora"
+    },
+    {
+     "en": "annoying",
+     "es": "molesto / fastidioso"
+    },
+    {
+     "en": "complain",
+     "es": "quejarse"
+    },
+    {
+     "en": "deep down",
+     "es": "en el fondo"
+    },
+    {
+     "en": "miss out on",
+     "es": "perderse (algo bueno)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I wish I hadn't eaten so much bandeja paisa.",
+     "options_es": [
+      "Me alegra haber comido tanta bandeja paisa.",
+      "Quisiera comer más bandeja paisa.",
+      "Ojalá no hubiera comido tanta bandeja paisa.",
+      "Ojalá no coma tanta bandeja paisa."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "I wish my neighbor would turn the music down.",
+     "options_es": [
+      "Ojalá mi vecino le bajara a la música.",
+      "Mi vecino quiere que yo le baje a la música.",
+      "Ojalá mi vecino pusiera más música.",
+      "Ojalá mi vecino hubiera bajado la música ayer."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Deseo sobre el presente: 'Ojalá viviera cerca de la playa.'",
+     "options": [
+      "I wish I will live near the beach.",
+      "I wish I had lived near the beach.",
+      "I wish I lived near the beach.",
+      "I wish I live near the beach."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Arrepentimiento: '¡Si tan solo hubiera comprado bitcoin en 2012!'",
+     "options": [
+      "If only I have bought bitcoin in 2012!",
+      "If only I would buy bitcoin in 2012!",
+      "If only I had bought bitcoin in 2012!",
+      "If only I bought bitcoin in 2012!"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I wish I ___ taller. I'd be better at basketball.",
+     "es": "Ojalá fuera más alto. Sería mejor en baloncesto.",
+     "options": [
+      "were",
+      "had been",
+      "am",
+      "will be"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "I wish you ___ stop interrupting me!",
+     "es": "¡Ojalá dejaras de interrumpirme!",
+     "options": [
+      "will",
+      "had",
+      "did",
+      "would"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She wishes she ___ studied medicine instead of law.",
+     "es": "Ella desearía haber estudiado medicina en vez de derecho.",
+     "options": [
+      "has",
+      "had",
+      "would",
+      "was"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "I wish I could speak English like a native",
+     "es": "Ojalá pudiera hablar inglés como un nativo."
+    },
+    {
+     "type": "order",
+     "en": "If only we had bought the tickets earlier",
+     "es": "Si tan solo hubiéramos comprado las boletas antes."
+    },
+    {
+     "type": "speak",
+     "en": "I wish I'd paid more attention in English class.",
+     "es": "Ojalá hubiera puesto más atención en la clase de inglés."
+    },
+    {
+     "type": "speak",
+     "en": "If only it would stop raining!",
+     "es": "¡Si tan solo dejara de llover!"
+    },
+    {
+     "type": "speak",
+     "en": "I'd rather you didn't tell anyone about this.",
+     "es": "Preferiría que no le contaras esto a nadie."
+    },
+    {
+     "type": "dictation",
+     "en": "I wish I had more free time.",
+     "es": "Ojalá tuviera más tiempo libre."
+    },
+    {
+     "type": "dictation",
+     "en": "If only I hadn't sent that message.",
+     "es": "Si tan solo no hubiera mandado ese mensaje."
+    },
+    {
+     "type": "translate",
+     "es": "Ojalá no hubiera renunciado a mi trabajo.",
+     "accepted": [
+      "I wish I hadn't quit my job.",
+      "I wish I had not quit my job.",
+      "If only I hadn't quit my job.",
+      "I wish I hadn't resigned from my job.",
+      "I wish I hadn't left my job."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Kevin",
+       "en": "You look stressed. What's wrong?"
+      }
+     ],
+     "you_es": "Dile que ojalá no hubieras aceptado tanto trabajo este mes.",
+     "accepted": [
+      "I wish I hadn't taken on so much work this month.",
+      "I wish I hadn't accepted so much work this month.",
+      "I wish I had not taken on so much work this month.",
+      "If only I hadn't taken on so much work this month."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-3",
+   "stage": 0,
+   "title": "Collocations de trabajo y tecnología",
+   "tip_es": "Las collocations son combinaciones de palabras que los nativos usan juntas; si cambias una, se entiende pero suena raro. En el trabajo: make a decision (tomar una decisión), meet a deadline (cumplir un plazo), do business (hacer negocios), run a company (dirigir una empresa). En tecnología: download an app, charge your phone (cargar el celular), back up your files (hacer copia de seguridad) o the system crashed (el sistema se cayó). Ojo con los calcos del español: no se dice 'do a mistake' sino make a mistake. Aprende cada verbo con su sustantivo como un solo bloque.",
+   "vocab": [
+    {
+     "en": "make a decision",
+     "es": "tomar una decisión"
+    },
+    {
+     "en": "meet a deadline",
+     "es": "cumplir un plazo"
+    },
+    {
+     "en": "run a business",
+     "es": "manejar un negocio"
+    },
+    {
+     "en": "back up files",
+     "es": "hacer copia de seguridad"
+    },
+    {
+     "en": "launch a product",
+     "es": "lanzar un producto"
+    },
+    {
+     "en": "reach an agreement",
+     "es": "llegar a un acuerdo"
+    },
+    {
+     "en": "log in",
+     "es": "iniciar sesión"
+    },
+    {
+     "en": "the system crashed",
+     "es": "el sistema se cayó"
+    },
+    {
+     "en": "make a profit",
+     "es": "obtener ganancias"
+    },
+    {
+     "en": "take a day off",
+     "es": "tomarse un día libre"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "We need to make a decision before the end of the day.",
+     "options_es": [
+      "No tenemos que decidir nada hoy.",
+      "Tenemos que hacer una reunión antes de que termine el día.",
+      "Tenemos que tomar una decisión antes de que termine el día.",
+      "Tomamos una decisión al final del día."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "The app crashed and I lost all my work.",
+     "options_es": [
+      "Descargué la aplicación para trabajar.",
+      "La aplicación se cayó y perdí todo mi trabajo.",
+      "Choqué el carro y perdí el trabajo.",
+      "La aplicación se actualizó y guardé todo mi trabajo."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la combinación natural para 'cometer un error'?",
+     "options": [
+      "create a mistake",
+      "make a mistake",
+      "do a mistake",
+      "get a mistake"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'cumplir con el plazo'?",
+     "options": [
+      "do the deadline",
+      "reach the deadline",
+      "fulfill the deadline",
+      "meet the deadline"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Always ___ up your files before updating your laptop.",
+     "es": "Siempre haz copia de seguridad de tus archivos antes de actualizar el portátil.",
+     "options": [
+      "back",
+      "put",
+      "take",
+      "make"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "She's been ___ her own business since she was 25.",
+     "es": "Ella maneja su propio negocio desde los 25 años.",
+     "options": [
+      "driving",
+      "doing",
+      "making",
+      "running"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "After hours of negotiation, they finally ___ an agreement.",
+     "es": "Después de horas de negociación, por fin llegaron a un acuerdo.",
+     "options": [
+      "won",
+      "arrived",
+      "reached",
+      "did"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "The company is launching a new product next month",
+     "es": "La empresa va a lanzar un producto nuevo el próximo mes."
+    },
+    {
+     "type": "order",
+     "en": "I'm taking a day off on Friday",
+     "es": "Me voy a tomar el viernes libre."
+    },
+    {
+     "type": "speak",
+     "en": "We need to cut costs if we want to make a profit.",
+     "es": "Tenemos que reducir costos si queremos obtener ganancias."
+    },
+    {
+     "type": "speak",
+     "en": "I can't log in. I think I forgot my password.",
+     "es": "No puedo iniciar sesión. Creo que olvidé mi contraseña."
+    },
+    {
+     "type": "speak",
+     "en": "Let's schedule a meeting to discuss the budget.",
+     "es": "Programemos una reunión para hablar del presupuesto."
+    },
+    {
+     "type": "dictation",
+     "en": "My phone is dying. Can I charge it here?",
+     "es": "Mi celular se está descargando. ¿Lo puedo cargar aquí?"
+    },
+    {
+     "type": "dictation",
+     "en": "We did business with them last year.",
+     "es": "Hicimos negocios con ellos el año pasado."
+    },
+    {
+     "type": "translate",
+     "es": "Tenemos que cumplir el plazo, cueste lo que cueste.",
+     "accepted": [
+      "We have to meet the deadline, no matter what.",
+      "We need to meet the deadline no matter what.",
+      "We have to meet the deadline whatever it takes.",
+      "We've got to meet the deadline, no matter what.",
+      "We have to meet the deadline at all costs."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "The system crashed again. We lost an hour of work."
+      }
+     ],
+     "you_es": "Propón hacer copias de seguridad de los archivos todos los días.",
+     "accepted": [
+      "We should back up our files every day.",
+      "Let's back up the files every day.",
+      "I think we should back up our files every day.",
+      "Why don't we back up the files every day?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-4",
+   "stage": 1,
+   "title": "Modales de deducción (must have, can't have)",
+   "tip_es": "Para hacer deducciones sobre el presente usa must (estás casi seguro de que sí), might o could (quizás) y can't (estás seguro de que no): She must be tired → debe de estar cansada; He can't be serious → no puede estar hablando en serio. Para deducciones sobre el pasado añade have + participio: They must have left → seguramente ya se fueron; She can't have seen it → es imposible que lo haya visto; He might have forgotten → a lo mejor se le olvidó. Ojo: en deducciones, lo contrario de must es can't, no mustn't (que significa prohibición).",
+   "vocab": [
+    {
+     "en": "must have",
+     "es": "debe de haber"
+    },
+    {
+     "en": "can't have",
+     "es": "es imposible que haya"
+    },
+    {
+     "en": "might have",
+     "es": "puede que haya"
+    },
+    {
+     "en": "evidence",
+     "es": "pruebas"
+    },
+    {
+     "en": "obviously",
+     "es": "obviamente"
+    },
+    {
+     "en": "clue",
+     "es": "pista"
+    },
+    {
+     "en": "apparently",
+     "es": "al parecer"
+    },
+    {
+     "en": "there's no way",
+     "es": "no hay forma / imposible"
+    },
+    {
+     "en": "guess",
+     "es": "suponer / adivinar"
+    },
+    {
+     "en": "likely",
+     "es": "probable"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sofía",
+       "en": "Juan hasn't answered my messages all day."
+      }
+     ],
+     "you_es": "Dile que debe de estar ocupado en el trabajo.",
+     "accepted": [
+      "He must be busy at work.",
+      "He must be really busy at work.",
+      "He must be busy with work.",
+      "I guess he must be busy at work."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "The streets are all wet this morning."
+      }
+     ],
+     "you_es": "Di que debe de haber llovido anoche.",
+     "accepted": [
+      "It must have rained last night.",
+      "It must've rained last night.",
+      "It must have rained during the night.",
+      "It must have been raining last night."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "I saw Daniela at the mall at 3 p.m."
+      },
+      {
+       "who": "Camilo",
+       "en": "But she told me she was in Bogotá today."
+      }
+     ],
+     "you_es": "Dile que no puede haber sido ella, porque está en Bogotá.",
+     "accepted": [
+      "It can't have been her, because she's in Bogotá.",
+      "It can't have been her. She's in Bogotá.",
+      "It can't have been her because she's in Bogota.",
+      "That can't have been her, she's in Bogotá."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valeria",
+       "en": "I can't find my AirPods anywhere!"
+      }
+     ],
+     "you_es": "Dile que a lo mejor los dejó en el carro.",
+     "accepted": [
+      "You might have left them in the car.",
+      "You may have left them in the car.",
+      "You could have left them in the car.",
+      "Maybe you left them in the car.",
+      "You might've left them in the car."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "Look, Mateo just bought a Tesla!"
+      }
+     ],
+     "you_es": "Di que debe de estar ganando muchísima plata.",
+     "accepted": [
+      "He must be making a lot of money.",
+      "He must be earning a lot of money.",
+      "He must be making loads of money.",
+      "He must be making tons of money."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "She can't have finished the whole series already",
+     "es": "Es imposible que ya haya terminado toda la serie."
+    },
+    {
+     "type": "speak",
+     "en": "You must be joking! That can't be true.",
+     "es": "¡Debes de estar bromeando! Eso no puede ser verdad."
+    },
+    {
+     "type": "speak",
+     "en": "They might have missed the bus.",
+     "es": "Puede que hayan perdido el bus."
+    },
+    {
+     "type": "speak",
+     "en": "He must have spent a fortune on that watch.",
+     "es": "Debe de haber gastado una fortuna en ese reloj."
+    },
+    {
+     "type": "translate",
+     "es": "Ella debe de haber olvidado nuestra cita.",
+     "accepted": [
+      "She must have forgotten our date.",
+      "She must've forgotten our date.",
+      "She must have forgotten about our date.",
+      "She must have forgotten our appointment."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "He can't have stolen the money. He was with me all night.",
+     "options_es": [
+      "Él no quiso robar la plata, aunque estuvo conmigo toda la noche.",
+      "Seguramente él robó la plata. Estuvo conmigo toda la noche.",
+      "Es imposible que él haya robado la plata. Estuvo conmigo toda la noche.",
+      "Él no puede robar la plata. Está conmigo toda la noche."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "The lights are off. They might be asleep.",
+     "options_es": [
+      "Las luces están apagadas. Puede que estén dormidos.",
+      "Las luces estaban apagadas. Estaban dormidos.",
+      "Las luces están apagadas. Seguro que están despiertos.",
+      "Apaga las luces, que quieren dormir."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Lucas got 100% on the test. He ___ have studied a lot.",
+     "es": "Lucas sacó 100 % en el examen. Debe de haber estudiado mucho.",
+     "options": [
+      "can't",
+      "must",
+      "mustn't",
+      "shouldn't"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "That ___ be Marcela at the door; she's on vacation in Spain.",
+     "es": "Esa no puede ser Marcela en la puerta; está de vacaciones en España.",
+     "options": [
+      "mustn't",
+      "can't",
+      "might",
+      "must"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "You must be exhausted after that trip.",
+     "es": "Debes de estar agotado después de ese viaje."
+    },
+    {
+     "type": "dictation",
+     "en": "She might have taken the wrong bus.",
+     "es": "Puede que haya tomado el bus equivocado."
+    }
+   ]
+  },
+  {
+   "id": "B2-5",
+   "stage": 1,
+   "title": "Negociar y persuadir",
+   "tip_es": "Para negociar en inglés se suaviza mucho con condicionales y preguntas: Would you be willing to...? (¿estaría dispuesto a...?), What if we...? (¿y si...?), I could offer... (podría ofrecer...). Para poner condiciones usa as long as o provided that: I'll accept, as long as you pay half now → acepto, siempre y cuando pague la mitad ahora. Para persuadir, destaca los beneficios: Think about it this way... (piénsalo así). Para rechazar con educación: I'm afraid that doesn't work for us → me temo que eso no nos sirve. Evita un 'I want' directo; I'd like o We were hoping for suenan más profesionales.",
+   "vocab": [
+    {
+     "en": "deal",
+     "es": "trato"
+    },
+    {
+     "en": "discount",
+     "es": "descuento"
+    },
+    {
+     "en": "willing",
+     "es": "dispuesto"
+    },
+    {
+     "en": "as long as",
+     "es": "siempre y cuando"
+    },
+    {
+     "en": "compromise",
+     "es": "acuerdo intermedio / ceder"
+    },
+    {
+     "en": "offer",
+     "es": "oferta"
+    },
+    {
+     "en": "counteroffer",
+     "es": "contraoferta"
+    },
+    {
+     "en": "meet halfway",
+     "es": "encontrarse a mitad de camino"
+    },
+    {
+     "en": "budget",
+     "es": "presupuesto"
+    },
+    {
+     "en": "I'm afraid",
+     "es": "me temo que"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Seller",
+       "en": "The price for the motorcycle is eight million pesos."
+      }
+     ],
+     "you_es": "Pregúntale si estaría dispuesto a dejarla en siete millones.",
+     "accepted": [
+      "Would you be willing to accept seven million?",
+      "Would you be willing to take seven million?",
+      "Would you be willing to go down to seven million?",
+      "Would you accept seven million pesos?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Client",
+       "en": "We need the website ready in two weeks."
+      }
+     ],
+     "you_es": "Di que puedes hacerlo, siempre y cuando te paguen la mitad por adelantado.",
+     "accepted": [
+      "I can do it, as long as you pay half in advance.",
+      "We can do it as long as you pay half upfront.",
+      "I can do it, provided that you pay half in advance.",
+      "I can do it as long as you pay me half in advance."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Manager",
+       "en": "I'm afraid we can't offer more than a 5% raise this year."
+      }
+     ],
+     "you_es": "Propón encontrarse a mitad de camino: 8 % y un día de trabajo remoto.",
+     "accepted": [
+      "What if we meet halfway: 8% and one remote day?",
+      "Could we meet halfway at 8% and one day working from home?",
+      "How about meeting halfway: 8% and one day of remote work?",
+      "What if we met halfway with 8% and one remote work day?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "I don't want to go to the concert. The tickets are too expensive."
+      }
+     ],
+     "you_es": "Persuádelo: piénsalo así, es una oportunidad única en la vida.",
+     "accepted": [
+      "Think about it this way: it's once in a lifetime.",
+      "Think of it this way: it's a once-in-a-lifetime thing.",
+      "Look at it this way: it's once in a lifetime.",
+      "Think about it this way, it's a once-in-a-lifetime experience."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Supplier",
+       "en": "Our final offer is 10% off if you order 500 units."
+      }
+     ],
+     "you_es": "Rechaza con educación: te temes que eso no les sirve, solo necesitan 300.",
+     "accepted": [
+      "I'm afraid that doesn't work for us. We only need 300.",
+      "I'm afraid that won't work for us; we only need 300.",
+      "I'm afraid that doesn't work for us, we only need 300 units.",
+      "I'm afraid that's not going to work for us. We only need 300."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "We were hoping for a better price",
+     "es": "Esperábamos un mejor precio."
+    },
+    {
+     "type": "speak",
+     "en": "I'm sure we can reach a deal that works for both of us.",
+     "es": "Seguro que podemos llegar a un acuerdo que nos sirva a los dos."
+    },
+    {
+     "type": "speak",
+     "en": "If you sign today, we'll include free shipping.",
+     "es": "Si firma hoy, incluimos el envío gratis."
+    },
+    {
+     "type": "speak",
+     "en": "That's a fair offer, but it's still over our budget.",
+     "es": "Es una oferta justa, pero todavía se pasa de nuestro presupuesto."
+    },
+    {
+     "type": "translate",
+     "es": "¿Y si dividimos los costos a la mitad?",
+     "accepted": [
+      "What if we split the costs in half?",
+      "What if we split the cost fifty-fifty?",
+      "How about splitting the costs in half?",
+      "Why don't we split the costs in half?",
+      "What if we split the costs?"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "We'd be willing to lower the price, provided you pay in cash.",
+     "options_es": [
+      "Subiríamos el precio si paga con tarjeta.",
+      "Estaríamos dispuestos a bajar el precio, siempre que pague en efectivo.",
+      "No vamos a bajar el precio aunque pague en efectivo.",
+      "Bajamos el precio porque pagó en efectivo."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "I'm afraid that's our final offer.",
+     "options_es": [
+      "Me temo que no tenemos ninguna oferta.",
+      "Tengo miedo de hacer una oferta.",
+      "Esa no es nuestra oferta final.",
+      "Me temo que esa es nuestra oferta final."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "I'll lend you my car, as ___ as you fill up the tank.",
+     "es": "Te presto el carro, siempre y cuando le eches gasolina.",
+     "options": [
+      "much",
+      "soon",
+      "long",
+      "well"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Would you be ___ to give us a small discount?",
+     "es": "¿Estaría dispuesto a darnos un pequeño descuento?",
+     "options": [
+      "accept",
+      "wish",
+      "agree",
+      "willing"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "Let's meet halfway on this.",
+     "es": "Encontrémonos a mitad de camino en esto."
+    },
+    {
+     "type": "dictation",
+     "en": "Can you do any better on the price?",
+     "es": "¿Me puede mejorar el precio?"
+    }
+   ]
+  },
+  {
+   "id": "B2-6",
+   "stage": 1,
+   "title": "Small talk natural, humor e ironía",
+   "tip_es": "El small talk es la charla ligera para romper el hielo: el clima, el fin de semana, el tráfico. Haz preguntas abiertas (How was your weekend? Anything fun?) y responde con algo más que yes o no. La ironía en inglés dice lo contrario de lo que se piensa, con tono neutro: Oh, great, another Monday → ¡qué maravilla, otro lunes! (o sea, qué pereza). Decir Lovely weather, isn't it? bajo un aguacero también es ironía. Se usa mucho el understatement: It's a bit expensive para algo carísimo. Para reaccionar a un chiste: That's hilarious! o You're killing me!",
+   "vocab": [
+    {
+     "en": "break the ice",
+     "es": "romper el hielo"
+    },
+    {
+     "en": "small talk",
+     "es": "charla casual"
+    },
+    {
+     "en": "hilarious",
+     "es": "divertidísimo"
+    },
+    {
+     "en": "sarcastic",
+     "es": "sarcástico"
+    },
+    {
+     "en": "kidding",
+     "es": "bromeando"
+    },
+    {
+     "en": "anyway",
+     "es": "en fin"
+    },
+    {
+     "en": "awkward",
+     "es": "incómodo"
+    },
+    {
+     "en": "catch up",
+     "es": "ponerse al día"
+    },
+    {
+     "en": "what a surprise",
+     "es": "qué sorpresa (a menudo irónico)"
+    },
+    {
+     "en": "not bad at all",
+     "es": "nada mal"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Coworker",
+       "en": "Hey! How was your weekend?"
+      }
+     ],
+     "you_es": "Responde que estuvo bien, que fuiste a una finca con amigos, y pregúntale por el suyo.",
+     "accepted": [
+      "It was good! I went to a farm with some friends. How about yours?",
+      "Pretty good, I went to a country house with friends. What about yours?",
+      "It was great, I went to a farm with friends. How was yours?",
+      "Not bad! I went to a farm with some friends. How about you?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Neighbor",
+       "en": "It's pouring again!"
+      },
+      {
+       "who": "Neighbor",
+       "en": "Third day in a row."
+      }
+     ],
+     "you_es": "Responde con ironía: ¡qué clima tan maravilloso!",
+     "accepted": [
+      "Lovely weather, isn't it?",
+      "What lovely weather!",
+      "Great weather we're having!",
+      "Beautiful weather, huh?",
+      "Lovely weather we're having!"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "I just spilled coffee on my new white shirt before the interview."
+      }
+     ],
+     "you_es": "Reacciona con humor amable: bueno, al menos ahora tienes algo de qué hablar.",
+     "accepted": [
+      "Well, at least now you have something to talk about.",
+      "Well, at least you've got something to talk about now.",
+      "At least now you have something to talk about!",
+      "Well, at least you have an icebreaker now."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Stranger",
+       "en": "This line is taking forever, huh?"
+      }
+     ],
+     "you_es": "Rompe el hielo: dale la razón y pregúntale si siempre está así de lleno.",
+     "accepted": [
+      "Yeah, it is. Is it always this busy?",
+      "Tell me about it. Is it always this busy?",
+      "Yeah! Is it always this crowded?",
+      "I know, right? Is it always this busy?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Old friend",
+       "en": "Oh my God, it's been ages!"
+      },
+      {
+       "who": "Old friend",
+       "en": "We should catch up."
+      }
+     ],
+     "you_es": "Di que totalmente y propón tomarse un café esta semana.",
+     "accepted": [
+      "Totally! Let's grab a coffee this week.",
+      "Definitely! How about a coffee this week?",
+      "Absolutely, let's get a coffee this week.",
+      "Totally, let's grab coffee sometime this week."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "I was only kidding about the haircut",
+     "es": "Solo estaba bromeando con lo del corte de pelo."
+    },
+    {
+     "type": "speak",
+     "en": "Oh great, my flight's been delayed again. What a surprise.",
+     "es": "Ay, qué bien, mi vuelo se retrasó otra vez. Qué sorpresa. (irónico)"
+    },
+    {
+     "type": "speak",
+     "en": "So, how do you know the bride and groom?",
+     "es": "Bueno, ¿y tú de dónde conoces a los novios?"
+    },
+    {
+     "type": "speak",
+     "en": "Anyway, enough about me. What have you been up to?",
+     "es": "En fin, suficiente de mí. ¿Qué has estado haciendo?"
+    },
+    {
+     "type": "translate",
+     "es": "¡Estás bromeando! ¿En serio te ganaste la rifa?",
+     "accepted": [
+      "You're kidding! Did you really win the raffle?",
+      "Are you kidding? Did you really win the raffle?",
+      "You're joking! You really won the raffle?",
+      "No way! Did you seriously win the raffle?"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Oh, fantastic. The Wi-Fi is down again.",
+     "options_es": [
+      "Qué maravilla, el wifi funciona perfecto.",
+      "Qué bien, por fin arreglaron el wifi.",
+      "El wifi de esta oficina es fantástico.",
+      "Qué fastidio, el wifi se cayó otra vez."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "It was a bit awkward when my ex showed up at the party.",
+     "options_es": [
+      "Fue divertidísimo cuando mi ex apareció en la fiesta.",
+      "Por suerte, mi ex no fue a la fiesta.",
+      "Fue incómodo cuando mi ex se fue de la fiesta.",
+      "Fue un poco incómodo cuando mi ex apareció en la fiesta."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Let's grab lunch sometime and ___ up.",
+     "es": "Almorcemos algún día y nos ponemos al día.",
+     "options": [
+      "take",
+      "keep",
+      "look",
+      "catch"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Talking about the weather is a good way to break the ___.",
+     "es": "Hablar del clima es una buena forma de romper el hielo.",
+     "options": [
+      "rock",
+      "glass",
+      "wall",
+      "ice"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "Small talk can feel a bit awkward at first.",
+     "es": "La charla casual puede sentirse un poco incómoda al principio."
+    },
+    {
+     "type": "dictation",
+     "en": "I'm just kidding, don't worry.",
+     "es": "Solo estoy bromeando, tranquilo."
+    }
+   ]
+  },
+  {
+   "id": "B2-7",
+   "stage": 2,
+   "title": "Pasiva avanzada y causativa (have something done)",
+   "tip_es": "La pasiva avanzada incluye tiempos complejos y estructuras impersonales: The bridge is being repaired (está siendo reparado), The results will have been published by Monday, y It is said that... o He is believed to be... (se dice que / se cree que). La causativa have o get something done indica que otra persona hace algo por ti: I had my hair cut → me corté el pelo (en la peluquería); I'm getting my phone fixed → me están arreglando el celular. También sirve para algo malo que te pasó: She had her bag stolen → le robaron el bolso.",
+   "vocab": [
+    {
+     "en": "have something done",
+     "es": "mandar a hacer algo"
+    },
+    {
+     "en": "get it fixed",
+     "es": "hacerlo arreglar"
+    },
+    {
+     "en": "is being repaired",
+     "es": "está siendo reparado"
+    },
+    {
+     "en": "it is said that",
+     "es": "se dice que"
+    },
+    {
+     "en": "is believed to",
+     "es": "se cree que"
+    },
+    {
+     "en": "allegedly",
+     "es": "supuestamente"
+    },
+    {
+     "en": "renovate",
+     "es": "remodelar"
+    },
+    {
+     "en": "delivered",
+     "es": "entregado"
+    },
+    {
+     "en": "had it stolen",
+     "es": "se lo robaron"
+    },
+    {
+     "en": "is thought to",
+     "es": "se piensa que"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The Sagrada Família in Barcelona is often said to be the most famous unfinished building in the world. Construction was started in 1882, and the project was taken over by Antoni Gaudí a year later. Gaudí worked on it for more than forty years, and when he died in 1926, less than a quarter of the basilica had been completed. Since then, the work has been continued by several generations of architects, using Gaudí's plaster models and notes. Many of his original drawings were destroyed during the Spanish Civil War, so some parts have had to be reconstructed from fragments. The building is financed entirely by donations and ticket sales, and it is visited by millions of tourists every year. The main towers are expected to be finished soon, although the full project may not be completed for several more years.",
+     "q": "Why have some parts had to be reconstructed?",
+     "options": [
+      "Because Gaudí changed his mind before he died.",
+      "Because the donations were not enough.",
+      "Because tourists damaged the plaster models.",
+      "Because many of Gaudí's original drawings were destroyed in the Civil War."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Last month I finally decided to have my apartment renovated. I'd been putting it off for years, but the kitchen was falling apart. First, I had the old cabinets removed and the walls painted. Then I got an electrician to check all the wiring, which turned out to be a good idea, because some of the cables were found to be dangerous. While the work was being done, I stayed at my sister's place. Everything was supposed to be finished in three weeks, but of course it took six. The worst part? On the last day, I had my laptop stolen from the car while I was buying paint. Still, I'm really happy with the result. Next, I'm having new windows installed, though I'm told the price of glass has gone up a lot this year.",
+     "q": "What happened while the writer was buying paint?",
+     "options": [
+      "The electrician found dangerous cables.",
+      "The new windows were installed.",
+      "The sister painted the walls.",
+      "Someone stole the writer's laptop from the car."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Rumors about the Loch Ness Monster have been around for centuries, but the modern legend is generally believed to have started in 1933, when a new road was built along the lake and more people were able to see the water. The following year, a famous photograph, known as the 'Surgeon's Photograph', was published in a British newspaper. For sixty years, it was thought to be the best evidence that the creature existed. However, in 1994 it was revealed that the picture had been faked: the 'monster' was actually a toy submarine with a model head attached to it. Even so, thousands of tourists are attracted to the lake every year, and new sightings are still reported regularly. In 2023, one of the biggest searches in decades was organized, with drones and underwater microphones being used. Nothing conclusive was found.",
+     "q": "What was revealed in 1994?",
+     "options": [
+      "The famous photograph had been faked.",
+      "A new road had been built along the lake.",
+      "The surgeon had found real evidence.",
+      "The monster had been filmed by drones."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un texto (mínimo 120 palabras) sobre algo que mandaste a hacer o algo que te pasó (por ejemplo, arreglar el carro, remodelar la casa o que te robaran algo). Usa al menos dos estructuras causativas (have/get something done) y dos pasivas avanzadas.",
+     "min_words": 120,
+     "model": "A few weeks ago, I decided to get my old motorcycle fixed. It hadn't been used for almost two years, so I knew it needed a lot of work. I took it to a mechanic in my neighborhood who is said to be the best in the area. He told me the engine had to be completely cleaned and the brakes had to be replaced. While the bike was being repaired, I had to take buses everywhere, which was a nightmare. I also had the seat changed, because the old one was ripped. When I picked it up, I couldn't believe it: it looked brand new. The only bad news is that a week later I had my helmet stolen outside a supermarket. Lesson learned: never leave anything on the bike!"
+    },
+    {
+     "type": "speak",
+     "en": "I'm having my car serviced tomorrow morning.",
+     "es": "Mañana por la mañana voy a llevar el carro a mantenimiento."
+    },
+    {
+     "type": "speak",
+     "en": "The stadium is being renovated for the final.",
+     "es": "El estadio está siendo remodelado para la final."
+    },
+    {
+     "type": "speak",
+     "en": "He is believed to be the richest man in the country.",
+     "es": "Se cree que él es el hombre más rico del país."
+    },
+    {
+     "type": "dictation",
+     "en": "I got my hair cut yesterday.",
+     "es": "Ayer me corté el pelo (en la peluquería)."
+    },
+    {
+     "type": "dictation",
+     "en": "The package will be delivered on Monday.",
+     "es": "El paquete será entregado el lunes."
+    },
+    {
+     "type": "fill",
+     "en_blank": "I need to get my phone screen ___.",
+     "es": "Tengo que mandar a arreglar la pantalla del celular.",
+     "options": [
+      "fix",
+      "to fix",
+      "fixed",
+      "fixing"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The suspect is thought ___ left the country.",
+     "es": "Se piensa que el sospechoso salió del país.",
+     "options": [
+      "to have",
+      "to",
+      "that he",
+      "having"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Our office ___ painted this week, so we're working from home.",
+     "es": "Están pintando nuestra oficina esta semana, así que trabajamos desde casa.",
+     "options": [
+      "is been",
+      "is being",
+      "was been",
+      "has being"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Le robaron la billetera en el metro.",
+     "accepted": [
+      "He had his wallet stolen on the metro.",
+      "She had her wallet stolen on the subway.",
+      "He had his wallet stolen on the subway.",
+      "His wallet was stolen on the metro.",
+      "She had her wallet stolen on the metro."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Se dice que el nuevo álbum es el mejor de su carrera.",
+     "accepted": [
+      "It is said that the new album is the best of his career.",
+      "The new album is said to be the best of his career.",
+      "It's said that the new album is the best of her career.",
+      "The new album is said to be the best of her career.",
+      "People say the new album is the best of his career."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración significa 'me hicieron una limpieza dental (fui al dentista)'?",
+     "options": [
+      "My teeth had cleaned.",
+      "I cleaned my teeth.",
+      "I had cleaned my teeth.",
+      "I had my teeth cleaned."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "Pasiva impersonal: 'Se cree que la película costó 200 millones.'",
+     "options": [
+      "The movie is believed to cost 200 million last year.",
+      "The movie is believed to have cost 200 million.",
+      "It believes the movie cost 200 million.",
+      "The movie believes to have cost 200 million."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B2-8",
+   "stage": 2,
+   "title": "Conectores de contraste y causa (although, despite, whereas)",
+   "tip_es": "Para contrastar ideas: although o even though + oración (Although it was raining, we went out → aunque estaba lloviendo, salimos); despite o in spite of + sustantivo o verbo con -ing (Despite the rain, we went out → a pesar de la lluvia, salimos); whereas o while para comparar dos hechos opuestos (I love salsa, whereas my brother prefers reggaeton → mientras que); y however al inicio de la oración, seguido de coma. Para la causa: because + oración, y because of o due to + sustantivo (The flight was cancelled due to the storm). Error típico: 'despite of' no existe.",
+   "vocab": [
+    {
+     "en": "although",
+     "es": "aunque"
+    },
+    {
+     "en": "even though",
+     "es": "aun cuando / aunque"
+    },
+    {
+     "en": "despite",
+     "es": "a pesar de"
+    },
+    {
+     "en": "in spite of",
+     "es": "a pesar de"
+    },
+    {
+     "en": "whereas",
+     "es": "mientras que"
+    },
+    {
+     "en": "however",
+     "es": "sin embargo"
+    },
+    {
+     "en": "due to",
+     "es": "debido a"
+    },
+    {
+     "en": "owing to",
+     "es": "debido a"
+    },
+    {
+     "en": "since",
+     "es": "ya que"
+    },
+    {
+     "en": "therefore",
+     "es": "por lo tanto"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Remote work became normal for millions of people during the pandemic. Although many companies were worried about productivity at first, several studies found that employees working from home were just as efficient. Some people loved the change because they didn't have to spend hours in traffic, whereas others felt lonely and missed their coworkers. Despite the advantages, a number of large tech companies have asked their staff to return to the office, mainly due to concerns about teamwork and company culture. However, many workers have resisted. In fact, some surveys suggest that a significant percentage of employees would look for a new job if they were forced to come back five days a week. As a result, the hybrid model, in which people work from home two or three days a week, has become a popular compromise.",
+     "q": "Why have some tech companies asked their staff to return to the office?",
+     "options": [
+      "Because of traffic problems.",
+      "Because the workers asked for it.",
+      "Because of concerns about teamwork and company culture.",
+      "Because remote employees were less efficient."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Leicester City's Premier League title in 2016 is considered one of the biggest surprises in sports history. At the start of the season, bookmakers offered odds of 5,000 to 1 against them winning, since they had barely avoided relegation the year before. Despite having a much smaller budget than clubs like Manchester United or Chelsea, Leicester finished ten points ahead of second-place Arsenal. Their success was partly due to a fast counter-attacking style, whereas most big teams preferred to keep possession. Players like Jamie Vardy, who had been playing in amateur leagues only a few years earlier, and Riyad Mahrez became stars. Even though the club didn't manage to repeat the achievement, the story is still used as proof that money isn't everything in football. However, some experts argue that it was a one-time event that is unlikely to happen again.",
+     "q": "Why were the odds against Leicester so high at the start of the season?",
+     "options": [
+      "They had the biggest budget in the league.",
+      "They had almost been relegated the previous season.",
+      "All their players were already stars.",
+      "They preferred to keep possession."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Coffee has a complicated reputation. For years it was considered unhealthy, mainly because of its high caffeine content. However, more recent research suggests that moderate consumption, around three or four cups a day, may actually have some benefits for most adults. Even though scientists still debate the details, several large studies have linked coffee to a lower risk of certain diseases. That said, coffee isn't for everyone. Pregnant women are usually advised to limit their intake, while people who suffer from anxiety may notice that it makes their symptoms worse. In spite of these warnings, coffee remains one of the most consumed drinks in the world. In Colombia, many people drink tinto all day long, whereas in Italy espresso is usually drunk quickly while standing at the bar. Therefore, how we drink coffee depends as much on culture as on health.",
+     "q": "According to the text, who is usually advised to limit their coffee intake?",
+     "options": [
+      "People who drink espresso.",
+      "Pregnant women.",
+      "All adults.",
+      "Italian people."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un párrafo (mínimo 120 palabras) comparando la vida en una ciudad grande y en un pueblo. Usa al menos cinco conectores distintos (although, despite, whereas, however, due to, therefore...).",
+     "min_words": 120,
+     "model": "Living in a big city and living in a small town are very different experiences. Big cities offer more job opportunities, whereas small towns usually have fewer options for young professionals. Although cities are exciting and full of restaurants, concerts and events, they can also be stressful due to traffic, noise and pollution. In small towns, life is slower and people tend to know their neighbors. However, some people find this lack of privacy uncomfortable. Despite the higher cost of living, many young Colombians move to cities like Bogotá or Medellín because they want to study or build a career. Even though I enjoy visiting my grandparents' town, I would rather live in a city. Therefore, for me, the advantages of city life are bigger than the disadvantages."
+    },
+    {
+     "type": "speak",
+     "en": "Although the movie got bad reviews, it made a fortune.",
+     "es": "Aunque la película recibió malas críticas, hizo una fortuna."
+    },
+    {
+     "type": "speak",
+     "en": "The match was postponed due to heavy rain.",
+     "es": "El partido fue aplazado debido a la fuerte lluvia."
+    },
+    {
+     "type": "speak",
+     "en": "I prefer series, whereas my girlfriend loves movies.",
+     "es": "Yo prefiero las series, mientras que mi novia ama las películas."
+    },
+    {
+     "type": "dictation",
+     "en": "Despite the price, the tickets sold out.",
+     "es": "A pesar del precio, las boletas se agotaron."
+    },
+    {
+     "type": "dictation",
+     "en": "However, nobody seemed to care.",
+     "es": "Sin embargo, a nadie pareció importarle."
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ being injured, he played the whole game.",
+     "es": "A pesar de estar lesionado, jugó todo el partido.",
+     "options": [
+      "However",
+      "Because",
+      "Although",
+      "Despite"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "The flight was cancelled ___ the storm.",
+     "es": "El vuelo fue cancelado debido a la tormenta.",
+     "options": [
+      "although",
+      "whereas",
+      "due to",
+      "because"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ she earns a lot, she never has money at the end of the month.",
+     "es": "Aunque gana mucho, nunca tiene plata a fin de mes.",
+     "options": [
+      "However",
+      "Although",
+      "In spite of",
+      "Despite"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "A pesar de que llovió, el concierto fue increíble.",
+     "accepted": [
+      "Even though it rained, the concert was amazing.",
+      "Although it rained, the concert was incredible.",
+      "Although it rained, the concert was amazing.",
+      "Despite the rain, the concert was amazing.",
+      "In spite of the rain, the concert was incredible."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Mi hermano ahorra todo, mientras que yo lo gasto todo.",
+     "accepted": [
+      "My brother saves everything, whereas I spend everything.",
+      "My brother saves everything, while I spend everything.",
+      "My brother saves it all, whereas I spend it all.",
+      "My brother saves everything, whereas I spend it all."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta?",
+     "options": [
+      "Although the traffic, we arrived on time.",
+      "Despite the traffic, we arrived on time.",
+      "However the traffic, we arrived on time.",
+      "Despite of the traffic, we arrived on time."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué conector completa mejor: 'The app is free. ___, you have to pay for extra features.'?",
+     "options": [
+      "Whereas",
+      "However",
+      "Despite",
+      "Although"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B2-9",
+   "stage": 2,
+   "title": "Ensayos de opinión",
+   "tip_es": "Un ensayo de opinión tiene una introducción (presenta el tema y tu postura), dos o tres párrafos de argumentos con ejemplos, un párrafo con el argumento contrario y tu respuesta, y una conclusión. Usa expresiones formales: In my view (en mi opinión), It could be argued that (se podría argumentar que), On the one hand / On the other hand (por un lado / por otro lado), Furthermore (además) y To sum up (en resumen). Evita las contracciones (don't → do not) y las palabras muy coloquiales. Ejemplo: Furthermore, social media can affect our mental health → además, las redes sociales pueden afectar nuestra salud mental.",
+   "vocab": [
+    {
+     "en": "in my view",
+     "es": "en mi opinión"
+    },
+    {
+     "en": "it could be argued that",
+     "es": "se podría argumentar que"
+    },
+    {
+     "en": "furthermore",
+     "es": "además"
+    },
+    {
+     "en": "on the other hand",
+     "es": "por otro lado"
+    },
+    {
+     "en": "to sum up",
+     "es": "en resumen"
+    },
+    {
+     "en": "drawback",
+     "es": "desventaja"
+    },
+    {
+     "en": "benefit",
+     "es": "beneficio"
+    },
+    {
+     "en": "claim",
+     "es": "afirmar"
+    },
+    {
+     "en": "evidence",
+     "es": "evidencia"
+    },
+    {
+     "en": "conclude",
+     "es": "concluir"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Social media has completely changed the way young people communicate. In my view, its effects are more negative than positive. On the one hand, platforms such as Instagram and TikTok allow users to stay in touch with friends and discover new ideas. Furthermore, they have given a voice to people who were previously ignored by traditional media. On the other hand, there is growing evidence that heavy use is linked to anxiety and poor sleep, especially among teenagers. It could be argued that the problem is not the technology itself but the way it is used. While this is partly true, the apps are deliberately designed to keep users scrolling for as long as possible. To sum up, although social media offers real benefits, stronger regulation is needed to protect young users.",
+     "q": "What is the writer's main opinion?",
+     "options": [
+      "Social media should be banned for everyone.",
+      "The only problem is the way people use the apps.",
+      "Traditional media is always better than social media.",
+      "Social media is more harmful than beneficial and needs regulation."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Mass tourism is often presented as a great source of income for developing countries. However, I believe that, without careful planning, it can do more harm than good. Firstly, the money generated by tourism does not always reach local communities. In many cases, profits go to international hotel chains and travel agencies. Secondly, popular destinations can become overcrowded, which pushes up rents and forces residents out of their own neighborhoods. Cities such as Barcelona and Venice have already introduced measures to control visitor numbers. Supporters of tourism claim that it creates thousands of jobs, and this is undeniable. Nevertheless, many of these jobs are seasonal and poorly paid. In conclusion, tourism can benefit a country, but only if governments ensure that local people share the profits and that natural and cultural sites are protected.",
+     "q": "How does the writer respond to the argument that tourism creates jobs?",
+     "options": [
+      "Tourism does not create any jobs.",
+      "The jobs only exist in Barcelona and Venice.",
+      "International hotel chains pay very well.",
+      "Many of those jobs are seasonal and poorly paid."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Should students be allowed to use artificial intelligence to do their homework? This question has divided teachers and parents in recent years. Those who oppose it argue that tools like chatbots make students lazy and prevent them from developing critical thinking. They also point out that it is difficult to know whether a student has actually written an essay. These concerns are understandable. Nevertheless, in my opinion, banning AI completely is neither realistic nor desirable. Students will need to use these tools in their future jobs, so schools should teach them how to use AI responsibly instead of pretending it does not exist. For instance, teachers could ask students to compare an AI-generated answer with their own and identify its mistakes. To conclude, AI should be treated as a learning tool, not as an enemy.",
+     "q": "What does the writer suggest teachers could do?",
+     "options": [
+      "Stop giving homework.",
+      "Ban chatbots in all schools.",
+      "Use AI to grade every essay.",
+      "Ask students to find the mistakes in AI-generated answers."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "write",
+     "task_es": "Escribe un ensayo de opinión corto (mínimo 150 palabras) sobre el tema: '¿Deberían las empresas permitir el trabajo remoto todos los días?'. Incluye introducción, argumentos, un argumento contrario con tu respuesta y una conclusión. Usa lenguaje formal, sin contracciones.",
+     "min_words": 150,
+     "model": "In recent years, remote work has become a reality for millions of employees. In my view, companies should allow their staff to work from home every day if the job makes it possible. Firstly, remote work saves time and money. Employees do not have to spend hours in traffic, which is a major problem in cities such as Bogotá. Furthermore, companies can reduce the cost of renting large offices. Secondly, many workers report that they are more productive at home because there are fewer interruptions. It could be argued that working remotely damages teamwork and makes communication more difficult. While this is a valid concern, video calls and online tools have made collaboration much easier. In addition, teams can meet in person once a month for important projects. To sum up, although remote work is not suitable for every job, it offers clear benefits for both employees and companies. Therefore, businesses should give workers the freedom to choose where they work."
+    },
+    {
+     "type": "speak",
+     "en": "In my view, the benefits clearly outweigh the drawbacks.",
+     "es": "En mi opinión, los beneficios claramente superan las desventajas."
+    },
+    {
+     "type": "speak",
+     "en": "It could be argued that technology makes us lazier.",
+     "es": "Se podría argumentar que la tecnología nos hace más perezosos."
+    },
+    {
+     "type": "speak",
+     "en": "To sum up, stronger regulation is needed.",
+     "es": "En resumen, se necesita una regulación más fuerte."
+    },
+    {
+     "type": "dictation",
+     "en": "Furthermore, it is cheaper for students.",
+     "es": "Además, es más barato para los estudiantes."
+    },
+    {
+     "type": "dictation",
+     "en": "On the other hand, it can be dangerous.",
+     "es": "Por otro lado, puede ser peligroso."
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ the one hand, cars are convenient; on the other, they pollute.",
+     "es": "Por un lado, los carros son prácticos; por otro, contaminan.",
+     "options": [
+      "At",
+      "On",
+      "In",
+      "By"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "To ___ up, the advantages outweigh the disadvantages.",
+     "es": "En resumen, las ventajas superan las desventajas.",
+     "options": [
+      "add",
+      "end",
+      "sum",
+      "close"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Many experts ___ that video games improve problem-solving skills.",
+     "es": "Muchos expertos afirman que los videojuegos mejoran la capacidad de resolver problemas.",
+     "options": [
+      "tell",
+      "speak",
+      "say to",
+      "claim"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Por otro lado, hay evidencia de que puede ser adictivo.",
+     "accepted": [
+      "On the other hand, there is evidence that it can be addictive.",
+      "On the other hand, there's evidence that it can be addictive.",
+      "On the other hand, there is evidence that it may be addictive.",
+      "On the other hand, evidence shows that it can be addictive."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "En conclusión, creo que el gobierno debería invertir más en educación.",
+     "accepted": [
+      "In conclusion, I believe the government should invest more in education.",
+      "In conclusion, I think the government should invest more in education.",
+      "To conclude, I believe that the government should invest more in education.",
+      "In conclusion, I believe that the government should invest more in education.",
+      "To sum up, I think the government should invest more in education."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase es más apropiada para un ensayo formal?",
+     "options": [
+      "And also this thing is kinda bad for students.",
+      "Plus, this policy doesn't help kids at all.",
+      "Anyway, this policy totally sucks for students.",
+      "Furthermore, this policy does not benefit students."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión introduce un argumento contrario?",
+     "options": [
+      "Firstly...",
+      "Furthermore...",
+      "To sum up...",
+      "It could be argued that..."
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ],
+ "chismes": [
+  {
+   "topic": "Videojuegos",
+   "title": "Nintendo antes de Mario: naipes, taxis y hoteles",
+   "text": "Okay, so... I've got some tea for you, and you'll never guess how old Nintendo really is. The company that gave us Mario, Zelda and Pokémon wasn't founded in the eighties. It was founded in 1889, in Kyoto, Japan, by a man called Fusajiro Yamauchi, and it didn't make games with screens at all. It made hanafuda, traditional Japanese playing cards. For decades, cards were the whole business. Then, in the 1960s, Hiroshi Yamauchi, who had taken over the company in 1949, decided it needed to diversify. And this is where it gets wild: Nintendo tried running a taxi company, selling instant rice and even operating so-called 'love hotels.' Most of these ideas flopped, as you can imagine. What saved them was toys and, eventually, electronic games. In 1981, a young designer named Shigeru Miyamoto created Donkey Kong, and the little carpenter in that game later became Mario. Then came the NES, the Game Boy in 1989 and, much later, the Wii and the Switch. So if Nintendo had stuck to playing cards, we'd never have met Mario. And the funniest part? Nintendo still sells hanafuda cards in Japan today.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y nunca vas a adivinar qué tan vieja es Nintendo en realidad. La empresa que nos dio a Mario, Zelda y Pokémon no se fundó en los ochenta. Se fundó en 1889, en Kioto, Japón, por un hombre llamado Fusajiro Yamauchi, y no hacía juegos con pantallas para nada. Hacía hanafuda, naipes tradicionales japoneses. Durante décadas, las cartas fueron todo el negocio. Luego, en los años sesenta, Hiroshi Yamauchi, que había tomado el control de la empresa en 1949, decidió que había que diversificarse. Y aquí es donde la cosa se pone loca: Nintendo intentó manejar una empresa de taxis, vender arroz instantáneo y hasta operar los llamados 'love hotels' (moteles). Como te imaginarás, la mayoría de esas ideas fracasaron. Lo que los salvó fueron los juguetes y, con el tiempo, los juegos electrónicos. En 1981, un joven diseñador llamado Shigeru Miyamoto creó Donkey Kong, y el pequeño carpintero de ese juego después se convirtió en Mario. Luego llegaron la NES, el Game Boy en 1989 y, mucho después, la Wii y la Switch. O sea que si Nintendo se hubiera quedado solo con los naipes, nunca habríamos conocido a Mario. ¿Y lo más chistoso? Nintendo todavía vende cartas hanafuda en Japón hoy en día.",
+   "keywords": [
+    {
+     "en": "founded",
+     "es": "fundada"
+    },
+    {
+     "en": "playing cards",
+     "es": "naipes"
+    },
+    {
+     "en": "diversify",
+     "es": "diversificarse"
+    },
+    {
+     "en": "flopped",
+     "es": "fracasaron"
+    },
+    {
+     "en": "carpenter",
+     "es": "carpintero"
+    },
+    {
+     "en": "stuck to",
+     "es": "se hubiera limitado a"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Qué vendía Nintendo originalmente?",
+     "options": [
+      "Taxi rides.",
+      "Video game consoles.",
+      "Traditional playing cards.",
+      "Instant rice."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Quién creó Donkey Kong?",
+     "options": [
+      "Hiroshi Yamauchi",
+      "Shigeru Miyamoto",
+      "Satoru Iwata",
+      "Fusajiro Yamauchi"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Most of these ideas flopped, as you can imagine.",
+     "q": "What happened to Nintendo's taxi, rice and hotel businesses?",
+     "options": [
+      "They were sold to Sony.",
+      "Most of them failed.",
+      "They made Nintendo rich.",
+      "They are still running today."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "If Nintendo had stuck to playing cards, we'd never have met Mario.",
+     "es": "Si Nintendo se hubiera quedado solo con los naipes, nunca habríamos conocido a Mario."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "A love hotel run by Nintendo? That must have been a joke, right?"
+      }
+     ],
+     "you_es": "Da tu opinión: suena loco, pero debe de haber sido un intento serio de diversificarse.",
+     "accepted": [
+      "No, it sounds crazy, but it must have been a serious attempt to diversify.",
+      "No way, it sounds crazy, but it must've been a serious attempt to diversify.",
+      "Not at all. It sounds crazy, but it must have been a serious attempt to diversify.",
+      "I know it sounds crazy, but I think it must have been a serious attempt to diversify."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Series y cine",
+   "title": "El elenco de Friends y el millón por episodio",
+   "text": "Okay, so... I've got some tea for you about the cast of Friends, and it's basically a masterclass in negotiation. When the show started in 1994, the six main actors weren't paid the same. Some of them were getting more attention and, reportedly, better deals. Instead of competing against each other, the six of them made a surprising decision: they would negotiate as a group. David Schwimmer, who was arguably the biggest star at the time, has said that he pushed for equal pay. Their logic was simple: if one of them walked away, the show wouldn't work, so the studio had to deal with all six together. The strategy paid off. In 1996 they started negotiating as a team, and by the final two seasons each actor was earning a million dollars per episode. That made them some of the best-paid TV actors in history. And here's the cherry on top: thanks to deals that included a share of the profits, they're believed to earn millions every year from reruns and streaming. Whereas many TV casts fall apart over money, these six stuck together. Could they BE any smarter?",
+   "es": "Bueno, entonces... tengo un chisme para ti sobre el elenco de Friends, y es básicamente una clase magistral de negociación. Cuando la serie empezó en 1994, a los seis actores principales no les pagaban lo mismo. Algunos recibían más atención y, según se dice, mejores contratos. En vez de competir entre ellos, los seis tomaron una decisión sorprendente: negociarían en grupo. David Schwimmer, que posiblemente era la estrella más grande en ese momento, ha contado que fue él quien insistió en la igualdad salarial. Su lógica era sencilla: si uno de ellos se retiraba, la serie no funcionaría, así que el estudio tenía que negociar con los seis juntos. La estrategia dio resultado. En 1996 empezaron a negociar como equipo y, para las dos últimas temporadas, cada actor ganaba un millón de dólares por episodio. Eso los convirtió en algunos de los actores de televisión mejor pagados de la historia. Y aquí viene la cereza del pastel: gracias a contratos que incluían una parte de las ganancias, se cree que todavía ganan millones cada año por las repeticiones y el streaming. Mientras que muchos elencos se desintegran por plata, estos seis se mantuvieron unidos. ¿Podrían SER más inteligentes?",
+   "keywords": [
+    {
+     "en": "negotiate as a group",
+     "es": "negociar en grupo"
+    },
+    {
+     "en": "equal pay",
+     "es": "igualdad salarial"
+    },
+    {
+     "en": "walked away",
+     "es": "se retiraba"
+    },
+    {
+     "en": "paid off",
+     "es": "dio resultado"
+    },
+    {
+     "en": "a share of the profits",
+     "es": "una parte de las ganancias"
+    },
+    {
+     "en": "fall apart",
+     "es": "se desintegran"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuánto ganaba cada actor por episodio en las dos últimas temporadas?",
+     "options": [
+      "A million dollars.",
+      "A hundred thousand dollars.",
+      "Ten million dollars.",
+      "Half a million dollars."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué estrategia usaron los actores?",
+     "options": [
+      "They negotiated together as a group.",
+      "They each hired a different lawyer.",
+      "They accepted lower salaries.",
+      "They threatened to move to another channel."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Their logic was simple: if one of them walked away, the show wouldn't work, so the studio had to deal with all six together.",
+     "q": "Why did negotiating together give the actors power?",
+     "options": [
+      "They already had a contract with a streaming platform.",
+      "Schwimmer owned the show.",
+      "The studio was about to close.",
+      "The show couldn't work without all six of them."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Instead of competing against each other, they negotiated as a group.",
+     "es": "En vez de competir entre ellos, negociaron como grupo."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Do you think equal pay was fair if some actors were more popular?"
+      }
+     ],
+     "you_es": "Da tu opinión: aunque algunos eran más famosos, el éxito dependía del grupo, así que fue justo.",
+     "accepted": [
+      "Although some were more famous, the success depended on the group, so it was fair.",
+      "Even though some were more famous, the show's success depended on the group, so I think it was fair.",
+      "I think it was fair because, although some were more famous, success depended on the whole group.",
+      "Although some of them were more famous, the success depended on the group, so it was fair."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Ciencia",
+   "title": "Fleming, el desorden y la penicilina",
+   "text": "Okay, so... I've got some tea for you, and it proves that being a bit messy can change the world. In 1928, a Scottish scientist named Alexander Fleming was working at St Mary's Hospital in London, studying bacteria. Before going on a summer holiday, he left a pile of petri dishes on his workbench instead of cleaning them. When he came back in September, he noticed something strange: a mold had grown on one of the dishes, and around it, the bacteria had been killed. Most people would have thrown it away, but Fleming got curious. He identified the mold as Penicillium and called the substance it produced penicillin. Here's the twist, though: he couldn't produce it in large quantities, and for about ten years his discovery didn't get much attention. It wasn't until the early 1940s that Howard Florey and Ernst Chain, at Oxford, managed to turn it into a real medicine. During World War II, penicillin saved the lives of thousands of soldiers. In 1945, the three of them shared the Nobel Prize. So the next time someone criticizes your messy desk, just tell them it worked for Fleming.",
+   "es": "Bueno, entonces... tengo un chisme para ti, y demuestra que ser un poco desordenado puede cambiar el mundo. En 1928, un científico escocés llamado Alexander Fleming trabajaba en el Hospital St Mary's de Londres, estudiando bacterias. Antes de irse de vacaciones de verano, dejó un montón de cajas de Petri sobre su mesa de trabajo en vez de limpiarlas. Cuando volvió en septiembre, notó algo raro: había crecido moho en una de las cajas y, alrededor de él, las bacterias habían muerto. La mayoría de la gente la habría botado, pero a Fleming le dio curiosidad. Identificó el moho como Penicillium y llamó penicilina a la sustancia que producía. Pero aquí viene el giro: no logró producirla en grandes cantidades y, durante unos diez años, su descubrimiento no recibió mucha atención. No fue sino hasta comienzos de los años cuarenta que Howard Florey y Ernst Chain, en Oxford, lograron convertirla en un medicamento de verdad. Durante la Segunda Guerra Mundial, la penicilina salvó la vida de miles de soldados. En 1945, los tres compartieron el Premio Nobel. Así que la próxima vez que alguien critique tu escritorio desordenado, dile que a Fleming le funcionó.",
+   "keywords": [
+    {
+     "en": "messy",
+     "es": "desordenado"
+    },
+    {
+     "en": "petri dishes",
+     "es": "cajas de Petri"
+    },
+    {
+     "en": "mold",
+     "es": "moho"
+    },
+    {
+     "en": "thrown it away",
+     "es": "la habría botado"
+    },
+    {
+     "en": "got curious",
+     "es": "le dio curiosidad"
+    },
+    {
+     "en": "the twist",
+     "es": "el giro"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Dónde creció el moho?",
+     "options": [
+      "In his kitchen at home.",
+      "In a hospital bed.",
+      "On a petri dish he had left on his workbench.",
+      "On Florey's desk in Oxford."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Con quiénes compartió Fleming el Premio Nobel?",
+     "options": [
+      "Marie Curie and Albert Einstein.",
+      "Two soldiers from World War II.",
+      "Howard Florey and Ernst Chain.",
+      "The directors of St Mary's Hospital."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Most people would have thrown it away, but Fleming got curious.",
+     "q": "What made Fleming different from most people?",
+     "options": [
+      "He cleaned his lab every day.",
+      "He produced penicillin in large quantities.",
+      "He worked during his holiday.",
+      "He got curious instead of throwing the dish away."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "If Fleming had cleaned his lab, he might not have discovered penicillin.",
+     "es": "Si Fleming hubiera limpiado su laboratorio, quizás no habría descubierto la penicilina."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "So being messy is actually a good thing?"
+      }
+     ],
+     "you_es": "Da tu opinión: no siempre, pero a veces los errores llevan a grandes descubrimientos.",
+     "accepted": [
+      "Not always, but sometimes mistakes lead to great discoveries.",
+      "Not always, but mistakes can sometimes lead to great discoveries.",
+      "In my opinion, not always, but sometimes mistakes lead to big discoveries.",
+      "Not always, but sometimes mistakes lead to amazing discoveries."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Negocios y plata",
+   "title": "New Coke: el error de 79 días",
+   "text": "Okay, so... I've got some tea for you, and it's one of the most famous business disasters ever. In the early 1980s, Coca-Cola was getting nervous. Pepsi was gaining market share, partly thanks to the 'Pepsi Challenge,' blind taste tests in which many people preferred Pepsi's sweeter flavor. So in April 1985, Coca-Cola made a shocking decision: it changed its secret formula, which had been used for almost a century, and launched 'New Coke.' The company had run around 200,000 taste tests, and the new recipe had actually won. But guess what? The public was furious. People started hoarding old Coke, angry letters and phone calls flooded the company's headquarters, and a man in Seattle even started a group to bring the original back. Although the taste tests had been positive, Coca-Cola had underestimated something huge: people's emotional attachment to the brand. Just 79 days later, the company gave in and brought back the original formula as 'Coca-Cola Classic.' Here's the ironic part: sales actually went up after the comeback, so some people suspected the whole thing had been planned. The company has always denied it, with one executive famously saying: 'We're not that dumb, and we're not that smart.'",
+   "es": "Bueno, entonces... tengo un chisme para ti, y es uno de los desastres empresariales más famosos de la historia. A comienzos de los años ochenta, Coca-Cola estaba nerviosa. Pepsi estaba ganando participación de mercado, en parte gracias al 'Reto Pepsi', unas pruebas de sabor a ciegas en las que mucha gente prefería el sabor más dulce de Pepsi. Entonces, en abril de 1985, Coca-Cola tomó una decisión impactante: cambió su fórmula secreta, que se había usado durante casi un siglo, y lanzó la 'New Coke'. La empresa había hecho unas 200.000 pruebas de sabor, y la nueva receta de hecho había ganado. Pero adivina qué: el público estaba furioso. La gente empezó a acaparar la Coca-Cola vieja, las cartas y llamadas furiosas inundaron la sede de la empresa, y un señor en Seattle hasta creó un grupo para que volviera la original. Aunque las pruebas de sabor habían sido positivas, Coca-Cola había subestimado algo enorme: el apego emocional de la gente a la marca. Apenas 79 días después, la empresa cedió y trajo de vuelta la fórmula original como 'Coca-Cola Classic'. Y aquí viene lo irónico: las ventas de hecho subieron después del regreso, así que algunos sospecharon que todo había sido planeado. La empresa siempre lo ha negado, y un ejecutivo dijo una frase famosa: 'No somos tan tontos, y tampoco somos tan inteligentes'.",
+   "keywords": [
+    {
+     "en": "market share",
+     "es": "participación de mercado"
+    },
+    {
+     "en": "blind taste tests",
+     "es": "pruebas de sabor a ciegas"
+    },
+    {
+     "en": "hoarding",
+     "es": "acaparar"
+    },
+    {
+     "en": "flooded",
+     "es": "inundaron"
+    },
+    {
+     "en": "underestimated",
+     "es": "subestimó"
+    },
+    {
+     "en": "gave in",
+     "es": "cedió"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuánto tiempo duró la New Coke antes de que volviera la fórmula original?",
+     "options": [
+      "Two years.",
+      "79 days.",
+      "79 weeks.",
+      "Almost a century."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué subestimó Coca-Cola?",
+     "options": [
+      "People's emotional attachment to the brand.",
+      "The cost of the new formula.",
+      "Pepsi's prices.",
+      "The number of taste tests it needed."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Although the taste tests had been positive, Coca-Cola had underestimated something huge: people's emotional attachment to the brand.",
+     "q": "Why did New Coke fail even though it won the taste tests?",
+     "options": [
+      "The new recipe tasted terrible.",
+      "Pepsi bought the new formula.",
+      "People were emotionally attached to the original brand.",
+      "It was much more expensive."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Coca-Cola must have regretted changing its formula.",
+     "es": "Coca-Cola debe de haberse arrepentido de cambiar su fórmula."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Honestly, I think the whole New Coke thing was planned. What's your take?"
+      }
+     ],
+     "you_es": "Discrepa: entiendes su punto, pero crees que fue un error real que tuvo suerte.",
+     "accepted": [
+      "I see your point, but I think it was a real mistake that got lucky.",
+      "I see what you mean, but I think it was a genuine mistake that turned out well.",
+      "I get your point, but in my view it was a real mistake that got lucky.",
+      "I see your point, but I believe it was a real mistake and they just got lucky."
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "items": [
+   {
+    "type": "listen",
+    "en": "If I hadn't checked the reviews, I'd have bought a terrible laptop.",
+    "options_es": [
+     "Si no revisara las reseñas, compraría un portátil malísimo.",
+     "Si no hubiera revisado las reseñas, habría comprado un portátil malísimo.",
+     "Si no reviso las reseñas, voy a comprar un portátil malísimo.",
+     "Como no revisé las reseñas, compré un portátil malísimo."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "en": "She can't have known about the surprise party.",
+    "options_es": [
+     "Seguro que ella sabía de la fiesta sorpresa.",
+     "Ella no debe enterarse de la fiesta sorpresa.",
+     "Es imposible que ella supiera de la fiesta sorpresa.",
+     "Ella no pudo ir a la fiesta sorpresa."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "Despite the delay, we managed to close the deal.",
+    "options_es": [
+     "Cerramos el trato antes de que hubiera retrasos.",
+     "A pesar del retraso, logramos cerrar el trato.",
+     "Debido al retraso, aplazamos el trato.",
+     "Por culpa del retraso, no cerramos el trato."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "read",
+    "text": "Hi Carolina, I wish you had been at the conference yesterday, because you would have loved it. The keynote speaker, who is said to be one of the most influential people in fintech, explained how her start-up had reached an agreement with three major banks in less than a year. Although the company was founded only five years ago, it is now used by over two million customers. What impressed me most was her honesty. She admitted that she had made a risky decision at the beginning: she had turned down an investor who later funded one of her competitors. 'If I had accepted that money, we would probably be twice as big today,' she said. Even so, she doesn't regret it, since she managed to keep control of the company. By the way, I had the whole talk recorded, so I'll send it to you this weekend. Talk soon, Mateo",
+    "q": "How does the speaker feel about turning down the investor?",
+    "options": [
+     "She thinks it made the company twice as big.",
+     "She doesn't regret it because she kept control of the company.",
+     "She regrets it so much that she sold the company.",
+     "She wishes she had never started the company."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "read",
+    "text": "Should esports be included in the Olympic Games? In my view, the answer is yes, although the idea still divides opinion. Supporters point out that competitive gaming requires intense training, fast reactions and excellent teamwork, just like traditional sports. Furthermore, tournaments such as the League of Legends World Championship attract millions of viewers, many of whom are young people that the Olympics are struggling to reach. On the other hand, critics argue that sitting in front of a screen cannot be compared to running a marathon, and that many popular games are too violent for an event that promotes peace. These concerns are valid; however, organizers could simply choose non-violent games, such as football or racing simulations. In fact, the International Olympic Committee has already organized esports events. To sum up, including esports would help the Olympics stay relevant for a new generation.",
+    "q": "How does the writer respond to the concern about violent games?",
+    "options": [
+     "Organizers could choose non-violent games.",
+     "Only marathons should be included.",
+     "Esports should never be in the Olympics.",
+     "Violent games are not really a problem."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "fill",
+    "en_blank": "If only I ___ my passport before the trip!",
+    "es": "¡Si tan solo hubiera revisado mi pasaporte antes del viaje!",
+    "options": [
+     "have checked",
+     "had checked",
+     "would check",
+     "checked"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "We're having the kitchen ___ next month.",
+    "es": "Vamos a mandar a remodelar la cocina el próximo mes.",
+    "options": [
+     "renovating",
+     "to renovate",
+     "renovate",
+     "renovated"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "He must ___ forgotten; he's never late.",
+    "es": "Se le debe de haber olvidado; él nunca llega tarde.",
+    "options": [
+     "has",
+     "had",
+     "be",
+     "have"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "translate",
+    "es": "Aunque el sueldo era bueno, rechacé la oferta porque quería trabajar desde casa.",
+    "accepted": [
+     "Although the salary was good, I turned down the offer because I wanted to work from home.",
+     "Even though the salary was good, I turned down the offer because I wanted to work from home.",
+     "Although the salary was good, I rejected the offer because I wanted to work from home.",
+     "Even though the pay was good, I turned the offer down because I wanted to work from home.",
+     "Although the salary was good, I declined the offer because I wanted to work remotely."
+    ]
+   },
+   {
+    "type": "dialog",
+    "context": [
+     {
+      "who": "Client",
+      "en": "We can't go above 20 million for this project."
+     },
+     {
+      "who": "Client",
+      "en": "That's our limit."
+     }
+    ],
+    "you_es": "Negocia: dile que lo entiendes, pero propón aceptar 20 millones siempre y cuando ellos paguen el hosting.",
+    "accepted": [
+     "I understand, but what if we agree on 20 million as long as you cover the hosting?",
+     "I see, but we could accept 20 million provided that you take care of the hosting.",
+     "I understand. What if we do 20 million, as long as you pay for the hosting?",
+     "I understand, but would you be willing to cover the hosting if we accept 20 million?"
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "Oh, brilliant, the meeting's been moved to Saturday. Just what I needed.",
+    "es": "Uy, genial, movieron la reunión para el sábado. Justo lo que necesitaba. (irónico)"
+   },
+   {
+    "type": "write",
+    "task_es": "Escribe un ensayo de opinión (mínimo 150 palabras) sobre el tema: '¿La inteligencia artificial va a quitar más trabajos de los que va a crear?'. Usa conectores de contraste, al menos un condicional y una estructura pasiva.",
+    "min_words": 150,
+    "model": "Artificial intelligence is often described as the biggest threat to jobs in modern history. In my view, however, AI will transform work rather than destroy it. It is true that some tasks are already being done by machines. For example, many customer service chats are now handled by chatbots, and simple reports can be written in seconds. Although this is worrying for some workers, history shows that new technologies usually create new types of jobs. Twenty years ago, nobody would have imagined careers such as app developer or social media manager. Furthermore, AI tools can make professionals more productive, allowing them to focus on creative and strategic work. It could be argued that the changes are happening too fast for people to adapt. This is a valid concern, and governments should invest in training programs. If workers had better access to education, the transition would be much easier. To sum up, despite the risks, I believe AI will create more opportunities than it eliminates, provided that we prepare for it."
+   }
+  ]
+ }
+}

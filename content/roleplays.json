@@ -1,0 +1,1512 @@
+[
+ {
+  "id": "restaurant",
+  "n": "En el restaurante (Nueva York)",
+  "min": 0,
+  "role": "Waiter",
+  "voice_hint": "us",
+  "mission": "Pide una mesa, una bebida y un plato, y pide la cuenta.",
+  "turns": [
+   {
+    "npc": "Hi there! Welcome to Joe's. How many people?",
+    "you_es": "Di que es una mesa para una persona.",
+    "accepted": [
+     "A table for one, please.",
+     "Table for one.",
+     "Just me.",
+     "Just one, please.",
+     "One person, please."
+    ],
+    "keywords": [
+     "one",
+     "table"
+    ],
+    "ok": "Great, follow me!"
+   },
+   {
+    "npc": "Here's your table. Can I get you something to drink?",
+    "you_es": "Pide un agua, por favor.",
+    "accepted": [
+     "Water, please.",
+     "Can I have a water, please?",
+     "I'd like a water.",
+     "Just water, thanks.",
+     "A glass of water, please."
+    ],
+    "keywords": [
+     "water",
+     "please"
+    ],
+    "ok": "Coming right up."
+   },
+   {
+    "npc": "Are you ready to order, or do you need a minute?",
+    "you_es": "Di que quieres una hamburguesa.",
+    "accepted": [
+     "I'd like a burger, please.",
+     "A burger, please.",
+     "Can I have a hamburger?",
+     "I want a burger.",
+     "I'll have a burger."
+    ],
+    "keywords": [
+     "burger"
+    ],
+    "ok": "Good choice!"
+   },
+   {
+    "npc": "Fries or salad with that?",
+    "you_es": "Pide papas fritas.",
+    "accepted": [
+     "Fries, please.",
+     "With fries.",
+     "Fries.",
+     "I'd like fries.",
+     "French fries, please."
+    ],
+    "keywords": [
+     "fries"
+    ],
+    "ok": "Fries it is."
+   },
+   {
+    "npc": "Oh no, sorry, the kitchen is out of fries. Salad is okay?",
+    "you_es": "Di que sí, está bien.",
+    "accepted": [
+     "Yes, that's okay.",
+     "Okay, salad is fine.",
+     "Sure, no problem.",
+     "Yes, salad is fine.",
+     "That's fine."
+    ],
+    "keywords": [
+     "okay",
+     "fine",
+     "yes"
+    ],
+    "ok": "You're very kind. I'll add a free cookie."
+   },
+   {
+    "npc": "How is everything?",
+    "you_es": "Di que está muy rico.",
+    "accepted": [
+     "It's delicious!",
+     "It's very good, thanks.",
+     "Very good!",
+     "It's great.",
+     "Delicious, thank you."
+    ],
+    "keywords": [
+     "good",
+     "delicious",
+     "great"
+    ],
+    "ok": "I'll tell the chef. He loves compliments."
+   },
+   {
+    "npc": "Can I get you anything else?",
+    "you_es": "Pide la cuenta, por favor.",
+    "accepted": [
+     "The check, please.",
+     "Can I have the check, please?",
+     "Can I get the bill?",
+     "Just the check, please.",
+     "The bill, please."
+    ],
+    "keywords": [
+     "check",
+     "bill",
+     "please"
+    ],
+    "ok": "Sure thing."
+   }
+  ],
+  "end": "Here you go. Thank you, and have a great night in New York!"
+ },
+ {
+  "id": "immigration",
+  "n": "Migración en el aeropuerto de Miami",
+  "min": 0,
+  "role": "Immigration Officer",
+  "voice_hint": "us",
+  "mission": "Pasa por migración: responde preguntas sobre tu viaje.",
+  "turns": [
+   {
+    "npc": "Next! Passport, please.",
+    "you_es": "Entrega tu pasaporte y di 'aquí está'.",
+    "accepted": [
+     "Here you go.",
+     "Here it is.",
+     "Here's my passport.",
+     "Here you are.",
+     "Sure, here it is."
+    ],
+    "keywords": [
+     "here",
+     "passport"
+    ],
+    "ok": "Thank you."
+   },
+   {
+    "npc": "Where are you coming from?",
+    "you_es": "Di que vienes de Bogotá, Colombia.",
+    "accepted": [
+     "I'm coming from Bogotá, Colombia.",
+     "From Bogotá.",
+     "Bogotá, Colombia.",
+     "I come from Bogotá.",
+     "I'm from Bogotá, Colombia."
+    ],
+    "keywords": [
+     "bogota",
+     "colombia"
+    ],
+    "ok": "Okay."
+   },
+   {
+    "npc": "What is the purpose of your visit?",
+    "you_es": "Di que estás de vacaciones.",
+    "accepted": [
+     "I'm on vacation.",
+     "Vacation.",
+     "Tourism.",
+     "I'm here on vacation.",
+     "For vacation."
+    ],
+    "keywords": [
+     "vacation",
+     "tourism"
+    ],
+    "ok": "Nice."
+   },
+   {
+    "npc": "How long are you staying?",
+    "you_es": "Di que una semana.",
+    "accepted": [
+     "One week.",
+     "A week.",
+     "For one week.",
+     "I'm staying for a week.",
+     "Seven days."
+    ],
+    "keywords": [
+     "week",
+     "seven"
+    ],
+    "ok": "Okay."
+   },
+   {
+    "npc": "Where are you staying?",
+    "you_es": "Di que en un hotel en Miami Beach.",
+    "accepted": [
+     "At a hotel in Miami Beach.",
+     "In a hotel in Miami Beach.",
+     "A hotel in Miami Beach.",
+     "I'm staying at a hotel in Miami Beach."
+    ],
+    "keywords": [
+     "hotel",
+     "miami"
+    ],
+    "ok": "Good."
+   },
+   {
+    "npc": "Do you have any food in your bag? Fruit, meat, cheese?",
+    "you_es": "Di que no, solo café.",
+    "accepted": [
+     "No, just coffee.",
+     "No, only coffee.",
+     "Only some coffee.",
+     "No food, just coffee.",
+     "Just coffee."
+    ],
+    "keywords": [
+     "coffee",
+     "no",
+     "only",
+     "just"
+    ],
+    "ok": "Colombian coffee? That's okay. Lucky you."
+   },
+   {
+    "npc": "Is this your first time in the United States?",
+    "you_es": "Di que sí, es tu primera vez.",
+    "accepted": [
+     "Yes, it's my first time.",
+     "Yes, first time.",
+     "Yes, it is.",
+     "It's my first time.",
+     "Yeah, first time."
+    ],
+    "keywords": [
+     "first",
+     "time",
+     "yes"
+    ],
+    "ok": "Welcome!"
+   }
+  ],
+  "end": "Okay, you're all set. Welcome to the United States. Enjoy the sun, and don't forget sunscreen!"
+ },
+ {
+  "id": "clothes",
+  "n": "Comprando ropa en Londres",
+  "min": 0,
+  "role": "Shop Assistant",
+  "voice_hint": "uk",
+  "mission": "Compra una chaqueta: pide talla, color y paga.",
+  "turns": [
+   {
+    "npc": "Hiya! Can I help you?",
+    "you_es": "Di que buscas una chaqueta.",
+    "accepted": [
+     "I'm looking for a jacket.",
+     "Yes, I need a jacket.",
+     "A jacket, please.",
+     "I want a jacket.",
+     "I'm looking for a coat."
+    ],
+    "keywords": [
+     "jacket",
+     "coat",
+     "looking"
+    ],
+    "ok": "Lovely, it's always cold here!"
+   },
+   {
+    "npc": "What size are you?",
+    "you_es": "Di que eres talla mediana.",
+    "accepted": [
+     "Medium, please.",
+     "I'm a medium.",
+     "Medium.",
+     "Size medium.",
+     "I think medium."
+    ],
+    "keywords": [
+     "medium"
+    ],
+    "ok": "Right."
+   },
+   {
+    "npc": "We have it in black and red. Which colour do you like?",
+    "you_es": "Di que te gusta la negra.",
+    "accepted": [
+     "I like the black one.",
+     "Black, please.",
+     "The black one.",
+     "Black.",
+     "I prefer black."
+    ],
+    "keywords": [
+     "black"
+    ],
+    "ok": "Very classy."
+   },
+   {
+    "npc": "Do you want to try it on?",
+    "you_es": "Di que sí, ¿dónde está el probador?",
+    "accepted": [
+     "Yes, where is the fitting room?",
+     "Yes, please. Where's the changing room?",
+     "Sure, where can I try it on?",
+     "Yes, where is the changing room?"
+    ],
+    "keywords": [
+     "where",
+     "room",
+     "yes"
+    ],
+    "ok": "Just there, on the left."
+   },
+   {
+    "npc": "How is it? Oh dear, the sleeves are a bit long!",
+    "you_es": "Di que es muy grande, ¿tienes una talla pequeña?",
+    "accepted": [
+     "It's too big. Do you have a small?",
+     "It's big. Do you have it in small?",
+     "Too big. Small, please.",
+     "Do you have a small?",
+     "Can I have a small one?"
+    ],
+    "keywords": [
+     "small",
+     "big"
+    ],
+    "ok": "Let me check... yes, last one!"
+   },
+   {
+    "npc": "Perfect fit! That's sixty pounds. Cash or card?",
+    "you_es": "Di que con tarjeta.",
+    "accepted": [
+     "Card, please.",
+     "By card.",
+     "I'll pay by card.",
+     "Card.",
+     "Can I pay by card?"
+    ],
+    "keywords": [
+     "card"
+    ],
+    "ok": "Brilliant."
+   },
+   {
+    "npc": "Would you like a bag? It's ten pence.",
+    "you_es": "Di que no, gracias, te la pones ya.",
+    "accepted": [
+     "No, thanks. I'll wear it now.",
+     "No thank you, I'm wearing it.",
+     "No, thanks.",
+     "No bag, thanks. I'll wear it."
+    ],
+    "keywords": [
+     "no",
+     "thanks",
+     "wear"
+    ],
+    "ok": "Smart, it's raining again!"
+   }
+  ],
+  "end": "Cheers! Enjoy your new jacket and stay dry out there!"
+ },
+ {
+  "id": "taxi",
+  "n": "Un viaje en taxi o Uber",
+  "min": 0,
+  "role": "Driver",
+  "voice_hint": "us",
+  "mission": "Confirma tu viaje, da la dirección y conversa con el conductor.",
+  "turns": [
+   {
+    "npc": "Hi! Are you Daniel? Going to the Central Hotel?",
+    "you_es": "Di que sí, eres tú.",
+    "accepted": [
+     "Yes, that's me.",
+     "Yes, I am.",
+     "Yeah, that's me.",
+     "Yes, I'm Daniel.",
+     "Yes."
+    ],
+    "keywords": [
+     "yes",
+     "me"
+    ],
+    "ok": "Hop in!"
+   },
+   {
+    "npc": "Can I put your bag in the trunk?",
+    "you_es": "Di que sí, gracias.",
+    "accepted": [
+     "Yes, please. Thank you.",
+     "Yes, thanks.",
+     "Sure, thank you.",
+     "Okay, thanks.",
+     "Yes, please."
+    ],
+    "keywords": [
+     "yes",
+     "thanks",
+     "please"
+    ],
+    "ok": "No problem."
+   },
+   {
+    "npc": "Hmm, the app says Central Hotel on Fifth Street. Is that right?",
+    "you_es": "Di que no, es en la calle Ocho.",
+    "accepted": [
+     "No, it's on Eighth Street.",
+     "No, Eighth Street.",
+     "No, it's on 8th Street.",
+     "It's on Eighth Street, please."
+    ],
+    "keywords": [
+     "eighth",
+     "8th",
+     "street",
+     "no"
+    ],
+    "ok": "Oops! Good thing you told me."
+   },
+   {
+    "npc": "Where are you from?",
+    "you_es": "Di que eres de Colombia.",
+    "accepted": [
+     "I'm from Colombia.",
+     "Colombia.",
+     "From Colombia.",
+     "I am from Colombia."
+    ],
+    "keywords": [
+     "colombia"
+    ],
+    "ok": "Colombia! I love Shakira."
+   },
+   {
+    "npc": "Is the temperature okay? Too hot? Too cold?",
+    "you_es": "Di que está un poco frío.",
+    "accepted": [
+     "It's a little cold.",
+     "A little cold, please.",
+     "It's cold.",
+     "It's a bit cold.",
+     "Too cold."
+    ],
+    "keywords": [
+     "cold"
+    ],
+    "ok": "Sorry, I'll turn off the AC."
+   },
+   {
+    "npc": "There's a lot of traffic. Maybe twenty more minutes. Is that okay?",
+    "you_es": "Di que está bien, no hay problema.",
+    "accepted": [
+     "That's okay, no problem.",
+     "No problem.",
+     "It's okay.",
+     "That's fine.",
+     "Okay, no problem."
+    ],
+    "keywords": [
+     "okay",
+     "problem",
+     "fine"
+    ],
+    "ok": "Thanks for being patient!"
+   },
+   {
+    "npc": "Here we are! Do you want a receipt?",
+    "you_es": "Di que sí, por favor.",
+    "accepted": [
+     "Yes, please.",
+     "Yes, thank you.",
+     "Sure, please.",
+     "Yes."
+    ],
+    "keywords": [
+     "yes",
+     "please"
+    ],
+    "ok": "It's in the app."
+   }
+  ],
+  "end": "Have a great stay, and please give me five stars!"
+ },
+ {
+  "id": "hotel",
+  "n": "Check-in en el hotel (y el aire acondicionado no sirve)",
+  "min": 1,
+  "role": "Receptionist",
+  "voice_hint": "us",
+  "mission": "Haz el check-in y reporta que el aire acondicionado no funciona.",
+  "turns": [
+   {
+    "npc": "Good evening! Welcome to the Sunset Hotel. Do you have a reservation?",
+    "you_es": "Di que sí, a nombre de Daniel López.",
+    "accepted": [
+     "Yes, it's under Daniel López.",
+     "Yes, I have a reservation under López.",
+     "Yes, the name is Daniel López.",
+     "Yes, for Daniel López."
+    ],
+    "keywords": [
+     "reservation",
+     "name",
+     "lopez",
+     "under"
+    ],
+    "ok": "Let me look..."
+   },
+   {
+    "npc": "Found it! Three nights, a double room. Can I see your ID and a credit card?",
+    "you_es": "Di que claro, aquí están.",
+    "accepted": [
+     "Sure, here they are.",
+     "Of course, here you go.",
+     "Here they are.",
+     "Sure, here you are."
+    ],
+    "keywords": [
+     "here"
+    ],
+    "ok": "Thank you."
+   },
+   {
+    "npc": "You're in room 412. Breakfast is from seven to ten. Would you like help with your luggage?",
+    "you_es": "Di que no, gracias, solo tienes una maleta.",
+    "accepted": [
+     "No, thanks. I only have one bag.",
+     "No thanks, I just have one suitcase.",
+     "I'm fine, I only have one bag.",
+     "No, it's just one suitcase."
+    ],
+    "keywords": [
+     "one",
+     "bag",
+     "suitcase",
+     "no"
+    ],
+    "ok": "Travelling light, I like it."
+   },
+   {
+    "npc": "Hello, front desk. How can I help you?",
+    "you_es": "Di que el aire acondicionado de tu habitación no funciona.",
+    "accepted": [
+     "The air conditioning in my room isn't working.",
+     "The AC in my room doesn't work.",
+     "My air conditioner isn't working.",
+     "The AC is broken in room 412."
+    ],
+    "keywords": [
+     "air",
+     "ac",
+     "working",
+     "work",
+     "broken"
+    ],
+    "ok": "Oh no, I'm so sorry."
+   },
+   {
+    "npc": "Did you try the remote? Sometimes the batteries are dead.",
+    "you_es": "Di que sí, ya lo intentaste y sigue sin funcionar.",
+    "accepted": [
+     "Yes, I tried it, but it still doesn't work.",
+     "Yes, I already tried. It still isn't working.",
+     "I tried that. It's still not working.",
+     "Yes, it still doesn't work."
+    ],
+    "keywords": [
+     "tried",
+     "still",
+     "work"
+    ],
+    "ok": "Okay, it's not the batteries then."
+   },
+   {
+    "npc": "Our technician can come in an hour, or I can move you to another room now. What do you prefer?",
+    "you_es": "Di que prefieres cambiar de habitación ahora.",
+    "accepted": [
+     "I'd prefer to change rooms now.",
+     "I'd like to move to another room now, please.",
+     "Another room, please.",
+     "I prefer a different room now."
+    ],
+    "keywords": [
+     "room",
+     "another",
+     "change",
+     "move"
+    ],
+    "ok": "Done!"
+   },
+   {
+    "npc": "Room 508 is ready, and it has a better view. Can I do anything else for you?",
+    "you_es": "Pregunta a qué hora es el check-out.",
+    "accepted": [
+     "What time is check-out?",
+     "When is check-out?",
+     "What time do I have to check out?",
+     "What time is checkout?"
+    ],
+    "keywords": [
+     "time",
+     "check"
+    ],
+    "ok": "Check-out is at eleven."
+   }
+  ],
+  "end": "Again, sorry about the AC. Enjoy the view, and the breakfast pancakes are on us!"
+ },
+ {
+  "id": "doctor",
+  "n": "Cita con el médico",
+  "min": 1,
+  "role": "Doctor",
+  "voice_hint": "uk",
+  "mission": "Explica tus síntomas al médico y entiende sus indicaciones.",
+  "turns": [
+   {
+    "npc": "Good morning, come in. What seems to be the problem?",
+    "you_es": "Di que te duele la garganta y tienes fiebre.",
+    "accepted": [
+     "I have a sore throat and a fever.",
+     "My throat hurts and I have a fever.",
+     "I've got a sore throat and a temperature.",
+     "I have a sore throat and fever."
+    ],
+    "keywords": [
+     "throat",
+     "fever",
+     "temperature"
+    ],
+    "ok": "Oh dear."
+   },
+   {
+    "npc": "How long have you felt like this?",
+    "you_es": "Di que desde hace tres días.",
+    "accepted": [
+     "For three days.",
+     "Since three days ago.",
+     "About three days.",
+     "Three days.",
+     "For about three days."
+    ],
+    "keywords": [
+     "three",
+     "days"
+    ],
+    "ok": "Right."
+   },
+   {
+    "npc": "Do you have a cough or a headache?",
+    "you_es": "Di que tienes dolor de cabeza pero no tos.",
+    "accepted": [
+     "I have a headache, but no cough.",
+     "A headache, but I don't have a cough.",
+     "Headache yes, cough no.",
+     "I've got a headache but no cough."
+    ],
+    "keywords": [
+     "headache",
+     "cough"
+    ],
+    "ok": "Okay, let me have a look."
+   },
+   {
+    "npc": "Open your mouth and say 'aah'. Hmm... Are you allergic to any medicine?",
+    "you_es": "Di que sí, eres alérgico a la penicilina.",
+    "accepted": [
+     "Yes, I'm allergic to penicillin.",
+     "I'm allergic to penicillin.",
+     "Yes, penicillin.",
+     "Penicillin, I think."
+    ],
+    "keywords": [
+     "allergic",
+     "penicillin"
+    ],
+    "ok": "Good thing you said that! Penicillin was my first idea."
+   },
+   {
+    "npc": "I'll give you a different antibiotic. Take one tablet three times a day after meals. Is that clear?",
+    "you_es": "Pregunta por cuántos días.",
+    "accepted": [
+     "For how many days?",
+     "How many days?",
+     "How long should I take it?",
+     "For how long?"
+    ],
+    "keywords": [
+     "days",
+     "long",
+     "how"
+    ],
+    "ok": "Seven days."
+   },
+   {
+    "npc": "Drink lots of water and rest. Do you need a sick note for work?",
+    "you_es": "Di que sí, por favor, para dos días.",
+    "accepted": [
+     "Yes, please, for two days.",
+     "Yes, I need one for two days.",
+     "Yes please, two days.",
+     "Yes, for two days, please."
+    ],
+    "keywords": [
+     "yes",
+     "two",
+     "days"
+    ],
+    "ok": "No problem."
+   },
+   {
+    "npc": "Any other questions?",
+    "you_es": "Pregunta si puedes tomar café.",
+    "accepted": [
+     "Can I drink coffee?",
+     "Is coffee okay?",
+     "Can I have coffee?",
+     "Am I allowed to drink coffee?"
+    ],
+    "keywords": [
+     "coffee"
+    ],
+    "ok": "One cup. I know you're Colombian, I won't say zero."
+   }
+  ],
+  "end": "Feel better soon. And if the fever doesn't go down in two days, come back and see me."
+ },
+ {
+  "id": "date",
+  "n": "Primera cita en una cafetería",
+  "min": 1,
+  "role": "Date (Alex)",
+  "voice_hint": "us",
+  "mission": "Ten una primera cita: preséntate, pide algo y propón otra cita.",
+  "turns": [
+   {
+    "npc": "Hi! You must be... Sam? I'm Alex. Nice to finally meet you!",
+    "you_es": "Saluda y di que también te alegra conocerle.",
+    "accepted": [
+     "Hi Alex, nice to meet you too!",
+     "Nice to meet you too!",
+     "Hi! Great to meet you too.",
+     "Hello, it's nice to meet you too."
+    ],
+    "keywords": [
+     "nice",
+     "meet",
+     "too"
+    ],
+    "ok": "You look just like your photos. That's a good start!"
+   },
+   {
+    "npc": "What would you like? I'm getting a caramel latte with extra whipped cream.",
+    "you_es": "Di que quieres un café negro, sin azúcar.",
+    "accepted": [
+     "I'll have a black coffee, no sugar.",
+     "Just a black coffee without sugar.",
+     "A black coffee, please, no sugar.",
+     "I'd like a black coffee with no sugar."
+    ],
+    "keywords": [
+     "black",
+     "coffee",
+     "sugar"
+    ],
+    "ok": "Wow, serious coffee person."
+   },
+   {
+    "npc": "So, what do you do for work?",
+    "you_es": "Di que trabajas en tecnología, eres diseñador.",
+    "accepted": [
+     "I work in tech. I'm a designer.",
+     "I'm a designer at a tech company.",
+     "I'm a designer, I work in tech.",
+     "I work in technology as a designer."
+    ],
+    "keywords": [
+     "designer",
+     "tech",
+     "work"
+    ],
+    "ok": "That's so cool."
+   },
+   {
+    "npc": "Oops! I just spilled my latte on the table. Sorry! I'm a little nervous.",
+    "you_es": "Di que no te preocupes, tú también estás nervioso.",
+    "accepted": [
+     "Don't worry, I'm nervous too.",
+     "No worries, I'm a little nervous too.",
+     "It's okay, I'm nervous too.",
+     "Don't worry about it, me too."
+    ],
+    "keywords": [
+     "worry",
+     "nervous",
+     "too",
+     "okay"
+    ],
+    "ok": "Haha, okay, that's a relief."
+   },
+   {
+    "npc": "What do you like to do on weekends?",
+    "you_es": "Di que te gusta ver series y jugar fútbol.",
+    "accepted": [
+     "I like watching series and playing football.",
+     "I like to watch series and play soccer.",
+     "I watch series and play soccer.",
+     "I love watching shows and playing football."
+    ],
+    "keywords": [
+     "series",
+     "shows",
+     "soccer",
+     "football"
+    ],
+    "ok": "Me too! What are you watching right now?"
+   },
+   {
+    "npc": "Have you ever been to Colombia? Oh wait, you're from there! What should I visit?",
+    "you_es": "Recomienda Cartagena y Medellín.",
+    "accepted": [
+     "You should visit Cartagena and Medellín.",
+     "Go to Cartagena and Medellín.",
+     "I recommend Cartagena and Medellín.",
+     "Definitely Cartagena and Medellín."
+    ],
+    "keywords": [
+     "cartagena",
+     "medellin"
+    ],
+    "ok": "Adding them to my list!"
+   },
+   {
+    "npc": "I'm having a really good time. Do you want to do this again?",
+    "you_es": "Di que sí, y propón ir a cine el sábado.",
+    "accepted": [
+     "Yes! Would you like to go to the movies on Saturday?",
+     "Sure, how about the movies on Saturday?",
+     "Yes, let's go to the cinema on Saturday.",
+     "Definitely. Do you want to see a movie on Saturday?"
+    ],
+    "keywords": [
+     "movies",
+     "movie",
+     "cinema",
+     "saturday"
+    ],
+    "ok": "It's a date!"
+   }
+  ],
+  "end": "Saturday it is! I'll text you. And next time, I promise not to spill anything."
+ },
+ {
+  "id": "techsupport",
+  "n": "Llamada a soporte técnico de internet",
+  "min": 2,
+  "role": "Tech Support Agent",
+  "voice_hint": "us",
+  "mission": "Llama a soporte técnico, explica que el internet no funciona y resuelve el problema.",
+  "turns": [
+   {
+    "npc": "Thank you for calling FastNet. My name is Kevin. Could I get your account number, please?",
+    "you_es": "Di que no lo tienes a mano, pero puedes dar tu dirección.",
+    "accepted": [
+     "I don't have it with me, but I can give you my address.",
+     "I don't have it right now. Can I give you my address instead?",
+     "Sorry, I don't have it, but I have my address.",
+     "I can't find it, but I can give you my address."
+    ],
+    "keywords": [
+     "address",
+     "don't",
+     "have"
+    ],
+    "ok": "That works."
+   },
+   {
+    "npc": "Perfect, I found your account. What seems to be the issue today?",
+    "you_es": "Di que el internet ha estado muy lento desde ayer y a veces se cae.",
+    "accepted": [
+     "My internet has been really slow since yesterday, and it keeps disconnecting.",
+     "The internet's been very slow since yesterday and sometimes it cuts out.",
+     "It's been slow since yesterday and it keeps dropping.",
+     "My connection has been slow since yesterday and it goes down sometimes."
+    ],
+    "keywords": [
+     "slow",
+     "yesterday",
+     "since"
+    ],
+    "ok": "I'm sorry to hear that."
+   },
+   {
+    "npc": "Let's start with the classic: have you tried turning the router off and on again?",
+    "you_es": "Di que sí, ya lo reiniciaste dos veces.",
+    "accepted": [
+     "Yes, I've already restarted it twice.",
+     "Yeah, I've rebooted it twice already.",
+     "I already did that twice.",
+     "Yes, I've restarted it two times."
+    ],
+    "keywords": [
+     "restarted",
+     "rebooted",
+     "twice",
+     "already"
+    ],
+    "ok": "Okay, you're one step ahead of me."
+   },
+   {
+    "npc": "What color are the lights on the router right now?",
+    "you_es": "Di que una luz está roja y las demás están verdes.",
+    "accepted": [
+     "One light is red and the others are green.",
+     "There's one red light, the rest are green.",
+     "One is red and the rest are green.",
+     "One red light and the others are green."
+    ],
+    "keywords": [
+     "red",
+     "green"
+    ],
+    "ok": "Aha, the red one is the important one."
+   },
+   {
+    "npc": "That means there's an outage in your area. A technician is already working on it. It should be fixed in about four hours.",
+    "you_es": "Pregunta si te pueden dar un descuento en la factura.",
+    "accepted": [
+     "Can I get a discount on my bill?",
+     "Could you give me a discount on this month's bill?",
+     "Is it possible to get a discount?",
+     "Will I get a discount on my bill?"
+    ],
+    "keywords": [
+     "discount",
+     "bill"
+    ],
+    "ok": "Let me check with my supervisor... please hold."
+   },
+   {
+    "npc": "Thanks for holding! I'm afraid I can't give a discount, but I can upgrade your speed for free for three months. Would that work?",
+    "you_es": "Di que está bien, pero quieres que te lo confirmen por correo.",
+    "accepted": [
+     "That's fine, but could you confirm it by email?",
+     "Okay, but can you send me an email to confirm it?",
+     "Sounds good, but please confirm it by email.",
+     "That works, but I'd like it in writing by email."
+    ],
+    "keywords": [
+     "email",
+     "confirm"
+    ],
+    "ok": "Absolutely, it's on its way."
+   },
+   {
+    "npc": "Is there anything else I can help you with today?",
+    "you_es": "Di que no, eso es todo, gracias por tu ayuda.",
+    "accepted": [
+     "No, that's all. Thanks for your help.",
+     "That's everything, thank you for your help.",
+     "No, that's it. Thanks a lot.",
+     "Nope, that's all. Thanks for helping."
+    ],
+    "keywords": [
+     "that's",
+     "all",
+     "thanks",
+     "help"
+    ],
+    "ok": "My pleasure."
+   }
+  ],
+  "end": "Thanks for choosing FastNet. And hey, while you wait, maybe go outside? I hear it's nice."
+ },
+ {
+  "id": "interview",
+  "n": "Entrevista de trabajo en una empresa de tecnología",
+  "min": 2,
+  "role": "Hiring Manager",
+  "voice_hint": "us",
+  "mission": "Preséntate en una entrevista, habla de tu experiencia y haz preguntas al final.",
+  "turns": [
+   {
+    "npc": "Hi, thanks for coming in. Can you hear me okay? Our video system is... a little moody today.",
+    "you_es": "Di que sí, te escucha bien, y gracias por la oportunidad.",
+    "accepted": [
+     "Yes, I can hear you fine. Thanks for the opportunity.",
+     "I can hear you perfectly. Thank you for having me.",
+     "Yes, loud and clear. Thanks for the opportunity.",
+     "Yes, I can hear you. Thank you for inviting me."
+    ],
+    "keywords": [
+     "hear",
+     "thank",
+     "opportunity"
+    ],
+    "ok": "Great, let's get started."
+   },
+   {
+    "npc": "So, tell me a little about yourself.",
+    "you_es": "Di que eres desarrollador, llevas cinco años trabajando con aplicaciones móviles.",
+    "accepted": [
+     "I'm a developer, and I've been working on mobile apps for five years.",
+     "I'm a software developer with five years of experience in mobile apps.",
+     "I've worked as a mobile developer for five years.",
+     "I'm a developer. I've been building mobile apps for five years."
+    ],
+    "keywords": [
+     "developer",
+     "five",
+     "years",
+     "mobile"
+    ],
+    "ok": "Interesting."
+   },
+   {
+    "npc": "Why do you want to work here?",
+    "you_es": "Di que te gustan sus productos y quieres crecer profesionalmente.",
+    "accepted": [
+     "I really like your products, and I want to grow professionally.",
+     "I love what you build, and I want to grow in my career.",
+     "Because I like your products and I want to keep growing.",
+     "I admire your products and I'm looking to grow professionally."
+    ],
+    "keywords": [
+     "products",
+     "grow"
+    ],
+    "ok": "Good answer."
+   },
+   {
+    "npc": "Tell me about a time you made a mistake at work.",
+    "you_es": "Di que una vez borraste una base de datos por error, pero la recuperaste y aprendiste a hacer copias de seguridad.",
+    "accepted": [
+     "Once I deleted a database by mistake, but I recovered it and learned to make backups.",
+     "I accidentally deleted a database once. I restored it and learned to always back up.",
+     "I once deleted a database by accident, but I got it back and now I always make backups.",
+     "I deleted a database by mistake, but I recovered it and learned about backups."
+    ],
+    "keywords": [
+     "deleted",
+     "database",
+     "backup",
+     "backups"
+    ],
+    "ok": "Ouch! But we've all been there. I once sent a meme to the CEO."
+   },
+   {
+    "npc": "What would you say is your biggest weakness?",
+    "you_es": "Di que a veces eres demasiado perfeccionista, pero estás aprendiendo a delegar.",
+    "accepted": [
+     "Sometimes I'm too much of a perfectionist, but I'm learning to delegate.",
+     "I can be a perfectionist, but I'm learning to delegate more.",
+     "I'm sometimes too perfectionist, but I'm working on delegating.",
+     "I tend to be a perfectionist, but I'm learning to delegate."
+    ],
+    "keywords": [
+     "perfectionist",
+     "delegate",
+     "learning"
+    ],
+    "ok": "Classic, but honest."
+   },
+   {
+    "npc": "What are your salary expectations?",
+    "you_es": "Di que esperas algo entre setenta y ochenta mil dólares al año, pero eres flexible.",
+    "accepted": [
+     "I'm expecting between seventy and eighty thousand a year, but I'm flexible.",
+     "Something between 70 and 80 thousand dollars a year, but I'm flexible.",
+     "Around seventy to eighty thousand, but I'm open to discussion.",
+     "Between seventy and eighty thousand per year, but I'm flexible."
+    ],
+    "keywords": [
+     "thousand",
+     "flexible",
+     "seventy",
+     "70"
+    ],
+    "ok": "That's within our range."
+   },
+   {
+    "npc": "Do you have any questions for me?",
+    "you_es": "Pregunta si es posible trabajar de forma remota.",
+    "accepted": [
+     "Is it possible to work remotely?",
+     "Can I work remotely?",
+     "Do you offer remote work?",
+     "Is remote work an option?"
+    ],
+    "keywords": [
+     "remote",
+     "remotely",
+     "work"
+    ],
+    "ok": "Yes, three days a week from home."
+   }
+  ],
+  "end": "Great talking to you. We'll be in touch by Friday, assuming our email system is in a better mood than our video system."
+ },
+ {
+  "id": "rent",
+  "n": "Negociando el arriendo con un casero terco",
+  "min": 3,
+  "role": "Landlord",
+  "voice_hint": "uk",
+  "mission": "Negocia con el casero: consigue bajar el arriendo y que arregle la calefacción.",
+  "turns": [
+   {
+    "npc": "Right, so the lease is up next month, and I'm afraid the rent's going up by two hundred pounds. Inflation, you know how it is.",
+    "you_es": "Di que entiendes, pero que es un aumento de casi el veinte por ciento y te parece excesivo.",
+    "accepted": [
+     "I understand, but that's almost a twenty percent increase. It seems excessive.",
+     "I get it, but that's nearly twenty percent more. That's a bit much.",
+     "I understand, but a twenty percent rise seems excessive to me.",
+     "With all due respect, that's almost twenty percent. It's too much."
+    ],
+    "keywords": [
+     "twenty",
+     "percent",
+     "excessive",
+     "much"
+    ],
+    "ok": "Well, that's the market, I'm afraid."
+   },
+   {
+    "npc": "Other flats on this street are going for even more. I could find a new tenant tomorrow.",
+    "you_es": "Di que llevas tres años pagando siempre a tiempo y nunca has dado problemas.",
+    "accepted": [
+     "I've been paying on time for three years, and I've never caused any problems.",
+     "I've always paid on time for three years and never caused any trouble.",
+     "For three years I've never missed a payment or caused problems.",
+     "I've been a reliable tenant for three years, always paying on time."
+    ],
+    "keywords": [
+     "three",
+     "years",
+     "time",
+     "paid",
+     "paying"
+    ],
+    "ok": "Hmm... that's true, you have."
+   },
+   {
+    "npc": "Even so, my costs have gone up too. Taxes, insurance, the lot.",
+    "you_es": "Di que la calefacción lleva dos meses sin funcionar bien y nunca la arreglaron.",
+    "accepted": [
+     "The heating hasn't worked properly for two months, and it was never fixed.",
+     "The heating's been broken for two months and nobody has fixed it.",
+     "I'd also point out the heating hasn't been working properly for two months.",
+     "The heating has been faulty for two months and still hasn't been repaired."
+    ],
+    "keywords": [
+     "heating",
+     "two",
+     "months",
+     "fixed",
+     "repaired"
+    ],
+    "ok": "Ah. Yes. The heating. I did mean to sort that."
+   },
+   {
+    "npc": "All right, what would you consider fair?",
+    "you_es": "Propón un aumento de cincuenta libras si arreglan la calefacción este mes.",
+    "accepted": [
+     "I'd accept a fifty-pound increase if the heating is fixed this month.",
+     "How about fifty pounds more, provided you fix the heating this month?",
+     "I'd be willing to pay fifty more if the heating gets repaired this month.",
+     "Fifty pounds extra, as long as the heating is fixed this month."
+    ],
+    "keywords": [
+     "fifty",
+     "heating",
+     "month"
+    ],
+    "ok": "Fifty? You drive a hard bargain."
+   },
+   {
+    "npc": "Let's meet in the middle: a hundred and twenty, and I'll get the heating done.",
+    "you_es": "Di que podrías aceptar cien si firmas un contrato de dos años.",
+    "accepted": [
+     "I could accept a hundred if I sign a two-year lease.",
+     "I'd agree to a hundred pounds if we make it a two-year contract.",
+     "A hundred, and I'll sign for two years.",
+     "How about a hundred with a two-year lease?"
+    ],
+    "keywords": [
+     "hundred",
+     "two",
+     "year",
+     "lease",
+     "contract"
+    ],
+    "ok": "Two years of stability... now you're talking."
+   },
+   {
+    "npc": "Fine, a hundred. But my nephew needs to come in and inspect the flat next week. He's... thorough.",
+    "you_es": "Di que no hay problema, siempre que te avisen con veinticuatro horas de anticipación.",
+    "accepted": [
+     "No problem, as long as you give me twenty-four hours' notice.",
+     "That's fine, provided I get twenty-four hours' notice.",
+     "Sure, as long as I'm notified twenty-four hours in advance.",
+     "Fine, but please give me at least a day's notice."
+    ],
+    "keywords": [
+     "notice",
+     "twenty-four",
+     "24",
+     "advance",
+     "day's"
+    ],
+    "ok": "Fair enough."
+   },
+   {
+    "npc": "I'll draw up the new contract. Anything else you'd like included?",
+    "you_es": "Pide que el acuerdo sobre la calefacción quede por escrito en el contrato.",
+    "accepted": [
+     "I'd like the heating repair to be included in writing in the contract.",
+     "Could you put the heating agreement in the contract, in writing?",
+     "Please include the heating repair in the contract.",
+     "I want the heating repair written into the lease."
+    ],
+    "keywords": [
+     "heating",
+     "writing",
+     "contract",
+     "lease"
+    ],
+    "ok": "You don't trust me? ...Fine, fair point."
+   }
+  ],
+  "end": "Right, a hundred more, two years, heating fixed by the end of the month, all in writing. You should've been a lawyer, you know."
+ },
+ {
+  "id": "podcast",
+  "n": "Debate en un podcast: ¿la IA reemplazará los empleos?",
+  "min": 4,
+  "role": "Podcast Host",
+  "voice_hint": "us",
+  "mission": "Debate en un podcast sobre si la inteligencia artificial va a reemplazar los empleos. Defiende una posición matizada.",
+  "turns": [
+   {
+    "npc": "Welcome back to 'Future Shock'! Today's guest is here to tell us whether robots are coming for our jobs. So, straight to the point: will AI replace us all?",
+    "you_es": "Di que no del todo: la IA automatizará tareas, no necesariamente trabajos completos.",
+    "accepted": [
+     "Not entirely. AI will automate tasks, not necessarily entire jobs.",
+     "I don't think so. It'll automate specific tasks rather than whole jobs.",
+     "Not quite. AI tends to replace tasks, not entire occupations.",
+     "Not completely. It's going to automate tasks, not necessarily whole jobs."
+    ],
+    "keywords": [
+     "tasks",
+     "jobs",
+     "automate"
+    ],
+    "ok": "Ooh, a nuanced answer already. My producer hates those."
+   },
+   {
+    "npc": "But come on, we've seen AI writing code, designing logos, even composing music. Isn't that the writing on the wall?",
+    "you_es": "Di que es impresionante, pero que históricamente la tecnología ha creado más empleos de los que ha destruido.",
+    "accepted": [
+     "It's impressive, but historically technology has created more jobs than it has destroyed.",
+     "Sure, it's impressive, but historically tech has created more jobs than it's eliminated.",
+     "Granted, but history shows technology tends to create more jobs than it destroys.",
+     "It's remarkable, but historically, technology has generated more jobs than it's wiped out."
+    ],
+    "keywords": [
+     "historically",
+     "created",
+     "jobs",
+     "destroyed"
+    ],
+    "ok": "The old 'history repeats itself' argument."
+   },
+   {
+    "npc": "Okay, but this time feels different. The speed is insane. What about the people who can't adapt fast enough?",
+    "you_es": "Reconoce que es un riesgo real y di que los gobiernos y las empresas deberían invertir en recapacitación.",
+    "accepted": [
+     "That's a real risk, and governments and companies should invest in retraining.",
+     "I agree that's a genuine concern. Governments and businesses need to invest in reskilling.",
+     "That's a fair point. That's why we need serious investment in retraining programs.",
+     "It's a legitimate risk, which is why companies and governments should fund reskilling."
+    ],
+    "keywords": [
+     "risk",
+     "retraining",
+     "reskilling",
+     "invest"
+    ],
+    "ok": "Retraining... sounds expensive."
+   },
+   {
+    "npc": "Let me play devil's advocate. Retraining programs often fail. A 50-year-old truck driver isn't going to become a data scientist overnight.",
+    "you_es": "Di que tiene razón, que no se trata de convertir a todos en programadores, sino de crear transiciones realistas hacia sectores cercanos.",
+    "accepted": [
+     "You're right, it's not about turning everyone into programmers but about realistic transitions to related fields.",
+     "Fair enough. The goal isn't to make everyone a coder, it's to create realistic transitions into nearby sectors.",
+     "Point taken. It's not about turning everyone into programmers, but about realistic pathways into adjacent industries.",
+     "True, but the idea isn't to make everyone a programmer, it's to build realistic transitions to related sectors."
+    ],
+    "keywords": [
+     "programmers",
+     "coder",
+     "transitions",
+     "realistic"
+    ],
+    "ok": "Okay, I'll give you that one."
+   },
+   {
+    "npc": "Here's a question from a listener: 'Should we tax companies that replace workers with AI?' What's your take?",
+    "you_es": "Di que es una idea interesante, aunque difícil de aplicar, porque es complicado medir cuántos empleos reemplaza exactamente la IA.",
+    "accepted": [
+     "It's an interesting idea, although it'd be hard to implement because it's difficult to measure exactly how many jobs AI replaces.",
+     "It's intriguing, but tricky to enforce, since measuring how many jobs AI actually replaces is complicated.",
+     "In principle it's interesting, but it's hard to apply because you can't easily measure the jobs AI displaces.",
+     "It's worth considering, but implementation is tough, since quantifying job replacement is really hard."
+    ],
+    "keywords": [
+     "interesting",
+     "measure",
+     "hard",
+     "difficult",
+     "jobs"
+    ],
+    "ok": "Diplomatic. You'd make a good politician."
+   },
+   {
+    "npc": "Be honest: is there any job you think is completely safe?",
+    "you_es": "Di que nada es completamente seguro, pero que los trabajos que requieren empatía y criterio humano serán más difíciles de reemplazar.",
+    "accepted": [
+     "Nothing's completely safe, but jobs that require empathy and human judgment will be harder to replace.",
+     "No job is totally safe, but roles that depend on empathy and judgment will be much harder to automate.",
+     "Honestly, nothing is entirely safe, though jobs involving empathy and human judgment are tougher to replace.",
+     "I wouldn't say completely safe, but anything requiring empathy and judgment will be harder to automate."
+    ],
+    "keywords": [
+     "empathy",
+     "judgment",
+     "safe",
+     "harder"
+    ],
+    "ok": "So podcast hosts are safe. Phew."
+   },
+   {
+    "npc": "We're almost out of time. Give our listeners one piece of practical advice.",
+    "you_es": "Aconseja que aprendan a usar la IA como herramienta en lugar de temerle.",
+    "accepted": [
+     "Learn to use AI as a tool instead of fearing it.",
+     "Rather than being afraid of AI, learn to use it as a tool.",
+     "My advice: treat AI as a tool to master, not something to fear.",
+     "Don't fear it. Learn how to use it as a tool in your own work."
+    ],
+    "keywords": [
+     "tool",
+     "fear",
+     "afraid",
+     "use"
+    ],
+    "ok": "Simple and solid."
+   }
+  ],
+  "end": "That's all for today's episode of 'Future Shock'. If an AI wrote this outro, you'll never know. See you next week!"
+ },
+ {
+  "id": "pitch",
+  "n": "Presentando tu startup a un inversionista",
+  "min": 5,
+  "role": "Investor",
+  "voice_hint": "uk",
+  "mission": "Presenta tu startup a un inversionista escéptico, defiende tus números y negocia la valoración.",
+  "turns": [
+   {
+    "npc": "You've got five minutes, and I've had three pitches this morning promising to 'disrupt' something. So, what's yours, and please don't say 'Uber for' anything.",
+    "you_es": "Presenta tu startup: una plataforma que conecta a pequeños caficultores colombianos directamente con tostadores especializados, eliminando intermediarios.",
+    "accepted": [
+     "We've built a platform that connects small Colombian coffee growers directly with specialty roasters, cutting out the middlemen.",
+     "Our platform links smallholder coffee farmers in Colombia directly to specialty roasters, eliminating intermediaries.",
+     "We connect small-scale Colombian coffee producers straight to specialty roasters, bypassing the middlemen entirely.",
+     "It's a marketplace that puts Colombian smallholder coffee farmers in direct contact with specialty roasters, removing intermediaries."
+    ],
+    "keywords": [
+     "coffee",
+     "roasters",
+     "growers",
+     "farmers",
+     "middlemen",
+     "intermediaries"
+    ],
+    "ok": "Well, at least it isn't 'Uber for coffee'. Go on."
+   },
+   {
+    "npc": "Direct trade isn't exactly a novel concept. What stops an established player from simply replicating it?",
+    "you_es": "Di que su ventaja competitiva es la logística de última milla y la trazabilidad, que les llevó dos años construir y que es difícil de replicar.",
+    "accepted": [
+     "Our moat is last-mile logistics and traceability, which took us two years to build and would be hard to replicate.",
+     "Our competitive edge lies in last-mile logistics and full traceability, which took two years to develop and isn't easily copied.",
+     "What sets us apart is our last-mile logistics and traceability network. It took two years to build and it's very hard to replicate.",
+     "The defensibility comes from our last-mile logistics and traceability, two years in the making and difficult to reproduce."
+    ],
+    "keywords": [
+     "logistics",
+     "traceability",
+     "replicate",
+     "two",
+     "years"
+    ],
+    "ok": "Hmm. Operational moats. I've seen worse."
+   },
+   {
+    "npc": "Let's talk numbers. What's your traction?",
+    "you_es": "Di que tienen trescientos productores y cuarenta tostadores, con un crecimiento mensual del quince por ciento en ingresos y un margen bruto del treinta por ciento.",
+    "accepted": [
+     "We have three hundred growers and forty roasters, with fifteen percent month-on-month revenue growth and a thirty percent gross margin.",
+     "Three hundred producers, forty roasters, revenue growing fifteen percent a month, and gross margins of thirty percent.",
+     "We're at three hundred farmers and forty roasters, growing revenue fifteen percent monthly with a thirty percent gross margin.",
+     "We've onboarded 300 growers and 40 roasters, with 15% monthly revenue growth and a 30% gross margin."
+    ],
+    "keywords": [
+     "hundred",
+     "forty",
+     "fifteen",
+     "margin",
+     "300",
+     "15%"
+    ],
+    "ok": "Fifteen percent monthly? Now I'm awake."
+   },
+   {
+    "npc": "Forty roasters is rather thin. If your top two walked away tomorrow, what happens?",
+    "you_es": "Admite que hay concentración de clientes, pero di que ningún tostador representa más del doce por ciento de los ingresos y que están diversificando hacia Europa.",
+    "accepted": [
+     "Admittedly there's some concentration, but no single roaster accounts for more than twelve percent of revenue, and we're diversifying into Europe.",
+     "Fair point, but no roaster represents more than twelve percent of revenue, and we're actively expanding into Europe.",
+     "There is some customer concentration, I'll grant you, but none exceeds twelve percent of revenue and we're diversifying across Europe.",
+     "It's a valid concern, though no individual roaster makes up over twelve percent of revenue, and we're expanding into the European market."
+    ],
+    "keywords": [
+     "twelve",
+     "percent",
+     "revenue",
+     "europe"
+    ],
+    "ok": "Good. You've thought about it."
+   },
+   {
+    "npc": "You're asking for two million at a twelve-million valuation. Frankly, that's ambitious for a company your size. I'd be thinking closer to eight.",
+    "you_es": "Responde que ocho subvalora la empresa, pero que estarías dispuesto a considerar diez si el inversionista aporta su red de contactos en distribución en Reino Unido.",
+    "accepted": [
+     "Eight would undervalue us, but I'd be willing to consider ten if you bring your distribution network in the UK.",
+     "With respect, eight undervalues the business. I could consider ten, provided you open up your UK distribution contacts.",
+     "I think eight undervalues what we've built, but I'd entertain ten if your UK distribution network comes with it.",
+     "Eight is too low, in my view, but I'm open to ten if you can leverage your UK distribution network for us."
+    ],
+    "keywords": [
+     "eight",
+     "ten",
+     "undervalue",
+     "undervalues",
+     "network",
+     "uk"
+    ],
+    "ok": "Ah, so you want my rolodex as well as my money. Cheeky."
+   },
+   {
+    "npc": "Suppose I agree to ten. I'd want a board seat and a say in key hires. How do you feel about that?",
+    "you_es": "Di que un puesto en la junta está bien, pero que las decisiones de contratación deben quedar en manos de los fundadores, aunque agradecerías su consejo.",
+    "accepted": [
+     "A board seat is fine, but hiring decisions should remain with the founders, although we'd welcome your advice.",
+     "We're happy to offer a board seat, but hiring should stay with the founding team, though your input would be valued.",
+     "The board seat isn't a problem, but we'd like to keep hiring decisions with the founders, while welcoming your advice.",
+     "A board seat works for us; hiring, however, should stay in the founders' hands, though we'd value your guidance."
+    ],
+    "keywords": [
+     "board",
+     "hiring",
+     "founders",
+     "advice",
+     "input"
+    ],
+    "ok": "Protective of your team. I respect that, grudgingly."
+   },
+   {
+    "npc": "Final question, and be honest: why are you the right person to build this?",
+    "you_es": "Di que creciste en una finca cafetera en el Eje Cafetero, que has visto de primera mano cómo los intermediarios se quedan con las ganancias, y que tienes la experiencia técnica para solucionarlo.",
+    "accepted": [
+     "I grew up on a coffee farm in the Coffee Region, I've seen first-hand how middlemen take the profits, and I have the technical expertise to fix it.",
+     "I was raised on a coffee farm in Colombia's Coffee Axis. I've witnessed first-hand how intermediaries capture the profits, and I've got the technical background to solve it.",
+     "Because I grew up on a coffee farm, I've seen middlemen pocket the profits first-hand, and I have the tech skills to change that.",
+     "I grew up on a coffee farm, watched intermediaries take the margins my whole life, and I have the technical know-how to fix it."
+    ],
+    "keywords": [
+     "farm",
+     "grew",
+     "middlemen",
+     "intermediaries",
+     "technical"
+    ],
+    "ok": "Now that's a founder story."
+   }
+  ],
+  "end": "Right. Send me the data room by Monday, and if the numbers hold up, we've got ourselves a deal. And bring some of that coffee, would you?"
+ }
+]

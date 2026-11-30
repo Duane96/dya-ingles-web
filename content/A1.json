@@ -1,0 +1,2292 @@
+{
+ "level": "A1",
+ "units": [
+  {
+   "id": "A1-1",
+   "stage": 0,
+   "title": "Saludos, presentarte y el verbo to be",
+   "tip_es": "Vamos paso a paso. Paso 1: el verbo to be significa 'ser' o 'estar' al mismo tiempo. Paso 2: cambia según la persona: I am, you are, he is, she is, it is, we are, they are. Paso 3: al hablar casi siempre se contrae: I'm, you're, she's, we're. Paso 4: para negar, agrega not después del verbo: I'm not tired. Paso 5: para preguntar, pon el verbo de primero: Are you OK? Ejemplos: I am Carlos → yo soy Carlos; She's tired → ella está cansada; Are you from Medellín? → ¿eres de Medellín?",
+   "vocab": [
+    {
+     "en": "hello",
+     "es": "hola"
+    },
+    {
+     "en": "good morning",
+     "es": "buenos días"
+    },
+    {
+     "en": "good night",
+     "es": "buenas noches"
+    },
+    {
+     "en": "nice to meet you",
+     "es": "mucho gusto"
+    },
+    {
+     "en": "name",
+     "es": "nombre"
+    },
+    {
+     "en": "friend",
+     "es": "amigo / amiga"
+    },
+    {
+     "en": "from",
+     "es": "de (origen)"
+    },
+    {
+     "en": "happy",
+     "es": "feliz"
+    },
+    {
+     "en": "tired",
+     "es": "cansado / cansada"
+    },
+    {
+     "en": "see you later",
+     "es": "nos vemos luego"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "Nice to meet you.",
+     "options_es": [
+      "Hasta luego.",
+      "Mucho gusto.",
+      "¿Cómo estás?",
+      "Buenos días."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "I'm from Colombia.",
+     "options_es": [
+      "Soy de Colombia.",
+      "Vivo en Colombia.",
+      "Voy para Colombia.",
+      "Me gusta Colombia."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "She is my friend.",
+     "options_es": [
+      "Él es mi amigo.",
+      "Ella es mi hermana.",
+      "Ella es mi amiga.",
+      "Ella no es mi amiga."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta de 'nosotros somos'?",
+     "options": [
+      "We is",
+      "We am",
+      "We are",
+      "We be"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Alguien te pregunta 'How are you?'. ¿Qué respondes?",
+     "options": [
+      "I'm 30 years.",
+      "My name are Ana.",
+      "I'm good, thanks.",
+      "I'm from yes."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "They ___ from Bogotá.",
+     "es": "Ellos son de Bogotá.",
+     "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ you a student?",
+     "es": "¿Eres estudiante?",
+     "options": [
+      "Is",
+      "Are",
+      "Am",
+      "Be"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "My name is Laura and I'm from Cali",
+     "es": "Me llamo Laura y soy de Cali"
+    },
+    {
+     "type": "order",
+     "en": "He is not at home today",
+     "es": "Él no está en casa hoy"
+    },
+    {
+     "type": "speak",
+     "en": "Hi! I'm Andrés. Nice to meet you.",
+     "es": "¡Hola! Soy Andrés. Mucho gusto."
+    },
+    {
+     "type": "speak",
+     "en": "Good morning! How are you?",
+     "es": "¡Buenos días! ¿Cómo estás?"
+    },
+    {
+     "type": "speak",
+     "en": "We're not tired. We're happy.",
+     "es": "No estamos cansados. Estamos felices."
+    },
+    {
+     "type": "dictation",
+     "en": "I am a teacher.",
+     "es": "Soy profesor."
+    },
+    {
+     "type": "dictation",
+     "en": "Where are you from?",
+     "es": "¿De dónde eres?"
+    },
+    {
+     "type": "translate",
+     "es": "Ella no está en la oficina.",
+     "accepted": [
+      "She is not in the office.",
+      "She isn't in the office.",
+      "She's not in the office.",
+      "She is not at the office.",
+      "She isn't at the office."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mike",
+       "en": "Hi! I'm Mike. What's your name?"
+      }
+     ],
+     "you_es": "Dile que te llamas Sofía y que es un gusto conocerlo.",
+     "accepted": [
+      "I'm Sofía. Nice to meet you.",
+      "My name is Sofía. Nice to meet you.",
+      "Hi, I'm Sofía. Nice to meet you.",
+      "I'm Sofia. Nice to meet you too."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-2",
+   "stage": 0,
+   "title": "Números, edad, la hora y fechas",
+   "tip_es": "Paso 1: para decir la edad se usa to be, no 'have': I'm 25 (years old) → tengo 25 años. Paso 2: para la hora pregunta What time is it? y responde It's seven o'clock → son las siete. Las 7:30 se dice seven thirty o half past seven. Paso 3: para las fechas se usan los ordinales: first, second, third, fourth, fifth... My birthday is on May 3rd → mi cumpleaños es el 3 de mayo. Paso 4: usa on con días y fechas (on Monday), at con horas (at 8:00) e in con meses y años (in July, in 2025).",
+   "vocab": [
+    {
+     "en": "one hundred",
+     "es": "cien"
+    },
+    {
+     "en": "fifteen",
+     "es": "quince"
+    },
+    {
+     "en": "fifty",
+     "es": "cincuenta"
+    },
+    {
+     "en": "years old",
+     "es": "años (de edad)"
+    },
+    {
+     "en": "o'clock",
+     "es": "en punto"
+    },
+    {
+     "en": "half past",
+     "es": "y media"
+    },
+    {
+     "en": "birthday",
+     "es": "cumpleaños"
+    },
+    {
+     "en": "today",
+     "es": "hoy"
+    },
+    {
+     "en": "Monday",
+     "es": "lunes"
+    },
+    {
+     "en": "third",
+     "es": "tercero"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I'm twenty-five years old.",
+     "options_es": [
+      "Tengo quince años.",
+      "Tengo cincuenta y dos años.",
+      "Tengo veinticinco años.",
+      "Son las cinco y veinte."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "It's half past eight.",
+     "options_es": [
+      "Son las ocho y media.",
+      "Son las ocho en punto.",
+      "Son las ocho y cuarto.",
+      "Son las siete y media."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "My birthday is on June third.",
+     "options_es": [
+      "Mi cumpleaños es el 3 de julio.",
+      "Mi cumpleaños es el 3 de junio.",
+      "Mi cumpleaños es el 13 de junio.",
+      "Mi cumpleaños es el 30 de junio."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'tengo 30 años' en inglés?",
+     "options": [
+      "I'm thirty years old.",
+      "I have thirty years.",
+      "I have thirty years old.",
+      "I'm thirty years."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el número 15?",
+     "options": [
+      "fifty",
+      "fifteen",
+      "five",
+      "fourteen"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The game is ___ Saturday.",
+     "es": "El partido es el sábado.",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The class starts ___ 7 o'clock.",
+     "es": "La clase empieza a las 7.",
+     "options": [
+      "on",
+      "in",
+      "for",
+      "at"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "What time is it right now",
+     "es": "¿Qué hora es ahora mismo?"
+    },
+    {
+     "type": "order",
+     "en": "My brother is eighteen years old",
+     "es": "Mi hermano tiene dieciocho años"
+    },
+    {
+     "type": "speak",
+     "en": "It's ten o'clock in the morning.",
+     "es": "Son las diez de la mañana."
+    },
+    {
+     "type": "speak",
+     "en": "My birthday is on December twenty-first.",
+     "es": "Mi cumpleaños es el 21 de diciembre."
+    },
+    {
+     "type": "speak",
+     "en": "How old are you? I'm thirty-two.",
+     "es": "¿Cuántos años tienes? Tengo treinta y dos."
+    },
+    {
+     "type": "dictation",
+     "en": "Today is Monday.",
+     "es": "Hoy es lunes."
+    },
+    {
+     "type": "dictation",
+     "en": "It's five fifteen.",
+     "es": "Son las cinco y quince."
+    },
+    {
+     "type": "translate",
+     "es": "¿Cuántos años tiene tu mamá?",
+     "accepted": [
+      "How old is your mom?",
+      "How old is your mother?",
+      "How old's your mom?",
+      "How old is your mum?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Kate",
+       "en": "Hey, what time is it?"
+      }
+     ],
+     "you_es": "Dile que son las tres y media.",
+     "accepted": [
+      "It's half past three.",
+      "It's three thirty.",
+      "It is three thirty.",
+      "It's 3:30.",
+      "It is half past three."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-3",
+   "stage": 0,
+   "title": "Familia, posesivos (my, your, his, her) y this/that",
+   "tip_es": "Paso 1: los posesivos van antes de la cosa o persona y no cambian en plural: my (mi, mis), your (tu, tus), his (su, de él), her (su, de ella). Paso 2: ojo, his o her depende de quién es el dueño, no de la cosa: her brother → el hermano de ella; his sister → la hermana de él. Paso 3: this es 'este' o 'esta' (algo cerca) y that es 'ese', 'esa' o 'aquel' (algo lejos). En plural: these (estos) y those (esos). Ejemplos: This is my mom → esta es mi mamá; That is his car → ese es el carro de él.",
+   "vocab": [
+    {
+     "en": "mother",
+     "es": "mamá / madre"
+    },
+    {
+     "en": "father",
+     "es": "papá / padre"
+    },
+    {
+     "en": "brother",
+     "es": "hermano"
+    },
+    {
+     "en": "sister",
+     "es": "hermana"
+    },
+    {
+     "en": "son",
+     "es": "hijo"
+    },
+    {
+     "en": "daughter",
+     "es": "hija"
+    },
+    {
+     "en": "grandmother",
+     "es": "abuela"
+    },
+    {
+     "en": "uncle",
+     "es": "tío"
+    },
+    {
+     "en": "cousin",
+     "es": "primo / prima"
+    },
+    {
+     "en": "wife",
+     "es": "esposa"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "This is my sister.",
+     "options_es": [
+      "Esa es mi hermana.",
+      "Esta es tu hermana.",
+      "Esta es mi hermana.",
+      "Este es mi hermano."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Her husband is a doctor.",
+     "options_es": [
+      "El esposo de ella es médico.",
+      "Su esposa es médica.",
+      "El esposo de él es médico.",
+      "Mi esposo es médico."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "That is your phone.",
+     "options_es": [
+      "Ese es tu celular.",
+      "Este es tu celular.",
+      "Ese es mi celular.",
+      "Ese es su celular (de ella)."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Hablas de Juan y de su mamá. ¿Cuál es correcto?",
+     "options": [
+      "his mother",
+      "her mother",
+      "he mother",
+      "him mother"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'estos son mis primos'?",
+     "options": [
+      "This are my cousins.",
+      "These are my cousins.",
+      "Those is my cousins.",
+      "These is my cousins."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Maria and ___ brother live in Medellín.",
+     "es": "María y su hermano viven en Medellín.",
+     "options": [
+      "his",
+      "my",
+      "your",
+      "her"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Look! ___ house over there is my uncle's.",
+     "es": "¡Mira! Esa casa de allá es de mi tío.",
+     "options": [
+      "This",
+      "These",
+      "That",
+      "Those"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "My grandmother is seventy years old",
+     "es": "Mi abuela tiene setenta años"
+    },
+    {
+     "type": "order",
+     "en": "Is this your son or your nephew",
+     "es": "¿Este es tu hijo o tu sobrino?"
+    },
+    {
+     "type": "speak",
+     "en": "This is my father and that is my uncle.",
+     "es": "Este es mi papá y ese es mi tío."
+    },
+    {
+     "type": "speak",
+     "en": "His wife is from Barranquilla.",
+     "es": "La esposa de él es de Barranquilla."
+    },
+    {
+     "type": "speak",
+     "en": "Are those your daughters?",
+     "es": "¿Esas son tus hijas?"
+    },
+    {
+     "type": "dictation",
+     "en": "Her name is Valentina.",
+     "es": "Ella se llama Valentina."
+    },
+    {
+     "type": "dictation",
+     "en": "This is my family.",
+     "es": "Esta es mi familia."
+    },
+    {
+     "type": "translate",
+     "es": "Su hermano (de ella) es futbolista.",
+     "accepted": [
+      "Her brother is a football player.",
+      "Her brother is a soccer player.",
+      "Her brother's a football player.",
+      "Her brother is a footballer."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Tom",
+       "en": "Nice photo! Who is that woman?"
+      }
+     ],
+     "you_es": "Dile que es tu mamá y que se llama Rosa.",
+     "accepted": [
+      "That's my mom. Her name is Rosa.",
+      "She's my mother. Her name is Rosa.",
+      "That is my mom. Her name's Rosa.",
+      "It's my mom. Her name is Rosa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-4",
+   "stage": 1,
+   "title": "Presente simple: tu rutina diaria",
+   "tip_es": "Paso 1: el presente simple se usa para rutinas y hábitos, cosas que haces siempre. Paso 2: con I, you, we y they el verbo queda igual: I work → yo trabajo. Paso 3: con he, she e it agrega -s o -es: she works, he watches. Paso 4: para negar usa don't o doesn't + el verbo sin -s: He doesn't drink coffee → él no toma café. Paso 5: para preguntar pon Do o Does al inicio: Do you play football? → ¿juegas fútbol? Ejemplo: I get up at six → me levanto a las seis.",
+   "vocab": [
+    {
+     "en": "get up",
+     "es": "levantarse"
+    },
+    {
+     "en": "have breakfast",
+     "es": "desayunar"
+    },
+    {
+     "en": "take a shower",
+     "es": "bañarse / ducharse"
+    },
+    {
+     "en": "go to work",
+     "es": "ir al trabajo"
+    },
+    {
+     "en": "every day",
+     "es": "todos los días"
+    },
+    {
+     "en": "usually",
+     "es": "normalmente"
+    },
+    {
+     "en": "always",
+     "es": "siempre"
+    },
+    {
+     "en": "never",
+     "es": "nunca"
+    },
+    {
+     "en": "go to bed",
+     "es": "acostarse"
+    },
+    {
+     "en": "after",
+     "es": "después de"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Emma",
+       "en": "What time do you get up?"
+      }
+     ],
+     "you_es": "Dile que te levantas a las seis.",
+     "accepted": [
+      "I get up at six.",
+      "I get up at 6.",
+      "I usually get up at six.",
+      "I get up at six o'clock."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Leo",
+       "en": "Do you drink coffee in the morning?"
+      }
+     ],
+     "you_es": "Dile que sí, que siempre tomas café.",
+     "accepted": [
+      "Yes, I always drink coffee.",
+      "Yes, I do. I always drink coffee.",
+      "Yes, I always have coffee.",
+      "Yes, I drink coffee every morning."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ana",
+       "en": "Does your brother work on Saturdays?"
+      }
+     ],
+     "you_es": "Dile que no, que tu hermano no trabaja los sábados.",
+     "accepted": [
+      "No, he doesn't work on Saturdays.",
+      "No, he doesn't.",
+      "No, my brother doesn't work on Saturdays.",
+      "No, he does not work on Saturdays."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sam",
+       "en": "What do you do after work?"
+      }
+     ],
+     "you_es": "Dile que normalmente ves series.",
+     "accepted": [
+      "I usually watch series.",
+      "I usually watch TV series.",
+      "Usually I watch series.",
+      "I usually watch shows."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mia",
+       "en": "I go to the gym every day. And you?"
+      }
+     ],
+     "you_es": "Dile que tú nunca vas al gimnasio.",
+     "accepted": [
+      "I never go to the gym.",
+      "I never go to the gym!",
+      "Me? I never go to the gym.",
+      "I don't go to the gym. Never."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "She takes a shower every morning",
+     "es": "Ella se baña todas las mañanas"
+    },
+    {
+     "type": "speak",
+     "en": "I have breakfast at seven.",
+     "es": "Desayuno a las siete."
+    },
+    {
+     "type": "speak",
+     "en": "My sister works in a bank.",
+     "es": "Mi hermana trabaja en un banco."
+    },
+    {
+     "type": "speak",
+     "en": "We don't play video games on Mondays.",
+     "es": "No jugamos videojuegos los lunes."
+    },
+    {
+     "type": "translate",
+     "es": "Él no ve fútbol los domingos.",
+     "accepted": [
+      "He doesn't watch football on Sundays.",
+      "He does not watch football on Sundays.",
+      "He doesn't watch soccer on Sundays.",
+      "He doesn't watch football on Sunday."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "My dad goes to bed at ten.",
+     "options_es": [
+      "Mi papá se levanta a las diez.",
+      "Mi papá se acuesta a las diez.",
+      "Mi papá va al trabajo a las diez.",
+      "Mi papá se acostó a las diez."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ to work by bus.",
+     "es": "Ella va al trabajo en bus.",
+     "options": [
+      "go",
+      "goes",
+      "going",
+      "is go"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ you listen to music at work?",
+     "es": "¿Escuchas música en el trabajo?",
+     "options": [
+      "Do",
+      "Does",
+      "Are",
+      "Is"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "I work from home.",
+     "es": "Trabajo desde la casa."
+    },
+    {
+     "type": "dictation",
+     "en": "He doesn't eat breakfast.",
+     "es": "Él no desayuna."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "He watch TV after dinner.",
+      "He watches TV after dinner.",
+      "He watchs TV after dinner.",
+      "He watching TV after dinner."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "A1-5",
+   "stage": 1,
+   "title": "There is / there are: tu casa y tu barrio",
+   "tip_es": "Paso 1: there is y there are significan 'hay'. Paso 2: usa there is (o there's) para una sola cosa: There's a park near my house → hay un parque cerca de mi casa. Paso 3: usa there are para varias cosas: There are two supermarkets → hay dos supermercados. Paso 4: para negar: there isn't a... y there aren't any... Paso 5: para preguntar, invierte: Is there a gym? Are there any restaurants? Paso 6: para decir dónde, usa in (en), on (sobre), next to (al lado de), near (cerca de) y across from (enfrente de).",
+   "vocab": [
+    {
+     "en": "kitchen",
+     "es": "cocina"
+    },
+    {
+     "en": "bedroom",
+     "es": "habitación / cuarto"
+    },
+    {
+     "en": "bathroom",
+     "es": "baño"
+    },
+    {
+     "en": "living room",
+     "es": "sala"
+    },
+    {
+     "en": "neighborhood",
+     "es": "barrio"
+    },
+    {
+     "en": "park",
+     "es": "parque"
+    },
+    {
+     "en": "bakery",
+     "es": "panadería"
+    },
+    {
+     "en": "near",
+     "es": "cerca de"
+    },
+    {
+     "en": "next to",
+     "es": "al lado de"
+    },
+    {
+     "en": "across from",
+     "es": "enfrente de"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Olivia",
+       "en": "Is there a supermarket near your house?"
+      }
+     ],
+     "you_es": "Dile que sí, que hay uno al lado de tu casa.",
+     "accepted": [
+      "Yes, there is. It's next to my house.",
+      "Yes, there's one next to my house.",
+      "Yes, there is one next to my house.",
+      "Yes, there's a supermarket next to my house."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ben",
+       "en": "How many bedrooms are there in your apartment?"
+      }
+     ],
+     "you_es": "Dile que hay dos habitaciones.",
+     "accepted": [
+      "There are two bedrooms.",
+      "There are two.",
+      "There are 2 bedrooms.",
+      "My apartment has two bedrooms."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Chloe",
+       "en": "Are there any good restaurants in your neighborhood?"
+      }
+     ],
+     "you_es": "Dile que sí, que hay muchos restaurantes buenos.",
+     "accepted": [
+      "Yes, there are a lot of good restaurants.",
+      "Yes, there are many good restaurants.",
+      "Yes, there are lots of good restaurants.",
+      "Yes, there are a lot."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Jack",
+       "en": "Is there a gym in your building?"
+      }
+     ],
+     "you_es": "Dile que no, que no hay gimnasio.",
+     "accepted": [
+      "No, there isn't.",
+      "No, there isn't a gym.",
+      "No, there is no gym.",
+      "No, there's no gym."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Lucy",
+       "en": "Where is the bakery?"
+      }
+     ],
+     "you_es": "Dile que está enfrente del parque.",
+     "accepted": [
+      "It's across from the park.",
+      "It is across from the park.",
+      "The bakery is across from the park.",
+      "It's opposite the park."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "There is a big sofa in the living room",
+     "es": "Hay un sofá grande en la sala"
+    },
+    {
+     "type": "speak",
+     "en": "There's a bakery next to my building.",
+     "es": "Hay una panadería al lado de mi edificio."
+    },
+    {
+     "type": "speak",
+     "en": "There are three bedrooms and two bathrooms.",
+     "es": "Hay tres habitaciones y dos baños."
+    },
+    {
+     "type": "speak",
+     "en": "Is there a bank near here?",
+     "es": "¿Hay un banco cerca de aquí?"
+    },
+    {
+     "type": "translate",
+     "es": "No hay parques en mi barrio.",
+     "accepted": [
+      "There aren't any parks in my neighborhood.",
+      "There are no parks in my neighborhood.",
+      "There aren't any parks in my neighbourhood.",
+      "There are no parks in my area."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "There's a TV in the kitchen.",
+     "options_es": [
+      "No hay televisor en la cocina.",
+      "Hay un televisor en la cocina.",
+      "Hay dos televisores en la cocina.",
+      "Hay un televisor en la habitación."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "There ___ two cats in the house.",
+     "es": "Hay dos gatos en la casa.",
+     "options": [
+      "is",
+      "be",
+      "are",
+      "am"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ there a pharmacy on this street?",
+     "es": "¿Hay una farmacia en esta calle?",
+     "options": [
+      "Is",
+      "Are",
+      "Do",
+      "Has"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "There is a park near my house.",
+     "es": "Hay un parque cerca de mi casa."
+    },
+    {
+     "type": "dictation",
+     "en": "There aren't any shops here.",
+     "es": "Aquí no hay tiendas."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'hay muchos carros en la calle'?",
+     "options": [
+      "There is a lot of cars on the street.",
+      "Has a lot of cars on the street.",
+      "There are a lot of cars on the street.",
+      "It has many cars in the street."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "A1-6",
+   "stage": 1,
+   "title": "Comida, can/can't y pedir en un restaurante",
+   "tip_es": "Paso 1: can significa 'poder' o 'saber hacer algo' y nunca cambia: I can, she can (nunca 'cans'). Paso 2: después de can va el verbo sin to: I can cook → sé cocinar. Paso 3: el negativo es can't: She can't eat sugar → ella no puede comer azúcar. Paso 4: para preguntar, pon can de primero: Can you swim? Paso 5: en un restaurante pide con amabilidad usando Can I have...? o I'd like... (quisiera): Can I have the menu, please? → ¿me trae la carta, por favor? Para pedir la cuenta: Can I have the check, please?",
+   "vocab": [
+    {
+     "en": "menu",
+     "es": "carta / menú"
+    },
+    {
+     "en": "waiter",
+     "es": "mesero"
+    },
+    {
+     "en": "the check",
+     "es": "la cuenta"
+    },
+    {
+     "en": "chicken",
+     "es": "pollo"
+    },
+    {
+     "en": "rice",
+     "es": "arroz"
+    },
+    {
+     "en": "juice",
+     "es": "jugo"
+    },
+    {
+     "en": "water",
+     "es": "agua"
+    },
+    {
+     "en": "spicy",
+     "es": "picante"
+    },
+    {
+     "en": "I'd like",
+     "es": "quisiera"
+    },
+    {
+     "en": "dessert",
+     "es": "postre"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Waiter",
+       "en": "Hi! Are you ready to order?"
+      }
+     ],
+     "you_es": "Dile que quisieras el pollo con arroz, por favor.",
+     "accepted": [
+      "I'd like the chicken with rice, please.",
+      "I would like the chicken with rice, please.",
+      "Can I have the chicken with rice, please?",
+      "The chicken with rice, please."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Waiter",
+       "en": "And to drink?"
+      }
+     ],
+     "you_es": "Pide un jugo de naranja.",
+     "accepted": [
+      "An orange juice, please.",
+      "I'd like an orange juice, please.",
+      "Can I have an orange juice, please?",
+      "Orange juice, please."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Waiter",
+       "en": "Can I get you anything else?"
+      }
+     ],
+     "you_es": "Pide la cuenta, por favor.",
+     "accepted": [
+      "Can I have the check, please?",
+      "The check, please.",
+      "Can I get the check, please?",
+      "Could I have the check, please?",
+      "Can I have the bill, please?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Nina",
+       "en": "Can you cook?"
+      }
+     ],
+     "you_es": "Dile que sí, que sabes cocinar muy bien.",
+     "accepted": [
+      "Yes, I can cook very well.",
+      "Yes, I can. I cook very well.",
+      "Yes, I can cook really well.",
+      "Yes! I can cook very well."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Max",
+       "en": "Do you want some hot sauce?"
+      }
+     ],
+     "you_es": "Dile que no, gracias, que no puedes comer comida picante.",
+     "accepted": [
+      "No, thanks. I can't eat spicy food.",
+      "No, thank you. I can't eat spicy food.",
+      "No thanks, I can't eat spicy food.",
+      "No, thanks. I cannot eat spicy food."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Can I have a glass of water please",
+     "es": "¿Me trae un vaso de agua, por favor?"
+    },
+    {
+     "type": "speak",
+     "en": "I'd like a hamburger and fries, please.",
+     "es": "Quisiera una hamburguesa con papas fritas, por favor."
+    },
+    {
+     "type": "speak",
+     "en": "My son can't eat eggs.",
+     "es": "Mi hijo no puede comer huevo."
+    },
+    {
+     "type": "speak",
+     "en": "Can I see the dessert menu?",
+     "es": "¿Puedo ver la carta de postres?"
+    },
+    {
+     "type": "translate",
+     "es": "Ella sabe hacer arepas.",
+     "accepted": [
+      "She can make arepas.",
+      "She knows how to make arepas.",
+      "She can cook arepas.",
+      "She knows how to cook arepas."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "I can't drink milk.",
+     "options_es": [
+      "Puedo tomar leche.",
+      "No quiero tomar leche.",
+      "No puedo tomar leche.",
+      "No puedo tomar jugo."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "My brother ___ play the guitar.",
+     "es": "Mi hermano sabe tocar la guitarra.",
+     "options": [
+      "cans",
+      "can to",
+      "can",
+      "is can"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I'd ___ a coffee, please.",
+     "es": "Quisiera un café, por favor.",
+     "options": [
+      "want",
+      "like",
+      "likes",
+      "liking"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "Can I have the menu?",
+     "es": "¿Me trae la carta?"
+    },
+    {
+     "type": "dictation",
+     "en": "We can't eat here.",
+     "es": "No podemos comer aquí."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta?",
+     "options": [
+      "She can speak English.",
+      "She cans speak English.",
+      "She can speaks English.",
+      "She can to speak English."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "A1-7",
+   "stage": 2,
+   "title": "Presente continuo: qué estás haciendo ahora",
+   "tip_es": "Paso 1: el presente continuo dice lo que pasa ahora mismo. Paso 2: se forma con am, is o are + el verbo con -ing: I am working → estoy trabajando. Paso 3: reglas del -ing: casi siempre solo agregas -ing (play → playing); si el verbo termina en -e, quítala (make → making); en verbos cortos como run o sit, dobla la última letra (running, sitting). Paso 4: negativo: She isn't sleeping → ella no está durmiendo. Paso 5: pregunta: Are you watching the game? → ¿estás viendo el partido? Palabras útiles: now, right now, at the moment.",
+   "vocab": [
+    {
+     "en": "right now",
+     "es": "ahora mismo"
+    },
+    {
+     "en": "at the moment",
+     "es": "en este momento"
+    },
+    {
+     "en": "watching",
+     "es": "viendo"
+    },
+    {
+     "en": "playing",
+     "es": "jugando"
+    },
+    {
+     "en": "cooking",
+     "es": "cocinando"
+    },
+    {
+     "en": "waiting",
+     "es": "esperando"
+    },
+    {
+     "en": "sleeping",
+     "es": "durmiendo"
+    },
+    {
+     "en": "studying",
+     "es": "estudiando"
+    },
+    {
+     "en": "talking",
+     "es": "hablando"
+    },
+    {
+     "en": "wearing",
+     "es": "llevando puesto"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Hi Mom! I'm writing from the bus. It's raining a lot right now and the traffic is terrible. A man next to me is sleeping and a girl is playing a game on her phone. I'm listening to music. I'm not hungry, so don't cook for me. See you soon!",
+     "q": "What is the writer doing?",
+     "options": [
+      "Sleeping on the bus.",
+      "Playing a game.",
+      "Listening to music.",
+      "Cooking dinner."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "It's Saturday afternoon. My dad is watching the football game in the living room. My mom isn't watching TV. She's talking to my aunt on the phone. My little brother is doing his homework. And me? I'm cooking pasta for everybody.",
+     "q": "Who is talking on the phone?",
+     "options": [
+      "The dad.",
+      "The little brother.",
+      "The writer.",
+      "The mom."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Look at this photo from my trip! We're having lunch on the beach in Santa Marta. My friend Daniel is swimming in the sea. Carla is taking photos and Pedro is drinking a coconut lemonade. The sun is shining and everybody is smiling.",
+     "q": "What is Daniel doing?",
+     "options": [
+      "He's taking photos.",
+      "He's drinking lemonade.",
+      "He's swimming.",
+      "He's having lunch."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Estoy viendo una serie ahora mismo.",
+     "accepted": [
+      "I'm watching a series right now.",
+      "I am watching a series right now.",
+      "I'm watching a show right now.",
+      "I'm watching a series now."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "¿Qué estás haciendo?",
+     "accepted": [
+      "What are you doing?",
+      "What're you doing?",
+      "What are you doing now?",
+      "What are you doing right now?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I'm working at the moment.",
+     "es": "Estoy trabajando en este momento."
+    },
+    {
+     "type": "speak",
+     "en": "They're playing video games in the bedroom.",
+     "es": "Están jugando videojuegos en la habitación."
+    },
+    {
+     "type": "speak",
+     "en": "She isn't sleeping. She's studying.",
+     "es": "Ella no está durmiendo. Está estudiando."
+    },
+    {
+     "type": "fill",
+     "en_blank": "We ___ waiting for the bus.",
+     "es": "Estamos esperando el bus.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "He is ___ a new song.",
+     "es": "Él está escribiendo una canción nueva.",
+     "options": [
+      "writeing",
+      "writting",
+      "writing",
+      "write"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "I'm cooking dinner.",
+     "es": "Estoy haciendo la comida."
+    },
+    {
+     "type": "dictation",
+     "en": "Are you listening to me?",
+     "es": "¿Me estás escuchando?"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál está bien escrito?",
+     "options": [
+      "running",
+      "runing",
+      "runnig",
+      "runeing"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Tu amigo te llama. ¿Cómo le dices que estás viendo el partido?",
+     "options": [
+      "I watch the game now.",
+      "I watching the game.",
+      "I'm watching the game.",
+      "I'm watch the game."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "My phone is ringing.",
+     "options_es": [
+      "Mi celular está sonando.",
+      "Mi celular no está sonando.",
+      "Mi celular suena todos los días.",
+      "Mi celular está cargando."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "My parents are traveling in Europe right now",
+     "es": "Mis papás están viajando por Europa ahora mismo"
+    }
+   ]
+  },
+  {
+   "id": "A1-8",
+   "stage": 2,
+   "title": "Pasado del verbo to be (was / were)",
+   "tip_es": "Paso 1: was y were son el pasado de to be: significan 'era', 'estaba', 'fui' o 'estuve'. Paso 2: con I, he, she e it usa was. Con you, we y they usa were. Paso 3: I was at home yesterday → ayer estaba en casa. Paso 4: para negar usa wasn't y weren't: The movie wasn't good → la película no fue buena. Paso 5: para preguntar pon was o were de primero: Were you at the party? → ¿estuviste en la fiesta? Palabras útiles: yesterday (ayer), last night (anoche), last week (la semana pasada) y ago (hace): two years ago → hace dos años.",
+   "vocab": [
+    {
+     "en": "yesterday",
+     "es": "ayer"
+    },
+    {
+     "en": "last night",
+     "es": "anoche"
+    },
+    {
+     "en": "last weekend",
+     "es": "el fin de semana pasado"
+    },
+    {
+     "en": "ago",
+     "es": "hace (tiempo)"
+    },
+    {
+     "en": "was",
+     "es": "era / estaba / fue"
+    },
+    {
+     "en": "were",
+     "es": "eran / estaban / fueron"
+    },
+    {
+     "en": "party",
+     "es": "fiesta"
+    },
+    {
+     "en": "concert",
+     "es": "concierto"
+    },
+    {
+     "en": "boring",
+     "es": "aburrido"
+    },
+    {
+     "en": "crowded",
+     "es": "lleno de gente"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Last night I was at a concert with my friends. It was amazing! The band was Morat and the stadium was full. There were thousands of people. The tickets were expensive, but they were worth it. My friends were very happy, but I was tired at the end.",
+     "q": "How was the writer at the end?",
+     "options": [
+      "Bored.",
+      "Angry.",
+      "Sick.",
+      "Tired."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "When I was a child, my family was in Pereira. Our house was small, but it was very nice. There was a big tree in the garden. My grandparents were our neighbors, and their dog was my best friend. Those years were really happy.",
+     "q": "Who were the neighbors?",
+     "options": [
+      "The parents.",
+      "The grandparents.",
+      "Some friends.",
+      "A dog."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Where were you yesterday? You weren't at work and you weren't at home. I was worried! The meeting was at ten and the boss was angry. Please call me. Oh, and the new coffee machine was finally there. The coffee was terrible.",
+     "q": "Why was the writer worried?",
+     "options": [
+      "The coffee was terrible.",
+      "The boss was at home.",
+      "The meeting was cancelled.",
+      "The other person wasn't at work or at home."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Ayer estuve en la casa todo el día.",
+     "accepted": [
+      "I was at home all day yesterday.",
+      "Yesterday I was at home all day.",
+      "I was home all day yesterday.",
+      "Yesterday I was home all day."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "¿Dónde estaban ustedes anoche?",
+     "accepted": [
+      "Where were you last night?",
+      "Where were you guys last night?",
+      "Where were you all last night?",
+      "Last night, where were you?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "The party was fun but the music was terrible.",
+     "es": "La fiesta estuvo divertida, pero la música era terrible."
+    },
+    {
+     "type": "speak",
+     "en": "We were in Cartagena two years ago.",
+     "es": "Estuvimos en Cartagena hace dos años."
+    },
+    {
+     "type": "speak",
+     "en": "Were you at the game last weekend?",
+     "es": "¿Estuviste en el partido el fin de semana pasado?"
+    },
+    {
+     "type": "fill",
+     "en_blank": "My parents ___ at home last night.",
+     "es": "Mis papás estaban en casa anoche.",
+     "options": [
+      "was",
+      "were",
+      "are",
+      "is"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The movie ___ boring. It was great!",
+     "es": "La película no fue aburrida. ¡Fue genial!",
+     "options": [
+      "weren't",
+      "wasn't",
+      "isn't",
+      "don't"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "I was very tired yesterday.",
+     "es": "Ayer estaba muy cansado."
+    },
+    {
+     "type": "dictation",
+     "en": "Where were you last night?",
+     "es": "¿Dónde estabas anoche?"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es correcto?",
+     "options": [
+      "She was at the office.",
+      "She were at the office.",
+      "She is at the office yesterday.",
+      "She be at the office."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices 'hace tres años'?",
+     "options": [
+      "ago three years",
+      "before three years",
+      "three years before ago",
+      "three years ago"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "The restaurant was very crowded.",
+     "options_es": [
+      "El restaurante está muy lleno.",
+      "El restaurante estaba muy lleno.",
+      "El restaurante estaba vacío.",
+      "El restaurante era muy caro."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "The tickets were not expensive last year",
+     "es": "Las boletas no eran caras el año pasado"
+    }
+   ]
+  },
+  {
+   "id": "A1-9",
+   "stage": 2,
+   "title": "Describir personas y lugares con adjetivos",
+   "tip_es": "Paso 1: en inglés el adjetivo va ANTES del sustantivo: a big house → una casa grande. Paso 2: el adjetivo nunca cambia por plural ni por género: tall men, tall women (nunca 'talls'). Paso 3: también puedes ponerlo después de to be: She is tall → ella es alta. Paso 4: para personas usa tall, short, young, old, friendly, funny, y para el pelo: She has long black hair → tiene el pelo largo y negro. Paso 5: para lugares usa beautiful, noisy, quiet, expensive, cheap. Usa very para dar fuerza: very cold → muy frío.",
+   "vocab": [
+    {
+     "en": "tall",
+     "es": "alto / alta"
+    },
+    {
+     "en": "short",
+     "es": "bajito / corto"
+    },
+    {
+     "en": "friendly",
+     "es": "amable / buena gente"
+    },
+    {
+     "en": "funny",
+     "es": "chistoso / gracioso"
+    },
+    {
+     "en": "beautiful",
+     "es": "hermoso / bonito"
+    },
+    {
+     "en": "noisy",
+     "es": "ruidoso"
+    },
+    {
+     "en": "quiet",
+     "es": "tranquilo / callado"
+    },
+    {
+     "en": "expensive",
+     "es": "caro"
+    },
+    {
+     "en": "cheap",
+     "es": "barato"
+    },
+    {
+     "en": "curly hair",
+     "es": "pelo crespo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "My best friend is Camila. She's short and she has long curly hair and brown eyes. She's very funny and friendly. Everybody loves her. She isn't quiet at all! She loves music and she has a beautiful voice. She's a great singer.",
+     "q": "What is Camila like?",
+     "options": [
+      "Funny and friendly.",
+      "Tall and quiet.",
+      "Serious and quiet.",
+      "Short and boring."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "I live in a small town near Medellín. It's a quiet place with green mountains and a beautiful old church. The streets are narrow and the houses are white with colorful doors. The food is cheap and delicious. It isn't noisy like the city.",
+     "q": "What are the houses like?",
+     "options": [
+      "White with colorful doors.",
+      "Big and expensive.",
+      "Old and gray.",
+      "Small and noisy."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Our new boss is very different from the old one. He's young, maybe thirty, and very tall. He has short blond hair and a big smile. He's friendly and he isn't very serious. But his office is really messy! There are papers everywhere.",
+     "q": "What is the problem with the new boss?",
+     "options": [
+      "His office is messy.",
+      "He is very serious.",
+      "He is old.",
+      "He isn't friendly."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "Mi hermano es alto y muy chistoso.",
+     "accepted": [
+      "My brother is tall and very funny.",
+      "My brother's tall and very funny.",
+      "My brother is tall and really funny.",
+      "My brother is very funny and tall."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Es un restaurante caro pero muy bonito.",
+     "accepted": [
+      "It's an expensive restaurant but very nice.",
+      "It's an expensive but very beautiful restaurant.",
+      "It is an expensive restaurant, but it's very nice.",
+      "It's an expensive restaurant but very beautiful.",
+      "It's expensive but very nice."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "She has long black hair and green eyes.",
+     "es": "Ella tiene el pelo largo y negro y los ojos verdes."
+    },
+    {
+     "type": "speak",
+     "en": "Bogotá is a big city and it's very cold.",
+     "es": "Bogotá es una ciudad grande y es muy fría."
+    },
+    {
+     "type": "speak",
+     "en": "My neighbors are friendly but very noisy.",
+     "es": "Mis vecinos son amables, pero muy ruidosos."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Messi is not ___. He's 1.70 meters.",
+     "es": "Messi no es alto. Mide 1,70 metros.",
+     "options": [
+      "short",
+      "fat",
+      "young",
+      "tall"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "I have a ___ car.",
+     "es": "Tengo un carro rojo.",
+     "options": [
+      "reds",
+      "car red",
+      "redly",
+      "red"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "The hotel is very cheap.",
+     "es": "El hotel es muy barato."
+    },
+    {
+     "type": "dictation",
+     "en": "He's a friendly person.",
+     "es": "Él es una persona amable."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el orden correcto?",
+     "options": [
+      "a house beautiful",
+      "a beautiful house",
+      "a houses beautiful",
+      "a beautifuls house"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es lo contrario de 'noisy'?",
+     "options": [
+      "loud",
+      "big",
+      "quiet",
+      "cheap"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "The beach is beautiful and quiet.",
+     "options_es": [
+      "La playa es fea y ruidosa.",
+      "La playa es hermosa y tranquila.",
+      "La playa es grande y está llena.",
+      "La piscina es hermosa y tranquila."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "My grandmother has short white hair",
+     "es": "Mi abuela tiene el pelo corto y blanco"
+    }
+   ]
+  }
+ ],
+ "chismes": [
+  {
+   "topic": "Tecnología",
+   "title": "Google nació en un garaje",
+   "text": "Okay, so... I've got some tea for you. Google started in a garage! In 1998, Larry Page and Sergey Brin were students at Stanford. They had a big idea, but they didn't have an office. So they rented a garage in Menlo Park, California. The owner was Susan Wojcicki. Later, she was the boss of YouTube. Crazy, right? Today Google is huge.",
+   "es": "Bueno, te tengo un chisme. ¡Google empezó en un garaje! En 1998, Larry Page y Sergey Brin eran estudiantes en Stanford. Tenían una gran idea, pero no tenían oficina. Entonces alquilaron un garaje en Menlo Park, California. La dueña era Susan Wojcicki. Después, ella fue la jefa de YouTube. Una locura, ¿no? Hoy Google es enorme.",
+   "keywords": [
+    {
+     "en": "tea",
+     "es": "chisme"
+    },
+    {
+     "en": "garage",
+     "es": "garaje"
+    },
+    {
+     "en": "students",
+     "es": "estudiantes"
+    },
+    {
+     "en": "office",
+     "es": "oficina"
+    },
+    {
+     "en": "owner",
+     "es": "dueña"
+    },
+    {
+     "en": "huge",
+     "es": "enorme"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Dónde empezó Google?",
+     "options": [
+      "In a university classroom.",
+      "In a café.",
+      "In a big office.",
+      "In a garage."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Quién era Susan Wojcicki?",
+     "options": [
+      "Larry Page's sister.",
+      "A Stanford teacher.",
+      "The owner of the garage.",
+      "The first Google user."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "In 1998, Larry Page and Sergey Brin were students at Stanford.",
+     "q": "What were Larry and Sergey in 1998?",
+     "options": [
+      "Teachers.",
+      "Students.",
+      "Bosses.",
+      "Neighbors."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Google started in a garage in California.",
+     "es": "Google empezó en un garaje en California."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Can you start a big company in a garage today?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que sí, que es posible pero es difícil.",
+     "accepted": [
+      "Yes, it's possible but it's difficult.",
+      "Yes, I think it's possible, but it's hard.",
+      "Yes, but it's very difficult.",
+      "I think yes, but it's difficult."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Música",
+   "title": "Shakira y el coro del colegio",
+   "text": "Okay, so... I've got some tea for you. Shakira is from Barranquilla, Colombia. When she was a little girl, she wanted to sing in the school choir. But the music teacher said no! The teacher said her voice was like a goat. Can you believe it? She was only a child. Today she is one of the most famous singers in the world.",
+   "es": "Bueno, te tengo un chisme. Shakira es de Barranquilla, Colombia. Cuando era niña, quería cantar en el coro del colegio. ¡Pero el profesor de música dijo que no! El profesor dijo que su voz era como de una cabra. ¿Puedes creerlo? Era apenas una niña. Hoy es una de las cantantes más famosas del mundo.",
+   "keywords": [
+    {
+     "en": "little girl",
+     "es": "niña"
+    },
+    {
+     "en": "school choir",
+     "es": "coro del colegio"
+    },
+    {
+     "en": "music teacher",
+     "es": "profesor de música"
+    },
+    {
+     "en": "voice",
+     "es": "voz"
+    },
+    {
+     "en": "goat",
+     "es": "cabra"
+    },
+    {
+     "en": "famous singers",
+     "es": "cantantes famosas"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿De dónde es Shakira?",
+     "options": [
+      "Barranquilla.",
+      "Medellín.",
+      "Cali.",
+      "Cartagena."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué dijo el profesor de su voz?",
+     "options": [
+      "It was beautiful.",
+      "It was very quiet.",
+      "It was like a goat.",
+      "It was like a bird."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "The teacher said her voice was like a goat.",
+     "q": "What was like a goat, according to the teacher?",
+     "options": [
+      "Shakira's hair.",
+      "Shakira's voice.",
+      "The school choir.",
+      "The music teacher."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Shakira is one of the most famous singers in the world.",
+     "es": "Shakira es una de las cantantes más famosas del mundo."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Was the teacher wrong?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que sí, que el profesor estaba muy equivocado.",
+     "accepted": [
+      "Yes, the teacher was very wrong.",
+      "Yes! The teacher was so wrong.",
+      "Yes, he was very wrong.",
+      "Of course, the teacher was very wrong."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Fútbol y deportes",
+   "title": "El contrato de Messi en una servilleta",
+   "text": "Okay, so... I've got some tea for you. Messi's first contract with Barcelona was on a napkin! It was the year 2000 and Leo was only thirteen. He was small and he needed medical treatment. Barcelona was not sure. So Carles Rexach, a Barça director, wrote an agreement on a paper napkin in a restaurant. That napkin was the start of a legend.",
+   "es": "Bueno, te tengo un chisme. ¡El primer contrato de Messi con el Barcelona fue en una servilleta! Era el año 2000 y Leo tenía apenas trece años. Era pequeño y necesitaba un tratamiento médico. El Barcelona no estaba seguro. Entonces Carles Rexach, un directivo del Barça, escribió un acuerdo en una servilleta de papel en un restaurante. Esa servilleta fue el comienzo de una leyenda.",
+   "keywords": [
+    {
+     "en": "first contract",
+     "es": "primer contrato"
+    },
+    {
+     "en": "napkin",
+     "es": "servilleta"
+    },
+    {
+     "en": "thirteen",
+     "es": "trece"
+    },
+    {
+     "en": "medical treatment",
+     "es": "tratamiento médico"
+    },
+    {
+     "en": "agreement",
+     "es": "acuerdo"
+    },
+    {
+     "en": "legend",
+     "es": "leyenda"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Dónde estaba escrito el primer contrato de Messi?",
+     "options": [
+      "On a football shirt.",
+      "On a paper napkin.",
+      "On a big poster.",
+      "On a phone."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuántos años tenía Messi?",
+     "options": [
+      "Thirteen.",
+      "Thirty.",
+      "Eighteen.",
+      "Ten."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Carles Rexach, a Barça director, wrote an agreement on a paper napkin in a restaurant.",
+     "q": "Where was Carles Rexach?",
+     "options": [
+      "In a stadium.",
+      "In a restaurant.",
+      "In an office.",
+      "At home."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Messi's first contract was on a napkin.",
+     "es": "El primer contrato de Messi fue en una servilleta."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Is Messi the best player in history?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que sí, que para ti es el mejor.",
+     "accepted": [
+      "Yes, for me he's the best.",
+      "Yes, I think he's the best.",
+      "For me, yes, he is the best.",
+      "Yes! He's the best player for me."
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Videojuegos",
+   "title": "Mario se llamaba Jumpman",
+   "text": "Okay, so... I've got some tea for you. Mario wasn't always Mario! In the game Donkey Kong, in 1981, his name was Jumpman. Then the people at Nintendo of America had a problem with the landlord of their warehouse. His name was Mario Segale. They gave his name to the little hero. Now Mario is the most famous character in video games.",
+   "es": "Bueno, te tengo un chisme. ¡Mario no siempre fue Mario! En el juego Donkey Kong, en 1981, se llamaba Jumpman. Luego, la gente de Nintendo of America tuvo un problema con el dueño de su bodega. Se llamaba Mario Segale. Le pusieron su nombre al pequeño héroe. Ahora Mario es el personaje más famoso de los videojuegos.",
+   "keywords": [
+    {
+     "en": "his name was",
+     "es": "se llamaba"
+    },
+    {
+     "en": "problem",
+     "es": "problema"
+    },
+    {
+     "en": "landlord",
+     "es": "dueño (del local)"
+    },
+    {
+     "en": "warehouse",
+     "es": "bodega"
+    },
+    {
+     "en": "hero",
+     "es": "héroe"
+    },
+    {
+     "en": "famous character",
+     "es": "personaje famoso"
+    }
+   ],
+   "questions": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuál era el primer nombre de Mario?",
+     "options": [
+      "Luigi.",
+      "Jumpman.",
+      "Donkey.",
+      "Superman."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Quién era Mario Segale?",
+     "options": [
+      "A Nintendo game designer.",
+      "A famous Italian chef.",
+      "The landlord of a Nintendo warehouse.",
+      "A football player."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "In the game Donkey Kong, in 1981, his name was Jumpman.",
+     "q": "What was Mario's name in 1981?",
+     "options": [
+      "Mario Segale.",
+      "Jumpman.",
+      "Donkey Kong.",
+      "Nintendo."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Mario is the most famous character in video games.",
+     "es": "Mario es el personaje más famoso de los videojuegos."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Is Jumpman a good name?"
+      }
+     ],
+     "you_es": "Da tu opinión: di que no, que Mario es un nombre mejor.",
+     "accepted": [
+      "No, Mario is a better name.",
+      "No, I think Mario is a better name.",
+      "Not really. Mario is better.",
+      "No! Mario is a better name."
+     ]
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "items": [
+   {
+    "type": "listen",
+    "en": "Hi, I'm Carlos. I'm from Cali and I'm thirty years old.",
+    "options_es": [
+     "Hola, soy Carlos. Vivo en Cali y tengo trece años.",
+     "Hola, soy Carlos. Soy de Cali y tengo trece años.",
+     "Hola, soy Carlos. Soy de Cali y tengo treinta años.",
+     "Hola, soy Carlos. Estoy en Cali hace treinta años."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "There are two bedrooms in my apartment.",
+    "options_es": [
+     "Hay dos habitaciones en mi apartamento.",
+     "Hay dos baños en mi apartamento.",
+     "No hay habitaciones en mi apartamento.",
+     "Hay una habitación en mi apartamento."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "en": "She's watching TV right now.",
+    "options_es": [
+     "Ella ve televisión todos los días.",
+     "Ella vio televisión ayer.",
+     "Él está viendo televisión ahora mismo.",
+     "Ella está viendo televisión ahora mismo."
+    ],
+    "answer": 3
+   },
+   {
+    "type": "read",
+    "text": "My name is Daniela. I'm a nurse and I work in a hospital in Bogotá. I get up at five every day. My husband is a teacher. We have one daughter. Her name is Sara and she's six. Last weekend we were in Villa de Leyva. It was beautiful but very cold.",
+    "q": "What does Daniela do?",
+    "options": [
+     "She's a teacher.",
+     "She's a doctor.",
+     "She's a nurse.",
+     "She's a student."
+    ],
+    "answer": 2
+   },
+   {
+    "type": "read",
+    "text": "Hi Juan! I'm at the new restaurant near the park. It's small but very nice. There are only six tables. I can see the menu now and the food isn't expensive. My brother is here with me. He's eating a big hamburger. Can you come?",
+    "q": "Where is the restaurant?",
+    "options": [
+     "Near the park.",
+     "Next to the hospital.",
+     "In the writer's house.",
+     "Across from the bank."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "fill",
+    "en_blank": "My sister ___ in a bank.",
+    "es": "Mi hermana trabaja en un banco.",
+    "options": [
+     "work",
+     "working",
+     "works",
+     "is work"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "fill",
+    "en_blank": "We ___ at the concert last night.",
+    "es": "Estuvimos en el concierto anoche.",
+    "options": [
+     "was",
+     "were",
+     "are",
+     "be"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "___ there a gym near your house?",
+    "es": "¿Hay un gimnasio cerca de tu casa?",
+    "options": [
+     "Are",
+     "Has",
+     "Do",
+     "Is"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "translate",
+    "es": "Su hermano (de ella) tiene el pelo largo.",
+    "accepted": [
+     "Her brother has long hair.",
+     "Her brother's got long hair.",
+     "Her brother has got long hair.",
+     "Her brother's hair is long."
+    ]
+   },
+   {
+    "type": "dialog",
+    "context": [
+     {
+      "who": "Waiter",
+      "en": "Good evening! What would you like?"
+     }
+    ],
+    "you_es": "Pide una limonada y el pollo, por favor.",
+    "accepted": [
+     "A lemonade and the chicken, please.",
+     "I'd like a lemonade and the chicken, please.",
+     "Can I have a lemonade and the chicken, please?",
+     "I would like a lemonade and the chicken, please."
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "My birthday is on March fifth and I can't wait!",
+    "es": "Mi cumpleaños es el 5 de marzo y ¡no puedo esperar!"
+   }
+  ]
+ }
+}

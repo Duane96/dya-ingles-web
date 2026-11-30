@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DyA Inglés</title>
+<meta name="description" content="Aprende inglés de verdad, de A1 a C2, con un profe grosero que te hace reír.">
+<meta name="theme-color" content="#131210">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(fonts/Poppins-Regular.ttf)}@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(fonts/Poppins-Medium.ttf)}@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(fonts/Poppins-SemiBold.ttf)}@font-face{font-family:Poppins;font-weight:700 900;font-display:swap;src:url(fonts/Poppins-Bold.ttf)}[hidden]{display:none!important}img{max-width:100%}</style>
+</head>
+<body>
+<style>
+/* VOICE everyday, loud and playful: a comedy-club tutor who roasts you
+   IDEA a late-night talk show hosted by an arepa: stage, spotlight, speech bubbles
+   PICTURE Profe Arepa, a grumpy toasted arepa with headset mic, big and alive at the top of every screen
+   COLOUR warm peach ground, coral leads, deep plum ink, mint for right, sun yellow for stars
+   TYPE Baloo 2 800 display + Poppins text
+   LAYOUT laptop: mascot stage band then winding path of blobs; phone: mascot, bubble, path stacked */
+:root{color-scheme:dark;--bg:#131210;--bg2:#1c1a17;--card:#24211c;--ink:#ECE9E2;--soft:#A39E93;--coral:#CBA35A;--coral2:#33221e;--danger:#E0806E;--plum:#E4C47E;--mint:#E4C47E;--mint2:#2e2714;--sun:#E4C47E;--sun2:#2a2415;--edge:#3a352c;--gold-lo:#9E7B3B;--on-gold:#1B1407}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Poppins,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,"Segoe UI",sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800}
+h2{font-size:clamp(26px,4vw,36px);font-weight:800}
+h3{font-size:22px;font-weight:800}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.stage{position:relative;background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg));padding-block:18px 8px;overflow:hidden}
+.stage::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-40px;height:80px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;position:relative;z-index:2}
+.logo{font:800 24px Poppins,sans-serif;display:flex;align-items:center;gap:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:var(--card);border-radius:999px;padding:6px 14px;font-weight:800;font-size:15px;white-space:nowrap;box-shadow:0 3px 0 var(--edge)}
+.chip b{color:var(--coral)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:center;position:relative;z-index:2;padding-block:6px 30px}
+.mascot{width:100%;max-width:300px;justify-self:center;aspect-ratio:1}
+.mascot svg{width:100%;height:100%;overflow:visible}
+.bubble{background:var(--card);border-radius:34px 34px 34px 8px;padding:18px 22px;font-size:19px;font-weight:600;position:relative;box-shadow:0 6px 0 var(--edge)}
+.bubble .es{display:block;color:var(--soft);font-size:15px;font-weight:600;margin-top:6px}
+.bubble .say{margin-top:10px}
+@media(max-width:640px){.hero{grid-template-columns:1fr;gap:6px}.mascot{max-width:190px}.bubble{border-radius:34px 34px 34px 34px}
+ body.focus .hero{grid-template-columns:76px minmax(0,1fr);gap:10px;padding-block:2px 22px}body.focus .mascot{max-width:76px}body.focus .bubble{font-size:16px;padding:12px 16px;border-radius:24px 24px 24px 8px}body.focus .bubble .say{display:none}}
+.btn{border:0;border-radius:999px;padding:14px 26px;font-weight:700;font-size:17px;background:linear-gradient(180deg,#E4C47E,#CBA35A);color:var(--on-gold);box-shadow:0 5px 0 #9E7B3B;transition:transform .08s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #9E7B3B}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.alt{background:var(--card);color:var(--ink);box-shadow:0 5px 0 var(--edge)}
+.btn.mint{background:linear-gradient(180deg,#E4C47E,#CBA35A);color:var(--on-gold);box-shadow:0 5px 0 #9E7B3B}
+.btn.sm{padding:9px 16px;font-size:15px}
+.link{background:none;border:0;color:var(--plum);font-weight:800;text-decoration:underline;padding:4px}
+main{padding-block:10px 60px}
+.screen[hidden]{display:none}
+.blob{background:var(--card);border-radius:38px 46px 40px 50px/46px 38px 50px 40px;padding:22px;box-shadow:0 6px 0 var(--edge)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.lead{font-size:18px;color:var(--soft);margin:8px 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.tag{border:0;border-radius:999px;padding:10px 18px;font-weight:800;background:var(--bg2);box-shadow:0 4px 0 var(--edge)}
+.tag[aria-pressed=true]{background:linear-gradient(180deg,#E4C47E,#CBA35A);color:var(--on-gold);box-shadow:0 4px 0 #6e5428}
+input[type=text],textarea{font:inherit;font-size:17px;width:100%;border:3px solid var(--edge);background:var(--card);color:var(--ink);border-radius:24px;padding:12px 18px;outline:none}
+input[type=text]:focus,textarea:focus{border-color:var(--coral)}
+.sel{font:inherit;font-size:16px;border:3px solid var(--edge);background:var(--card);color:var(--ink);border-radius:20px;padding:10px 14px;max-width:100%;flex:1 1 220px}
+.switch{display:flex;align-items:center;gap:12px;font-weight:800;cursor:pointer}
+.switch input{appearance:none;width:58px;height:34px;border-radius:999px;background:var(--edge);position:relative;flex:none;transition:.2s;cursor:pointer}
+.switch input::after{content:"";position:absolute;top:4px;left:4px;width:26px;height:26px;border-radius:50%;background:#fff;transition:.2s}
+.switch input:checked{background:var(--coral)}
+.switch input:checked::after{left:28px}
+/* path */
+.path{position:relative;display:flex;flex-direction:column;gap:6px;padding-block:10px}
+.lvl{position:relative;padding:20px 0 10px}
+.lvlhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.lvlhead .badge{font:800 26px Poppins;background:var(--plum);color:var(--bg);border-radius:20px 26px 22px 28px;padding:2px 16px}
+.lvlhead .sub{color:var(--soft);font-weight:600}
+.road{position:relative;height:auto}
+.road svg.trail{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.nodes{position:relative;display:flex;flex-direction:column;gap:14px;padding-block:8px}
+.node{display:flex;align-items:center;gap:16px;border:0;background:none;text-align:left;padding:0;width:max-content;max-width:min(100%,420px)}
+@media(max-width:640px){.node{max-width:calc(100% - 26%)}.node:nth-child(4n+1){max-width:100%}}
+.node:nth-child(4n+1){margin-left:6%}.node:nth-child(4n+2){margin-left:30%}.node:nth-child(4n+3){margin-left:48%}.node:nth-child(4n+4){margin-left:24%}
+@media(max-width:640px){.node:nth-child(4n+1){margin-left:0}.node:nth-child(4n+2){margin-left:14%}.node:nth-child(4n+3){margin-left:26%}.node:nth-child(4n+4){margin-left:10%}}
+.disc{width:84px;height:84px;flex:none;border-radius:46% 54% 50% 50%/52% 46% 54% 48%;display:grid;place-items:center;background:var(--coral);box-shadow:0 7px 0 #9E7B3B;position:relative}
+.disc svg{width:46px;height:46px}
+.node.done .disc{background:var(--mint);box-shadow:0 7px 0 #9E7B3B}
+.node.locked .disc{background:var(--edge);box-shadow:0 7px 0 color-mix(in oklab,var(--edge),#000 15%)}
+.node.locked{cursor:default;opacity:.75}
+.node.exam .disc{background:var(--plum);box-shadow:0 7px 0 #6e5428;border-radius:50%}
+.node.exam.done .disc{background:var(--sun);box-shadow:0 7px 0 #9E7B3B}
+.node.exam.locked .disc{background:var(--edge);box-shadow:0 7px 0 color-mix(in oklab,var(--edge),#000 15%)}
+.node.cur .disc{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.ntxt b{display:block;font:800 20px Poppins;line-height:1.1}
+.ntxt span{color:var(--soft);font-size:15px;font-weight:600}
+.dots{display:flex;gap:5px;margin-top:4px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--edge)}
+.dots i.on{background:var(--sun)}
+.extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin:10px 0 24px}
+.extra{border:0;text-align:left;padding:22px;color:var(--ink);display:flex;gap:16px;align-items:center}
+.extra.a{background:var(--sun2);box-shadow:0 6px 0 color-mix(in oklab,var(--sun),#000 25%)}
+.extra.b{background:#1d2226;box-shadow:0 6px 0 color-mix(in oklab,var(--mint),#000 25%)}
+.extra.c{background:#2b1f1c;box-shadow:0 6px 0 color-mix(in oklab,var(--coral),#000 25%)}
+.extra svg{width:60px;height:60px;flex:none}
+@media(max-width:640px){.extras{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.extra{flex-direction:column;align-items:flex-start;gap:8px;padding:16px}.extra svg{width:44px;height:44px}.extra b{font-size:18px}.extra span{font-size:13px;line-height:1.3}}
+.capnote{position:relative;z-index:2;background:var(--coral2);border-radius:22px;padding:10px 16px;font-weight:700;font-size:15px;margin:0 0 24px}
+.line{cursor:pointer}.line .play{float:right;margin-left:8px;opacity:.7}
+.extra b{font:800 22px Poppins;display:block;line-height:1.1}
+.extra span{color:var(--soft);font-size:15px}
+/* lesson */
+.bar{height:18px;border-radius:999px;background:var(--bg2);overflow:hidden;flex:1}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sun),var(--coral));border-radius:999px;transition:width .4s}
+.lhead{display:flex;align-items:center;gap:14px;margin:6px 0 18px}
+.x{border:0;background:var(--card);width:44px;height:44px;border-radius:50%;font-weight:800;font-size:20px;box-shadow:0 3px 0 var(--edge)}
+.prompt{font:800 clamp(24px,4vw,32px)/1.15 Poppins;margin:6px 0 4px}
+.hint{color:var(--soft);font-weight:600;margin-bottom:16px}
+.opts{display:grid;gap:12px;margin:16px 0}
+.opt{border:0;text-align:left;background:var(--card);border-radius:26px 30px 28px 32px;padding:14px 20px;font-weight:700;font-size:18px;box-shadow:0 5px 0 var(--edge)}
+.opt.sel{outline:3px solid var(--plum)}
+.opt.good{background:var(--mint2);outline:3px solid var(--mint)}
+.opt.bad{background:var(--coral2);outline:3px solid var(--danger)}
+.words{display:flex;flex-wrap:wrap;gap:10px;min-height:58px;padding:10px;border-radius:26px;background:var(--bg2);margin:10px 0}
+.w{border:0;background:var(--card);border-radius:18px;padding:8px 14px;font-weight:800;box-shadow:0 4px 0 var(--edge)}
+.w.used{visibility:hidden}
+.mic{width:120px;height:120px;border-radius:50%;border:0;background:linear-gradient(180deg,#E4C47E,#CBA35A);color:var(--on-gold);display:grid;place-items:center;box-shadow:0 8px 0 #9E7B3B;margin:16px auto 8px}
+.mic svg{width:52px;height:52px}
+.mic.on{background:var(--plum);animation:pulse 1.1s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in oklab,var(--coral),transparent 30%),0 8px 0 #6e5428}100%{box-shadow:0 0 0 26px transparent,0 8px 0 #6e5428}}
+.heard{text-align:center;font-size:20px;font-weight:700;min-height:32px}
+.heard .ok{color:var(--mint)}.heard .no{color:var(--danger);text-decoration:line-through}
+.center{text-align:center}
+.feedback{position:sticky;bottom:0;margin-top:20px;border-radius:36px 36px 0 0;padding:20px max(5vw,16px) calc(20px + env(safe-area-inset-bottom,0px));display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.feedback.good{background:var(--mint2)}.feedback.bad{background:var(--coral2)}
+.feedback .fmsg{flex:1 1 300px}
+.feedback .fmsg b{font:800 22px Poppins;display:block}
+.feedback .roast{font-weight:700;font-size:18px}
+.feedback .why{color:var(--soft);margin-top:4px}
+.dialog{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.line{max-width:85%;padding:12px 18px;border-radius:26px 26px 26px 8px;background:var(--card);box-shadow:0 4px 0 var(--edge)}
+.line small{display:block;font-weight:800;color:var(--coral);font-size:14px}
+.line.me{align-self:flex-end;border-radius:26px 26px 8px 26px;background:#3a3020;color:var(--ink);box-shadow:0 4px 0 #6e5428}
+.line.me small{color:var(--plum)}
+.line .fix{display:block;margin-top:6px;font-size:15px;color:var(--soft)}
+.line.me .fix{color:var(--soft)}
+.passage{font-size:18px;line-height:1.7;background:var(--card);padding:20px 24px;border-radius:30px 40px 34px 44px;box-shadow:0 5px 0 var(--edge)}
+.passage .k{background:var(--sun2);border-radius:8px;padding:0 4px;cursor:help}
+.vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin:14px 0}
+.card{border:0;text-align:left;background:var(--card);border-radius:28px 32px 30px 26px;padding:14px 18px;box-shadow:0 5px 0 var(--edge)}
+.card b{display:block;font:800 20px Poppins}
+.card span{color:var(--soft)}
+.loading{display:flex;flex-direction:column;align-items:center;gap:12px;padding:40px 0;text-align:center}
+.spin{width:60px;height:60px;border-radius:50%;border:8px solid var(--bg2);border-top-color:var(--coral);animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.note{font-size:14px;color:var(--soft)}
+.big{font:800 clamp(56px,10vw,88px)/1 Poppins;color:var(--coral)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--plum);color:var(--bg);border-radius:999px;padding:10px 20px;font-weight:800;z-index:9;max-width:90vw}
+.mouth{transition:d .1s}
+.mouth-o{transform-box:fill-box;transform-origin:center}
+.talking .mouth-o{animation:talk .25s infinite alternate}
+@keyframes talk{to{transform:scaleY(.3)}}
+.blink{animation:blink 4s infinite;transform-origin:center}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+
+.goal{display:flex;align-items:center;gap:16px;margin:4px 0 8px}
+.ring{width:86px;height:86px;flex:none}
+.goal b{font:800 22px Poppins;display:block;line-height:1.1}
+.goal span{color:var(--soft);font-size:15px}
+.medals{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+.medal{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);font:800 13px Poppins;text-align:center;line-height:1;padding:4px;border:0;color:var(--soft)}
+.medal.on{background:radial-gradient(circle at 35% 30%,#fff3b0,var(--sun) 60%,#e0a21c);color:#CBA35A;box-shadow:0 4px 0 #9E7B3B}
+.medal svg{width:30px;height:30px}
+.extra.d{background:#241f2b;box-shadow:0 6px 0 color-mix(in oklab,var(--plum),#000 10%)}
+.cnt{display:inline-block;background:var(--danger);color:#1B1407;border-radius:999px;padding:0 9px;font:800 15px Poppins;margin-left:6px;vertical-align:middle}
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:14px 0}
+.scene{border:0;text-align:left;border-radius:30px 36px 32px 38px;padding:18px;background:var(--card);box-shadow:0 5px 0 var(--edge)}
+.scene b{display:block;font:800 21px Poppins;line-height:1.1;margin-bottom:4px}
+.scene span{color:var(--soft);font-size:15px}
+.scene i{display:inline-block;font-style:normal;font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px;background:var(--sun2);margin-top:8px}
+.mission{background:var(--sun2);border-radius:26px 30px 28px 34px;padding:12px 18px;font-weight:700;margin-bottom:10px}
+.mission.won{background:var(--mint2)}
+.dict{display:flex;flex-direction:column;gap:10px;margin:14px 0}
+.dw{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:24px 30px 26px 32px;padding:10px 16px;box-shadow:0 4px 0 var(--edge)}
+.dw div{flex:1}.dw b{display:block;font-size:18px}.dw span{color:var(--soft)}
+.skrow{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:10px;align-items:center;margin:8px 0;font-weight:600}
+.skrow b{text-align:right}
+.rx{gap:4px;margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:12px;margin:12px 0}
+.stat{background:var(--card);border-radius:26px 30px 28px 24px;padding:12px 16px;box-shadow:0 4px 0 var(--edge)}
+.stat b{display:block;font:800 30px Poppins;color:var(--coral);line-height:1}
+.stat span{color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="top">
+      <div class="logo"><svg width="34" height="34" viewBox="0 0 40 40"><ellipse cx="20" cy="21" rx="17" ry="15" fill="#f4c46a"/><ellipse cx="20" cy="19" rx="14" ry="12" fill="#ffe09a"/><circle cx="14" cy="16" r="2" fill="#c98a3a"/><circle cx="25" cy="23" r="2.4" fill="#c98a3a"/></svg>DyA Inglés</div>
+      <div class="chips"><span class="chips" id="chips"></span><button class="chip" id="goProf" aria-label="Cambiar de persona" style="border:0"></button><button class="chip" id="goSettings" aria-label="Ajustes" style="border:0">Ajustes</button></div>
+    </div>
+    <div class="hero">
+      <div class="mascot" id="mascot"></div>
+      <div class="bubble" id="bubble"><span id="bubbleEn">Hola, parce. Soy el Profe Arepa.</span><span class="es" id="bubbleEs"></span><div class="say row"><button class="btn sm alt" id="bubbleSay">Escuchar</button></div></div>
+    </div>
+    <div class="capnote" id="capNote" hidden></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <!-- ONBOARDING -->
+  <section class="screen" id="s-onb" hidden>
+    <h1>Armemos tu perfil</h1>
+    <p class="lead">Dime cómo te llamo, qué te gusta y si quieres que te trate bonito o como te mereces.</p>
+    <div class="blob">
+      <label for="nm"><h3>¿Cómo te llamas?</h3></label>
+      <div style="margin:10px 0 18px"><input type="text" id="nm" placeholder="Tu nombre" autocomplete="given-name"></div>
+      <h3>¿De qué te gusta chismosear?</h3>
+      <div class="tags" id="intTags"></div>
+      <label class="switch" style="margin:18px 0 6px"><input type="checkbox" id="roastOnb"> Modo tóxico: el profe te insulta cuando la embarras</label>
+      <p class="note">Groserías colombianas, cero filtro. Lo puedes apagar cuando quieras en Ajustes.</p>
+      <div class="row" style="margin-top:18px"><button class="btn" id="onbGo">Hacer el examen de nivel</button><button class="link" id="onbSkip">Empezar desde cero (A1)</button></div>
+    </div>
+  </section>
+
+  <!-- HOME -->
+  <section class="screen" id="s-home" hidden>
+    <div class="goal" id="goal"></div>
+    <div class="extras">
+      <button class="blob extra a" id="goChisme"><svg viewBox="0 0 60 60"><path d="M8 14c0-6 5-9 11-9h22c6 0 11 3 11 9v16c0 6-5 9-11 9H26l-11 10 2-10c-6 0-9-3-9-9z" fill="#E4C47E"/><circle cx="21" cy="22" r="3.5" fill="#CBA35A"/><circle cx="31" cy="22" r="3.5" fill="#CBA35A"/><circle cx="41" cy="22" r="3.5" fill="#CBA35A"/></svg><div><b>Te tengo un chisme</b><span>Una historia en inglés de lo que te gusta, a tu nivel</span></div></button>
+      <button class="blob extra b" id="goChat"><svg viewBox="0 0 60 60"><rect x="20" y="6" width="20" height="32" rx="10" fill="#E4C47E"/><path d="M12 28c0 10 8 18 18 18s18-8 18-18" fill="none" stroke="#CBA35A" stroke-width="5" stroke-linecap="round"/><path d="M30 46v8M20 54h20" stroke="#CBA35A" stroke-width="5" stroke-linecap="round"/></svg><div><b>Habla con el profe</b><span>Conversación libre con voz. Te corrige en el acto</span></div></button>
+      <button class="blob extra c" id="goTr"><svg viewBox="0 0 60 60"><rect x="4" y="8" width="30" height="24" rx="7" fill="#CBA35A"/><path d="M12 32l-2 10 10-10" fill="#CBA35A"/><rect x="26" y="24" width="30" height="24" rx="7" fill="#E4C47E"/><path d="M48 48l2 8-10-8" fill="#E4C47E"/><text x="19" y="25" font-size="14" font-weight="900" text-anchor="middle" fill="#131210" font-family="Poppins,sans-serif">ES</text><text x="41" y="41" font-size="14" font-weight="900" text-anchor="middle" fill="#131210" font-family="Poppins,sans-serif">EN</text></svg><div><b>Traductor de voz</b><span>Dilo en español o en inglés y el profe te lo dice en el otro idioma</span></div></button>
+      <button class="blob extra d" id="goReview"><svg viewBox="0 0 60 60"><path d="M30 8a22 22 0 1 1-20 13" fill="none" stroke="#CBA35A" stroke-width="7" stroke-linecap="round"/><path d="M4 12l7 11 11-6" fill="none" stroke="#CBA35A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="30" r="6" fill="#CBA35A"/></svg><div><b>Repaso del día<span class="cnt" id="revCnt">0</span></b><span>Tus errores y las palabras que estás a punto de olvidar</span></div></button>
+      <button class="blob extra a" id="goRole"><svg viewBox="0 0 60 60"><path d="M8 12q22-8 44 0v14q0 22-22 28Q8 48 8 26z" fill="#CBA35A"/><circle cx="21" cy="24" r="4" fill="#fff"/><circle cx="39" cy="24" r="4" fill="#fff"/><path d="M20 36q10 8 20 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div><b>Juegos de rol</b><span>Restaurante, entrevista, aeropuerto, cita… con misión</span></div></button>
+      <button class="blob extra b" id="goGym"><svg viewBox="0 0 60 60"><rect x="4" y="22" width="8" height="16" rx="3" fill="#CBA35A"/><rect x="12" y="16" width="8" height="28" rx="3" fill="#E4C47E"/><rect x="40" y="16" width="8" height="28" rx="3" fill="#E4C47E"/><rect x="48" y="22" width="8" height="16" rx="3" fill="#CBA35A"/><rect x="20" y="27" width="20" height="6" rx="3" fill="#CBA35A"/></svg><div><b>Gimnasio de pronunciación</b><span>Sheep o ship, think o sink, y trabalenguas</span></div></button>
+      <button class="blob extra c" id="goDict"><svg viewBox="0 0 60 60"><path d="M10 8h34q6 0 6 6v38H16q-6 0-6-6z" fill="#CBA35A"/><path d="M10 46q0-6 6-6h34" fill="none" stroke="#fff" stroke-width="4"/><path d="M20 18h20M20 26h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div><b>Mi diccionario y logros</b><span>Tus palabras, medallas y estadísticas</span></div></button>
+    </div>
+    <div class="path" id="path"></div>
+  </section>
+
+  <!-- TEST / LESSON / CHISME runner -->
+  <section class="screen" id="s-run" hidden>
+    <div class="lhead"><button class="x" id="runX" aria-label="Salir">×</button><div class="bar"><i id="runBar" style="width:0"></i></div></div>
+    <div id="runBody"></div>
+  </section>
+
+  <!-- CHAT -->
+  <section class="screen" id="s-chat" hidden>
+    <div class="lhead"><button class="x" id="chatX" aria-label="Salir">×</button><h2 style="flex:1" id="chatTitle">Habla con el profe</h2></div>
+    <div class="dialog" id="chatLog"></div>
+    <div class="blob" style="margin-top:14px">
+      <div class="row" style="flex-wrap:nowrap"><input type="text" id="chatIn" placeholder="Escribe en inglés, o usa el micrófono"><button class="btn sm" id="chatSend">Enviar</button></div>
+      <div class="row" style="margin-top:12px"><button class="btn sm mint" id="chatMic">Hablar</button><span class="note" id="chatHeard"></span></div>
+      <p class="note" id="chatHint" hidden></p>
+    </div>
+  </section>
+
+  <!-- PROFILES -->
+  <section class="screen" id="s-prof" hidden>
+    <div class="lhead"><button class="x" id="profX" aria-label="Volver">×</button><h2 style="flex:1">¿Quién va a estudiar?</h2></div>
+    <p class="lead">Cada persona tiene su propio nivel, sus puntos y su diccionario. Nada se mezcla.</p>
+    <div id="profList"></div>
+    <div class="blob" style="margin-top:12px"><label for="profNew"><h3>Agregar otra persona</h3></label>
+      <div class="row" style="flex-wrap:nowrap"><input type="text" id="profNew" placeholder="Su nombre" maxlength="30"><button class="btn sm" id="profAdd">Agregar</button></div></div>
+  </section>
+
+  <!-- VOICE TRANSLATOR -->
+  <section class="screen" id="s-tr" hidden>
+    <div class="lhead"><button class="x" id="trX" aria-label="Volver">×</button><h2 style="flex:1">Traductor de voz</h2></div>
+    <p class="lead">Toca un botón y habla. El profe te dice la traducción en voz alta.</p>
+    <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn mint" id="trMicEs">Hablo en español</button><button class="btn" id="trMicEn">I speak English</button></div>
+    <p class="note" id="trHeard" style="min-height:1.4em"></p>
+    <div class="blob" style="margin-top:6px">
+      <textarea id="trIn" rows="3" placeholder="O escribe aquí lo que quieres traducir" style="width:100%;box-sizing:border-box"></textarea>
+      <div class="row" style="margin-top:10px;gap:10px;flex-wrap:wrap"><button class="btn sm" id="trToEn">Traducir al inglés</button><button class="btn sm alt" id="trToEs">Traducir al español</button></div>
+    </div>
+    <div id="trOut"></div>
+    <h3 style="margin-top:20px" id="trHistH" hidden>Lo último que tradujiste</h3>
+    <div id="trHist"></div>
+  </section>
+
+  <!-- ROLEPLAY PICK -->
+  <section class="screen" id="s-role" hidden>
+    <div class="lhead"><button class="x" id="roleX" aria-label="Volver">×</button><h2 style="flex:1">Juegos de rol</h2></div>
+    <p class="lead">Escoge una situación. Otro personaje te habla y tú tienes una misión. Responde en inglés, con la voz o escribiendo. El profe solo corrige.</p>
+    <div class="scenes" id="scenes"></div>
+  </section>
+
+  <!-- DICTIONARY + ACHIEVEMENTS -->
+  <section class="screen" id="s-dict" hidden>
+    <div class="lhead"><button class="x" id="dictX" aria-label="Volver">×</button><h2 style="flex:1">Tus logros</h2></div>
+    <div class="stats" id="stats"></div>
+    <h3>Tus habilidades</h3>
+    <p class="note">El profe las calcula con cada respuesta tuya, comparando la dificultad de cada ejercicio con tus aciertos.</p>
+    <div id="skills"></div>
+    <h3 style="margin-top:20px">Medallas</h3>
+    <div class="medals" id="medalsAll"></div>
+    <p class="note" id="medalNote">Toca una medalla para ver cómo se gana.</p>
+    <h3 style="margin-top:20px">Mi diccionario <span class="cnt" id="dictCnt">0</span></h3>
+    <div style="margin:10px 0"><input type="text" id="dictQ" placeholder="Buscar palabra en inglés o español"></div>
+    <div class="row"><button class="btn sm mint" id="dictQuiz">Practicar mis palabras</button></div>
+    <div class="dict" id="dictList"></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="screen" id="s-set" hidden>
+    <div class="lhead"><button class="x" id="setX" aria-label="Volver">×</button><h2 style="flex:1">Ajustes</h2></div>
+    <div class="blob">
+      <label for="nm2"><h3>Tu nombre</h3></label>
+      <div style="margin:10px 0 18px"><input type="text" id="nm2"></div>
+      <label class="switch"><input type="checkbox" id="roastSet"> Modo tóxico (insultos y groserías)</label>
+      <h3 style="margin-top:22px">Intereses</h3>
+      <div class="tags" id="intTags2"></div>
+      <h3 style="margin-top:18px">Meta diaria</h3>
+      <div class="tags" id="goalTags"></div>
+      <h3 style="margin-top:18px">Velocidad de la voz</h3>
+      <div class="tags" id="rateTags"></div>
+      <h3 style="margin-top:22px">Voz del profe</h3>
+      <div class="row" style="margin-top:8px"><select id="vEn" class="sel"></select><button class="btn sm alt" id="vEnT">Probar</button></div>
+      <div class="row" style="margin-top:8px"><select id="vEs" class="sel"></select><button class="btn sm alt" id="vEsT">Probar en español</button></div>
+      <p class="note">El profe habla con su propia voz. Estas voces del celular o del PC solo se usan si la del profe no puede sonar.</p>
+      <div id="brainBox" hidden><h3 style="margin-top:22px">Profe inteligente (sin internet)</h3>
+      <p class="note" id="brainNote"></p>
+      <div id="brainBarW" hidden style="height:10px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;margin:8px 0"><div id="brainBar" style="height:100%;width:0;background:#CBA35A;transition:width .4s"></div></div>
+      <div class="row"><button class="btn sm mint" id="brainBtn">Descargar</button><button class="btn sm alt" id="brainCancel" hidden>Cancelar</button><button class="btn sm alt" id="brainDel" hidden>Borrar del dispositivo</button></div></div>
+      <h3 style="margin-top:22px">Inteligencia artificial con clave (opcional)</h3>
+      <p class="note">Sin IA ya tienes todo el curso. Con IA se activan la conversación libre, los juegos de rol, la corrección de tus textos, los chismes nuevos y los insultos personalizados. La clave queda guardada solo en este dispositivo.</p>
+      <div class="tags" id="provTags"></div>
+      <div style="margin:8px 0"><input type="text" id="aiKey" placeholder="Pega aquí tu clave (API key)" autocomplete="off" spellcheck="false"></div>
+      <div style="margin:8px 0"><input type="text" id="aiModel" placeholder="Modelo (opcional, déjalo vacío)" autocomplete="off" spellcheck="false"></div>
+      <div class="row"><button class="btn sm mint" id="aiTest">Probar la IA</button><span class="note" id="aiMsg"></span></div>
+      <p class="note" id="aiHelp"></p>
+      <h3 style="margin-top:22px">Recordatorios</h3>
+      <div class="row"><button class="btn sm alt" id="notifBtn">Activar notificaciones en este dispositivo</button><span class="note" id="notifMsg"></span></div>
+      <div id="driveBox" hidden><h3 style="margin-top:22px">Tu cuenta de Google</h3>
+      <p class="note" id="driveNote">Así llevas el mismo progreso en el celular y en el PC.</p>
+      <div class="row"><button class="btn sm mint" id="driveBtn">Entrar con Google</button><button class="btn sm alt" id="driveSyncBtn">Sincronizar ahora</button><button class="btn sm alt" id="driveOff" hidden>Desconectar</button></div></div>
+      <h3 style="margin-top:22px">Copia de seguridad</h3>
+      <p class="note">Descarga una copia de tu progreso para guardarla o pasarla a otro equipo.</p>
+      <div class="row"><button class="btn sm alt" id="bkOut">Descargar copia</button><label class="btn sm alt" style="cursor:pointer">Cargar copia<input type="file" id="bkIn" accept=".json,application/json" hidden></label></div>
+      <div class="row" style="margin-top:22px"><button class="btn" id="setSave">Guardar</button><button class="btn alt" id="retest">Repetir examen de nivel</button></div>
+      <p class="note" style="margin-top:16px" id="saveNote"></p>
+    </div>
+  </section>
+</main>
+
+<script src="voz/voz.js"></script>
+<script src="shim.js"></script>
+<script src="roasts.js"></script>
+<script src="ml.js"></script>
+<script src="sync.js"></script>
+<script src="news.js"></script>
+<script src="config.js"></script>
+<script src="gaccount.js"></script>
+<script>/* the live voice loads in the background in the installed apps (the model comes inside them) */
+if(window.DyaNative||/[?&](desktop|voz)\b/.test(location.search))setTimeout(()=>window.DyaVoz&&DyaVoz.start(),1200);</script>
+<script>
+{
+const LV=['A1','A2','B1','B2','C1','C2'];
+const LVN=['Desde cero','Básico','Intermedio','Intermedio alto','Avanzado','Pro total'];
+const STAGES=[{k:'words',n:'Palabras y frases',d:'Lo que se dice todos los días'},{k:'conv',n:'Conversaciones',d:'Diálogos de la vida real'},{k:'text',n:'Textos largos',d:'Párrafos, historias y opiniones'},{k:'chisme',n:'Chisme del nivel',d:'Te cuento algo y me demuestras que entendiste'}];
+const PER=3;
+/* fixed syllabus: 9 units per level, 3 per stage (words, conversations, texts) */
+const SYL=[
+ ['Saludos, presentarte y el verbo to be','Números, edad, la hora y fechas','Familia, posesivos (my, your, his, her) y this/that','Presente simple: tu rutina diaria','There is / there are: tu casa y tu barrio','Comida, can/can\'t y pedir en un restaurante','Presente continuo: qué estás haciendo ahora','Pasado del verbo to be (was / were)','Describir personas y lugares con adjetivos'],
+ ['Pasado simple: verbos regulares e irregulares','Comparativos y superlativos','Compras, precios, how much / how many','Futuro con going to: tus planes','Pedir y dar direcciones, transporte','Salud, el médico y consejos con should','Pasado continuo: contar una historia','Present perfect: experiencias (ever / never)','Mensajes y correos informales'],
+ ['Present perfect vs. pasado simple (for / since)','Primer y segundo condicional','Phrasal verbs del día a día','Futuro: will, going to y presente continuo','Dar opiniones, estar de acuerdo y discrepar','El trabajo: entrevistas y responsabilidades','Voz pasiva básica','Estilo indirecto (reported speech)','Oraciones de relativo (who, which, that, where)'],
+ ['Tercer condicional y condicionales mixtos','Wish / if only: deseos y arrepentimientos','Collocations de trabajo y tecnología','Modales de deducción (must have, can\'t have)','Negociar y persuadir','Small talk natural, humor e ironía','Pasiva avanzada y causativa (have something done)','Conectores de contraste y causa (although, despite, whereas)','Ensayos de opinión'],
+ ['Inversión para dar énfasis (Never have I...)','Expresiones idiomáticas frecuentes','Vocabulario académico y de negocios','Hedging: suavizar y matizar opiniones','Presentaciones y reuniones','Registro formal vs. informal','Cleft sentences (What I need is...)','Participios y oraciones reducidas','Leer y resumir artículos de opinión'],
+ ['Matices de significado y sinónimos precisos','Modismos, refranes y slang actual','Vocabulario de prensa, leyes y ciencia','Debatir con argumentos complejos','Acentos y habla nativa rápida','Juegos de palabras y referencias culturales','Estilo literario y figuras retóricas','Textos técnicos y académicos densos','Escritura persuasiva de alto nivel']];
+const unitOf=(l,k,n)=>k<3?SYL[l][k*3+(n%3)]:null;
+const IV=[0,1,3,7,14,30,60];
+const INTS=['Tecnología','Noticias del mundo','Streamers y creadores','Farándula','Fútbol y deportes','Música','Series y cine','Videojuegos','Negocios y plata','Viajes','Comida','Ciencia','Memes e internet','Fitness'];
+const RATES=[[0.8,'Lenta'],[0.95,'Normal'],[1.1,'Rápida']];
+const VOICE='rounded';
+const OTHER=['af_heart','bm_george','af_nicole','bf_emma','am_fenrir','af_bella'];
+function voiceFor(name){let h=0;for(const c of String(name))h=(h*31+c.charCodeAt(0))>>>0;return OTHER[h%OTHER.length]}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+
+const ROASTS=['¿De qué parte del culo sacaste eso? Eso no se dice así.','Ay, mi madre. Hasta mi abuela que no habla inglés lo hubiera dicho mejor.','Parce, eso estuvo más perdido que el Junior en final.','¿Eso fue inglés o un estornudo? Juepucha.','Qué jartera contigo. Otra vez y concéntrate, mano.','Con ese inglés no te dejan ni pedir un perro caliente en Miami.','Uy no, mijo. Eso le dolió hasta al diccionario.','Eso lo dijiste con toda la confianza del mundo y estaba malísimo. Admirable.','Si la embarrada fuera deporte, ya tendrías medalla olímpica.','Mano, ¿estabas escuchando o estabas viendo TikTok?'];
+const NICE=['Casi, casi. Mira la respuesta correcta y vamos otra vez.','Tranquilo, así se aprende. Fíjate en la correcta.','Buen intento. Esta se te queda para la próxima.'];
+const PRAISE_T=['Mira pues, hasta que acertaste.','Eso, ¡ve! No eres tan bruto como pareces.','Bien. No te emociones mucho que todavía te falta.','Uy, qué milagro. Siga así, mijo.','Correcto. Me tienes sorprendido y no me gusta.','Bien hecho, parce. Ya casi te puedo presentar en público.'];
+const PRAISE_N=['¡Excelente!','¡Muy bien!','¡Perfecto, sigue así!','¡Eso es!'];
+const GREET_T=[['Well, well, look who decided to show up.','Mira quién se dignó a aparecer. Pensé que me habías dejado por Duolingo.'],["Let's go. Your English won't fix itself.",'Vamos. Tu inglés no se va a arreglar solito, perezoso.'],['Ready to suffer a little?','¿Listo para sufrir un poquito? Así es que se aprende.'],["Today you're going to sound less like a robot.",'Hoy vas a sonar menos como un robot de Temu.']];
+const GREET_N=[['Welcome back! Ready to learn?','¡Bienvenido de nuevo! ¿Listo para aprender?'],["Let's practice a little today.",'Practiquemos un poquito hoy.']];
+
+/* placement test */
+const TEST=[
+ {l:0,q:'¿Cómo se dice "Tengo hambre"?',o:['I am hungry','I have hungry','I hungry','Me is hungry'],a:0},
+ {l:0,q:'She ___ a doctor.',o:['is','are','am','be'],a:0},
+ {l:1,q:'Yesterday I ___ to the gym.',o:['went','go','goed','going'],a:0},
+ {l:1,q:"There aren't ___ apples left.",o:['any','some','no','much'],a:0},
+ {l:2,q:'If it rains tomorrow, we ___ at home.',o:['will stay','would stay','stayed','are stay'],a:0},
+ {l:2,q:"I've been working here ___ 2019.",o:['since','for','from','during'],a:0},
+ {l:3,q:'I wish I ___ more time to study.',o:['had','have','would have','has'],a:0},
+ {l:3,q:'The meeting was called ___ because the boss was sick.',o:['off','out','up','down'],a:0},
+ {l:4,q:'Hardly ___ the house when it started to rain.',o:['had I left','I had left','did I leave','I left'],a:0},
+ {l:4,q:"Her argument doesn't hold ___.",o:['water','air','fire','ground'],a:0},
+ {l:5,q:"The minister's remarks were ___, leaving everyone unsure of his position.",o:['equivocal','unequivocal','candid','blunt'],a:0},
+ {l:5,q:'"To be at loggerheads" significa:',o:['estar en fuerte desacuerdo','estar muy cansado','ser demasiado cauteloso','tener mucha suerte'],a:0}
+];
+/* offline starter lesson (used if Claude is not reachable) */
+const STARTER={title_es:'Saludos y presentarte',tip_es:'En inglés el verbo "to be" (ser/estar) cambia: I am, you are, he/she is. Nunca digas "I is".',vocab:[{en:'Hello',es:'Hola'},{en:'My name is...',es:'Me llamo...'},{en:'Nice to meet you',es:'Mucho gusto'},{en:'How are you?',es:'¿Cómo estás?'},{en:"I'm from Colombia",es:'Soy de Colombia'},{en:'See you later',es:'Nos vemos'}],exercises:[
+ {type:'listen',en:'Nice to meet you',options_es:['Mucho gusto','Nos vemos','Buenos días','Lo siento'],answer:0},
+ {type:'choose',q_es:'¿Cómo dices "¿Cómo estás?"',options:['How are you?','Who are you?','How old are you?','Where are you?'],answer:0},
+ {type:'order',en:"I'm from Colombia",es:'Soy de Colombia'},
+ {type:'speak',en:'Hello, my name is Duane',es:'Hola, me llamo Duane'},
+ {type:'translate',es:'Nos vemos luego',accepted:['See you later','See you','Later']},
+ {type:'dialog',context:[{who:'Anna',en:'Hi! How are you?'}],you_es:'Dile que estás bien y pregúntale cómo está ella',accepted:["I'm fine, and you?","I'm good, and you?","I'm fine, thanks. And you?","Good, how about you?"]}
+]};
+
+let S={srs:{},passed:{},name:'',interests:[],level:null,prog:{},xp:0,streak:{last:'',n:0},seen:[],rate:0.95,mistakes:[],words:{},daily:{d:'',xp:0},goal:50,roast:false,medals:[],st:{lessons:0,spoken:0,chats:0,chismes:0,roles:0,fixed:0,gyms:0}};
+let DB=null,TTS=null,DIC=null,SAMPLE=null,docRef=null,saveT=0;
+
+/* ---- profiles: several people on one device (Duane, Aleja…), each with their own progress ---- */
+const PROF=(()=>{let P=null;try{P=JSON.parse(localStorage.getItem('arepa-profiles')||'null')}catch(e){}if(!P||!Array.isArray(P.list)||!P.list.length)P={cur:'p1',list:[{id:'p1',name:''}]};if(!P.list.some(x=>x.id===P.cur))P.cur=P.list[0].id;return P})();
+const PKEY=id=>id==='p1'?'arepa':'arepa:'+id;
+const saveProf=()=>{try{localStorage.setItem('arepa-profiles',JSON.stringify(PROF))}catch(e){}};
+function profName(id){const p=PROF.list.find(x=>x.id===id);if(!p)return '';if(id===PROF.cur&&S.name)return S.name;if(p.name)return p.name;try{const v=JSON.parse(localStorage.getItem(PKEY(id))||'null');return (v&&v.name)||''}catch(e){return ''}}
+function switchProfile(id){clearTimeout(saveT);try{localStorage.setItem(PKEY(PROF.cur),JSON.stringify(S))}catch(e){}PROF.cur=id;saveProf();if(TTS)TTS.stop().catch(()=>{});location.reload()}
+function addProfile(name){const id='p'+Date.now().toString(36);PROF.list.push({id,name:String(name||'').trim().slice(0,30)});saveProf();switchProfile(id)}
+function profiles(){show('s-prof');say('Who is studying?','¿Quién va a estudiar ahora?','happy');
+ $('profList').innerHTML=PROF.list.map(p=>{const n=profName(p.id)||'Sin nombre';return `<button class="blob" data-id="${p.id}" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:8px 0;${p.id===PROF.cur?'outline:2px solid #CBA35A':''}"><span style="width:40px;height:40px;border-radius:50%;background:#CBA35A;color:#131210;display:grid;place-items:center;font-weight:900;font-size:20px">${esc(n.slice(0,1).toUpperCase())}</span><span><b>${esc(n)}</b><br><span class="note">${p.id===PROF.cur?'Estudiando ahora':'Toca para cambiar'}</span></span></button>`}).join('');
+ $('profList').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.id===PROF.cur)home();else switchProfile(b.dataset.id)});
+ $('profAdd').onclick=()=>{const n=$('profNew').value.trim();if(!n){$('profNew').focus();return}addProfile(n)}}
+function save(){clearTimeout(saveT);S.upd=Date.now();saveT=setTimeout(async()=>{try{localStorage.setItem(PKEY(PROF.cur),JSON.stringify(S))}catch(e){}syncSoon();try{const c=await caches.open('arepa-meta');await c.put('/meta',new Response(JSON.stringify({last:S.streak.last,streak:S.streak.n,roast:S.roast,name:S.name})))}catch(e){}if(docRef){try{await docRef.set(JSON.parse(JSON.stringify(S)));$('saveNote').textContent='Progreso guardado en tu cuenta.'}catch(e){}}},600)}
+function load(){try{const v=JSON.parse(localStorage.getItem(PKEY(PROF.cur))||'null');if(v)S=Object.assign(S,v)}catch(e){}const p=PROF.list.find(x=>x.id===PROF.cur);if(p&&p.name&&!S.name)S.name=p.name;fixS()}
+function fixS(){if(window.ML)ML.init(S);S.srs=S.srs||{};S.passed=S.passed||{};S.mistakes=S.mistakes||[];S.words=S.words||{};S.daily=S.daily||{d:'',xp:0};S.goal=S.goal||50;S.medals=S.medals||[];S.st=Object.assign({lessons:0,spoken:0,chats:0,chismes:0,roles:0,fixed:0,gyms:0},S.st||{})}
+function addXP(n){const t=today();if(S.daily.d!==t)S.daily={d:t,xp:0};const before=S.daily.xp;S.xp+=n;S.daily.xp+=n;if(before<S.goal&&S.daily.xp>=S.goal)setTimeout(()=>{toast('¡Meta diaria cumplida!');say('Daily goal done.',S.roast?'Cumpliste la meta de hoy. Milagro. Igual mañana te quiero aquí.':'¡Cumpliste tu meta de hoy!','happy')},900);checkMedals()}
+const today=()=>new Date().toISOString().slice(0,10);
+function bumpStreak(){const t=today();if(S.streak.last===t)return;const y=new Date(Date.now()-864e5).toISOString().slice(0,10);S.streak.n=S.streak.last===y?S.streak.n+1:1;S.streak.last=t}
+
+/* mascot */
+function mascot(mood){
+ const brow=mood==='mad'?'M88 92l40 10M172 102l40-10':mood==='happy'?'M90 96q20-12 38 0M172 96q20-12 38 0':'M88 96l40 2M172 86l40 8';
+ const mouth=mood==='mad'?'<path d="M118 176q32-22 64 0" fill="none" stroke="#5a2a12" stroke-width="9" stroke-linecap="round"/>':mood==='happy'?'<path class="mouth-o" d="M112 166q38 40 76 0z" fill="#7a1f2a"/>':'<path class="mouth-o" d="M120 172q30 14 62-6" fill="none" stroke="#5a2a12" stroke-width="9" stroke-linecap="round"/>';
+ return `<svg viewBox="0 0 300 300" aria-label="Profe Arepa">
+ <ellipse cx="150" cy="282" rx="96" ry="12" fill="#000" opacity=".12"/>
+ <path d="M60 250c-8 20 10 30 30 26M240 250c8 20-10 30-30 26" stroke="#CBA35A" stroke-width="14" stroke-linecap="round" fill="none"/>
+ <path d="M150 34c70 0 122 46 122 112s-52 118-122 118S28 212 28 146 80 34 150 34z" fill="#e3a24a"/>
+ <path d="M150 44c62 0 110 42 110 100s-48 108-110 108S40 202 40 144 88 44 150 44z" fill="#f8d27c"/>
+ <g fill="#d18a35" opacity=".85"><ellipse cx="78" cy="196" rx="12" ry="8"/><ellipse cx="226" cy="190" rx="10" ry="7"/><ellipse cx="208" cy="226" rx="7" ry="5"/><ellipse cx="96" cy="228" rx="8" ry="5"/><ellipse cx="236" cy="132" rx="6" ry="4"/><ellipse cx="64" cy="128" rx="7" ry="5"/></g>
+ <path d="M58 70c40-40 144-40 184 0" fill="none" stroke="#CBA35A" stroke-width="12" stroke-linecap="round"/>
+ <rect x="34" y="96" width="30" height="50" rx="15" fill="#CBA35A"/><rect x="236" y="96" width="30" height="50" rx="15" fill="#CBA35A"/>
+ <path d="M50 146c0 40 30 56 66 50" fill="none" stroke="#CBA35A" stroke-width="7" stroke-linecap="round"/><ellipse cx="122" cy="196" rx="12" ry="9" fill="#CBA35A"/>
+ <g class="blink"><circle cx="110" cy="124" r="26" fill="#fff"/><circle cx="190" cy="124" r="26" fill="#fff"/><circle cx="${mood==='mad'?116:114}" cy="128" r="11" fill="#2b1640"/><circle cx="${mood==='mad'?184:194}" cy="128" r="11" fill="#2b1640"/><circle cx="118" cy="124" r="4" fill="#fff"/><circle cx="198" cy="124" r="4" fill="#fff"/></g>
+ <path d="M84 124h52M164 124h52M136 124q14-8 28 0" fill="none" stroke="#2b1640" stroke-width="6" opacity=".9"/>
+ <circle cx="110" cy="124" r="28" fill="none" stroke="#2b1640" stroke-width="6"/><circle cx="190" cy="124" r="28" fill="none" stroke="#2b1640" stroke-width="6"/>
+ <path d="${brow}" stroke="#5a2a12" stroke-width="10" stroke-linecap="round" fill="none"/>
+ <path d="M126 152q24 10 48 0" fill="none" stroke="#5a2a12" stroke-width="7" stroke-linecap="round"/>
+ ${mouth}
+ <circle cx="80" cy="166" r="12" fill="#ff8a6e" opacity=".55"/><circle cx="222" cy="166" r="12" fill="#ff8a6e" opacity=".55"/>
+ </svg>`}
+let mood='smirk';
+function setMood(m){mood=m;$('mascot').innerHTML=mascot(m)}
+function talk(on){$('mascot').classList.toggle('talking',on)}
+
+/* voice */
+async function speak(text,lang='en',rate,voice){if(voice==='profe-es')voice=undefined;if(!TTS||!text)return;try{talk(true);await TTS.speak(String(text),{voice:voice||VOICE,language:lang,rate:rate||S.rate})}catch(e){}finally{talk(false)}}
+function say(en,es,m){$('bubbleEn').textContent=en;$('bubbleEs').textContent=es||'';if(m)setMood(m)}
+$('bubbleSay').onclick=()=>{const en=$('bubbleEn').textContent,es=$('bubbleEs').textContent;if(TTS)TTS.speak([{text:en,voice:VOICE,language:/[áéíóúñ¿¡]/i.test(en)?'es':'en'},...(es?[{text:es,voice:VOICE,language:'es'}]:[])]).catch(()=>{})};
+
+/* dictation routing */
+let dicTarget=null;
+function micStart(onPartial,onDone,lang){if(!DIC){onDone(null);return}let buf='';dicTarget={onPartial,onDone,get buf(){return buf},add(t){buf+=(buf?' ':'')+t}};const p=DIC.start({language:lang||'en-US'});p.catch(e=>{const t=dicTarget;dicTarget=null;if(t)t.onDone(null,e&&e.code)})}
+function initDic(){DIC.onPartial(({text})=>{if(dicTarget)dicTarget.onPartial((dicTarget.buf+' '+text).trim())});DIC.onFinal(({text})=>{if(dicTarget){dicTarget.add(text);dicTarget.onPartial(dicTarget.buf)}});DIC.onState(({state})=>{if(state==='idle'&&dicTarget){const t=dicTarget;dicTarget=null;t.onDone(t.buf)}})}
+
+/* text compare */
+const norm=s=>String(s||'').toLowerCase().replace(/[’']/g,"'").replace(/\b(i'm)\b/g,'i am').replace(/\b(you're)\b/g,'you are').replace(/\b(it's)\b/g,'it is').replace(/\b(don't)\b/g,'do not').replace(/\b(can't)\b/g,'cannot').replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim();
+function lcs(a,b){const m=a.length,n=b.length,d=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=a[i-1]===b[j-1]?d[i-1][j-1]+1:Math.max(d[i-1][j],d[i][j-1]);return d[m][n]}
+function sim(a,b){const x=norm(a).split(' ').filter(Boolean),y=norm(b).split(' ').filter(Boolean);if(!x.length||!y.length)return 0;const l=lcs(x,y);return 2*l/(x.length+y.length)}
+function wordMarks(target,heard){const h=new Set(norm(heard).split(' '));return String(target).split(/\s+/).map(w=>{const ok=h.has(norm(w));return `<span class="${ok?'ok':'no'}">${esc(w)}</span>`}).join(' ')}
+
+/* Claude helpers */
+function persona(){return S.roast?`Eres "Profe Arepa", un tutor de inglés colombiano (paisa), sarcástico, burlón y grosero de cariño. El alumno PIDIÓ explícitamente que lo insultes y regañes con humor crudo colombiano (ej: "¿de qué parte del culo sacaste eso?", "qué jartera", "juepucha", "parce, eso estuvo horrible"). Groserías sí; nada de insultos por raza, religión, orientación, discapacidad ni apariencia física. Siempre termina enseñando algo útil.`:`Eres "Profe Arepa", un tutor de inglés colombiano, simpático, paciente y motivador.`}
+async function ask(prompt,tier='default',timeout=45000){if(!SAMPLE)throw new Error('no');if(window.brainIsLocal&&brainIsLocal())timeout*=5;/* the device's own brain is slower than a cloud one */const ac=new AbortController();const t=setTimeout(()=>ac.abort(),timeout);try{return await SAMPLE.json(prompt,{modelTier:tier,signal:ac.signal,cache:false})}finally{clearTimeout(t)}}
+
+/* screens */
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.hidden=s.id!==id);document.body.classList.toggle('focus',id==='s-run'||id==='s-chat');window.scrollTo(0,0)}
+function chips(){$('goProf').textContent=(S.name||profName(PROF.cur)||'Perfil')+' ▾';$('chips').innerHTML=S.level==null?'':`<span class="chip">Nivel <b>${LV[S.level]}</b></span><span class="chip">Racha <b>${S.streak.n}</b> ${S.streak.n===1?'día':'días'}</span><span class="chip"><b>${S.xp}</b> XP</span>`}
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2600)}
+
+function tagRow(el,sel,onT){el.innerHTML=INTS.map(i=>`<button class="tag" aria-pressed="${sel.includes(i)}">${esc(i)}</button>`).join('');[...el.children].forEach((b,k)=>b.onclick=()=>{const i=INTS[k];const p=sel.indexOf(i);p<0?sel.push(i):sel.splice(p,1);b.setAttribute('aria-pressed',p<0);onT&&onT()})}
+
+function home(){
+ chips();show('s-home');
+ const g=pick(S.roast?GREET_T:GREET_N);say(g[0],(S.name?S.name+', '+g[1].charAt(0).toLowerCase()+g[1].slice(1):g[1]),'smirk');
+ const L=S.level;
+ let html='';
+ for(let l=0;l<6;l++){
+  const lockedLvl=l>L;
+  html+=`<div class="lvl"><div class="lvlhead"><span class="badge">${LV[l]}</span><h3>${LVN[l]}</h3><span class="sub">${l<L?'Superado':l===L?'Aquí vas':'Bloqueado'}</span></div>`;
+  if(l<L-1||l>L+1){html+='</div>';continue}
+  html+='<div class="nodes">';
+  let prevDone=true;
+  STAGES.forEach((st,k)=>{const n=l<L?PER:(S.prog[l+'-'+k]||0),done=n>=PER,locked=lockedLvl||(!prevDone&&l===L);const cur=!locked&&!done&&l===L;
+   const nn=S.prog[l+'-'+k]||0;const un=unitOf(l,k,nn);
+   html+=`<button class="node ${done?'done':''} ${locked?'locked':''} ${cur?'cur':''}" data-l="${l}" data-k="${k}" ${locked?'aria-disabled="true"':''}><span class="disc">${icon(k)}</span><span class="ntxt"><b>${st.n}</b><span>${locked?'Termina lo anterior primero':un&&l===L?(done?'Refuerzo: ':'Siguiente: ')+esc(un):st.d}</span><span class="dots">${Array.from({length:PER},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}</span></span></button>`;
+   prevDone=done});
+  {const ready=l<L||(l===L&&prevDone);const passed=!!S.passed[l]||l<L;html+=`<button class="node exam ${passed?'done':''} ${!ready?'locked':''} ${ready&&!passed?'cur':''}" data-l="${l}" data-k="4" ${!ready?'aria-disabled="true"':''}><span class="disc">${'<svg viewBox="0 0 46 46"><path d="M23 4l5 11 12 1.5-9 8 2.5 12L23 30.5 12.5 36.5 15 24.5l-9-8L18 15z" fill="#fff"/></svg>'}</span><span class="ntxt"><b>Examen ${LV[l]}${l<5?' → '+LV[l+1]:' final'}</b><span>${passed?'Aprobado':!ready?'Termina las 4 etapas primero':'Aprueba con 70% para subir de nivel'}</span></span></button>`}
+  html+='</div></div>';
+ }
+ $('path').innerHTML=html;
+ renderGoal();
+ $('path').querySelectorAll('.node').forEach(b=>b.onclick=()=>{if(b.classList.contains('locked')){say('Easy, tiger.','Calma, primero termina lo de antes.', 'mad');return}const l=+b.dataset.l,k=+b.dataset.k;k===4?startExam(l):k===3?startChisme(l,k):startLesson(l,k)});
+}
+function icon(k){return['<svg viewBox="0 0 46 46"><path d="M8 10q15-6 30 0v26q-15-6-30 0z" fill="#fff"/><path d="M23 8v28" stroke="#CBA35A" stroke-width="3"/></svg>','<svg viewBox="0 0 46 46"><path d="M4 10q0-5 6-5h18q6 0 6 5v10q0 5-6 5H16l-7 6 1-6q-6 0-6-5z" fill="#fff"/><path d="M20 24h16q6 0 6 5v6q0 5-6 5l1 5-6-5h-5q-6 0-6-5z" fill="#ffe09a"/></svg>','<svg viewBox="0 0 46 46"><path d="M10 6h20l8 8v26H10z" fill="#fff"/><path d="M15 20h18M15 26h18M15 32h12" stroke="#CBA35A" stroke-width="3" stroke-linecap="round"/></svg>','<svg viewBox="0 0 46 46"><circle cx="16" cy="18" r="8" fill="#fff"/><circle cx="31" cy="18" r="8" fill="#ffe09a"/><path d="M6 38q10-12 20 0M22 38q10-12 20 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>'][k]}
+
+/* onboarding */
+function onb(){show('s-onb');chips();say("Hi! I'm Profe Arepa.",'Soy el Profe Arepa. Te voy a enseñar inglés de verdad, no palabritas sueltas. Y si la embarras, te lo voy a decir.','smirk');$('nm').value=S.name;$('roastOnb').checked=S.roast;tagRow($('intTags'),S.interests)}
+function onbSave(){S.name=$('nm').value.trim();S.roast=$('roastOnb').checked;if(!S.interests.length)S.interests=['Tecnología','Farándula'];save()}
+$('onbGo').onclick=()=>{onbSave();startTest()};
+$('onbSkip').onclick=()=>{onbSave();S.level=0;save();home()};
+
+/* exercise runner */
+let RUN=null;
+function runner(items,opts){RUN={items,i:0,right:0,opts};$('runBody').innerHTML='';show('s-run');next()}
+function progress(){$('runBar').style.width=(100*RUN.i/RUN.items.length)+'%'}
+function next(){progress();if(RUN.i>=RUN.items.length){RUN.opts.done(RUN.right,RUN.items.length);return}const ex=RUN.items[RUN.i];renderEx(ex)}
+$('runX').onclick=()=>{if(TTS)TTS.stop().catch(()=>{});if(dicTarget&&DIC)DIC.stop().catch(()=>{});home()};
+
+function renderEx(ex){
+ const B=$('runBody');let h='';
+ const head=(p,hint)=>`<div class="prompt">${p}</div>${hint?`<div class="hint">${hint}</div>`:''}`;
+ if(ex.type==='intro'){ex.vocab.forEach(v=>addWord(v.en,v.es));h=`<h2>${esc(ex.title)}</h2><p class="lead">${esc(ex.tip)}</p><div class="vocab">${ex.vocab.map((v,i)=>`<button class="card" data-v="${i}"><b>${esc(v.en)}</b><span>${esc(v.es)}</span></button>`).join('')}</div><p class="note">Toca cada tarjeta para oírla.</p><div class="row" style="margin-top:16px"><button class="btn" id="go">Empezar ejercicios</button></div>`;B.innerHTML=h;B.querySelectorAll('[data-v]').forEach(c=>c.onclick=()=>speak(ex.vocab[+c.dataset.v].en));$('go').onclick=()=>{RUN.i++;next()};return}
+ if(ex.type==='story'){ex.vocab.forEach(v=>addWord(v.en,v.es));h=`<h2>${esc(ex.title)}</h2><div class="row" style="margin:12px 0"><button class="btn sm mint" id="play">Escuchar el chisme</button><button class="btn sm alt" id="slow">Más lento</button><button class="btn sm alt" id="tr">Ver traducción</button></div><div class="passage" id="pass">${ex.htmlText}</div><div class="passage" id="trans" hidden style="margin-top:12px;color:var(--soft)">${esc(ex.es)}</div><p class="note" style="margin-top:8px">Las palabras resaltadas tienen traducción: tócalas.</p><div class="vocab">${ex.vocab.map(v=>`<div class="card"><b>${esc(v.en)}</b><span>${esc(v.es)}</span></div>`).join('')}</div>${ex.note?`<p class="note">${esc(ex.note)}</p>`:''}<div class="row" style="margin-top:16px"><button class="btn" id="go">Ahora demuéstrame que entendiste</button></div>`;B.innerHTML=h;$('play').onclick=()=>speak(ex.text);$('slow').onclick=()=>speak(ex.text,'en',0.75);$('tr').onclick=()=>{$('trans').hidden=!$('trans').hidden};B.querySelectorAll('.k').forEach(k=>k.onclick=()=>toast(k.dataset.es));$('go').onclick=()=>{if(TTS)TTS.stop().catch(()=>{});RUN.i++;next()};return}
+ if(ex.type==='write'){const mw=ex.min_words||60;h=head('Escribe',esc(ex.task_es))+`<p class="note">Mínimo ${mw} palabras, en inglés. El profe te lo corrige.</p><textarea id="wtxt" rows="8" placeholder="Write here..."></textarea><div class="row" style="margin-top:10px"><span class="note" id="wc">0 palabras</span><button class="btn" id="chk">Entregar</button></div><div id="wres"></div>`;B.innerHTML=h;
+  const cnt=()=>$('wtxt').value.trim().split(/\s+/).filter(Boolean).length;$('wtxt').oninput=()=>{$('wc').textContent=cnt()+' palabras'};
+  $('chk').onclick=async()=>{const t=$('wtxt').value.trim();if(cnt()<Math.round(mw*0.6)){toast(S.roast?'¿Eso es todo? Escribe más, perezoso.':'Escribe un poco más');return}if(B.dataset.lock)return;
+   if(!SAMPLE){B.dataset.lock=1;$('chk').disabled=true;const d=document.createElement('div');d.className='passage';d.style.marginTop='14px';d.innerHTML=`<b>Respuesta modelo</b><br>${esc(ex.model||'')}<p class="note">Compárala con la tuya. Con una clave de IA en Ajustes, el profe te corrige palabra por palabra.</p><div class="row"><button class="btn sm mint" id="selfOk">Me salió parecido</button><button class="btn sm alt" id="selfNo">Me faltó bastante</button></div>`;$('wres').appendChild(d);$('selfOk').onclick=()=>{d.querySelector('.row').remove();verdict(true,{q:ex.task_es,yours:t,correct:'',en:''})};$('selfNo').onclick=()=>{d.querySelector('.row').remove();verdict(false,{q:ex.task_es,yours:t,correct:'Mira la respuesta modelo',en:''})};return}B.dataset.lock=1;$('chk').disabled=true;$('wres').innerHTML='<div class="loading"><div class="spin"></div><p class="note">El profe está corrigiendo con lapicero rojo…</p></div>';
+   let r=null;try{r=await ask(`${persona()}\nCorrige este texto de un alumno de inglés de nivel ${LV[S.level||0]}.\nConsigna: ${ex.task_es}\nTexto: """${t}"""\nDevuelve SOLO JSON {"score":0-100 (gramática, vocabulario, cumplir la consigna, para su nivel),"corrected":"el texto corregido en inglés natural","feedback_es":"los 3 errores más importantes explicados en español, máx 60 palabras","roast":"${S.roast?'comentario burlón y grosero colombiano sobre el texto, máx 20 palabras':'comentario de ánimo corto'}"}`,'default',60000)}catch(e){}
+   $('wres').innerHTML='';if(!r){delete B.dataset.lock;$('chk').disabled=false;toast('El profe no respondió. Intenta otra vez.');return}
+   const sc=Math.max(0,Math.min(100,+r.score||0));const d=document.createElement('div');d.className='passage';d.style.marginTop='14px';d.innerHTML=`<b>Versión corregida</b><br>${esc(r.corrected||'')}`;$('wres').appendChild(d);
+   verdict(sc>=60,{q:ex.task_es,yours:t,correct:'Puntaje '+sc+'/100',en:'',extra:(r.roast?r.roast+' ':'')+(r.feedback_es||'')});};return}
+ if(ex.type==='dictation'){h=head('Escribe lo que oyes','Escucha las veces que quieras')+`<div class="row"><button class="btn mint" id="pl">Escuchar</button><button class="btn alt sm" id="pls">Lento</button></div><div class="row" style="margin-top:16px;flex-wrap:nowrap"><input type="text" id="typed" placeholder="Escribe en inglés"><button class="btn sm" id="chk">Comprobar</button></div>`;B.innerHTML=h;$('pl').onclick=()=>speak(ex.en);$('pls').onclick=()=>speak(ex.en,'en',0.7);setTimeout(()=>speak(ex.en),300);
+  $('chk').onclick=()=>{const v=$('typed').value.trim();if(!v)return;$('chk').disabled=true;const sc=sim(ex.en,v);verdict(sc>=0.85,{q:'Dictado',yours:v,correct:ex.en,en:ex.en,es:ex.es,mid:ex.mid,extra:sc<1&&sc>=0.85?'Casi perfecto: '+ex.en:''})};$('typed').onkeydown=e=>{if(e.key==='Enter')$('chk').click()};return}
+ if(ex.type==='pair'){const order=shuffle([0,1]);h=head('¿Cuál dije?','Escucha bien: '+esc(ex.tip))+`<div class="row"><button class="btn mint" id="pl">Escuchar otra vez</button></div><div class="opts">${order.map(i=>`<button class="opt" data-i="${i}">${esc(ex.pair[i])}</button>`).join('')}</div>`;B.innerHTML=h;$('pl').onclick=()=>speak(ex.pair[ex.answer],'en',0.85);setTimeout(()=>{const b=$('pl');if(b)b.click()},300);
+  B.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(B.dataset.lock)return;B.dataset.lock=1;const ok=+o.dataset.i===ex.answer;o.classList.add(ok?'good':'bad');B.querySelector(`.opt[data-i="${ex.answer}"]`).classList.add('good');verdict(ok,{q:'Diferenciar '+ex.pair.join(' / '),yours:ex.pair[+o.dataset.i],correct:ex.pair[ex.answer],en:ex.pair.join('... '),extra:ex.tip})});return}
+ if(ex.type==='choose'||ex.type==='listen'||ex.type==='read'||ex.type==='test'||ex.type==='fill'){
+  const opts=ex.type==='listen'?ex.options_es:ex.options||ex.o;const ans=ex.type==='test'?ex.a:ex.answer;const order=shuffle(opts.map((_,i)=>i));
+  if(ex.type==='listen')h=head('¿Qué dijo?','Escucha y escoge el significado')+`<button class="btn mint" id="pl">Escuchar</button> <button class="btn alt sm" id="pls">Lento</button>`;
+  else if(ex.type==='read')h=`<div class="passage">${esc(ex.text)}</div><div class="row" style="margin:10px 0"><button class="btn sm alt" id="pl">Escuchar el texto</button></div>`+head(esc(ex.q));
+  else if(ex.type==='test')h=head(esc(ex.q),`Pregunta ${RUN.i+1} de ${RUN.items.length}. Si no sabes, adivina.`);
+  else if(ex.type==='fill')h=head(esc(ex.en_blank),esc(ex.es||'Completa la frase'));
+  else h=head(esc(ex.q_es),'Escoge la correcta');
+  h+=`<div class="opts">${order.map(i=>`<button class="opt" data-i="${i}">${esc(opts[i])}</button>`).join('')}</div>`;
+  B.innerHTML=h;
+  if($('pl'))$('pl').onclick=()=>speak(ex.type==='read'?ex.text:ex.en);if($('pls'))$('pls').onclick=()=>speak(ex.en,'en',0.7);
+  if(ex.type==='listen')setTimeout(()=>speak(ex.en),300);
+  B.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(B.dataset.lock)return;B.dataset.lock=1;const ok=+o.dataset.i===ans;o.classList.add(ok?'good':'bad');B.querySelector(`.opt[data-i="${ans}"]`).classList.add('good');
+   if(ex.type==='test'){RUN.right+=ok;RUN.opts.score[ex.l]+=ok?1:0;setTimeout(()=>{delete B.dataset.lock;RUN.i++;next()},500);return}
+   verdict(ok,{q:ex.q_es||ex.q||ex.en_blank||ex.en,yours:opts[+o.dataset.i],correct:opts[ans],en:ex.type==='listen'?ex.en:ex.type==='fill'?ex.en_blank.replace(/_{2,}/,opts[ans]):opts[ans],es:ex.type==='listen'?opts[ans]:ex.es,mid:ex.mid,wid:ex.wid})});
+  delete B.dataset.lock;return}
+ if(ex.type==='order'){const words=ex.en.split(/\s+/);const sh=shuffle(words.map((w,i)=>({w,i})));let built=[];
+  h=head('Arma la frase',esc(ex.es))+`<div class="words" id="built"></div><div class="words" id="pool" style="background:none">${sh.map((x,k)=>`<button class="w" data-k="${k}">${esc(x.w)}</button>`).join('')}</div><div class="row"><button class="btn" id="chk">Comprobar</button><button class="link" id="clr">Borrar</button></div>`;B.innerHTML=h;
+  const draw=()=>{$('built').innerHTML=built.map((k,j)=>`<button class="w" data-j="${j}">${esc(sh[k].w)}</button>`).join('');$('pool').querySelectorAll('.w').forEach(b=>b.classList.toggle('used',built.includes(+b.dataset.k)));$('built').querySelectorAll('.w').forEach(b=>b.onclick=()=>{built.splice(+b.dataset.j,1);draw()})};
+  $('pool').querySelectorAll('.w').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;if(!built.includes(k)){built.push(k);speak(sh[k].w);draw()}});$('clr').onclick=()=>{built=[];draw()};
+  $('chk').onclick=()=>{const yours=built.map(k=>sh[k].w).join(' ');const ok=norm(yours)===norm(ex.en);$('chk').disabled=true;verdict(ok,{q:'Ordenar: '+ex.es,yours,correct:ex.en,en:ex.en,es:ex.es,mid:ex.mid})};return}
+ if(ex.type==='speak'||ex.type==='dialog'||ex.type==='translate'){
+  const isSpeak=ex.type==='speak';
+  if(isSpeak)h=head(esc(ex.en),esc(ex.es)+' · Dilo en voz alta')+`<div class="row" style="justify-content:center"><button class="btn sm alt" id="pl">Escuchar al profe</button><button class="btn sm alt" id="pls">Lento</button></div>`;
+  else if(ex.type==='dialog')h=head('Te toca hablar',esc(ex.you_es))+`<div class="dialog">${ex.context.map((c,i)=>`<div class="line" data-li="${i}"><small>${esc(c.who)}<span class="play">▶</span></small>${esc(c.en)}</div>`).join('')}</div><div class="row"><button class="btn sm alt" id="pl">Escuchar el diálogo</button></div>`;
+  else h=head(esc(ex.es),'Tradúcelo al inglés. Escríbelo o dilo');
+  h+=`<button class="mic" id="mic" aria-label="Hablar"><svg viewBox="0 0 52 52"><rect x="17" y="4" width="18" height="28" rx="9" fill="#1B1407"/><path d="M10 24c0 9 7 16 16 16s16-7 16-16M26 40v8" fill="none" stroke="#1B1407" stroke-width="4" stroke-linecap="round"/></svg></button><div class="heard" id="heard">${DIC?'Toca el micrófono y habla':'El micrófono no está disponible aquí. Escríbelo abajo.'}</div>`;
+  h+=`<div class="row" style="margin-top:14px;flex-wrap:nowrap"><input type="text" id="typed" placeholder="${isSpeak?'O escríbelo si no puedes hablar':'Escribe tu respuesta en inglés'}"><button class="btn sm" id="chk">Comprobar</button></div>${isSpeak?'<div class="center"><button class="link" id="skip">Ahora no puedo hablar</button></div>':''}`;
+  B.innerHTML=h;
+  const target=isSpeak?ex.en:'';
+  if($('pl'))$('pl').onclick=()=>isSpeak?speak(ex.en):TTS&&TTS.speak(ex.context.map(c=>({text:c.en,voice:voiceFor(c.who),language:'en',rate:S.rate}))).catch(()=>{});
+  B.querySelectorAll('[data-li]').forEach(d=>d.onclick=()=>{const c=ex.context[+d.dataset.li];speak(c.en,'en',0,voiceFor(c.who))});
+  if($('pls'))$('pls').onclick=()=>speak(ex.en,'en',0.7);
+  if(isSpeak)setTimeout(()=>speak(ex.en),300);else if(ex.type==='dialog')setTimeout(()=>{const b=$('pl');if(b)b.click()},300);
+  if(!DIC)$('mic').hidden=true;
+  const mic=$('mic');
+  mic.onclick=()=>{if(mic.classList.contains('on')){DIC.stop().catch(()=>{});return}if(TTS)TTS.stop().catch(()=>{});mic.classList.add('on');$('heard').textContent='Te escucho…';
+   micStart(t=>{$('heard').textContent=t},(txt,code)=>{mic.classList.remove('on');if(txt==null){$('heard').textContent=code==='not_granted'?'No diste permiso al micrófono. Escríbelo abajo.':'No te oí. Intenta otra vez.';return}if(!txt.trim()){$('heard').textContent='No te oí nada, ¿estás mudo? Otra vez.';return}$('typed').value=txt;evalFree(ex,txt,true)})};
+  $('chk').onclick=()=>{const v=$('typed').value.trim();if(!v){toast('Escribe algo, no seas así');return}evalFree(ex,v,false)};
+  $('typed').onkeydown=e=>{if(e.key==='Enter')$('chk').click()};
+  if($('skip'))$('skip').onclick=()=>{RUN.i++;next()};
+  return}
+ RUN.i++;next();
+}
+async function evalFree(ex,ans,spoken){
+ const B=$('runBody');if(B.dataset.lock)return;B.dataset.lock=1;$('chk').disabled=true;
+ if(ex.type==='speak'){const sc=sim(ex.en,ans);$('heard').innerHTML=wordMarks(ex.en,ans);const ok=sc>=0.75;verdict(ok,{q:'Pronunciar: '+ex.en,yours:ans,correct:ex.en,en:ex.en,es:ex.es,mid:ex.mid,extra:`Entendí: "${ans}" (${Math.round(sc*100)}% igual)`},spoken?'pron':'');return}
+ const acc=ML.accepted(ex);const bm=ML.bestMatch(ans,acc,ex.keywords);const best=bm.score;
+ if(best>=0.8){verdict(true,{q:ex.es||ex.you_es,yours:ans,correct:bm.target,en:bm.target,mid:ex.mid});return}
+ if(!SAMPLE){verdict(best>=0.72,{q:ex.es||ex.you_es,yours:ans,correct:bm.target,en:bm.target,es:ex.es||ex.you_es,mid:ex.mid,teach:ex});return}
+ $('heard').textContent='El profe está revisando…';
+ let ok=false,better=acc[0]||'';
+ try{const r=await ask(`Un estudiante de inglés (nivel ${LV[S.level||0]}) debía responder en inglés.\nTarea: ${ex.type==='dialog'?'Conversación: '+ex.context.map(c=>c.who+': '+c.en).join(' / ')+'. Lo que debía decir: '+ex.you_es:'Traducir: '+ex.es}\nRespuestas modelo: ${acc.join(' | ')}\nRespuesta del estudiante${spoken?' (transcrita de su voz, ignora puntuación y mayúsculas)':''}: "${ans}"\n¿Es correcta (gramática aceptable y significado adecuado; pequeños errores de transcripción de voz se perdonan)? Devuelve SOLO JSON {"ok":true|false,"better":"la mejor versión natural en inglés de lo que quiso decir"}`,'quick',20000);ok=!!r.ok;if(r.better)better=String(r.better)}catch(e){ok=best>=0.7}
+ verdict(ok,{q:ex.es||ex.you_es,yours:ans,correct:better,en:better,es:ex.es||ex.you_es,mid:ex.mid});
+}
+async function verdict(ok,info,kind){
+ const B=$('runBody');
+ if(info.wid)srsMark(info.wid,ok);
+ if(ok){RUN.right++;addXP(10);if(info.mid!=null)fixMistake(info.mid)}else if(info.en&&!RUN.opts.noBank)bankMistake(info)
+ if(kind==='pron')S.st.spoken++;
+ ML.observe(RUN.items[RUN.i],ok,S.level);
+ const fb=document.createElement('div');fb.className='feedback '+(ok?'good':'bad');
+ const J=S.roast?ML.joke(ok?'praise':'roast'):null;const quick=J?J.text:ok?pick(PRAISE_N):pick(NICE);
+ fb.innerHTML=`<div class="fmsg"><b>${ok?'¡Correcto!':'Nop.'}</b><div class="roast" id="roast">${esc(quick)}</div>${ok?'':`<div class="why">Correcto: <b style="font:inherit;display:inline">${esc(info.correct)}</b></div>`}${info.extra?`<div class="why">${esc(info.extra)}</div>`:''}<div class="why" id="why"></div></div><div class="row"><button class="btn sm alt" id="fbSay">Escuchar</button><button class="btn ${ok?'mint':''}" id="fbNext">Seguir</button></div>`;
+ B.appendChild(fb);fb.scrollIntoView({behavior:'smooth',block:'end'});
+ setMood(ok?'happy':'mad');
+ $('fbSay').onclick=()=>speak(info.en);
+ if(!info.en)$('fbSay').hidden=true;
+ if(J){const rx=document.createElement('div');rx.className='row rx';rx.innerHTML='<button class="link" data-f="1">Me dio risa</button><button class="link" data-f="0">Meh</button>';fb.querySelector('.fmsg').appendChild(rx);rx.querySelectorAll('button').forEach(b=>b.onclick=()=>{ML.react(J.style,J.text,b.dataset.f==='1');rx.innerHTML='<span class="note">'+(b.dataset.f==='1'?'Anotado: más de este estilo.':'Anotado: menos de este estilo.')+'</span>';save()})}
+ if(!ok&&info.teach){const tv=document.createElement('button');tv.className='link';tv.textContent='Mi respuesta también es válida';fb.querySelector('.fmsg').appendChild(tv);tv.onclick=()=>{ML.teachAccept(info.teach,info.yours);RUN.right++;addXP(10);const j=S.mistakes.findIndex(m=>m.en===info.en);if(j>=0)S.mistakes.splice(j,1);tv.replaceWith(Object.assign(document.createElement('span'),{className:'note',textContent:'Listo, aprendí esa respuesta. Te la cuento como buena.'}));save()}}
+ $('fbNext').onclick=()=>{if(TTS)TTS.stop().catch(()=>{});delete B.dataset.lock;RUN.i++;setMood('smirk');save();next()};
+ if(!ok){
+  speak(quick,'es','','profe-es');
+  if(SAMPLE&&info.en){try{const r=await ask(`${persona()}\nEl alumno (nivel ${LV[S.level||0]}${S.name?', se llama '+S.name:''}) se equivocó.\nEjercicio: ${info.q}\nSu respuesta: "${info.yours}"\nCorrecto: "${info.correct}"\n${kind==='pron'?'Fue un ejercicio de pronunciación: las palabras que no se reconocieron probablemente las pronunció mal.':''}\nDevuelve SOLO JSON {"roast":"${S.roast?'burla/regaño corto y gracioso en español colombiano, máx 25 palabras, que mencione su error concreto':'frase de ánimo corta en español'}","why":"explicación breve en español (máx 35 palabras) de por qué está mal y un truco para recordarlo"}`,'quick',15000);if(document.body.contains(fb)){if(r.roast){$('roast').textContent=r.roast;if(TTS){TTS.speak(r.roast,{voice:VOICE,language:'es'}).catch(()=>{})}}if(r.why)$('why').textContent=r.why}}catch(e){}}
+ }else if(Math.random()<.5)speak(quick,'es','','profe-es');
+}
+
+/* placement test */
+function startTest(){say('Placement test time.','Examen de nivel: 12 preguntas, de fácil a durísimo. No hagas trampa que yo me doy cuenta.','smirk');const score=[0,0,0,0,0,0];runner(TEST.map(t=>Object.assign({type:'test'},t)),{score,done:()=>{let p=0;for(let i=0;i<6;i++){if(score[i]===2){p=Math.min(5,i+1)}else{p=i;break}}S.level=p;bumpStreak();save();
+ const B=$('runBody');B.innerHTML=`<div class="center"><h2>Tu nivel</h2><div class="big">${LV[p]}</div><p class="lead">${LVN[p]}. Acertaste ${score.reduce((a,b)=>a+b,0)} de 12.</p><button class="btn" id="go">Ver mi camino</button></div>`;
+ const m=S.roast?(p<2?['Well... we have work to do.','Bueno... hay mucho trabajo. Pero tranquilo, de peores he sacado gente.']:p<4?['Not bad, not great.','Ni tan bruto. Pero tampoco te creas Shakespeare.']:['Okay, show-off.','Uy, el gomelo bilingüe. Vamos a ver si es verdad.']):['Great! Now we know where to start.','¡Listo! Ya sé desde dónde empezar.'];
+ say(m[0],m[1],p<2?'mad':'happy');speak(m[1],'es');$('go').onclick=home}})}
+
+/* lessons */
+function loadingView(txt){$('runBody').innerHTML=`<div class="loading"><div class="spin"></div><h3>${esc(txt)}</h3><p class="note">El profe está preparando todo a tu medida. Unos segundos…</p></div>`;show('s-run');$('runBar').style.width='0'}
+const STAGE_RULES=[
+ 'Etapa PALABRAS Y FRASES: vocabulario y frases cortas de la vida diaria. Usa tipos: listen, choose, order, speak, translate.',
+ 'Etapa CONVERSACIONES: diálogos reales (restaurante, trabajo, citas, redes, viajes, etc.). Usa sobre todo dialog, además order, speak, translate, listen.',
+ 'Etapa TEXTOS LARGOS: párrafos y textos (historias, opiniones, noticias, correos). Usa read (con textos de 60-180 palabras según nivel), translate, speak (oraciones más largas), choose.'];
+async function startLessonAI(l,k){
+ loadingView(pick(S.roast?['Cocinando tu lección, no me afanes…','Buscando ejemplos que hasta tú entiendas…','Calentando la arepa…']:['Preparando tu lección…']));
+ say('Hold on.','Ya casi está tu lección.','smirk');
+ let L=null;
+ const unit=unitOf(l,k,S.prog[l+'-'+k]||0);const writeOn=l>=2&&k===2;
+ try{L=await ask(`Crea una lección de inglés para un hispanohablante colombiano adulto.\nNivel CEFR: ${LV[l]}. ${STAGE_RULES[k]}\nTEMA OBLIGATORIO de esta lección (del temario oficial): "${unit}". La explicación (tip_es), el vocabulario y TODOS los ejercicios deben practicar este tema.${(S.prog[l+'-'+k]||0)>=3?' Es una ronda de refuerzo: usa ejemplos nuevos y más difíciles.':''}\nIntereses del alumno: ${S.interests.join(', ')}. Usa esos temas en los ejemplos cuando encaje, pero enseña inglés útil de la vida diaria.\nLección número ${(S.prog[l+'-'+k]||0)+1} de esta etapa. No repitas estos temas ya vistos: ${S.seen.slice(-15).join('; ')||'ninguno'}.\nEl inglés debe ser natural y moderno (como lo habla la gente real), con la dificultad exacta del nivel.\nDevuelve SOLO JSON:\n{"title_es":"tema corto","tip_es":"explicación de gramática o uso en español, clara, máx 70 palabras","vocab":[{"en":"...","es":"..."}] (6-8 elementos),"exercises":[ 9 ejercicios ]}\nTipos de ejercicio (respeta estas formas exactas):\n{"type":"listen","en":"frase","options_es":["4 opciones en español"],"answer":0}\n{"type":"choose","q_es":"pregunta en español","options":["4 opciones en inglés"],"answer":0}\n{"type":"order","en":"frase de 4-10 palabras","es":"traducción"}\n{"type":"speak","en":"frase para pronunciar","es":"traducción"}\n{"type":"translate","es":"frase en español","accepted":["2-4 traducciones válidas"]}\n{"type":"dialog","context":[{"who":"Nombre","en":"línea"}],"you_es":"qué debe responder el alumno, en español","accepted":["2-4 respuestas válidas en inglés"]}\n{"type":"read","text":"texto en inglés","q":"pregunta en inglés","options":["4 opciones"],"answer":0}\n{"type":"dictation","en":"frase que el alumno oye y escribe","es":"traducción"}\n{"type":"fill","en_blank":"frase con ___ donde falta una palabra","es":"traducción","options":["4 palabras"],"answer":0}\n"answer" es el índice de la opción correcta. Incluye al menos 2 de tipo speak o dialog, 1 dictation y 1 fill.${writeOn?'\nIncluye además, como último ejercicio, 1 de tipo write: {"type":"write","task_es":"consigna de escritura en español sobre el tema","min_words":'+[0,0,50,80,120,150][l]+'}':''}`,'default',90000)}catch(e){}
+ const ok=L&&Array.isArray(L.exercises)&&L.exercises.length;
+ if(!ok){if(l===0&&k===0)L=STARTER;else{$('runBody').innerHTML=`<div class="loading"><h3>No pude preparar la lección</h3><p class="note">${SAMPLE?'El profe no respondió a tiempo. Intenta de nuevo.':'No encontré esta lección. Revisa tu conexión la primera vez que la abras.'}</p><button class="btn" id="back">Volver</button></div>`;$('back').onclick=home;return}}
+ const ex=L.exercises.filter(validEx);
+ const items=[{type:'intro',title:(unit||L.title_es||'Lección'),tip:L.tip_es||'',vocab:(L.vocab||[]).filter(v=>v&&v.en)},...ex];
+ say('Here we go.',L.title_es||'','smirk');
+ runner(items,{done:(r,n)=>finish(l,k,r,n-1,unit||L.title_es)});
+}
+function validEx(e){if(!e||!e.type)return false;const four=a=>Array.isArray(a)&&a.length>=2&&Number.isInteger(e.answer)&&e.answer<a.length;
+ switch(e.type){case'listen':return e.en&&four(e.options_es);case'choose':return e.q_es&&four(e.options);case'read':return e.text&&e.q&&four(e.options);case'order':return e.en&&e.en.split(' ').length>1;case'speak':return !!e.en;case'translate':return e.es&&Array.isArray(e.accepted)&&e.accepted.length;case'dictation':return !!e.en;case'write':return !!e.task_es;case'fill':return e.en_blank&&/_{2,}/.test(e.en_blank)&&four(e.options);case'dialog':return Array.isArray(e.context)&&e.context.length&&e.you_es&&Array.isArray(e.accepted)&&e.accepted.length;}return false}
+function finish(l,k,right,total,title){
+ const key=l+'-'+k;S.prog[key]=(S.prog[key]||0)+1;if(title)S.seen.push(title);addXP(20);S.st.lessons++;if(k===3)S.st.chismes++;bumpStreak();
+ const up=false;const examReady=l===S.level&&!S.passed[l]&&[0,1,2,3].every(i=>(S.prog[l+'-'+i]||0)>=PER);if(examReady)setTimeout(()=>toast('¡Desbloqueaste el examen para pasar de nivel!'),1200);
+ checkMedals();save();chips();
+ const pct=total?right/total:1;
+ const m=S.roast?(pct>.85?['Okay, I respect that.','Bueno, te lo admito: lo hiciste bien. No te acostumbres.']:pct>.5?['Meh. Could be worse.','Más o menos. Ni para llorar ni para celebrar.']:['That was painful.','Eso fue doloroso de ver. Repite y no me hagas pasar estas vergüenzas.']):(pct>.85?['Amazing work!','¡Trabajo increíble!']:['Good effort!','¡Buen esfuerzo! Cada vez mejor.']);
+ say(m[0],m[1],pct>.5?'happy':'mad');speak(m[1],'es');
+ $('runBar').style.width='100%';
+ $('runBody').innerHTML=`<div class="center"><h2>${up?'¡Subiste a '+LV[S.level]+'!':'Lección terminada'}</h2><div class="big">${right}/${total}</div><p class="lead">+${right*10+20} XP · Racha de ${S.streak.n} ${S.streak.n===1?'día':'días'}</p><div class="row" style="justify-content:center"><button class="btn" id="again">Otra lección</button><button class="btn alt" id="back">Volver al camino</button></div></div>`;
+ $('again').onclick=()=>k===3?startChisme(l,k):startLesson(l,k);$('back').onclick=home;
+}
+
+/* chisme */
+async function startChismeAI(l,k,topic,news){
+ const t=topic||pick(S.interests.length?S.interests:INTS);
+ loadingView(S.roast?'Siéntate que te tengo un chisme…':'Preparando una historia…');
+ say('I have some tea for you.','Te tengo un chisme de '+t+'…','happy');
+ const words=[60,110,160,220,280,340][l];
+ let C=null;
+ const base=news?`Cuéntale al alumno, EN INGLÉS, esta noticia REAL de hoy (${news.src}): título "${news.title}". Resumen: "${news.desc}". Usa SOLO estos datos: no inventes nombres, cifras ni hechos que no estén ahí.`:`Cuéntale al alumno un chisme EN INGLÉS sobre el tema "${t}". Usa algo real e interesante que sepas (noticias, curiosidades o historias verdaderas del tema, sin inventar hechos sobre personas reales; si no estás seguro, cuenta una curiosidad verificada).`;
+ try{C=await ask(`${persona()}\n${base} Empieza estilo "Okay, so... I've got some tea for you" y narra como un amigo chismoso.\nNivel CEFR del texto: ${LV[l]} (unas ${words} palabras, vocabulario y gramática de ese nivel).\nDevuelve SOLO JSON {"title":"título en español","text":"el chisme en inglés","es":"traducción al español","keywords":[{"en":"palabra o expresión que aparece tal cual en text","es":"traducción"}] (5-8),"when":"cuándo pasó aproximadamente (ej: 2024)","questions":[{"type":"choose","q_es":"pregunta en español sobre el chisme","options":["4 opciones en inglés"],"answer":0} x2, {"type":"read","text":"una frase clave del chisme","q":"pregunta en inglés","options":["4"],"answer":0}, {"type":"speak","en":"una frase del chisme para repetir","es":"traducción"}, {"type":"dialog","context":[{"who":"Profe","en":"una pregunta de opinión sobre el chisme"}],"you_es":"da tu opinión en inglés","accepted":["2-3 respuestas modelo"]}]}`,'default',90000)}catch(e){}
+ if(!C||!C.text){$('runBody').innerHTML=`<div class="loading"><h3>Se me olvidó el chisme</h3><p class="note">${SAMPLE?'El profe no respondió a tiempo. Intenta de nuevo.':'No encontré chismes para este nivel.'}</p><button class="btn" id="back">Volver</button></div>`;$('back').onclick=home;return}
+ const kws=(C.keywords||[]).filter(v=>v&&v.en);
+ let html=esc(C.text);kws.forEach(v=>{const e=esc(v.en);if(!e)return;const i=html.toLowerCase().indexOf(e.toLowerCase());if(i>=0)html=html.slice(0,i)+`<span class="k" data-es="${esc(v.es)}">`+html.slice(i,i+e.length)+'</span>'+html.slice(i+e.length)});
+ const qs=(C.questions||[]).filter(validEx);if(news&&window.DyaNews)DyaNews.markUsed(news);
+ runner([{type:'story',title:C.title||'Chisme',text:C.text,htmlText:html,es:C.es||'',vocab:kws,note:news?'Noticia real de hoy, contada por el profe. Fuente: '+news.src+'.':'Contado con lo que sabe el profe'+(C.when?' (aprox. '+C.when+')':'')+'.'},...qs],{done:(r,n)=>finish(l,k,r,n-1,'Chisme: '+(C.title||t))});
+}
+$('goChisme').onclick=()=>startChisme(S.level,3);
+
+/* chat */
+let CHAT=[],SCENE=null;
+function chatLine(who,en,fix){const d=document.createElement('div');d.className='line'+(who==='me'?' me':'');const nm=who==='me'?(S.name||'Tú'):SCENE?SCENE.who:'Profe Arepa';const vo=who==='me'?VOICE:SCENE?SCENE.voice:VOICE;d.innerHTML=`<small>${esc(nm)}<span class="play">▶</span></small>${esc(en)}${fix?`<span class="fix">${esc(fix)}</span>`:''}`;if(en&&en!=='…')d.onclick=()=>speak(en,'en',0,vo);$('chatLog').appendChild(d);d.scrollIntoView({behavior:'smooth',block:'end'});return d}
+async function chatSend(txt){
+ txt=txt.trim();if(!txt)return;if(RP)return rpAnswer(txt);$('chatIn').value='';const me=chatLine('me',txt);CHAT.push({role:'user',content:txt});
+ const wait=chatLine('p','…');
+ try{const r=await ask(`${persona()}\n${SCENE?`JUEGO DE ROL: tú haces de ${SCENE.role} (quédate en el personaje en reply_en; tu personalidad grosera solo sale en correction_es). Situación: ${SCENE.desc}. Misión del alumno: ${SCENE.mission}. Pon pequeñas complicaciones realistas.`:'Estás conversando EN INGLÉS con el alumno (intereses: '+S.interests.join(', ')+'). Mantén la conversación viva: responde y haz una pregunta.'} Nivel del alumno ${LV[S.level||0]}: usa inglés de ese nivel, máximo 45 palabras.\nConversación hasta ahora:\n${CHAT.slice(-12).map(m=>(m.role==='user'?'Alumno: ':'Profe: ')+m.content).join('\n')}\nDevuelve SOLO JSON {"reply_en":"tu respuesta en inglés","correction_es":null o "si el último mensaje del alumno tiene errores: ${S.roast?'regaño gracioso y grosero en español colombiano + la corrección':'corrección amable en español'} (máx 30 palabras)","better_en":null o "cómo debió decirlo"${SCENE?',"mission_done":true si el alumno ya cumplió la misión, si no false':''}}`,'default',40000);
+  wait.remove();if(r.correction_es||r.better_en){const f=document.createElement('span');f.className='fix';f.textContent=(r.correction_es||'')+(r.better_en?' → '+r.better_en:'');me.appendChild(f)}
+  const reply=String(r.reply_en||'');chatLine('p',reply);CHAT.push({role:'assistant',content:reply});
+  if(TTS){const lines=[];if(r.correction_es)lines.push({text:String(r.correction_es),voice:VOICE,language:'es'});lines.push({text:reply,voice:SCENE?SCENE.voice:VOICE,language:'en',rate:S.rate});talk(true);TTS.speak(lines).catch(()=>{}).finally(()=>talk(false))}
+  setMood(r.correction_es?'mad':'happy');addXP(5);S.st.chats++;bumpStreak();if(SCENE&&r.mission_done&&!SCENE.won){SCENE.won=true;S.st.roles++;addXP(30);$('mission').classList.add('won');$('mission').textContent='Misión cumplida: '+SCENE.mission+' (+30 XP)';toast('¡Misión cumplida!')}save();chips()
+ }catch(e){wait.remove();chatLine('p',SAMPLE?'(Se me cayó la señal. Repite eso.)':'(Para conversar necesito tu clave de IA. Configúrala en Ajustes.)')}
+}
+function openChat(scene){RP=null;$('chatHint').hidden=true;if(!SAMPLE){aiLock(scene?'Los juegos de rol':'La conversación libre');return}if(scene!==undefined&&scene!==SCENE){SCENE=scene;CHAT=[];$('chatLog').innerHTML=''}show('s-chat');$('chatTitle').textContent=SCENE?SCENE.n:'Habla con el profe';if(SCENE&&!CHAT.length){const m=document.createElement('div');m.className='mission';m.id='mission';m.textContent='Tu misión: '+SCENE.mission;$('chatLog').appendChild(m);chatLine('p',SCENE.open);CHAT.push({role:'assistant',content:SCENE.open});speak(SCENE.open,'en',0,SCENE.voice);say('Showtime.','Ahora soy '+SCENE.role_es+'. Cumple la misión en inglés.','smirk');return}if(!CHAT.length){const o=S.roast?"So, what's up? Tell me about your day, and try not to embarrass yourself.":"Hi! How was your day? Tell me something.";chatLine('p',o);CHAT.push({role:'assistant',content:o});speak(o)}say('Talk to me.','Háblame en inglés. Si te equivocas te corrijo… a mi manera.','smirk')}
+$('goChat').onclick=()=>openChat(null);$('chatX').onclick=()=>{if(TTS)TTS.stop().catch(()=>{});const back=SCENE;RP=null;SCENE=null;$('chatHint').hidden=true;if(back&&back.offline){$('chatLog').innerHTML='';CHAT=[]}back?roles():home()};
+$('chatSend').onclick=()=>chatSend($('chatIn').value);$('chatIn').onkeydown=e=>{if(e.key==='Enter')chatSend($('chatIn').value)};
+$('chatMic').onclick=()=>{const b=$('chatMic');if(!DIC){toast('El micrófono no está disponible aquí. Escribe.');return}if(b.dataset.on){DIC.stop().catch(()=>{});return}if(TTS)TTS.stop().catch(()=>{});b.dataset.on=1;b.textContent='Listo, enviar';micStart(t=>{$('chatHeard').textContent=t},(t,code)=>{delete b.dataset.on;b.textContent='Hablar';$('chatHeard').textContent='';if(t&&t.trim())chatSend(t);else if(code==='not_granted')toast('No diste permiso al micrófono')})};
+
+/* settings */
+let tmpInts=[];
+function settings(){show('s-set');aiSettings();driveUI();brainUI();$('nm2').value=S.name;$('roastSet').checked=S.roast;tmpInts=S.interests.slice();tagRow($('intTags2'),tmpInts);
+ $('goalTags').innerHTML=[[30,'Suave (30 XP)'],[50,'Normal (50 XP)'],[100,'Intenso (100 XP)'],[200,'Bestia (200 XP)']].map(([g,n])=>`<button class="tag" aria-pressed="${S.goal===g}" data-g="${g}">${n}</button>`).join('');$('goalTags').querySelectorAll('.tag').forEach(b=>b.onclick=()=>{S.goal=+b.dataset.g;$('goalTags').querySelectorAll('.tag').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ $('rateTags').innerHTML=RATES.map(([r,n])=>`<button class="tag" aria-pressed="${S.rate===r}" data-r="${r}">${n}</button>`).join('');$('rateTags').querySelectorAll('.tag').forEach(b=>b.onclick=()=>{S.rate=+b.dataset.r;$('rateTags').querySelectorAll('.tag').forEach(x=>x.setAttribute('aria-pressed',x===b));speak('This is my voice at this speed.')});
+ say('Settings.',S.roast?'¿Qué? ¿Ya te ofendiste? Aquí puedes apagar el modo tóxico, delicadito.':'Aquí ajustas todo a tu gusto.','smirk')}
+$('goSettings').onclick=settings;$('setX').onclick=home;
+$('setSave').onclick=()=>{saveAI();S.name=$('nm2').value.trim();S.roast=$('roastSet').checked;S.interests=tmpInts.length?tmpInts.slice():S.interests;save();toast('Guardado');home()};
+$('retest').onclick=startTest;
+
+/* mistakes bank + review */
+function bankMistake(info){const en=String(info.en||'').trim();if(!en||en.length>160)return;const m=S.mistakes.find(x=>x.en===en);if(m){m.n=Math.min(3,m.n+1)}else{S.mistakes.push({en,es:String(info.es||''),n:2});if(S.mistakes.length>80)S.mistakes.shift()}}
+function fixMistake(i){const m=S.mistakes[i];if(!m)return;m.n--;if(m.n<=0){S.mistakes.splice(i,1);S.st.fixed++;toast('Error superado: '+m.en)}}
+async function startReview(){
+ const due=dueWords();
+ const anyUnit=Object.keys(S.prog).length>0;
+ if(!S.mistakes.length&&!due.length&&!anyUnit){say('Nothing to review.',S.roast?'No tienes errores guardados. O eres un genio o no has hecho nada. Yo apuesto a lo segundo.':'No tienes errores pendientes. ¡Bien!','smirk');toast('Sin errores pendientes');return}
+ const pickM=shuffle(S.mistakes.map((m,i)=>({m,i}))).slice(0,due.length?5:8);
+ const items=pickM.map(({m,i},k)=>{const words=m.en.split(/\s+/);const t=k%3===0&&DIC?'speak':k%3===1&&words.length>2&&words.length<12?'order':'dictation';return {type:t,en:m.en,es:m.es||'',mid:i}});
+ const allW=Object.entries(S.words);const wItems=due.slice(0,10).map(en=>{const es=S.words[en];const wrong=shuffle(allW.filter(x=>x[0]!==en&&x[1]!==es)).slice(0,3).map(x=>x[1]);while(wrong.length<3)wrong.push(['casa','perro','tiempo'][wrong.length]);return {type:'listen',en,options_es:[es,...wrong],answer:0,wid:en}});
+ items.push(...wItems);
+ await addAdaptive(items);
+ say('Review time.',S.roast?'Repaso inteligente: tus embarradas, las palabras que estás a punto de olvidar y más de lo que tienes flojo.':'Repaso inteligente: tus errores, las palabras que vas a olvidar y tus habilidades más flojas.','smirk');
+ // indices shift as items get fixed: map by en at answer time
+ items.forEach(it=>{Object.defineProperty(it,'mid',{get(){const j=S.mistakes.findIndex(x=>x.en===it.en);return j<0?null:j}})});
+ runner(shuffle(items),{noBank:true,done:(r,n)=>{addXP(15);bumpStreak();checkMedals();save();chips();$('runBar').style.width='100%';$('runBody').innerHTML=`<div class="center"><h2>Repaso terminado</h2><div class="big">${r}/${n}</div><p class="lead">Te quedan ${S.mistakes.length} errores por superar y ${dueWords().length} palabras para hoy.</p><div class="row" style="justify-content:center"><button class="btn" id="again">Repasar más</button><button class="btn alt" id="back">Volver</button></div></div>`;$('again').onclick=startReview;$('back').onclick=home}});
+}
+$('goReview').onclick=startReview;
+
+/* roleplay */
+const SCENES=[
+ {n:'En el restaurante',role:'a waiter in a busy New York diner',role_es:'un mesero de Nueva York con afán',desc:'You are the waiter. The customer just sat down.',mission:'Pide algo de comer y de tomar, pregunta si tiene algo picante y pide la cuenta.',open:'Hi there! Welcome to Joe\'s. Can I get you something to drink while you look at the menu?',min:0},
+ {n:'Migración en el aeropuerto',role:'a strict US immigration officer',role_es:'un agente de migración gringo bien serio',desc:'Airport immigration desk in Miami.',mission:'Explica a qué vienes, cuántos días te quedas y dónde te vas a hospedar.',open:'Next! Passport, please. What is the purpose of your visit?',min:0},
+ {n:'Hotel con problemas',role:'a hotel receptionist',role_es:'el recepcionista de un hotel',desc:'The guest\'s room has a broken air conditioner and they want a solution.',mission:'Quéjate del aire acondicionado y consigue que te cambien de habitación.',open:'Good evening, front desk. How can I help you?',min:1},
+ {n:'Comprando ropa',role:'a shop assistant in a clothing store',role_es:'un vendedor de ropa',desc:'Clothing store in London.',mission:'Pide una talla diferente, pregunta el precio y pide un descuento.',open:'Hi! Are you looking for anything in particular today?',min:0},
+ {n:'Primera cita',role:'a charming but slightly sarcastic date at a coffee shop',role_es:'tu cita en un café',desc:'First date at a coffee shop.',mission:'Preséntate, cuenta qué haces y qué te gusta, y propón una segunda cita.',open:'Hey! Sorry I\'m a bit late. So... tell me about yourself!',min:1},
+ {n:'Entrevista de trabajo',role:'a tech company recruiter',role_es:'una reclutadora de una empresa de tecnología',desc:'Remote job interview for a position the student chooses.',mission:'Habla de tu experiencia, una fortaleza y una debilidad, y pregunta por el salario.',open:'Thanks for joining the call. Could you start by telling me a bit about yourself?',min:2},
+ {n:'Soporte técnico',role:'a tired tech support agent',role_es:'un agente de soporte técnico aburrido',desc:'The customer\'s internet is not working.',mission:'Explica el problema con detalle, sigue las instrucciones y consigue una visita técnica.',open:'Thank you for calling support, this is Mike. What seems to be the problem?',min:2},
+ {n:'Médico',role:'a doctor at a clinic',role_es:'un médico',desc:'Medical appointment.',mission:'Describe tus síntomas, desde cuándo los tienes y pregunta qué debes tomar.',open:'Hello, have a seat. So, what brings you in today?',min:1},
+ {n:'Negociando con el casero',role:'a stubborn landlord',role_es:'un casero terco',desc:'The tenant wants to renegotiate rent.',mission:'Convence al casero de no subir el arriendo usando argumentos.',open:'Look, I\'ll be honest with you. Rent is going up next month. Everything\'s more expensive these days.',min:3},
+ {n:'Debate de opinión',role:'a provocative podcast host',role_es:'un presentador de podcast polémico',desc:'Podcast debate about whether AI will replace most jobs.',mission:'Defiende tu opinión con al menos tres argumentos y responde a sus objeciones.',open:'Welcome to the show! Hot take to start: in ten years, AI will do your job better than you. Agree?',min:4}
+];
+let ROLEPLAYS=null,RP=null;
+async function getRoleplays(){if(ROLEPLAYS)return ROLEPLAYS;try{const r=await fetch('content/roleplays.json');if(!r.ok)throw 0;ROLEPLAYS=(await r.json()).filter(x=>x&&Array.isArray(x.turns)&&x.turns.length)}catch(e){ROLEPLAYS=[]}return ROLEPLAYS}
+const RP_VOICE={us:['am_fenrir','af_bella','af_nicole','af_heart'],uk:['bm_george','bf_emma']};
+async function roles(){show('s-role');say('Pick your scene.','Escoge el escenario. El otro personaje te habla y yo solo corrijo.','smirk');
+ const R=await getRoleplays();const lvl=S.level||0;
+ const card=(c,i,kind,min,extra)=>{const lock=lvl<min;return `<button class="scene" data-kind="${kind}" data-i="${i}" ${lock?'style="opacity:.6"':''}><b>${esc(c.n)}</b><span>${esc(c.mission)}</span><br><i>${'Desde '+LV[min]+(lock?'':extra)}</i></button>`};
+ let html=R.map((c,i)=>card(c,i,'off',c.min||0,' · '+c.turns.length+' turnos · +30 XP')).join('');
+ if(SAMPLE)html+=`<h3 style="grid-column:1/-1;margin-top:14px">Con IA: conversación libre</h3>`+SCENES.map((c,i)=>card(c,i,'ai',c.min,' · +30 XP')).join('');
+ $('scenes').innerHTML=html;
+ $('scenes').querySelectorAll('.scene').forEach(b=>b.onclick=()=>{const ai=b.dataset.kind==='ai';const c=ai?SCENES[+b.dataset.i]:R[+b.dataset.i];const min=c.min||0;if(lvl<min&&!b.dataset.ok){b.dataset.ok=1;toast(S.roast?'Esto es para '+LV[min]+'. Si igual quieres sufrir, toca otra vez.':'Es de nivel '+LV[min]+'. Toca otra vez para intentarlo.');return}
+  if(ai)openChat(Object.assign({won:false,voice:OTHER[+b.dataset.i%3],who:c.role.replace(/^an? /,'').replace(/\b\w/,x=>x.toUpperCase())},c));else openRole(c)})}
+/* offline roleplay: scripted turns from content/roleplays.json, judged on the device */
+function openRole(c){const vs=RP_VOICE[c.voice_hint]||RP_VOICE.us;let h=0;for(const ch of String(c.id||c.n))h=(h*31+ch.charCodeAt(0))>>>0;
+ SCENE={n:c.n,who:c.role||'Them',voice:vs[h%vs.length],mission:c.mission,won:false,offline:true};RP={c,i:0,tries:0};CHAT=[];
+ $('chatLog').innerHTML='';show('s-chat');$('chatTitle').textContent=c.n;
+ const m=document.createElement('div');m.className='mission';m.id='mission';m.textContent='Tu misión: '+c.mission;$('chatLog').appendChild(m);
+ say('Showtime.','Ahora no soy yo el que habla. Cumple la misión en inglés y yo te corrijo.','smirk');rpTurn()}
+function rpTurn(){RP.busy=false;const t=RP.c.turns[RP.i];chatLine('p',t.npc);speak(t.npc,'en',0,SCENE.voice);$('chatHint').hidden=false;$('chatHint').innerHTML='<b>Tu turno:</b> '+esc(t.you_es)}
+function rpAdvance(){RP.busy=true;if(RP.i+1<RP.c.turns.length){setTimeout(()=>{if(!RP)return;RP.i++;RP.tries=0;rpTurn()},900);return}RP.i++;
+ $('chatHint').hidden=true;const end=RP.c.end||'Bye!';setTimeout(()=>{if(!RP)return;chatLine('p',end);speak(end,'en',0,SCENE.voice);if(!SCENE.won){SCENE.won=true;S.st.roles++;addXP(30);$('mission').classList.add('won');$('mission').textContent='Misión cumplida: '+SCENE.mission+' (+30 XP)';toast('¡Misión cumplida!');say('Mission complete.',S.roast?'Cumpliste la misión. Te defendiste, no lo puedo negar.':'¡Misión cumplida! Muy bien.','happy');bumpStreak();save();chips()}},900)}
+function rpAnswer(txt){if(RP.busy||RP.i>=RP.c.turns.length){toast('Espera a que te hablen');return}const t=RP.c.turns[RP.i];$('chatIn').value='';const me=chatLine('me',txt);
+ const ex={type:'dialog',you_es:t.you_es,accepted:t.accepted,keywords:t.keywords};const bm=ML.bestMatch(txt,ML.accepted(ex),t.keywords);
+ const words=ML.canon(txt).split(' ');const kw=(t.keywords||[]).some(k=>words.some(w=>w===ML.canon(k)));
+ const ok=bm.score>=0.72||(kw&&bm.score>=0.5);ML.observe(ex,ok,S.level);S.st.chats++;
+ if(ok){RP.busy=true;addXP(5);setMood('happy');if(bm.score<0.9){const f=document.createElement('span');f.className='fix';f.textContent='Bien. Más natural: '+bm.target;me.appendChild(f)}chatLine('p',t.ok||'Okay.');speak(t.ok||'Okay.','en',0,SCENE.voice);setTimeout(()=>{if(RP)rpAdvance()},Math.min(2600,600+40*String(t.ok||'').length));save();return}
+ RP.tries++;setMood('mad');bankMistake({en:t.accepted[0],es:t.you_es});
+ const J=S.roast?ML.joke('roast').text:pick(NICE);const f=document.createElement('span');f.className='fix';f.textContent=J+' → '+t.accepted[0];me.appendChild(f);speak(J,'es','','profe-es');
+ if(RP.tries>=2){RP.busy=true;chatLine('p',t.ok||'Okay.');setTimeout(()=>{if(RP)rpAdvance()},1500)}save()}
+$('goRole').onclick=roles;$('roleX').onclick=home;
+$('goTr').onclick=translator;$('goProf').onclick=profiles;$('profX').onclick=()=>{if(S.level==null)onb();else home()};$('trX').onclick=home;$('trMicEs').onclick=()=>trMic('es');$('trMicEn').onclick=()=>trMic('en');
+$('trToEn').onclick=()=>trGo($('trIn').value,'es');$('trToEs').onclick=()=>trGo($('trIn').value,'en');
+
+/* pronunciation gym */
+const PAIRS=[[['ship','sheep'],'la i corta vs. la i larga'],[['live','leave'],'i corta vs. i larga'],[['bit','beat'],'i corta vs. i larga'],[['full','fool'],'u corta vs. u larga'],[['think','sink'],'la th se dice con la lengua entre los dientes'],[['three','tree'],'th vs. t'],[['very','berry'],'la v se hace con el labio y los dientes'],[['vote','boat'],'v vs. b'],[['chair','share'],'ch vs. sh'],[['watch','wash'],'ch vs. sh'],[['hat','hot'],'la a abierta de hat vs. la o de hot'],[['cap','cup'],'a abierta vs. sonido corto de cup'],[['walk','work'],'walk no tiene r, work sí'],[['year','ear'],'year empieza con sonido de y'],[['jello','yellow'],'j vs. y'],[['heart','art'],'la h inglesa se sopla'],[['sleep','slip'],'i larga vs. i corta'],[['bed','bad'],'e vs. a abierta'],[['day','they'],'d vs. th suave'],[['seat','sit'],'i larga vs. i corta']];
+const TWISTERS=[['She sells seashells by the seashore','Ella vende conchas a la orilla del mar'],['Peter Piper picked a peck of pickled peppers','Peter Piper escogió un montón de pimientos encurtidos'],['How much wood would a woodchuck chuck','¿Cuánta madera tiraría una marmota?'],['Three free throws','Tres tiros libres'],['Betty bought a bit of better butter','Betty compró un poco de mejor mantequilla'],['I thought a thought but the thought I thought was not the thought I thought I thought','Pensé un pensamiento, pero no era el que creí pensar'],['Red lorry yellow lorry','Camión rojo, camión amarillo'],['Fresh fried fish','Pescado frito fresco'],['The thirty-three thieves thought that they thrilled the throne','Los treinta y tres ladrones pensaron que emocionaron al trono'],['Which witch is which','¿Cuál bruja es cuál?']];
+const ED=[['I worked all day','Trabajé todo el día (worked suena "workt")'],['She wanted a new phone','Ella quería un celular nuevo (wanted suena "wan-tid")'],['We played video games','Jugamos videojuegos (played suena "pleid")'],['They watched the game','Vieron el partido (watched suena "wacht")']];
+function startGym(){
+ const ps=shuffle(PAIRS).slice(0,6).map(([pair,tip])=>({type:'pair',pair,tip,answer:Math.random()<.5?0:1}));
+ const speakP=shuffle(PAIRS).slice(0,2).map(([pair,tip])=>({type:'speak',en:pair[0]+', '+pair[1],es:tip}));
+ const tw=shuffle(TWISTERS).slice(0,2).map(([en,es])=>({type:'speak',en,es}));
+ const ed=shuffle(ED).slice(0,1).map(([en,es])=>({type:'speak',en,es}));
+ say('Gym time.',S.roast?'Gimnasio de boca. Vamos a ver si dices sheep o sigues diciendo ship como un pirata.':'Entrenemos los sonidos que más cuestan a los hispanohablantes.','smirk');
+ runner(shuffle(ps).concat(speakP,ed,tw),{done:(r,n)=>{S.st.gyms++;addXP(15);bumpStreak();checkMedals();save();chips();$('runBar').style.width='100%';$('runBody').innerHTML=`<div class="center"><h2>Entrenamiento terminado</h2><div class="big">${r}/${n}</div><p class="lead">${r/n>.7?'Esa boca ya está cogiendo forma.':'Sigue entrenando, la boca también es un músculo.'}</p><div class="row" style="justify-content:center"><button class="btn" id="again">Otra ronda</button><button class="btn alt" id="back">Volver</button></div></div>`;$('again').onclick=startGym;$('back').onclick=home}});
+}
+$('goGym').onclick=startGym;
+
+/* medals */
+const MEDALS=[
+ ['first','Primera','Termina tu primera lección',()=>S.st.lessons>=1],
+ ['l10','10 lecciones','Termina 10 lecciones',()=>S.st.lessons>=10],
+ ['s3','Racha 3','3 días seguidos',()=>S.streak.n>=3],
+ ['s7','Racha 7','7 días seguidos',()=>S.streak.n>=7],
+ ['s30','Racha 30','30 días seguidos',()=>S.streak.n>=30],
+ ['x100','100 XP','Junta 100 XP',()=>S.xp>=100],
+ ['x1k','1000 XP','Junta 1000 XP',()=>S.xp>=1000],
+ ['talk','Lengua suelta','20 frases pronunciadas',()=>S.st.spoken>=20],
+ ['chis','Chismoso','Escucha 3 chismes',()=>S.st.chismes>=3],
+ ['role','Actor','Cumple 3 misiones de rol',()=>S.st.roles>=3],
+ ['chat','Conversador','50 mensajes con el profe',()=>S.st.chats>=50],
+ ['fix','Redimido','Supera 10 errores en el repaso',()=>S.st.fixed>=10],
+ ['gym','Boca de acero','5 rondas de gimnasio',()=>S.st.gyms>=5],
+ ['words','Diccionario','Aprende 100 palabras',()=>Object.keys(S.words).length>=100],
+ ['b1','Ya me defiendo','Llega a B1',()=>(S.level||0)>=2],
+ ['c1','Bilingüe','Llega a C1',()=>(S.level||0)>=4],
+ ['ex1','Aprobado','Aprueba tu primer examen de nivel',()=>Object.keys(S.passed).length>=1],
+ ['pro','Pro total','Aprueba el examen final de C2',()=>!!S.passed[5]],
+ ['mem','Memoria de elefante','Lleva 30 palabras al último nivel de repaso',()=>ML.strongCount(Object.keys(S.words))>=30]
+];
+function checkMedals(){MEDALS.forEach(([id,n,d,f])=>{if(!S.medals.includes(id)&&f()){S.medals.push(id);setTimeout(()=>{toast('Medalla nueva: '+n);say('New badge!',S.roast?'Ganaste la medalla "'+n+'". No te la creas tanto.':'¡Ganaste la medalla "'+n+'"!','happy')},1400)}})}
+const medalSvg='<svg viewBox="0 0 30 30"><path d="M15 3l3.5 7.5 8 1-6 5.5 1.6 8L15 21l-7.1 4 1.6-8-6-5.5 8-1z" fill="currentColor"/></svg>';
+function renderGoal(){const t=today();const x=S.daily.d===t?S.daily.xp:0;const p=Math.min(1,x/S.goal);const R2=36,C=2*Math.PI*R2;
+ $('goal').innerHTML=`<svg class="ring" viewBox="0 0 86 86"><circle cx="43" cy="43" r="${R2}" fill="none" stroke="var(--bg2)" stroke-width="11"/><circle cx="43" cy="43" r="${R2}" fill="none" stroke="${p>=1?'var(--mint)':'var(--coral)'}" stroke-width="11" stroke-linecap="round" stroke-dasharray="${C*p} ${C}" opacity="${p?1:0}" transform="rotate(-90 43 43)"/><text x="43" y="49" text-anchor="middle" font-family=Poppins font-weight="800" font-size="19" fill="currentColor">${Math.round(p*100)}%</text></svg><div><b>${p>=1?'Meta de hoy cumplida':'Meta de hoy: '+x+' de '+S.goal+' XP'}</b><span>${p>=1?'Si sigues, más XP y más medallas.':S.roast?'Mueve ese culo, que la racha no se cuida sola.':'Un poquito cada día hace la diferencia.'}</span><div class="medals">${MEDALS.filter(m=>S.medals.includes(m[0])).slice(-6).map(m=>`<span class="medal on" title="${esc(m[1])}">${medalSvg}</span>`).join('')}</div></div>`;
+ const rc=S.mistakes.length+dueWords().length;$('revCnt').textContent=rc;$('revCnt').hidden=!rc}
+
+/* dictionary + stats */
+function dict(){show('s-dict');say('Your trophies.',S.roast?'Aquí está todo lo que has logrado. Que no es mucho, pero algo es.':'Aquí está todo lo que has logrado. ¡Sigue así!','happy');
+ const st=[[S.xp,'XP total'],[S.streak.n,'días de racha'],[S.st.lessons,'lecciones'],[Object.keys(S.words).length,'palabras'],[S.st.spoken,'frases dichas'],[S.st.roles,'misiones'],[S.mistakes.length,'errores pendientes'],[S.st.fixed,'errores superados']];
+ $('stats').innerHTML=st.map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
+ const sk=ML.weakest();$('skills').innerHTML=Object.keys(ML.SKILL_NAMES).map(k=>{const v=ML.skillPct(k,S.level||0);return `<div class="skrow"><span>${ML.SKILL_NAMES[k]}</span><div class="bar"><i style="width:${v}%"></i></div><b>${v}%</b></div>`}).join('')+`<p class="note">Lo más flojo ahora: <b>${ML.SKILL_NAMES[sk[0]]}</b>. El repaso del día te da más de eso.${ML.favStyle()?' Lo que más te hace reír: '+ML.favStyle()+'.':''}</p>`;
+ $('medalsAll').innerHTML=MEDALS.map(m=>`<button class="medal ${S.medals.includes(m[0])?'on':''}" data-d="${esc(m[1]+': '+m[2])}">${S.medals.includes(m[0])?medalSvg:esc(m[1])}</button>`).join('');
+ $('medalsAll').querySelectorAll('.medal').forEach(b=>b.onclick=()=>{$('medalNote').textContent=b.dataset.d});
+ drawDict()}
+function drawDict(){const q=norm($('dictQ').value);const all=Object.entries(S.words).reverse();const list=all.filter(([en,es])=>!q||norm(en).includes(q)||String(es).toLowerCase().includes($('dictQ').value.toLowerCase()));$('dictCnt').textContent=all.length;
+ $('dictList').innerHTML=list.length?list.slice(0,200).map(([en,es],i)=>`<div class="dw"><div><b>${esc(en)}</b><span>${esc(es)} · ${srsLabel(en)}</span></div><button class="btn sm alt" data-en="${esc(en)}">Oír</button></div>`).join(''):'<p class="note">Todavía no hay palabras. Cada lección y cada chisme te agrega las suyas.</p>';
+ $('dictList').querySelectorAll('[data-en]').forEach(b=>b.onclick=()=>speak(b.dataset.en))}
+$('dictQ').oninput=drawDict;
+$('dictQuiz').onclick=()=>{const all=Object.entries(S.words);if(all.length<4){toast('Necesitas al menos 4 palabras');return}const qs=shuffle(all).slice(0,8).map(([en,es])=>{const wrong=shuffle(all.filter(x=>x[0]!==en)).slice(0,3).map(x=>x[1]);return {type:'listen',en,options_es:[es,...wrong],answer:0}});runner(qs,{done:(r,n)=>{addXP(10);save();chips();$('runBar').style.width='100%';$('runBody').innerHTML=`<div class="center"><h2>Práctica terminada</h2><div class="big">${r}/${n}</div><div class="row" style="justify-content:center"><button class="btn" id="back">Volver</button></div></div>`;$('back').onclick=dict}})};
+$('goDict').onclick=dict;$('dictX').onclick=home;
+
+/* adaptive practice from units already seen */
+async function addAdaptive(items){const pool=[];for(let l=0;l<=(S.level||0);l++){const C=await getContent(l);if(!C)continue;C.units.forEach((u,i)=>{const k=Math.floor(i/3);const n=S.prog[l+'-'+k]||0;if(l<S.level||n>i%3)pool.push(...u.exercises.filter(e=>validEx(e)&&e.type!=='write'))})}
+ if(pool.length)items.push(...ML.adaptivePick(pool,Math.max(4,12-items.length),S.level||0))}
+/* spaced repetition */
+function addDays(n){return new Date(Date.now()+n*864e5).toISOString().slice(0,10)}
+function addWord(en,es){if(!en)return;S.words[en]=es;if(window.ML)ML.seed(en);if(!S.srs[en])S.srs[en]={b:0,due:addDays(1)}}
+function dueWords(){return ML.due(Object.keys(S.words),0.55)}
+function srsMark(en,ok){return}
+function srsMarkOld(en,ok){const x=S.srs[en]||(S.srs[en]={b:0,due:today()});x.b=ok?Math.min(IV.length-1,x.b+1):1;x.due=addDays(IV[x.b]||1)}
+function srsLabel(en){return ML.memLabel(en)}
+function srsLabelOld(en){const x=S.srs[en];if(!x)return 'nueva';if(x.due<=today())return 'repasar hoy';const d=Math.round((new Date(x.due)-new Date(today()))/864e5);return 'vuelve en '+d+(d===1?' día':' días')}
+
+/* level exam */
+async function startExamAI(l){
+ loadingView(S.roast?'Preparando el examen. Aquí no hay copialina, ¿oyó?':'Preparando tu examen de nivel…');
+ say('Exam time.','Examen de '+LV[l]+'. Necesitas 70% para pasar. Sin presión… bueno, con un poquito.','mad');
+ const topics=SYL[l].join('; ');let E=null;
+ if(EXAM_ITEMS){E={items:EXAM_ITEMS};EXAM_ITEMS=null}else
+ try{E=await ask(`Crea un examen de inglés para certificar que un hispanohablante domina el nivel CEFR ${LV[l]}.\nDebe cubrir este temario: ${topics}.\nMide las 4 habilidades: escuchar, leer, escribir y hablar.\nDevuelve SOLO JSON {"items":[ exactamente: 3 de tipo listen, 2 de tipo read (textos de ${[40,70,110,150,200,250][l]} palabras), 3 de tipo fill, 1 de tipo translate, 1 de tipo dialog, 1 de tipo speak${l>=1?', 1 de tipo write (min_words '+[0,40,60,100,150,180][l]+')':''} ]}\nFormas:\n{"type":"listen","en":"frase","options_es":["4"],"answer":0}\n{"type":"read","text":"...","q":"pregunta en inglés","options":["4"],"answer":0}\n{"type":"fill","en_blank":"frase con ___","es":"traducción","options":["4"],"answer":0}\n{"type":"translate","es":"...","accepted":["2-4"]}\n{"type":"dialog","context":[{"who":"Nombre","en":"..."}],"you_es":"...","accepted":["2-4"]}\n{"type":"speak","en":"...","es":"..."}\n{"type":"write","task_es":"...","min_words":N}\nLa dificultad debe ser exactamente la del nivel, sin regalar puntos.`,'default',100000)}catch(e){}
+ const items=(E&&Array.isArray(E.items)?E.items:[]).filter(validEx);
+ if(items.length<6){$('runBody').innerHTML=`<div class="loading"><h3>No pude armar el examen</h3><p class="note">${SAMPLE?'El profe no respondió a tiempo. Intenta de nuevo.':'No encontré el examen de este nivel.'}</p><button class="btn" id="back">Volver</button></div>`;$('back').onclick=home;return}
+ runner(items,{noBank:false,done:(r,n)=>{const pct=n?r/n:0;const pass=pct>=0.7;let up=false;
+  if(pass){S.passed[l]=1;if(l===S.level&&S.level<5){S.level++;up=true}addXP(100)}else addXP(20);bumpStreak();checkMedals();save();chips();
+  $('runBar').style.width='100%';
+  const m=pass?(S.roast?['Fine. You passed.','Pasaste. Ni yo me lo creo. Te ganaste el respeto de esta arepa.']:['You passed!','¡Aprobaste! Felicitaciones.']):(S.roast?['Nope.','Rajado. Repasa, haz más lecciones y vuelve cuando estés listo, que así no.']:['Not yet.','Todavía no. Repasa un poco y vuelve a intentarlo.']);
+  say(m[0],m[1],pass?'happy':'mad');speak(m[1],'es');
+  $('runBody').innerHTML=`<div class="center"><h2>${pass?(l===5?'¡Terminaste C2! Eres un pro':'¡Aprobado! Ahora eres '+LV[S.level]):'Examen no aprobado'}</h2><div class="big">${Math.round(pct*100)}%</div><p class="lead">${r} de ${n} correctas. ${pass?'+100 XP':'Necesitas 70%. Tus errores quedaron en el repaso del día.'}</p><div class="row" style="justify-content:center">${pass?'':'<button class="btn" id="again">Intentar de nuevo</button>'}<button class="btn ${pass?'':'alt'}" id="back">Volver al camino</button></div></div>`;
+  if($('again'))$('again').onclick=()=>startExam(l);$('back').onclick=home}});
+}
+
+/* ===== standalone: built-in content ===== */
+const CONTENT={};
+async function getContent(l){if(CONTENT[l])return CONTENT[l];try{const r=await fetch('content/'+LV[l]+'.json');if(!r.ok)throw 0;CONTENT[l]=await r.json();return CONTENT[l]}catch(e){return null}}
+async function startLesson(l,k){
+ const n=S.prog[l+'-'+k]||0;loadingView('Abriendo tu lección…');
+ const C=await getContent(l);const u=C&&C.units&&C.units[k*3+(n%3)];
+ if(!u){if(SAMPLE)return startLessonAI(l,k);$('runBody').innerHTML=`<div class="loading"><h3>No pude abrir la lección</h3><p class="note">Revisa tu conexión la primera vez; después funciona sin internet.</p><button class="btn" id="back">Volver</button></div>`;$('back').onclick=home;return}
+ const exs=u.exercises.filter(validEx);const pickd=n>=3?shuffle(exs).slice(0,12):exs;
+ say("Let's go.",(n>=3?'Refuerzo: ':'')+u.title,'smirk');
+ runner([{type:'intro',title:(n>=3?'Refuerzo: ':'')+u.title,tip:u.tip_es||'',vocab:(u.vocab||[]).filter(v=>v&&v.en)},...pickd],{done:(r,m)=>finish(l,k,r,m-1,u.title)});
+}
+async function startChisme(l,k){
+ loadingView(S.roast?'Siéntate que te tengo un chisme…':'Preparando una historia…');
+ // with the profe's brain: today's real news first (tech, farándula, streamers… by your interests)
+ if(SAMPLE&&window.DyaNews&&DyaNews.available()){const n=await DyaNews.next(S.interests).catch(()=>null);if(n)return startChismeAI(l,k,n.topic,n)}
+ const C=await getContent(l);const list=(C&&C.chismes)||[];S.seenCh=S.seenCh||[];
+ const fresh=list.filter(c=>!S.seenCh.includes(c.title));
+ if(!fresh.length&&SAMPLE)return startChismeAI(l,k);
+ const pool=(fresh.length?fresh:list);const fav=pool.filter(c=>S.interests.includes(c.topic));const c=pick(fav.length?fav:pool);
+ if(!c){if(SAMPLE)return startChismeAI(l,k);$('runBody').innerHTML='<div class="loading"><h3>No encontré chismes</h3><button class="btn" id="back">Volver</button></div>';$('back').onclick=home;return}
+ if(!S.seenCh.includes(c.title))S.seenCh.push(c.title);
+ say('I have some tea for you.','Te tengo un chisme de '+(c.topic||'la vida')+'…','happy');
+ const kws=(c.keywords||[]).filter(v=>v&&v.en);let html=esc(c.text);kws.forEach(v=>{const e=esc(v.en);const i=html.toLowerCase().indexOf(e.toLowerCase());if(e&&i>=0)html=html.slice(0,i)+`<span class="k" data-es="${esc(v.es)}">`+html.slice(i,i+e.length)+'</span>'+html.slice(i+e.length)});
+ const qs=(c.questions||[]).filter(validEx);
+ runner([{type:'story',title:c.title,text:c.text,htmlText:html,es:c.es||'',vocab:kws,note:SAMPLE?'Cuando se te acaben los chismes del nivel, el profe te inventa nuevos con la IA.':''},...qs],{done:(r,n)=>finish(l,k,r,n-1,'Chisme: '+c.title)});
+}
+async function startExam(l){
+ loadingView('Preparando tu examen de nivel…');const C=await getContent(l);const items=((C&&C.exam&&C.exam.items)||[]).filter(validEx);
+ if(items.length<6){if(SAMPLE)return startExamAI(l);$('runBody').innerHTML='<div class="loading"><h3>No pude abrir el examen</h3><button class="btn" id="back">Volver</button></div>';$('back').onclick=home;return}
+ const saved=SAMPLE;SAMPLE=null;const orig=ask;// exam uses built-in items: run through the same flow as the AI exam
+ SAMPLE=saved;EXAM_ITEMS=items;return startExamAI(l);
+}
+/* ---- voice translator: speak Spanish or English, the profe says it in the other language ---- */
+let TRB=false;
+function translator(){if(!SAMPLE){aiLock('El traductor');return}show('s-tr');$('trOut').innerHTML='';$('trHeard').textContent='';trHist()}
+function trHist(){const h=S.trh||[];$('trHistH').hidden=!h.length;$('trHist').innerHTML=h.slice(0,8).map((x,i)=>`<button class="blob" data-i="${i}" style="display:block;width:100%;text-align:left;margin:8px 0"><span class="note">${esc(x.a)}</span><br><b>${esc(x.b)}</b></button>`).join('');
+ $('trHist').querySelectorAll('button').forEach(b=>b.onclick=()=>{const x=(S.trh||[])[+b.dataset.i];if(x)speak(x.b,x.to)})}
+async function trGo(text,from){text=String(text||'').trim();if(!text||TRB)return;const to=from==='es'?'en':'es';TRB=true;
+ $('trOut').innerHTML='<div class="loading"><div class="spin"></div><p class="note">Traduciendo…</p></div>';
+ try{const r=await ask(`Traduce este texto del ${from==='es'?'español':'inglés'} al ${to==='es'?'español de Colombia (natural, como se habla)':'inglés natural de Estados Unidos (como lo diría un nativo)'}. Ten en cuenta el español de Colombia: tinto = café negro (black coffee), parce/parcero = amigo (buddy), chévere/bacano = cool, plata = dinero (money), guayabo = resaca (hangover), ¿qué más? = ¿cómo estás?, mamar gallo = bromear (to joke around), una chimba = genial (awesome), luca = mil pesos, rumbear = salir de fiesta (to party), vaina = cosa (thing), camello = trabajo (job), ¿me regalas…? = ¿me das…? (can I get…?, pedir algo, nunca «borrow» ni «gift»). Texto: "${text.replace(/"/g,"'")}"\nDevuelve SOLO JSON {"t":"la traducción","nota":"en español, una nota corta solo si hay algo útil para aprender (modismo, falso amigo, palabra difícil); si no, cadena vacía"}`,'quick',25000);
+  const t=String(r&&r.t||'').trim();if(!t)throw 0;
+  $('trOut').innerHTML=`<div class="blob" style="margin-top:12px"><p class="note">${from==='es'?'Español':'English'}: ${esc(text)}</p><h2 style="margin:6px 0">${esc(t)}</h2>${r.nota?`<p class="note">${esc(r.nota)}</p>`:''}<div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn sm alt" id="trAgain">Escuchar otra vez</button>${to==='en'?'<button class="btn sm alt" id="trSlow">Lento</button><button class="btn sm alt" id="trSave">Guardar en mi diccionario</button>':''}</div></div>`;
+  $('trAgain').onclick=()=>speak(t,to);if(to==='en'){$('trSlow').onclick=()=>speak(t,'en',0.7);$('trSave').onclick=()=>{addWord(t,text);save();toast('Guardado en tu diccionario');$('trSave').disabled=true}}
+  S.trh=[{a:text,b:t,to},...(S.trh||[]).filter(x=>x.a!==text)].slice(0,20);save();trHist();
+  await speak(t,to)}
+ catch(e){$('trOut').innerHTML='<div class="blob" style="margin-top:12px"><p>No pude traducir eso. Intenta otra vez, con una frase más corta.</p></div>'}
+ finally{TRB=false}}
+function trMic(from){if(!DIC){toast('Aquí no funciona el micrófono. Escribe el texto.');return}const b=$(from==='es'?'trMicEs':'trMicEn');b.disabled=true;$('trHeard').textContent=from==='es'?'Te escucho…':'Listening…';
+ micStart(t=>{$('trHeard').textContent=t},(t,err)=>{b.disabled=false;$('trHeard').textContent=t||(err==='not_granted'?'Necesito permiso para usar el micrófono.':'No te escuché. Toca otra vez y habla.');if(t)trGo(t,from)},from==='es'?'es-CO':'en-US')}
+let EXAM_ITEMS=null;
+function aiLock(what){show('s-run');$('runBar').style.width='0';say('No brain, no chat.',S.roast?what+' necesitan cerebro de IA, y tú no me lo has puesto. Ve a Ajustes, mijo.':what+' necesitan una clave de IA. Configúrala en Ajustes.','mad');
+ $('runBody').innerHTML=`<div class="blob" style="margin-top:10px"><h2>${esc(what)} necesitan IA</h2><p class="lead">Todo el curso funciona sin IA. Para conversar libremente, traducir o hacer juegos de rol, el profe necesita un cerebro.</p>${window.DyaBrain?'<p><b>Lo más fácil:</b> en Ajustes toca «Descargar el cerebro». Se baja una sola vez y después funciona sin internet y gratis.</p>':''}<p>También puedes pegar una clave de IA en Ajustes.</p><p><b>Opción gratis:</b> Google Gemini. Entra a aistudio.google.com, inicia sesión con tu cuenta de Google, toca "Get API key" y copia la clave.</p><p><b>Opción Claude:</b> console.anthropic.com → API Keys (se paga por uso).</p><div class="row"><button class="btn" id="toSet">Ir a Ajustes</button><button class="btn alt" id="back">Volver</button></div></div>`;
+ $('toSet').onclick=settings;$('back').onclick=home}
+let provSel='';
+function aiSettings(){const c=window.AREPA_CFG;provSel=c.provider||'gemini';
+ const P=[['gemini','Gemini (gratis)'],['claude','Claude']];$('provTags').innerHTML=P.map(([k,n])=>`<button class="tag" aria-pressed="${provSel===k}" data-p="${k}">${n}</button>`).join('');
+ const help=()=>{$('aiHelp').textContent=provSel==='gemini'?'Consíguela gratis en aistudio.google.com → Get API key. Modelo por defecto: gemini-2.5-flash.':'Consíguela en console.anthropic.com → API Keys. Se cobra por uso.'};help();
+ $('provTags').querySelectorAll('.tag').forEach(b=>b.onclick=()=>{provSel=b.dataset.p;$('provTags').querySelectorAll('.tag').forEach(x=>x.setAttribute('aria-pressed',x===b));help()});
+ $('aiKey').value=c.key||'';$('aiModel').value=c.model||'';$('aiMsg').textContent=window.aiReady()?'IA configurada':'';
+ $('aiTest').onclick=async()=>{saveAI();if(!SAMPLE){$('aiMsg').textContent='Pega una clave primero';return}$('aiMsg').textContent='Probando…';try{const r=await window.testAI();$('aiMsg').textContent='¡Funciona! '+String(r.saludo||'')}catch(e){$('aiMsg').textContent='No funcionó: revisa la clave o el modelo'}};
+ const fill=(sel,lang,key)=>{const vs=TTS&&TTS.voices?TTS.voices(lang):[];$(sel).innerHTML=vs.length?vs.map(v=>`<option value="${esc(v.name)}" ${c[key]===v.name?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join(''):'<option value="">Sin voces en este navegador</option>';$(sel).onchange=()=>{c[key]=$(sel).value;window.saveCfg()}};
+ fill('vEn','en','voiceEn');fill('vEs','es','voiceEs');
+ $('vEnT').onclick=()=>{c.voiceEn=$('vEn').value;window.saveCfg();speak("Hi, I'm Profe Arepa. Let's learn English.")};$('vEsT').onclick=()=>{c.voiceEs=$('vEs').value;window.saveCfg();speak('¿De qué parte del culo sacaste eso?','es')};
+ $('notifMsg').textContent=('Notification' in window)?(Notification.permission==='granted'?'Activadas':''):'Este navegador no las soporta';
+ $('notifBtn').onclick=async()=>{if(!('Notification' in window))return;const p=await Notification.requestPermission();if(p==='granted'){$('notifMsg').textContent='Activadas';try{const reg=await navigator.serviceWorker.ready;if(reg.periodicSync)await reg.periodicSync.register('arepa-daily',{minInterval:6*3600*1000});reg.showNotification('Profe Arepa',{body:S.roast?'Ya quedaste notificado. Ahora no tienes excusa, perezoso.':'¡Listo! Te recordaré practicar.',icon:'icons/icon-192.png'})}catch(e){}}else $('notifMsg').textContent='No diste permiso'};
+ $('bkOut').onclick=()=>{if(window.DyaNative&&DyaNative.shareFile){DyaNative.shareFile('dya-ingles-progreso-'+today()+'.json',JSON.stringify(S));return}if(window.pywebview&&pywebview.api&&pywebview.api.save_copy){pywebview.api.save_copy('dya-ingles-progreso-'+today()+'.json',JSON.stringify(S)).then(ok=>{if(ok)toast('Copia guardada')});return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='profe-arepa-progreso-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()};
+ $('bkIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const v=JSON.parse(await f.text());if(typeof v!=='object'||v==null||!('level' in v))throw 0;S=Object.assign(S,v);fixS();save();toast('Progreso cargado');home()}catch(x){toast('Ese archivo no es una copia válida')}};
+}
+// the profe's own brain, inside the phone or PC: one download, then it works without internet and without paying
+function brainUI(){const B=window.DyaBrain,box=$('brainBox');if(!B){box.hidden=true;return}box.hidden=false;
+ const st=B.state(),mb=st.mb?(st.mb>=1000?(st.mb/1000).toFixed(1).replace('.',',')+' GB':st.mb+' MB'):'';
+ const T={none:`Con el cerebro del profe se activan la conversación sin fin, los juegos de rol libres, el traductor, la corrección de tus textos, lecciones y chismes nuevos todos los días. Se descarga una sola vez${mb?' ('+mb+')':''}, mejor con wifi, y después funciona sin internet y gratis.`,
+  downloading:`Descargando el cerebro del profe… ${Math.floor(st.pct||0)}%. Puedes seguir estudiando mientras tanto.`,loading:'Despertando al profe… (unos segundos)',
+  ready:'Listo: el profe piensa dentro de este dispositivo, sin internet y gratis.',error:'No se pudo: '+(st.msg||'intenta de nuevo con wifi.'),unsupported:st.msg||'Este dispositivo no alcanza para el cerebro del profe. Todo el curso sigue funcionando.'};
+ $('brainNote').textContent=T[st.state]||T.none;
+ $('brainBarW').hidden=st.state!=='downloading';$('brainBar').style.width=Math.max(2,Math.min(100,st.pct||0))+'%';
+ $('brainBtn').hidden=!(st.state==='none'||st.state==='error');$('brainBtn').textContent=st.state==='error'?'Intentar de nuevo':'Descargar el cerebro'+(mb?' ('+mb+')':'');
+ $('brainCancel').hidden=st.state!=='downloading';$('brainDel').hidden=st.state!=='ready';
+ $('brainBtn').onclick=()=>{B.download();setTimeout(brainUI,400)};$('brainCancel').onclick=()=>{B.cancel();setTimeout(brainUI,400)};
+ $('brainDel').onclick=()=>{if(confirm('¿Borrar el cerebro del profe de este dispositivo? Se puede volver a descargar.')){B.remove();setTimeout(brainUI,400)}}}
+if(window.DyaBrain)DyaBrain.onChange(()=>{SAMPLE=window.aiReady()?window.__sampleShim:null;if(!$('s-set').hidden)brainUI()});
+function driveUI(){const box=$('driveBox');if(!HOST_SYNC){box.hidden=true;return}box.hidden=false;
+ const em=G&&G.email(PROF.cur);const who=S.name||'tú';
+ $('driveNote').textContent=em?`Conectado con ${em}. El progreso de ${who} se guarda en su Google Drive (carpeta «DyA Inglés») y es el mismo en el celular, el PC y el iPhone.`
+  :G&&G.available()?`Entra con la cuenta de Google de ${who} para guardar su progreso en su propio Drive y seguir en cualquier equipo. La app solo ve su propio archivo, nada más de tu Drive.`
+  :'En este PC tu progreso se guarda en la carpeta de Google Drive (Mi unidad › DyA Studio › Ingles), si Google Drive para escritorio está instalado.';
+ $('driveBtn').hidden=!G||!G.available()||!!em;$('driveBtn').textContent='Entrar con Google';
+ $('driveOff').hidden=!em;
+ $('driveBtn').onclick=async()=>{$('driveBtn').disabled=true;$('driveNote').textContent='Abriendo Google…';const r=await G.connect(PROF.cur).catch(()=>null);$('driveBtn').disabled=false;if(r){toast('Conectado con '+r.email);await syncNow()}else toast('No se pudo entrar con Google');driveUI()};
+ $('driveOff').onclick=()=>{if(confirm('¿Desconectar la cuenta de Google de '+who+' en este equipo? El progreso queda guardado aquí y en su Drive.')){G.disconnect(PROF.cur);driveUI()}};
+ $('driveSyncBtn').onclick=async()=>{$('driveSyncBtn').disabled=true;await syncNow();$('driveSyncBtn').disabled=false;toast('Sincronizado')}}
+window.__dyaDriveChanged=()=>{if(!$('s-set').hidden)driveUI()};
+function saveAI(){const c=window.AREPA_CFG;c.provider=provSel||c.provider||'gemini';c.key=$('aiKey').value.trim();c.model=$('aiModel').value.trim();window.saveCfg();SAMPLE=window.aiReady()?window.__sampleShim:null}
+
+window.__dyaBack=()=>{if(!$('s-home').hidden||!$('s-onb').hidden)return false;if(TTS)TTS.stop().catch(()=>{});if(dicTarget&&DIC)DIC.stop().catch(()=>{});if(!$('s-chat').hidden){$('chatX').click();return true}home();return true};
+/* test hook for the automated walkthrough (tools/e2e.js), only with ?e2e */
+if(/[?&]e2e\b/.test(location.search))window.__arepa={get run(){return RUN},get S(){return S},get rp(){return RP},banks:{ROASTS,NICE,PRAISE_T,PRAISE_N,GREET_T,GREET_N,TEST,PAIRS,TWISTERS,ED,STARTER,SCENES}};
+/* progress in Google Drive (the host app does the Drive part; DyaSync.merge joins both devices) */
+const pvReady=()=>new Promise(r=>{if(window.pywebview&&pywebview.api)return r(true);const t=setTimeout(()=>r(false),6000);window.addEventListener('pywebviewready',()=>{clearTimeout(t);r(true)},{once:true})});
+// each person's progress in their own Google Drive (gaccount.js); the PC without a Google account linked keeps using
+// the Google Drive for desktop folder, as before
+const G=window.DyaGoogle;
+const HOST_SYNC=(G&&G.available())||/[?&]desktop\b/.test(location.search)?{
+ pull:async()=>{if(G&&G.email(PROF.cur))return G.pull(PROF.cur);if(/[?&]desktop\b/.test(location.search)&&(await pvReady())&&pywebview.api.sync_read)return pywebview.api.sync_read(PROF.cur);return null},
+ push:async t=>{if(G&&G.email(PROF.cur))return G.push(PROF.cur,t);if(/[?&]desktop\b/.test(location.search)&&(await pvReady())&&pywebview.api.sync_write)return pywebview.api.sync_write(t,PROF.cur)}}:null;
+let syncT=0,syncing=false;
+function syncSoon(){if(!HOST_SYNC)return;clearTimeout(syncT);syncT=setTimeout(syncNow,15000)}
+async function syncNow(){if(!HOST_SYNC||syncing)return;syncing=true;try{const t=await HOST_SYNC.pull();
+  if(t){let R=null;try{R=JSON.parse(t)}catch(e){}if(R&&typeof R==='object'){const before=JSON.stringify(S);S=DyaSync.merge(S,R);fixS();if(JSON.stringify(S)!==before){try{localStorage.setItem(PKEY(PROF.cur),JSON.stringify(S))}catch(e){}if(!$('s-home').hidden)home();else if(!$('s-onb').hidden&&S.level!=null)home()}}}
+  await HOST_SYNC.push(JSON.stringify(S));$('saveNote').textContent='Progreso guardado en tu Google Drive.'}catch(e){}finally{syncing=false}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&HOST_SYNC){clearTimeout(syncT);syncNow()}});
+window.__dyaSyncNow=syncNow;
+/* boot */
+load();setMood('smirk');
+if(S.level==null)onb();else home();
+(async()=>{
+ const [tts,dic,smp]=await Promise.all(['tts','dictation','sample'].map(use));const db=null,user=null;if(window.__voicesReady)await window.__voicesReady;
+ TTS=tts;DIC=dic;SAMPLE=smp;if(DIC)initDic();
+ if(!TTS)$('bubbleSay').hidden=true;
+ if(!TTS||!DIC){$('capNote').hidden=false;$('capNote').textContent=(!TTS&&!DIC?'Aquí no funcionan ni la voz ni el micrófono':!TTS?'Aquí no funciona la voz del profe':'Aquí no funciona el micrófono')+(window.DyaNative?'. Revisa en Ajustes del celular que tengas «Texto a voz» y el «Reconocimiento de voz» de Google.':'. Usa Chrome o Edge en el PC, o Chrome en Android.')}
+ if(db&&user){try{const id=await user.id();if(id){docRef=db.doc('data/users/'+id+'/arepa');const snap=await docRef.get();if(snap.exists){const v=snap.data();if(v&&(v.xp||0)>=(S.xp||0)){S=Object.assign(S,v);fixS();S.level==null?onb():(document.getElementById('s-home').hidden?0:home())}}else save()}}catch(e){}}
+})();
+syncNow();
+if('serviceWorker' in navigator&&!window.DyaNative)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+
+</body>
+</html>
