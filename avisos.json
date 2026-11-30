@@ -1,0 +1,45 @@
+{
+  "_": "Daily reminders of Profe Arepa (phone and PC notifications). Crude and funny for everyone: that's the joke of the app. {nombre} = the person's name, {racha} = days in a row. Short: a notification shows about 2 lines.",
+  "titulos": [
+    "Profe Arepa",
+    "Profe Arepa está bravo",
+    "Mensaje del Profe Arepa",
+    "Profe Arepa te está mirando",
+    "Aviso urgente del Profe Arepa",
+    "El Profe Arepa no olvida"
+  ],
+  "sin_racha": [
+    "{nombre}, ¿y el inglés qué? ¿Se lo va a aprender por ósmosis o qué, perezoso?",
+    "Hoy no has practicado, {nombre}. Con ese inglés no te dan ni la visa para Cúcuta.",
+    "Juepucha, {nombre}. Cinco minuticos de inglés no matan a nadie. La pereza sí.",
+    "{nombre}, si en el gringo te preguntan «how are you?» vas a contestar «sí señor». Ven y practica.",
+    "Abre la app, {nombre}. Ese inglés tuyo está más oxidado que bicicleta de pueblo.",
+    "¿Qué más, {nombre}? Yo aquí, esperándote como novia en la puerta del colegio.",
+    "{nombre}, en Netflix sí eres juicioso, ¿cierto? Ven, cinco minutos de inglés y vuelves a tu serie.",
+    "Ey, {nombre}: «I am lazy» ya te lo sabes. Ven y aprendes algo más.",
+    "{nombre}, hasta el perro del vecino ya dice «hello». ¿Y tú qué?",
+    "No me hagas ir hasta allá con la chancla, {nombre}. Hora de inglés.",
+    "{nombre}, ese inglés no se va a aprender solo mientras usted mira TikTok, mi amor.",
+    "Parce, {nombre}, un tinto y una lección. Ni la una ni la otra se enfrían solas… bueno, el tinto sí.",
+    "{nombre}, ¿me vas a dejar plantado otra vez? Qué falta de respeto con esta arepa.",
+    "Ya sé que tienes pereza, {nombre}. Yo también, y aquí estoy. Ven, cinco minutos.",
+    "{nombre}, practica o le cuento a todo el mundo que dices «jau ar yu».",
+    "Hoy toca inglés, {nombre}. No es negociable, no es opcional, no es mañana.",
+    "{nombre}, el inglés es como el gimnasio: si no vienes, no sirve pagar. Y aquí ni pagas.",
+    "¿Otra vez de vago, {nombre}? Abre la app antes de que me ponga grosero de verdad.",
+    "{nombre}, una lección corta y te dejo en paz. Palabra de arepa.",
+    "Oiga, {nombre}, ¿se le olvidó que existo? Porque yo no me olvido de usted."
+  ],
+  "con_racha": [
+    "{nombre}, llevas {racha} días seguidos. Si hoy no practicas, la racha se muere y es culpa tuya.",
+    "{racha} días de racha, {nombre}. No me la vayas a cagar hoy por pura pereza.",
+    "Ojo, {nombre}: {racha} días seguidos y hoy no has venido. ¿Vas a botar todo a la basura?",
+    "{nombre}, tu racha de {racha} días está llorando en un rincón. Ven y la consuelas.",
+    "Uy, {nombre}, {racha} días seguidos… y hoy nada. No me hagas quedar mal, que ya te estaba presumiendo.",
+    "{racha} días, {nombre}. Ni tu dieta te duró tanto. Ven y no la dañes hoy.",
+    "{nombre}, esa racha de {racha} días no se cuida sola. Cinco minuticos y la salvas.",
+    "Llevas {racha} días, {nombre}. Si hoy fallas, empiezas de cero como un primíparo.",
+    "{nombre}, {racha} días de racha valen más que tu excusa de hoy. Abre la app.",
+    "Vas {racha} días seguidos, {nombre}. No seas el que la embarra justo ahora."
+  ]
+}

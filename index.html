@@ -327,8 +327,9 @@ input[type=text]:focus,textarea:focus{border-color:var(--coral)}
       <div style="margin:8px 0"><input type="text" id="aiModel" placeholder="Modelo (opcional, déjalo vacío)" autocomplete="off" spellcheck="false"></div>
       <div class="row"><button class="btn sm mint" id="aiTest">Probar la IA</button><span class="note" id="aiMsg"></span></div>
       <p class="note" id="aiHelp"></p>
-      <h3 style="margin-top:22px">Recordatorios</h3>
-      <div class="row"><button class="btn sm alt" id="notifBtn">Activar notificaciones en este dispositivo</button><span class="note" id="notifMsg"></span></div>
+      <h3 style="margin-top:22px">Avisos del Profe Arepa</h3>
+      <p class="note" id="avNote">Un aviso al día, grosero y chistoso, a la hora que escojas. Si ese día ya practicaste, no llega.</p>
+      <div class="row"><button class="btn sm alt" id="notifBtn">Activar avisos</button><select id="avHour" aria-label="Hora del aviso" hidden></select><button class="btn sm alt" id="avTest" hidden>Probar ahora</button><span class="note" id="notifMsg"></span></div>
       <div id="driveBox" hidden><h3 style="margin-top:22px">Tu cuenta de Google</h3>
       <p class="note" id="driveNote">Así llevas el mismo progreso en el celular y en el PC.</p>
       <div class="row"><button class="btn sm mint" id="driveBtn">Entrar con Google</button><button class="btn sm alt" id="driveSyncBtn">Sincronizar ahora</button><button class="btn sm alt" id="driveOff" hidden>Desconectar</button></div></div>
@@ -349,6 +350,7 @@ input[type=text]:focus,textarea:focus{border-color:var(--coral)}
 <script src="news.js"></script>
 <script src="config.js"></script>
 <script src="gaccount.js"></script>
+<script src="avisos.js"></script>
 <script>/* the live voice loads in the background in the installed apps (the model comes inside them) */
 if(window.DyaNative||/[?&](desktop|voz)\b/.test(location.search))setTimeout(()=>window.DyaVoz&&DyaVoz.start(),1200);</script>
 <script>
@@ -424,12 +426,13 @@ function profiles(){show('s-prof');say('Who is studying?','¿Quién va a estudia
  $('profList').innerHTML=PROF.list.map(p=>{const n=profName(p.id)||'Sin nombre';return `<button class="blob" data-id="${p.id}" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:8px 0;${p.id===PROF.cur?'outline:2px solid #CBA35A':''}"><span style="width:40px;height:40px;border-radius:50%;background:#CBA35A;color:#131210;display:grid;place-items:center;font-weight:900;font-size:20px">${esc(n.slice(0,1).toUpperCase())}</span><span><b>${esc(n)}</b><br><span class="note">${p.id===PROF.cur?'Estudiando ahora':'Toca para cambiar'}</span></span></button>`}).join('');
  $('profList').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.id===PROF.cur)home();else switchProfile(b.dataset.id)});
  $('profAdd').onclick=()=>{const n=$('profNew').value.trim();if(!n){$('profNew').focus();return}addProfile(n)}}
-function save(){clearTimeout(saveT);S.upd=Date.now();saveT=setTimeout(async()=>{try{localStorage.setItem(PKEY(PROF.cur),JSON.stringify(S))}catch(e){}syncSoon();try{const c=await caches.open('arepa-meta');await c.put('/meta',new Response(JSON.stringify({last:S.streak.last,streak:S.streak.n,roast:S.roast,name:S.name})))}catch(e){}if(docRef){try{await docRef.set(JSON.parse(JSON.stringify(S)));$('saveNote').textContent='Progreso guardado en tu cuenta.'}catch(e){}}},600)}
+function save(){clearTimeout(saveT);S.upd=Date.now();saveT=setTimeout(async()=>{try{localStorage.setItem(PKEY(PROF.cur),JSON.stringify(S))}catch(e){}syncSoon();if(window.DyaAvisos)DyaAvisos.update(S);try{const c=await caches.open('arepa-meta');await c.put('/meta',new Response(JSON.stringify({last:S.streak.last,streak:S.streak.n,roast:S.roast,name:S.name})))}catch(e){}if(docRef){try{await docRef.set(JSON.parse(JSON.stringify(S)));$('saveNote').textContent='Progreso guardado en tu cuenta.'}catch(e){}}},600)}
 function load(){try{const v=JSON.parse(localStorage.getItem(PKEY(PROF.cur))||'null');if(v)S=Object.assign(S,v)}catch(e){}const p=PROF.list.find(x=>x.id===PROF.cur);if(p&&p.name&&!S.name)S.name=p.name;fixS()}
 function fixS(){if(window.ML)ML.init(S);S.srs=S.srs||{};S.passed=S.passed||{};S.mistakes=S.mistakes||[];S.words=S.words||{};S.daily=S.daily||{d:'',xp:0};S.goal=S.goal||50;S.medals=S.medals||[];S.st=Object.assign({lessons:0,spoken:0,chats:0,chismes:0,roles:0,fixed:0,gyms:0},S.st||{})}
 function addXP(n){const t=today();if(S.daily.d!==t)S.daily={d:t,xp:0};const before=S.daily.xp;S.xp+=n;S.daily.xp+=n;if(before<S.goal&&S.daily.xp>=S.goal)setTimeout(()=>{toast('¡Meta diaria cumplida!');say('Daily goal done.',S.roast?'Cumpliste la meta de hoy. Milagro. Igual mañana te quiero aquí.':'¡Cumpliste tu meta de hoy!','happy')},900);checkMedals()}
-const today=()=>new Date().toISOString().slice(0,10);
-function bumpStreak(){const t=today();if(S.streak.last===t)return;const y=new Date(Date.now()-864e5).toISOString().slice(0,10);S.streak.n=S.streak.last===y?S.streak.n+1:1;S.streak.last=t}
+const localDay=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>localDay(new Date());
+function bumpStreak(){const t=today();if(S.streak.last===t)return;const y=localDay(new Date(Date.now()-864e5));S.streak.n=S.streak.last===y?S.streak.n+1:1;S.streak.last=t}
 
 /* mascot */
 function mascot(mood){
@@ -822,7 +825,7 @@ $('goDict').onclick=dict;$('dictX').onclick=home;
 async function addAdaptive(items){const pool=[];for(let l=0;l<=(S.level||0);l++){const C=await getContent(l);if(!C)continue;C.units.forEach((u,i)=>{const k=Math.floor(i/3);const n=S.prog[l+'-'+k]||0;if(l<S.level||n>i%3)pool.push(...u.exercises.filter(e=>validEx(e)&&e.type!=='write'))})}
  if(pool.length)items.push(...ML.adaptivePick(pool,Math.max(4,12-items.length),S.level||0))}
 /* spaced repetition */
-function addDays(n){return new Date(Date.now()+n*864e5).toISOString().slice(0,10)}
+function addDays(n){return localDay(new Date(Date.now()+n*864e5))}
 function addWord(en,es){if(!en)return;S.words[en]=es;if(window.ML)ML.seed(en);if(!S.srs[en])S.srs[en]={b:0,due:addDays(1)}}
 function dueWords(){return ML.due(Object.keys(S.words),0.55)}
 function srsMark(en,ok){return}
@@ -911,8 +914,7 @@ function aiSettings(){const c=window.AREPA_CFG;provSel=c.provider||'gemini';
  const fill=(sel,lang,key)=>{const vs=TTS&&TTS.voices?TTS.voices(lang):[];$(sel).innerHTML=vs.length?vs.map(v=>`<option value="${esc(v.name)}" ${c[key]===v.name?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join(''):'<option value="">Sin voces en este navegador</option>';$(sel).onchange=()=>{c[key]=$(sel).value;window.saveCfg()}};
  fill('vEn','en','voiceEn');fill('vEs','es','voiceEs');
  $('vEnT').onclick=()=>{c.voiceEn=$('vEn').value;window.saveCfg();speak("Hi, I'm Profe Arepa. Let's learn English.")};$('vEsT').onclick=()=>{c.voiceEs=$('vEs').value;window.saveCfg();speak('¿De qué parte del culo sacaste eso?','es')};
- $('notifMsg').textContent=('Notification' in window)?(Notification.permission==='granted'?'Activadas':''):'Este navegador no las soporta';
- $('notifBtn').onclick=async()=>{if(!('Notification' in window))return;const p=await Notification.requestPermission();if(p==='granted'){$('notifMsg').textContent='Activadas';try{const reg=await navigator.serviceWorker.ready;if(reg.periodicSync)await reg.periodicSync.register('arepa-daily',{minInterval:6*3600*1000});reg.showNotification('Profe Arepa',{body:S.roast?'Ya quedaste notificado. Ahora no tienes excusa, perezoso.':'¡Listo! Te recordaré practicar.',icon:'icons/icon-192.png'})}catch(e){}}else $('notifMsg').textContent='No diste permiso'};
+ if(window.DyaAvisos)DyaAvisos.ui(S);
  $('bkOut').onclick=()=>{if(window.DyaNative&&DyaNative.shareFile){DyaNative.shareFile('dya-ingles-progreso-'+today()+'.json',JSON.stringify(S));return}if(window.pywebview&&pywebview.api&&pywebview.api.save_copy){pywebview.api.save_copy('dya-ingles-progreso-'+today()+'.json',JSON.stringify(S)).then(ok=>{if(ok)toast('Copia guardada')});return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='profe-arepa-progreso-'+today()+'.json';document.body.appendChild(a);a.click();a.remove()};
  $('bkIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const v=JSON.parse(await f.text());if(typeof v!=='object'||v==null||!('level' in v))throw 0;S=Object.assign(S,v);fixS();save();toast('Progreso cargado');home()}catch(x){toast('Ese archivo no es una copia válida')}};
 }
@@ -944,7 +946,7 @@ function saveAI(){const c=window.AREPA_CFG;c.provider=provSel||c.provider||'gemi
 
 window.__dyaBack=()=>{if(!$('s-home').hidden||!$('s-onb').hidden)return false;if(TTS)TTS.stop().catch(()=>{});if(dicTarget&&DIC)DIC.stop().catch(()=>{});if(!$('s-chat').hidden){$('chatX').click();return true}home();return true};
 /* test hook for the automated walkthrough (tools/e2e.js), only with ?e2e */
-if(/[?&]e2e\b/.test(location.search))window.__arepa={get run(){return RUN},get S(){return S},get rp(){return RP},banks:{ROASTS,NICE,PRAISE_T,PRAISE_N,GREET_T,GREET_N,TEST,PAIRS,TWISTERS,ED,STARTER,SCENES}};
+if(/[?&]e2e\b/.test(location.search))window.__arepa={save:()=>save(),get run(){return RUN},get S(){return S},get rp(){return RP},banks:{ROASTS,NICE,PRAISE_T,PRAISE_N,GREET_T,GREET_N,TEST,PAIRS,TWISTERS,ED,STARTER,SCENES}};
 /* progress in Google Drive (the host app does the Drive part; DyaSync.merge joins both devices) */
 const pvReady=()=>new Promise(r=>{if(window.pywebview&&pywebview.api)return r(true);const t=setTimeout(()=>r(false),6000);window.addEventListener('pywebviewready',()=>{clearTimeout(t);r(true)},{once:true})});
 // each person's progress in their own Google Drive (gaccount.js); the PC without a Google account linked keeps using
@@ -961,7 +963,7 @@ async function syncNow(){if(!HOST_SYNC||syncing)return;syncing=true;try{const t=
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&HOST_SYNC){clearTimeout(syncT);syncNow()}});
 window.__dyaSyncNow=syncNow;
 /* boot */
-load();setMood('smirk');
+load();setTimeout(()=>{if(window.DyaAvisos)DyaAvisos.firstTime(S)},4000);setMood('smirk');
 if(S.level==null)onb();else home();
 (async()=>{
  const [tts,dic,smp]=await Promise.all(['tts','dictation','sample'].map(use));const db=null,user=null;if(window.__voicesReady)await window.__voicesReady;
