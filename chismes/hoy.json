@@ -1,0 +1,1536 @@
+{
+ "generated": "2026-12-01T19:43-05:00",
+ "model": "gemini-flash-latest",
+ "items": [
+  {
+   "id": "amanda-seyfried-le-pide-el-divorcio-a-thomas-sadoski-tras-9",
+   "topic": "Farándula",
+   "title_es": "Amanda Seyfried le pide el divorcio a Thomas Sadoski tras 9 años de matrimonio",
+   "intro_es": "Mijitos, uno ya no puede ni ir a ver la obra del marido porque sale de ahí directo a la notaría a firmar el divorcio.",
+   "when": "30 nov 2026",
+   "source": "TMZ",
+   "basico": {
+    "text": "Okay, so... I've got some tea for you! Actress Amanda Seyfried filed for divorce from her husband, Thomas Sadoski, on November 30 in New York. They were married for nine years and have two kids. Funny thing: she watched his Broadway show just days before the court papers. The love is gone, my people!",
+    "es": "¡Bueno, bueno... les tengo un chisme! La actriz Amanda Seyfried solicitó el divorcio de su esposo, Thomas Sadoski, el 30 de noviembre en Nueva York. Estuvieron casados durante nueve años y tienen dos hijos. Lo curioso: ella vio la obra de Broadway de él pocos días antes de los papeles de la corte. ¡Se acabó el amor, mi gente!",
+    "keywords": [
+     {
+      "en": "tea",
+      "es": "chisme"
+     },
+     {
+      "en": "filed for divorce",
+      "es": "solicitó el divorcio"
+     },
+     {
+      "en": "court papers",
+      "es": "documentos judiciales"
+     },
+     {
+      "en": "kids",
+      "es": "hijos / niños"
+     },
+     {
+      "en": "gone",
+      "es": "acabado / desaparecido"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde presentó Amanda Seyfried la solicitud formal de divorcio?",
+      "options": [
+       "In New York.",
+       "In Los Angeles.",
+       "In London.",
+       "In Miami."
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Cuántos años estuvieron casados Amanda Seyfried y Thomas Sadoski?",
+      "options": [
+       "Two years.",
+       "Five years.",
+       "Nine years.",
+       "Twelve years."
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Listen to this drama, people! Amanda Seyfried officially pulled the plug on her marriage. Court records show the famous Hollywood actress filed for divorce from actor Thomas Sadoski in New York on November 30. The couple had announced their separation back in September, promising to stay friendly for their two children. But what really surprised fans is that Amanda was actually spotted supporting Thomas at his Broadway play just days before submitting the legal papers to the judge! Talk about sending mixed signals, right? Well, after nine years together, this Hollywood romance is officially over, and the lawyers are now taking over the show. You can't trust anyone these days!",
+    "es": "¡Escuchen este drama, gente! Amanda Seyfried le puso punto final oficialmente a su matrimonio. Los registros judiciales muestran que la famosa actriz de Hollywood solicitó el divorcio del actor Thomas Sadoski en Nueva York el 30 de noviembre. La pareja había anunciado su separación en septiembre, prometiendo mantenerse en buenos términos por sus dos hijos. ¡Pero lo que realmente sorprendió a los fanáticos es que Amanda fue vista apoyando a Thomas en su obra de Broadway pocos días antes de entregarle los documentos legales al juez! Tremendas señales contradictorias, ¿no? Bueno, tras nueve años juntos, este romance de Hollywood terminó oficialmente y ahora los abogados tomaron el control. ¡Ya no se puede confiar en nadie hoy en día!",
+    "keywords": [
+     {
+      "en": "pulled the plug",
+      "es": "le puso fin / desconectó"
+     },
+     {
+      "en": "court records",
+      "es": "registros judiciales"
+     },
+     {
+      "en": "spotted",
+      "es": "vista / pillada"
+     },
+     {
+      "en": "mixed signals",
+      "es": "señales contradictorias"
+     },
+     {
+      "en": "taking over",
+      "es": "tomando el control"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué causó tanta sorpresa el momento en que Amanda radicó el divorcio?",
+      "options": [
+       "Because Thomas announced he was moving to another country.",
+       "Because Amanda attended his Broadway show just days before.",
+       "Because they had signed a movie contract together.",
+       "Because Amanda deleted all her public social media accounts."
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué habían comunicado Amanda y Thomas a los medios en septiembre?",
+      "options": [
+       "That they were adopting a third child.",
+       "That they were renewing their wedding vows.",
+       "That they had separated amicably.",
+       "That they were quitting Hollywood completely."
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Alright, grab your coffee because I've got some piping hot Hollywood tea! Amanda Seyfried has officially pulled the trigger and filed for divorce from her husband of nine years, Thomas Sadoski, in a New York court on November 30. The pair had already broken the news of their quiet split back in September with a remarkably polished joint statement, insisting they still had each other's backs for life and for the sake of their two kids. However, what has tongues wagging all over social media is the bizarre timing of the legal hammer coming down. Believe it or not, Amanda was caught sitting front and center cheering him on at his new Broadway show just days prior! Fans were convinced a romantic reconciliation was in the cards, but nope—she went straight from giving standing ovations to signing separation decrees. It turns out being friendly exes doesn't mean you won't expedite the paperwork to make it legally ironclad. Cold as ice, but honestly, that's just business in Tinseltown!",
+    "es": "¡Bueno, agarren el café porque les traigo un chisme de Hollywood recién salido del horno! Amanda Seyfried apretó el gatillo oficialmente y solicitó el divorcio de su esposo de nueve años, Thomas Sadoski, en un tribunal de Nueva York el 30 de noviembre. Ambos ya habían dado la noticia de su discreta separación en septiembre con un comunicado conjunto sumamente pulido, insistiendo en que se apoyarían de por vida y por el bienestar de sus dos hijos. Sin embargo, lo que tiene a todo el mundo hablando en redes sociales es el curioso momento en que cayó el martillazo legal. Aunque no lo crean, ¡Amanda fue pillada en primera fila aplaudiéndolo en su nueva obra de Broadway apenas unos días antes! Los fanáticos estaban convencidos de que una reconciliación romántica estaba en el aire, pero no: pasó directo de darle ovaciones de pie a firmar decretos de separación. Resulta que ser exes amigables no impide acelerar el papeleo para blindarlo legalmente. Frío como el hielo, pero la verdad, ¡así son los negocios en Hollywood!",
+    "keywords": [
+     {
+      "en": "piping hot",
+      "es": "recién salido del horno / candente"
+     },
+     {
+      "en": "pulled the trigger",
+      "es": "apretó el gatillo / dio el paso decisivo"
+     },
+     {
+      "en": "tongues wagging",
+      "es": "la gente hablando / murmurando"
+     },
+     {
+      "en": "in the cards",
+      "es": "previsto / entre las posibilidades"
+     },
+     {
+      "en": "ironclad",
+      "es": "blindado / irrefutable"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué especulaba el público tras ver a Amanda ovacionando a Thomas en Broadway?",
+      "options": [
+       "That she was planning to direct his next theater play.",
+       "That they had lost all their shared fortunes.",
+       "That she was suing the Broadway production company.",
+       "That a romantic reconciliation was likely happening."
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "Según el Profe Arepa, ¿qué demuestra la rápida presentación legal de Amanda?",
+      "options": [
+       "That being friendly exes did not stop her from making the split legally official.",
+       "That she wanted to immediately strip him of child custody rights.",
+       "That the Broadway performance was an absolute critical disaster.",
+       "That she deeply regretted issuing a joint statement in September."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "angelina-jolie-se-re-ne-amigablemente-con-sus-exesposos-bill",
+   "topic": "Farándula",
+   "title_es": "Angelina Jolie se reúne amigablemente con sus exesposos Billy Bob Thornton y Jonny Lee Miller",
+   "intro_es": "Para que vean que la doña no odia a todos los exmaridos por parejo; el veneno era con nombre y apellido para Brad Pitt.",
+   "when": "01 dic 2026",
+   "source": "TMZ",
+   "basico": {
+    "text": "Okay, so... here is another crazy story! Angelina Jolie surprised everyone in New York on Monday. She met with her famous ex-husband Billy Bob Thornton at her art gallery, Atelier Jolie. They were married twenty years ago! They talked and smiled like great old friends. See? Angelina can be friendly with an ex... just not with Brad Pitt!",
+    "es": "¡Oigan, aquí va otra historia loquísima! Angelina Jolie sorprendió a todos en Nueva York el lunes. Se reunió con su famoso exesposo Billy Bob Thornton en su galería de arte, Atelier Jolie. ¡Estuvieron casados hace más de veinte años! Charlaron y sonrieron como viejos amigos. ¿Ya ven? Angelina sí puede ser amigable con un ex... ¡con el único que no, es con Brad Pitt!",
+    "keywords": [
+     {
+      "en": "crazy story",
+      "es": "historia loca"
+     },
+     {
+      "en": "surprised",
+      "es": "sorprendió"
+     },
+     {
+      "en": "art gallery",
+      "es": "galería de arte"
+     },
+     {
+      "en": "old friends",
+      "es": "viejos amigos"
+     },
+     {
+      "en": "friendly",
+      "es": "amigable / cordial"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué lugar de Nueva York se reunieron Angelina Jolie y Billy Bob Thornton?",
+      "options": [
+       "At a private restaurant in Brooklyn.",
+       "At her art gallery, Atelier Jolie.",
+       "At a movie studio in Manhattan.",
+       "At a red carpet fashion gala."
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "Según la broma del Profe Arepa, ¿con cuál de sus exes NO logra llevarse bien Angelina?",
+      "options": [
+       "Jonny Lee Miller.",
+       "Billy Bob Thornton.",
+       "Brad Pitt.",
+       "Colin Farrell."
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Can you believe this reunion, mis parceros? While Angelina Jolie is still battling Brad Pitt in court, she just showed the world that she actually gets along with her other exes! On Monday night, Angelina hosted her ex-husband Billy Bob Thornton at her creative gallery, Atelier Jolie, in New York City. The two Hollywood stars were married from 2000 to 2003, back when they famously wore vials of each other's blood around their necks. Surprisingly, her very first ex-husband, Jonny Lee Miller, was also hanging out at the same event! They spent the evening chatting and smiling together. It looks like Angelina only saves the heavy legal drama for Brad!",
+    "es": "¿Pueden creer este reencuentro, mis parceros? Mientras Angelina Jolie sigue batallando con Brad Pitt en los tribunales, ¡acaba de demostrarle al mundo que en realidad se lleva bien con sus otros exes! El lunes por la noche, Angelina recibió a su exesposo Billy Bob Thornton en su galería creativa, Atelier Jolie, en la ciudad de Nueva York. Las dos estrellas de Hollywood estuvieron casadas de 2000 a 2003, en la época en que llevaban frasquitos con la sangre del otro en el cuello. Sorprendentemente, su primer exesposo, Jonny Lee Miller, ¡también estuvo departiendo en el mismo evento! Pasaron la velada charlando y sonriendo juntos. ¡Parece que Angelina solo reserva el drama legal pesado para Brad!",
+    "keywords": [
+     {
+      "en": "battling",
+      "es": "batallando / peleando"
+     },
+     {
+      "en": "gets along",
+      "es": "se lleva bien"
+     },
+     {
+      "en": "hosted",
+      "es": "recibió como anfitriona"
+     },
+     {
+      "en": "vials of each other's blood",
+      "es": "frasquitos con la sangre del otro"
+     },
+     {
+      "en": "hanging out",
+      "es": "pasando el rato / departiendo"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué detalle excéntrico del pasado de Angelina y Billy Bob recuerda la nota?",
+      "options": [
+       "They bought an island together in Greece.",
+       "They lived in a monastery for two whole years.",
+       "They wore vials of each other's blood around their necks.",
+       "They adopted three wild tigers as wedding gifts."
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Quién más estuvo presente en el evento en Atelier Jolie?",
+      "options": [
+       "Jonny Lee Miller, her first ex-husband.",
+       "Brad Pitt's personal lawyer.",
+       "Billy Bob Thornton's film producer.",
+       "Her former bodyguard from London."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Hold onto your hats, because this Hollywood reunion is pure gold! While Angelina Jolie remains locked in an endless, scorched-earth legal war against Brad Pitt, she just proved she doesn't harbor bad blood toward all her former flames. On Monday night in New York City, Angelina hosted a star-studded gathering at her fashion and cultural space, Atelier Jolie, and the guest of honor was none other than her second ex-husband, Billy Bob Thornton. Remember when they wore vials of blood and made tabloid history in the early 2000s? Well, two decades after their 2003 divorce, they were seen chilling out in director's chairs, catching up like seasoned confidants. To add even more spice to the evening, her first ex-husband, Jonny Lee Miller, was also mingling in the room! It seems Angelina is quite capable of burying the hatchet and keeping things civil—as long as your last name isn't Pitt. Talk about throwing indirect shade without saying a single word!",
+    "es": "¡Agárrense de la silla, porque este reencuentro de Hollywood vale oro! Mientras Angelina Jolie continúa enfrascada en una guerra judicial interminable y de tierra arrasada contra Brad Pitt, acaba de demostrar que no guarda rencores contra todos sus viejos amores. El lunes por la noche en Nueva York, Angelina fue anfitriona de un concurrido evento en su espacio cultural y de moda, Atelier Jolie, y el invitado de honor fue nada menos que su segundo exmarido, Billy Bob Thornton. ¿Recuerdan cuando llevaban frascos de sangre y llenaban portadas sensacionalistas a principios de los 2000? Pues bien, dos décadas después de su divorcio en 2003, fueron vistos relajados en sillas de director, poniéndose al día como viejos confidentes. Y para ponerle más picante a la noche, ¡su primer exesposo, Jonny Lee Miller, también andaba por allí! Parece que Angelina es muy capaz de limar asperezas y mantener la diplomacia, siempre y cuando tu apellido no sea Pitt. ¡Eso sí que es mandar una indirecta sin decir media palabra!",
+    "keywords": [
+     {
+      "en": "scorched-earth",
+      "es": "de tierra arrasada / destructiva"
+     },
+     {
+      "en": "former flames",
+      "es": "viejos amores / exparejas"
+     },
+     {
+      "en": "guest of honor",
+      "es": "invitado de honor"
+     },
+     {
+      "en": "burying the hatchet",
+      "es": "hacer las paces / limar asperezas"
+     },
+     {
+      "en": "throwing indirect shade",
+      "es": "lanzar indirectas / tirar pullas"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué modismo en inglés utiliza el texto para describir el acto de hacer las paces con un ex?",
+      "options": [
+       "Spilling the beans.",
+       "Biting the bullet.",
+       "Barking up the wrong tree.",
+       "Burying the hatchet."
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Cuál es la ironía principal que destaca el chisme sobre la velada de Angelina Jolie?",
+      "options": [
+       "That Billy Bob Thornton left the party early without saying goodbye.",
+       "That she can be cordial with two ex-husbands while waging war against Brad Pitt.",
+       "That Atelier Jolie was officially closed by the city during the reception.",
+       "That Jonny Lee Miller refused to talk to the media about his career."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "paren-el-entrenamiento-que-lleg-el-helic-ptero-el-arquero-d",
+   "topic": "Fútbol y deportes",
+   "title_es": "¡Paren el entrenamiento que llegó el helicóptero!: El arquero de Junior contra el presidente",
+   "intro_es": "¡Ay, mi gente, imagínense estar sudando la camiseta y que de la nada le parqueen un helicóptero en plenas narices! Tremendo novelón en Curramba.",
+   "when": "1 dic 2026",
+   "source": "Gol Caracol / El Heraldo",
+   "basico": {
+    "text": "Okay, so... I've got some tea for you. Junior de Barranquilla was training on Monday. Suddenly, a big helicopter landed right on the pitch! Colombian president Abelardo de la Espriella was inside. Uruguayan goalkeeper Mauro Silveira was shocked. He told the press: 'In Uruguay, this is not normal. I do not like it.' But today, poor Mauro had to apologize on Instagram!",
+    "es": "Bueno, pues... les tengo un chisme. El Junior de Barranquilla estaba entrenando el lunes. De repente, ¡un helicóptero grande aterrizó en plena cancha! Adentro iba el presidente colombiano Abelardo de la Espriella. El arquero uruguayo Mauro Silveira quedó en shock. Le dijo a la prensa: 'En Uruguay esto no es normal. No me gusta'. ¡Pero hoy, al pobre Mauro le tocó pedir disculpas por Instagram!",
+    "keywords": [
+     {
+      "en": "landed",
+      "es": "aterrizó"
+     },
+     {
+      "en": "pitch",
+      "es": "cancha / terreno de juego"
+     },
+     {
+      "en": "shocked",
+      "es": "sorprendido / en shock"
+     },
+     {
+      "en": "press",
+      "es": "prensa"
+     },
+     {
+      "en": "apologize",
+      "es": "disculparse"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Quién iba dentro del helicóptero que aterrizó en la cancha de entrenamiento?",
+      "options": [
+       "Abelardo de la Espriella",
+       "Mauro Silveira",
+       "The coach of Uruguay",
+       "A famous referee"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿En qué plataforma tuvo que publicar disculpas el arquero Mauro Silveira?",
+      "options": [
+       "In a television commercial",
+       "On Instagram",
+       "In a radio studio",
+       "On a YouTube podcast"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... I've got some tea for you, and this one is pure surreal comedy. Junior de Barranquilla players were sweating during practice at the Adelita de Char facility. Suddenly, a massive presidential helicopter descended and landed right in the center of the pitch! Who was arriving? None other than Colombian president Abelardo de la Espriella, using the camp as a landing pad for his schedule. The squad stopped and stared in disbelief. Uruguayan goalkeeper Mauro Silveira did not hold back in a press conference: he complained that back in Uruguay, presidents don't interrupt your drills. However, after the video blew up on social media, Silveira quickly posted an apology saying he avoids politics!",
+    "es": "Bueno, pues... les tengo un chisme que parece comedia surrealista. Los jugadores del Junior de Barranquilla estaban sudando la gota gorda en la sede Adelita de Char. De pronto, un enorme helicóptero presidencial descendió y aterrizó justo en el centro de la cancha. ¿Quién llegaba? Nada menos que el presidente colombiano Abelardo de la Espriella, usando el predio como helipuerto para su agenda. El plantel se detuvo y miró con incredulidad. El arquero uruguayo Mauro Silveira no se guardó nada en rueda de prensa: se quejó de que en Uruguay los presidentes no interrumpen los entrenamientos. Sin embargo, tras volverse viral el video en redes, Silveira subió rápido una disculpa diciendo que él no se mete en política.",
+    "keywords": [
+     {
+      "en": "sweating",
+      "es": "sudando"
+     },
+     {
+      "en": "descended",
+      "es": "descendió"
+     },
+     {
+      "en": "landing pad",
+      "es": "helipuerto / pista de aterrizaje"
+     },
+     {
+      "en": "disbelief",
+      "es": "incredulidad"
+     },
+     {
+      "en": "drills",
+      "es": "ejercicios / entrenamientos"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué aterrizó el helicóptero en la sede deportiva de Junior?",
+      "options": [
+       "Because the pilot suffered a mechanical breakdown",
+       "To sign a brand new foreign football player",
+       "To use the sports pitch as a presidential landing pad",
+       "To inspect the training facilities before a final match"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cuál fue el reclamo de Mauro Silveira ante los periodistas?",
+      "options": [
+       "The weather was too hot in Puerto Colombia",
+       "In Uruguay presidents do not land on the pitch during practice",
+       "The club did not provide proper goalkeeper gloves",
+       "The journalists were asking disrespectful questions"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... I've got some tea for you, and you honestly can't make this stuff up! While the Junior de Barranquilla squad was going through their paces at the Adelita de Char training ground, the heavens parted and a presidential chopper touched down smack in the middle of the pitch. President Abelardo de la Espriella regularly uses the complex as his personal helipad thanks to his close ties with the Char clan, but the players were visibly taken aback. The real kicker came during the post-training presser, when Uruguayan shot-stopper Mauro Silveira threw some serious shade. He bluntly told reporters that back in Montevideo, heads of state don't drop in unannounced while you're working, adding that he found the whole spectacle distasteful. Well, the backlash was instant. Realizing he had stirred the pot a bit too much, poor Mauro had to swallow his pride hours later. He posted a sheepish Instagram video insisting he was completely apolitical and apologizing if anyone took his blunt remarks the wrong way.",
+    "es": "Bueno, pues... les traigo un chisme de esos que ni inventados se creerían. Mientras el plantel del Junior de Barranquilla adelantaba su entrenamiento en la sede Adelita de Char, el cielo se abrió y un helicóptero presidencial aterrizó en todo el centro de la cancha. El presidente Abelardo de la Espriella suele usar el complejo como helipuerto personal por su cercanía con la familia Char, pero los futbolistas quedaron perplejos. El plato fuerte vino en la rueda de prensa posterior, cuando el arquero uruguayo Mauro Silveira lanzó tremendo dardo. Les dijo sin rodeos a los periodistas que en Montevideo los mandatarios no caen sin avisar mientras uno trabaja, y remató diciendo que a él eso no le gustaba para nada. La polémica fue instantánea. Al darse cuenta del avispero que alborotó, al pobre Mauro le tocó tragarse el orgullo horas más tarde: publicó un video apenado en Instagram jurando que es apolítico y pidiendo perdón si alguien malinterpretó sus palabras.",
+    "keywords": [
+     {
+      "en": "going through their paces",
+      "es": "entrenando a fondo / haciendo sus rutinas"
+     },
+     {
+      "en": "smack in the middle",
+      "es": "en todo el centro"
+     },
+     {
+      "en": "shot-stopper",
+      "es": "arquero / guardameta"
+     },
+     {
+      "en": "threw some serious shade",
+      "es": "tiró indirectas duras / criticó fuertemente"
+     },
+     {
+      "en": "stirred the pot",
+      "es": "alborotó el avispero / armó polémica"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué obligó a Mauro Silveira a publicar un video aclaratorio poco después de la rueda de prensa?",
+      "options": [
+       "The club threatened to terminate his contract immediately",
+       "He had an intense physical fight with his head coach",
+       "The massive backlash caused by his outspoken remarks about the president's chopper",
+       "The aviation authorities fined him for violating airport regulations"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "En el texto avanzado, ¿qué modismo se usa para decir que Silveira criticó con dureza lo sucedido?",
+      "options": [
+       "He turned over a new leaf",
+       "He beat around the bush",
+       "He bit the bullet",
+       "He threw some serious shade"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "cacer-a-con-biometr-a-en-el-camp-n-buscan-al-hincha-que-escu",
+   "topic": "Fútbol y deportes",
+   "title_es": "Cacería con biometría en El Campín: buscan al hincha que escupió a Dany Rosero",
+   "intro_es": "¡Qué bochorno tan berraco, mijo! En vez de alentar se ponen de patanes y ahora la Fiscalía les tiene la cámara encima.",
+   "when": "1 dic 2026",
+   "source": "El Tiempo / Blu Radio",
+   "basico": {
+    "text": "Okay, so... I've got some tea for you. A big scandal happened in Bogotá. During a match between Millonarios and América de Cali, defender Dany Rosero received a red card. When Rosero walked to the locker room, an angry fan made racist gestures and spat on him! Today, Millonarios gave biometric videos to the police to identify this guy. Nobody accepts this terrible behavior!",
+    "es": "Bueno, pues... les tengo un chisme. Ocurrió un gran escándalo en Bogotá. Durante un partido entre Millonarios y América de Cali, el defensa Dany Rosero recibió tarjeta roja. Cuando Rosero caminaba al camerino, ¡un hincha furioso hizo gestos racistas y lo escupió! Hoy, Millonarios entregó videos biométricos a la policía para identificar a este tipo. ¡Nadie tolera semejante grosería!",
+    "keywords": [
+     {
+      "en": "scandal",
+      "es": "escándalo"
+     },
+     {
+      "en": "defender",
+      "es": "defensa / zaguero"
+     },
+     {
+      "en": "locker room",
+      "es": "camerino / vestuario"
+     },
+     {
+      "en": "spat",
+      "es": "escupió"
+     },
+     {
+      "en": "behavior",
+      "es": "comportamiento / conducta"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A qué futbolista agredieron con escupitajos y gestos racistas?",
+      "options": [
+       "A local referee",
+       "The goalkeeper",
+       "Dany Rosero",
+       "The head coach"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué entregó el club Millonarios a las autoridades para individualizar al agresor?",
+      "options": [
+       "An autographed soccer jersey",
+       "A handwritten letter of apology",
+       "Free VIP match tickets",
+       "Biometric videos"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... I've got some tea for you about the dark side of football passion. Last Friday at El Campín, Millonarios faced América de Cali in the playoffs. América defender Dany Rosero was sent off with a red card. As he walked toward the tunnel, an aggressive fan in the lower stands spat on him and made sickening racist gestures. The ugly scene was caught live on television cameras and sparked nationwide outrage. Even Bogotá's mayor, Carlos Fernando Galán, demanded punishment. Today, Millonarios announced they handed over key biometric files and eyewitness testimonies to investigators. The league and authorities are now preparing criminal charges against the suspect, who might face a stadium ban and prison time!",
+    "es": "Bueno, pues... les tengo un chisme sobre el lado oscuro de la pasión futbolera. El viernes pasado en El Campín, Millonarios se midió con el América de Cali en los cuadrangulares. El defensa escarlata Dany Rosero fue expulsado con tarjeta roja. Mientras caminaba hacia el túnel, un desadaptado en la platea baja le escupió e hizo repugnantes gestos racistas. La desagradable escena quedó grabada en vivo por las cámaras y desató la furia de todo el país. Hasta el alcalde de Bogotá, Carlos Fernando Galán, exigió castigo ejemplar. Hoy, Millonarios anunció que entregó grabaciones biométricas y testimonios a los investigadores. ¡La Dimayor y la Fiscalía ya alistan cargos penales contra el tipo, que podría ganarse veto de estadios y hasta cárcel!",
+    "keywords": [
+     {
+      "en": "dark side",
+      "es": "lado oscuro"
+     },
+     {
+      "en": "sent off",
+      "es": "expulsado"
+     },
+     {
+      "en": "tunnel",
+      "es": "túnel hacia el camerino"
+     },
+     {
+      "en": "sparked",
+      "es": "desató / provocó"
+     },
+     {
+      "en": "handed over",
+      "es": "entregó"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué momento ocurrió la reprochable agresión contra Dany Rosero?",
+      "options": [
+       "While he was celebrating a goal",
+       "As he walked toward the tunnel after a red card",
+       "During the pre-match national anthem",
+       "After the final press conference concluded"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué mandatario local rechazó enérgicamente los actos de discriminación?",
+      "options": [
+       "Carlos Fernando Galán",
+       "The president of FIFA",
+       "The mayor of Medellín",
+       "The governor of Valle"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... I've got some tea for you, and it involves a shameful episode that has cast a dark shadow over the Liga BetPlay semifinals. During the fiery clash between Millonarios and América de Cali at El Campín stadium, América centre-back Dany Rosero was given his marching orders. As he trudged dejectedly toward the dressing room, an unruly spectator in the lower western stand crossed every line: he hurled vile racist gestures and spat directly at the player. The repulsive incident was broadcast on live television, prompting swift public condemnation from Mayor Carlos Fernando Galán and football governing body Dimayor. On Tuesday, Millonarios officially stepped up to the plate, turning over crucial biometric surveillance data, ticketing records, and eyewitness accounts to the authorities. The local prosecution has now launched an aggressive manhunt to track down the culprit. He is staring down the barrel of severe legal consequences, including hefty fines, a lifetime stadium ban, and potential prison time for hate speech.",
+    "es": "Bueno, pues... les traigo un chisme sobre un vergonzoso episodio que empañó las semifinales de la Liga BetPlay. Durante el picante clásico entre Millonarios y América de Cali en El Campín, al defensa americano Dany Rosero le mostraron el camino a las duchas con una tarjeta roja. Mientras caminaba cabizbajo hacia los vestuarios, un patán en la tribuna occidental baja cruzó todos los límites: lanzó asquerosos gestos racistas y le escupió directo al rostro. El bochornoso acto salió en vivo por televisión, desatando el rechazo tajante del alcalde Carlos Fernando Galán y de la Dimayor. Este martes, Millonarios dio un paso al frente y entregó a las autoridades registros biométricos, datos de boletería y declaraciones de testigos. La Fiscalía inició una intensa cacería para individualizar al agresor, quien ahora tiene encima la soga al cuello con multas millonarias, veto de por vida en estadios y posible cana por delitos de odio.",
+    "keywords": [
+     {
+      "en": "cast a dark shadow",
+      "es": "empañó / arrojó una sombra oscura"
+     },
+     {
+      "en": "marching orders",
+      "es": "expulsión / orden de salir expulsado"
+     },
+     {
+      "en": "trudged dejectedly",
+      "es": "caminó arrastrando los pies / cabizbajo"
+     },
+     {
+      "en": "stepped up to the plate",
+      "es": "dio la cara / asumió la responsabilidad"
+     },
+     {
+      "en": "staring down the barrel",
+      "es": "enfrentando la mira / con la soga al cuello"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "En el nivel avanzado, ¿qué expresión idiomática describe que a Dany Rosero lo expulsaron del terreno?",
+      "options": [
+       "Given his marching orders",
+       "Jumped on the bandwagon",
+       "Threw caution to the wind",
+       "Let sleeping dogs lie"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Cuáles son las posibles sanciones legales a las que se expone el agresor tras la entrega de pruebas biométricas?",
+      "options": [
+       "A minor oral warning from the team's captain",
+       "Compulsory attendance at every home game",
+       "Hefty fines, a stadium ban, and possible prison time",
+       "Being transferred to another city's fan club"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "juntos-otra-vez-be-le-y-su-ex-cara-rodr-guez-pillados-de-ru",
+   "topic": "Música",
+   "title_es": "¿Juntos otra vez? Beéle y su ex Cara Rodríguez pillados de rumba en Medellín",
+   "intro_es": "¡Ay mijitos! El que tenga rabo de paja que no se acerque a la candela, pero estos dos no aprenden y Medellín ardió en puro chisme.",
+   "when": "30 nov 2026",
+   "source": "Colombia.com",
+   "basico": {
+    "text": "Okay, so... I have big tea for you! Colombian singer Beéle had a big concert in Medellín on Saturday. Fans even carried funny signs calling him their favorite cheater! But the real drama happened at the afterparty. People filmed Beéle talking closely with his ex-partner, Cara Rodríguez. Now everybody on social media is asking: did they get back together?",
+    "es": "¡Bueno, bueno... les tengo un chisme grandísimo! El cantante colombiano Beéle tuvo un gran concierto en Medellín el sábado. ¡Los fanáticos incluso llevaron carteles graciosos llamándolo su infiel favorito! Pero el verdadero drama ocurrió en la fiesta posterior. La gente grabó a Beéle hablando muy de cerca con su expareja, Cara Rodríguez. Ahora todo el mundo en redes sociales se pregunta: ¿será que volvieron?",
+    "keywords": [
+     {
+      "en": "concert",
+      "es": "concierto"
+     },
+     {
+      "en": "cheater",
+      "es": "infiel o tramposo"
+     },
+     {
+      "en": "drama",
+      "es": "drama o polémica"
+     },
+     {
+      "en": "filmed",
+      "es": "grabaron o filmaron"
+     },
+     {
+      "en": "get back together",
+      "es": "volver a estar juntos (reconciliarse)"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde fue visto Beéle conversando con su expareja Cara Rodríguez?",
+      "options": [
+       "At an airport terminal",
+       "At the concert's afterparty",
+       "Inside a television studio",
+       "At a radio award ceremony"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué decían los carteles que llevaron algunos fanáticos al concierto?",
+      "options": [
+       "Calling him their favorite cheater",
+       "Demanding a full refund for their tickets",
+       "Asking him to retire from music",
+       "Begging for a free photograph"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... sit down because I have some piping hot tea! Colombian singer Beéle performed at the DAVIarena in Medellín, and fans even brought signs teasing him about his past relationship scandals. But the juiciest part went down after the show. Videos from the VIP afterparty leaked online, showing Beéle chatting very comfortably with his ex-wife, Cara Rodríguez. As you remember, their messy breakup earlier was the biggest internet gossip, full of third-party rumors! Now, fans are totally losing their minds on TikTok and Instagram. Neither confirmed a reconciliation, but seeing them together after so much public drama has everyone wondering if love is getting a second chance or if it is just peaceful parenting.",
+    "es": "Bueno, siéntense porque ¡les traigo un chisme que quema! El cantante colombiano Beéle se presentó en el DAVIarena de Medellín, y los fanáticos hasta llevaron carteles molestándolo por sus pasados escándalos amorosos. Pero lo más jugoso pasó después del show. Se filtraron videos de la fiesta VIP posterior que mostraban a Beéle conversando muy a gusto con su exesposa, Cara Rodríguez. Como recordarán, su caótica ruptura anterior fue el mayor chisme de internet, ¡lleno de rumores de infidelidad! Ahora, los fanáticos están perdiendo la cabeza en TikTok e Instagram. Ninguno confirmó una reconciliación, pero verlos juntos tras tanto show público tiene a todos preguntándose si el amor tendrá una segunda oportunidad o si es solo paternidad responsable y en paz.",
+    "keywords": [
+     {
+      "en": "piping hot tea",
+      "es": "chisme recién salido del horno"
+     },
+     {
+      "en": "leaked online",
+      "es": "se filtró en internet"
+     },
+     {
+      "en": "messy breakup",
+      "es": "ruptura caótica y escandalosa"
+     },
+     {
+      "en": "losing their minds",
+      "es": "volviéndose locos"
+     },
+     {
+      "en": "second chance",
+      "es": "segunda oportunidad"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué recinto de Medellín ofreció Beéle su show antes de la rumba?",
+      "options": [
+       "Movistar Arena",
+       "Atanasio Girardot Stadium",
+       "DAVIarena",
+       "Coliseo MedPlus"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué especulan los usuarios en redes tras la filtración del video?",
+      "options": [
+       "That they signed a business contract",
+       "That they might be giving love a second chance",
+       "That Cara is releasing a reggaeton album",
+       "That they had a physical fight at the club"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... grab your coffee because I've got some explosive tea for you, my people! Just when we thought Colombian singer Beéle had closed the book on his turbulent personal life, Medellín became the backdrop for another juicy chapter. Over the weekend, the urban artist packed the DAVIarena in Sabaneta, where attendees shamelessly held up signs branding him their 'favorite cheater.' But the plot thickened dramatically at the afterparty. Leaked footage circulating across social media captured Beéle cozying up and having an intimate conversation with his ex, Cara Rodríguez, the mother of his two children. Considering their acrimonious split—which famously aired all their dirty laundry in broad daylight—this unexpected reunion sent shockwaves through the fandom. While skeptics argue they were merely playing nice for the sake of effective co-parenting, hopeless romantics are convinced the spark has reignited. Neither camp has officially confirmed a romantic comeback, but the rumor mill is spinning out of control. Talk about keeping everyone guessing, right?",
+    "es": "Bueno... ¡cojan café porque les tengo un chisme explosivo, mi gente! Justo cuando creíamos que el cantante colombiano Beéle había cerrado el capítulo de su turbulenta vida amorosa, Medellín sirvió de escenario para otro jugoso episodio. Durante el fin de semana, el artista urbano llenó el DAVIarena en Sabaneta, donde los asistentes mostraron sin pena pancartas tildándolo de su 'infiel favorito'. Pero la trama se puso color de hormiga en la fiesta posterior. Videos filtrados en redes captaron a Beéle en confianza y teniendo una conversación muy cercana con su ex, Cara Rodríguez, madre de sus dos hijos. Considerando su tormentosa ruptura —donde sacaron los trapitos al sol a plena luz del día—, este inesperado reencuentro sacudió a los fanáticos. Aunque los escépticos sostienen que solo estaban siendo amables por la crianza compartida, los románticos empedernidos juran que la llama revivió. Ninguna de las partes ha confirmado un regreso formal, pero la fábrica de rumores está desatada.",
+    "keywords": [
+     {
+      "en": "closed the book",
+      "es": "cerrar el capítulo / dar vuelta a la página"
+     },
+     {
+      "en": "the plot thickened",
+      "es": "la trama se complicó o se puso más interesante"
+     },
+     {
+      "en": "cozying up",
+      "es": "mostrarse cariñoso o muy cercano con alguien"
+     },
+     {
+      "en": "dirty laundry",
+      "es": "los trapitos al sol / trapos sucios"
+     },
+     {
+      "en": "rumor mill",
+      "es": "la máquina de rumores / fábrica de chismes"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "Según el texto avanzado, ¿por qué causó tanto impacto ver a Beéle y Cara conversando?",
+      "options": [
+       "Because they had an acrimonious split that aired their dirty laundry",
+       "Because Cara was performing as a backup dancer on stage",
+       "Because Beéle announced he was quitting music forever",
+       "Because they announced their wedding date during the concert"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué postura adoptan los escépticos frente al video filtrado?",
+      "options": [
+       "They believe it is an artificial intelligence deepfake video",
+       "They claim Beéle and Cara have already married in secret",
+       "They argue they were just being civil for co-parenting reasons",
+       "They think it was an advertisement for a beverage brand"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "del-odio-al-perreo-aleks-syntek-cant-con-dani-flow-en-pleno",
+   "topic": "Música",
+   "title_es": "Del odio al perreo: Aleks Syntek cantó con Dani Flow en pleno Flow Fest",
+   "intro_es": "¡Cae más rápido un hablador que un cojo! Don Aleks Syntek juró que el reguetón era veneno y mírenlo ahora cantando con el propio Rey del Morbo.",
+   "when": "29 nov 2026",
+   "source": "Infobae",
+   "basico": {
+    "text": "Okay, so... I have funny tea for you! Pop singer Aleks Syntek hated reggaeton for many years. He criticized urban songs all the time. But on Saturday, he surprised everyone at Mexico's biggest reggaeton festival, Flow Fest! Reggaeton star Dani Flow invited Syntek on stage. Syntek sang his classic hit song, Duele el amor. The crowd cheered and sang along in the rain!",
+    "es": "Bueno, bueno... ¡les tengo un chisme muy chistoso! El cantante de pop Aleks Syntek odió el reguetón durante muchísimos años. Criticaba las canciones urbanas todo el tiempo. Pero el sábado sorprendió a todos en el festival de reguetón más grande de México, ¡el Flow Fest! La estrella del reguetón Dani Flow invitó a Syntek a la tarima. Syntek cantó su clásico éxito, Duele el amor. ¡El público aplaudió y coreó bajo la lluvia!",
+    "keywords": [
+     {
+      "en": "hated",
+      "es": "odiaba o detestaba"
+     },
+     {
+      "en": "criticized",
+      "es": "criticó o criticaba"
+     },
+     {
+      "en": "surprised",
+      "es": "sorprendió"
+     },
+     {
+      "en": "crowd",
+      "es": "la multitud o el público"
+     },
+     {
+      "en": "sang along",
+      "es": "coreó o cantó al mismo tiempo"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuál clásico pop cantó Aleks Syntek sobre la tarima del festival?",
+      "options": [
+       "Gasolina",
+       "Duele el amor",
+       "Corazón partío",
+       "Bulería"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Quién invitó a Aleks Syntek a subir al escenario en el Flow Fest?",
+      "options": [
+       "Bad Bunny",
+       "J Balvin",
+       "Dani Flow",
+       "Maluma"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... you will not believe this tea! For years, Mexican pop singer Aleks Syntek attacked reggaeton music, calling it vulgar and harmful. Well, guess what happened this weekend? He walked straight into the lion's den! At the Coca-Cola Flow Fest in Mexico City, Syntek made a shock appearance during Uzielito Mix's set. Even crazier, reggaeton artist Dani Flow introduced Syntek as the king of Mexican pop. Syntek performed his new urban experiment and then belted out his legendary ballad Duele el amor. Fans went wild singing along in the cold rain. After years of brutal online beef, they finally made peace on the ultimate perreo stage.",
+    "es": "Oigan, ¡no van a creerse este chisme! Durante años, el cantante de pop mexicano Aleks Syntek atacó la música de reguetón, calificándola de vulgar y nociva. Pues adivinen qué pasó este fin de semana: ¡se metió derechito a la boca del lobo! En el Coca-Cola Flow Fest de la Ciudad de México, Syntek hizo una aparición sorpresa durante el show de Uzielito Mix. Y lo más loco: el reguetonero Dani Flow presentó a Syntek como el rey del pop mexicano. Syntek cantó su nuevo experimento urbano y luego se despachó con su legendaria balada Duele el amor. Los fanáticos enloquecieron cantando bajo la lluvia fría. Tras años de peleas brutales en redes, por fin hicieron las paces en el templo del perreo.",
+    "keywords": [
+     {
+      "en": "believe",
+      "es": "creer"
+     },
+     {
+      "en": "lion's den",
+      "es": "la boca del lobo (la guarida del león)"
+     },
+     {
+      "en": "shock appearance",
+      "es": "aparición impactante o sorpresiva"
+     },
+     {
+      "en": "belted out",
+      "es": "cantó con toda la fuerza / entonó a todo pulmón"
+     },
+     {
+      "en": "made peace",
+      "es": "hicieron las paces"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cómo presentó Dani Flow a Aleks Syntek frente al público urbano?",
+      "options": [
+       "As the new king of trap",
+       "As his worst enemy in music",
+       "As an undercover music critic",
+       "As the king of Mexican pop"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Por qué resultó tan contradictoria la presencia de Syntek en el evento?",
+      "options": [
+       "Because he had spent years criticizing and attacking reggaeton",
+       "Because he had announced his retirement twenty years ago",
+       "Because he cannot sing live in front of big audiences",
+       "Because he had never visited Mexico City before"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... brace yourselves because I've got some unbelievable tea that will make your jaw drop! For nearly a decade, Mexican pop veteran Aleks Syntek was public enemy number one for urban music lovers, constantly lambasting reggaeton lyrics and clashing publicly with genre icons. Yet, hell seemingly froze over this past weekend at the Coca-Cola Flow Fest in Mexico City. In the ultimate plot twist, Syntek took the stage alongside none other than Dani Flow, famously known as the 'King of Morbo.' Dani Flow graciously hailed Syntek as the monarch of Mexican pop before they teamed up during producer Uzielito Mix's set. Despite the freezing rain, the massive festival crowd erupted in nostalgic euphoria when Syntek launched into his pop anthem 'Duele el amor.' After exchanging ferocious barbs on social media for months, this unexpected truce shows that in the music industry, yesterday's sworn enemies can effortlessly turn into tomorrow's headlining collaborators. Talk about swallowing your pride in front of thousands!",
+    "es": "Bueno, ¡prepárense porque les traigo un chisme de no creer que los va a dejar boquiabiertos! Por casi una década, el veterano del pop mexicano Aleks Syntek fue el enemigo público número uno de los amantes de la música urbana, criticando duramente las letras de reguetón y chocando de frente con íconos del género. Sin embargo, parece que cayó nieve en el infierno este fin de semana en el Coca-Cola Flow Fest de Ciudad de México. En el giro de tuerca definitivo, Syntek subió a la tarima junto a nadie más que Dani Flow, conocido popularmente como el 'Rey del Morbo'. Dani Flow presentó cortésmente a Syntek como el monarca del pop mexicano antes de unirse durante el set del productor Uzielito Mix. Pese a la lluvia helada, la multitud vibró en euforia nostálgica cuando Syntek entonó su himno pop 'Duele el amor'. Tras lanzarse pullas feroces en redes durante meses, esta insólita tregua demuestra que, en la música, los enemigos jurados de ayer se convierten fácilmente en los colaboradores estelares de mañana. ¡Eso sí es tragarse el orgullo ante miles de almas!",
+    "keywords": [
+     {
+      "en": "jaw drop",
+      "es": "dejar con la boca abierta (boquiabierto)"
+     },
+     {
+      "en": "lambasting",
+      "es": "fustigar o criticar severamente"
+     },
+     {
+      "en": "hell seemingly froze over",
+      "es": "ocurrió algo casi imposible (el infierno se congeló)"
+     },
+     {
+      "en": "plot twist",
+      "es": "giro inesperado de la trama"
+     },
+     {
+      "en": "swallowing your pride",
+      "es": "tragarse el orgullo"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué frase idiomática usa el Profe Arepa para indicar que ocurrió algo prácticamente imposible?",
+      "options": [
+       "Hell seemingly froze over",
+       "Swallowing your pride",
+       "Exchanging ferocious barbs",
+       "Taking the stage"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Durante el set de cuál productor musical ocurrió la colaboración en el festival?",
+      "options": [
+       "Bizarrap",
+       "Uzielito Mix",
+       "Tainy",
+       "Metro Boomin"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "brujer-a-y-fracaso-la-nueva-pel-cula-de-200-millones-de-disn",
+   "topic": "Series y cine",
+   "title_es": "Brujería y fracaso: la nueva película de 200 millones de Disney se estrella en taquilla",
+   "intro_es": "¡Ay mis amores, al ratón Mickey le echaron brujería brava este puente festivo y esa millonada se esfumó como por arte de magia!",
+   "when": "30 nov 2026",
+   "source": "Variety / A.V. Club",
+   "basico": {
+    "text": "Okay, so I have some tea for you! Disney spent 200 million dollars on a new animated movie called Hexed. Hailee Steinfeld and Rashida Jones are the voices. But oh boy, nobody went to see it! It made only 32 million dollars this weekend. Instead, people ran to watch the new Hunger Games movie. What a total disaster for Mickey Mouse!",
+    "es": "¡Bueno, tengo un chisme para ti! Disney gastó 200 millones de dólares en una nueva película animada llamada Hexed. Hailee Steinfeld y Rashida Jones hacen las voces. ¡Pero ay Dios, nadie fue a verla! Hizo solo 32 millones de dólares este fin de semana. En su lugar, la gente corrió a ver la nueva película de Los Juegos del Hambre. ¡Qué desastre total para el ratón Mickey!",
+    "keywords": [
+     {
+      "en": "tea",
+      "es": "chisme"
+     },
+     {
+      "en": "spent",
+      "es": "gastó"
+     },
+     {
+      "en": "animated movie",
+      "es": "película animada"
+     },
+     {
+      "en": "voices",
+      "es": "voces"
+     },
+     {
+      "en": "disaster",
+      "es": "desastre"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuánto dinero le costó a Disney hacer la película Hexed?",
+      "options": [
+       "32 million dollars",
+       "200 million dollars",
+       "57 million dollars",
+       "83 million dollars"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué película prefirió ver la gente en las salas de cine?",
+      "options": [
+       "A new Mickey Mouse film",
+       "A comedy with Rashida Jones",
+       "The new Hunger Games movie",
+       "An animated project by Pixar"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Listen up, my people, because Disney executives are crying into their cereal right now. They just released their huge original animated film, Hexed, featuring voices from Hailee Steinfeld and Rashida Jones. The studio poured 200 million dollars into production, expecting a massive Thanksgiving hit. Instead, the movie completely crashed at the box office, earning an embarrassing 32 million dollars domestically over five days. Meanwhile, The Hunger Games: Sunrise on the Reaping absolutely destroyed the competition, grabbing over 83 million dollars during the same holiday window. Industry experts are already calling Hexed one of the biggest box office flops of the year. It turns out audiences only want sequels nowadays, and Disney's magic spell totally backfired!",
+    "es": "Escuchen, mi gente, porque los ejecutivos de Disney están llorando sobre el cereal ahora mismo. Acaban de estrenar su enorme película animada original, Hexed, con las voces de Hailee Steinfeld y Rashida Jones. El estudio le metió 200 millones de dólares a la producción esperando un taquillazo para Acción de Gracias. En cambio, la película se estrelló completamente en taquilla, recaudando unos vergonzosos 32 millones de dólares a nivel local en cinco días. Mientras tanto, Los Juegos del Hambre destruyó a la competencia recogiendo más de 83 millones de dólares en el mismo festivo. ¡Los expertos ya llaman a Hexed uno de los mayores fracasos del año!",
+    "keywords": [
+     {
+      "en": "poured",
+      "es": "invirtió / metió a chorros"
+     },
+     {
+      "en": "crashed",
+      "es": "se estrelló"
+     },
+     {
+      "en": "box office flops",
+      "es": "fracasos de taquilla"
+     },
+     {
+      "en": "destroyed the competition",
+      "es": "destruyó a la competencia"
+     },
+     {
+      "en": "backfired",
+      "es": "salió el tiro por la culata"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué el resultado de Hexed es considerado vergonzoso en Hollywood?",
+      "options": [
+       "Solo recaudó 32 millones tras haber costado 200 millones",
+       "No contrataron actrices reconocidas para los roles protagónicos",
+       "La película fue retirada de los cines antes de su estreno oficial",
+       "Sufrió problemas técnicos en todas las proyecciones digitales"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "Según el chisme, ¿qué parece preferir la gente hoy en día en las salas de cine?",
+      "options": [
+       "Comedias independientes de bajo presupuesto",
+       "Proyectos de animación sin actores de voz famosos",
+       "Secuelas de franquicias ya conocidas",
+       "Documentales sobre la naturaleza y el medio ambiente"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Gather round, mis parceros, because the mighty house of mouse just fell flat on its face! Disney thought it had Thanksgiving in the bag with Hexed, a brand-new animated spectacle starring Hailee Steinfeld and Rashida Jones. With a jaw-dropping production budget of two hundred million dollars, executives banked on pulling in families by the truckload. Well, talk about a rude awakening: the movie bombed horribly, scrounging up a pitiful thirty-two million dollars over the five-day holiday frame. To add insult to injury, Lionsgate's The Hunger Games: Sunrise on the Reaping wiped the floor with it, effortlessly raking in over eighty-three million dollars and crossing four hundred million globally. The buzz on Hollywood Boulevard is brutally clear: audiences simply refuse to shell out thirty bucks for original intellectual property when they can just wait for streaming. While Disney strikes gold with nostalgic sequels like Inside Out or Zootopia, dropping massive stacks of cash on untested original ideas has officially become their biggest financial nightmare. Heads are definitely going to roll in the executive suites!",
+    "es": "¡Reúnanse, mis parceros, porque la poderosa casa del ratón acaba de caerse de jeta! Disney juraba que tenía Acción de Gracias en el bolsillo con Hexed, un espectáculo animado con Hailee Steinfeld y Rashida Jones. Con un presupuesto de doscientos millones de dólares, los ejecutivos contaban con llenar salas familiares a montones. Tremendo golpe de realidad: la película fracasó estrepitosamente, arañando unos miserables treinta y dos millones en el puente festivo. Para colmo, Los Juegos del Hambre le barrió el piso, recaudando más de ochenta y tres millones. El rumor en Hollywood es contundente: el público no suelta plata por historias originales cuando puede esperar a verlas en streaming. ¡Van a rodar cabezas entre los directivos!",
+    "keywords": [
+     {
+      "en": "fell flat on its face",
+      "es": "se cayó de jeta / fracasó estrepitosamente"
+     },
+     {
+      "en": "in the bag",
+      "es": "en el bolsillo / asegurado"
+     },
+     {
+      "en": "rude awakening",
+      "es": "golpe de realidad / despertar amargo"
+     },
+     {
+      "en": "wiped the floor with it",
+      "es": "le barrió el piso / la superó con creces"
+     },
+     {
+      "en": "shell out",
+      "es": "soltar la plata / aflojar el bolsillo"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A qué dilema comercial se enfrenta Disney según el comentario del Profe Arepa?",
+      "options": [
+       "El público prefiere ver documentales históricos en cine",
+       "La audiencia no quiere pagar boletas caras por ideas originales si puede esperar al streaming",
+       "Los cines independientes boicotearon el estreno de películas animadas",
+       "Las actrices principales exigieron comisiones sobre la taquilla internacional"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué significa la expresión 'heads are definitely going to roll'?",
+      "options": [
+       "Que habrá despidos y consecuencias severas para los directivos",
+       "Que van a cambiar el elenco para una segunda parte inmediata",
+       "Que los animadores renunciaron en protesta masiva",
+       "Que la compañía cerrará su división de animación tradicional"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "guerra-de-navidad-los-cines-arden-contra-netflix-por-la-nuev",
+   "topic": "Series y cine",
+   "title_es": "Guerra de Navidad: Los cines arden contra Netflix por la nueva película de Brad Pitt",
+   "intro_es": "¡Agárrense de la silla, mis parceros, porque los dueños de los teatros le están mentando la madre a Netflix por culpa del mismísimo Brad Pitt!",
+   "when": "01 dic 2026",
+   "source": "Los Angeles Times / Variety",
+   "basico": {
+    "text": "Okay, so here is some crazy Hollywood drama! Netflix spent big money on a new Brad Pitt movie. It is called The Further Mis-Adventures of Cliff Booth. David Fincher directed it and Quentin Tarantino wrote it! But cinema owners are very angry. Why? Because the movie will only stay in theaters for two weeks before streaming on Netflix!",
+    "es": "¡Bueno, aquí hay un drama loco de Hollywood! Netflix gastó un dineral en una nueva película de Brad Pitt. Se llama The Further Mis-Adventures of Cliff Booth. ¡David Fincher la dirigió y Quentin Tarantino la escribió! Pero los dueños de los cines están muy furiosos. ¿Por qué? ¡Porque la película solo estará en cines por dos semanas antes de emitirse en Netflix!",
+    "keywords": [
+     {
+      "en": "crazy",
+      "es": "loco / increíble"
+     },
+     {
+      "en": "spent",
+      "es": "gastó"
+     },
+     {
+      "en": "directed",
+      "es": "dirigió"
+     },
+     {
+      "en": "cinema owners",
+      "es": "dueños de salas de cine"
+     },
+     {
+      "en": "angry",
+      "es": "enojados / furiosos"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Quién escribió el guion de esta nueva película protagonizada por Brad Pitt?",
+      "options": [
+       "David Fincher",
+       "Martin Scorsese",
+       "Quentin Tarantino",
+       "Christopher Nolan"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Por qué están indignados los dueños de los cines con Netflix?",
+      "options": [
+       "Porque la película no cuenta con doblaje oficial",
+       "Porque la cinta solo estará dos semanas en cartelera antes de ir a streaming",
+       "Porque las boletas de cine serán gratuitas para suscriptores",
+       "Porque cancelaron el estreno a nivel mundial sin previo aviso"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Hold on to your seats, folks, because the war between streaming platforms and traditional cinemas is burning hot! Brad Pitt is officially back as Cliff Booth in a brand-new crime comedy directed by David Fincher and written by Quentin Tarantino. Sounds like absolute cinematic gold, right? Well, Netflix financed the entire project. But here is the juicy controversy: theater owners are completely furious. Variety revealed that the film will only play in IMAX theaters for two short weeks before premiering worldwide on Netflix on December 23. Movie theater chains were desperate for a full, wide theatrical run during Christmas, but Netflix refuses to budge. The red giant wants all those holiday subscribers for itself!",
+    "es": "¡Agárrense de la silla, mi gente, porque la guerra entre las plataformas de streaming y los cines tradicionales está al rojo vivo! Brad Pitt regresó oficialmente como Cliff Booth en una comedia criminal dirigida por David Fincher y escrita por Quentin Tarantino. Suena a joya cinematográfica pura, ¿cierto? Pues bien, Netflix financió todo el proyecto. Pero aquí está la controversia jugosa: los dueños de los cines están furiosos. Variety reveló que la película solo se proyectará en salas IMAX por dos cortas semanas antes de estrenarse a nivel mundial en Netflix el 23 de diciembre. Las cadenas querían un estreno amplio navideño, ¡pero Netflix se niega a dar el brazo a torcer!",
+    "keywords": [
+     {
+      "en": "burning hot",
+      "es": "al rojo vivo"
+     },
+     {
+      "en": "juicy controversy",
+      "es": "controversia jugosa"
+     },
+     {
+      "en": "theater owners",
+      "es": "dueños de cines"
+     },
+     {
+      "en": "wide theatrical run",
+      "es": "estreno comercial amplio en salas"
+     },
+     {
+      "en": "refuses to budge",
+      "es": "se niega a dar el brazo a torcer"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué fecha llegará la película al catálogo global de Netflix?",
+      "options": [
+       "El 30 de noviembre",
+       "El 23 de diciembre",
+       "El 15 de enero",
+       "El 25 de diciembre"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué reclaman las grandes cadenas de exhibición cinematográfica?",
+      "options": [
+       "Querían un estreno tradicional completo en salas en lugar de una ventana de apenas dos semanas",
+       "Exigen que David Fincher filme nuevas escenas exclusivas para salas convencionales",
+       "Pedían que Quentin Tarantino actuara en un papel de reparto para atraer taquilla",
+       "Reclamaban que la suscripción de streaming fuera cancelada en diciembre"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Grab your popcorn and listen closely, because Hollywood's biggest titans are at each other's throats again! Imagine pairing David Fincher's meticulous direction with Quentin Tarantino's razor-sharp script and Brad Pitt reprising his Oscar-winning role as Cliff Booth. Sounds like a bona fide box office juggernaut, doesn't it? Well, Netflix bankrolled the big-budget spin-off, titled The Further Mis-Adventures of Cliff Booth, but theater owners are seeing red. Cinema chains were practically begging for a conventional worldwide theatrical release. Instead, Netflix gave them the cold shoulder, restricting its big-screen run to a stingy two-week IMAX stint before dropping it on streaming on December 23. Theater executives are crying foul, claiming that hoarding such a surefire crowd-pleaser on home screens leaves movie theaters completely high and dry right before the holidays. But can you really blame Netflix? The streaming giant did not invest over a hundred million dollars just to help traditional cinemas make bank. They want all those subscribers glued to their couch with a bowl of natilla on Christmas Eve!",
+    "es": "¡Agarren crispetas y escuchen bien, porque los pesos pesados de Hollywood se están sacando los ojos otra vez! Imagínense juntar la dirección milimétrica de David Fincher, el guion afilado de Quentin Tarantino y a Brad Pitt repitiendo su papel de Cliff Booth. Pinta para ser un taquillazo indiscutible, ¿verdad? Pues Netflix financió este proyecto multimillonario, pero los dueños de los cines echan chispas. Las cadenas suplicaban por un estreno formal en cartelera mundial. En cambio, Netflix les dio la espalda, restringiendo su paso por cines a un tacaño ciclo de dos semanas en IMAX antes de tirarla a streaming el 23 de diciembre. Los exhibidores pegan el grito en el cielo, quejándose de que acaparar semejante éxito los deja con los crespos hechos en plena temporada navideña. ¿Pero quién culpa a Netflix? No invirtieron más de cien millones para enriquecer a las salas viejas. ¡Quieren a millones pegados al sillón comiendo natilla en Nochebuena!",
+    "keywords": [
+     {
+      "en": "at each other's throats",
+      "es": "agarrados de las mechas / en guerra"
+     },
+     {
+      "en": "seeing red",
+      "es": "furiosos / echando chispas"
+     },
+     {
+      "en": "gave them the cold shoulder",
+      "es": "les dio la espalda / los ignoró"
+     },
+     {
+      "en": "crying foul",
+      "es": "pegando el grito en el cielo / protestando indignados"
+     },
+     {
+      "en": "high and dry",
+      "es": "con los crespos hechos / desamparados"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué los ejecutivos de los cines están 'seeing red' contra la plataforma?",
+      "options": [
+       "Porque la película fue calificada exclusivamente para mayores de 25 años",
+       "Porque Netflix limitó su paso por salas a solo dos semanas en IMAX para privilegiar su plataforma",
+       "Porque el estudio vendió los derechos a otra cadena televisiva extranjera",
+       "Porque David Fincher prohibió la venta de palomitas de maíz durante las funciones"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué significa el modismo 'high and dry' en el contexto del relato?",
+      "options": [
+       "Dejados en el abandono y sin los beneficios esperados",
+       "Ubicados en salas con aire acondicionado a máxima potencia",
+       "Con un éxito descomunal que sobrepasó cualquier pronóstico financiero",
+       "En una celebración desmedida llena de tragos y comida navideña"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "bob-esponja-de-gira-el-tremendo-fail-de-moda-de-harry-style",
+   "topic": "Noticias del mundo",
+   "title_es": "¿Bob Esponja de gira? El tremendo 'fail' de moda de Harry Styles",
+   "intro_es": "¡Mijo, uno pagando boletas millonarias para que Harry Styles salga vestido idéntico al mismísimo Bob Esponja en pantaloncitos!",
+   "when": "01 dic 2026",
+   "source": "iHeart / KIIS-FM",
+   "basico": {
+    "text": "Okay, so... I've got some tea for you! Harry Styles had a concert in Melbourne, Australia. He walked on stage in a very weird outfit. He wore a yellow shirt, brown shorts, and a red tie. Suddenly, a fan shouted, 'You look like SpongeBob!' Harry looked at his clothes and laughed. He told the crowd, 'I can't unsee it! It is an absolute disaster!'",
+    "es": "¡Bueno, bueno... te tengo un chisme! Harry Styles tuvo un concierto en Melbourne, Australia. Salió al escenario con un atuendo muy raro. Llevaba una camisa amarilla, pantalones cortos cafés y una corbata roja. De repente, un fan gritó: '¡Te ves como Bob Esponja!' Harry se miró la ropa y se rio. Le dijo al público: '¡Ya no puedo dejar de verlo! ¡Es un desastre absoluto!'",
+    "keywords": [
+     {
+      "en": "outfit",
+      "es": "conjunto de ropa / atuendo"
+     },
+     {
+      "en": "shouted",
+      "es": "gritó"
+     },
+     {
+      "en": "crowd",
+      "es": "multitud / público"
+     },
+     {
+      "en": "unsee",
+      "es": "borrar de la mente / 'desver'"
+     },
+     {
+      "en": "disaster",
+      "es": "desastre"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué ciudad ocurrió este momento viral durante el concierto de Harry Styles?",
+      "options": [
+       "Melbourne",
+       "London",
+       "New York",
+       "Sydney"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Con qué personaje animado comparó el fan a Harry Styles?",
+      "options": [
+       "Mickey Mouse",
+       "SpongeBob",
+       "Homer Simpson",
+       "Patrick Star"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... sit down because this fashion fail is pure gold. Pop superstar Harry Styles was performing at Marvel Stadium in Melbourne during his tour. Everything seemed totally normal until a fan in the crowd screamed something hilarious: 'You look like SpongeBob!' Harry stopped the show and looked down at what he was wearing. Believe it or not, he had on a yellow buttoned shirt, brown shorts, a red tie, white crew socks, and black shoes. He literally copied SpongeBob SquarePants without realizing it! Harry started laughing and admitted to the entire audience, 'I can't unsee it now! It's an absolute disaster!' The clip blew up immediately on TikTok.",
+    "es": "Bueno, siéntate porque esta metida de pata de la moda vale oro. La superestrella del pop Harry Styles se estaba presentando en el Marvel Stadium de Melbourne durante su gira. Todo parecía totalmente normal hasta que un fan entre el público gritó algo chistosísimo: '¡Te ves como Bob Esponja!' Harry detuvo el show y miró hacia abajo lo que llevaba puesto. Créanlo o no, tenía puesta una camisa abotonada amarilla, bermudas cafés, corbata roja, medias blancas largas y zapatos negros. ¡Literalmente copió a Bob Esponja sin darse cuenta! Harry se echó a reír y le admitió a toda la audiencia: '¡Ya no puedo dejar de verlo! ¡Es un desastre absoluto!' El video explotó de inmediato en TikTok.",
+    "keywords": [
+     {
+      "en": "fashion fail",
+      "es": "metida de pata de la moda"
+     },
+     {
+      "en": "buttoned shirt",
+      "es": "camisa abotonada"
+     },
+     {
+      "en": "crew socks",
+      "es": "medias de caña media / calcetines clásicos"
+     },
+     {
+      "en": "realizing",
+      "es": "dándose cuenta"
+     },
+     {
+      "en": "blew up",
+      "es": "se volvió viral / explotó"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué prenda NO formaba parte de la vestimenta de Harry?",
+      "options": [
+       "A red tie",
+       "A green jacket",
+       "Brown shorts",
+       "White crew socks"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cómo reaccionó Harry cuando el fan le gritó desde el público?",
+      "options": [
+       "He got offended and left",
+       "He pretended not to hear anything",
+       "He laughed and called it an absolute disaster",
+       "He immediately ordered new clothes"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... buckle up, because the internet is having a field day with Harry Styles' latest sartorial choice! The pop sensation took the stage at Marvel Stadium in Melbourne for his 'Together, Together Tour,' rocking what he probably thought was an avant-garde ensemble. However, an eagle-eyed concertgoer completely burst his bubble by heckling him from the pit: 'You look like SpongeBob!' When Harry glanced down, the uncanny resemblance hit him like a ton of bricks. He was genuinely sporting a crisp yellow button-up shirt, high-waisted brown shorts, a bright red tie, pulled-up white socks, and chunky black dress shoes. It was practically a carbon copy of Fondo de Bikini's most famous resident! Instead of brushing it off, the singer leaned right into the mockery, telling the screaming arena, 'Well, I can't unsee it now... it's an absolute disaster!' The uproarious interaction went viral within minutes, sparking an avalanche of side-by-side memes. Talk about an inadvertent fashion nightmare turning into top-tier internet comedy!",
+    "es": "¡Abróchense los cinturones, porque internet se está dando un banquete con la última elección de vestuario de Harry Styles! La sensación del pop subió al escenario del Marvel Stadium en Melbourne en su gira, luciendo lo que probablemente pensó que era un conjunto vanguardista. Sin embargo, un asistente con ojo de águila le pinchó el globo por completo gritándole desde la platea: '¡Te ves como Bob Esponja!' Cuando Harry bajó la mirada, el asombroso parecido le cayó como un baldado de agua fría. Llevaba impecablemente puesta una camisa abotonada amarilla, bermudas cafés de tiro alto, corbata roja brillante, medias blancas subidas y zapatos negros de vestir. ¡Era prácticamente una copia idéntica del habitante más célebre de Fondo de Bikini! En lugar de ignorarlo, el cantante le siguió la cuerda a la burla y le dijo al estadio: 'Bueno, ya no puedo dejar de verlo... ¡es un desastre absoluto!' La desternillante interacción se viralizó en minutos desatando una avalancha de memes comparativos.",
+    "keywords": [
+     {
+      "en": "sartorial",
+      "es": "relativo a la moda o vestimenta"
+     },
+     {
+      "en": "burst his bubble",
+      "es": "pincharle el globo / bajarlo de la nube"
+     },
+     {
+      "en": "uncanny resemblance",
+      "es": "parecido asombroso / idéntico"
+     },
+     {
+      "en": "carbon copy",
+      "es": "copia idéntica / calco"
+     },
+     {
+      "en": "leaned right into",
+      "es": "le siguió la corriente a / abrazó con humor"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué modismo en el texto describe el momento de impacto en el que Harry notó el parecido de su ropa?",
+      "options": [
+       "A field day",
+       "Hit him like a ton of bricks",
+       "Carbon copy",
+       "Sartorial choice"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué consecuencia inmediata tuvo el comentario viral en las redes sociales?",
+      "options": [
+       "An avalanche of side-by-side memes",
+       "A lawsuit from the animation studio",
+       "A complete redesign of his album cover",
+       "A feud between Harry and his stylist"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "romance-secreto-el-enredo-entre-miranda-cosgrove-y-awkwafin",
+   "topic": "Noticias del mundo",
+   "title_es": "¿Romance secreto? El enredo entre Miranda Cosgrove y Awkwafina que prendió las redes",
+   "intro_es": "¡Ay virgen santa, la gente en Twitter no perdona una foto junta porque ya le inventan a uno matrimonio secreto y hasta luna de miel!",
+   "when": "30 nov 2026",
+   "source": "Parade / Indiatimes",
+   "basico": {
+    "text": "Okay, so... I've got some wild tea for you! The internet started a huge rumor about Miranda Cosgrove and Awkwafina. People online said the two actresses were secretly dating. But comedian Whitney Cummings made a funny video to stop the gossip. She joked that if Miranda liked women, she would marry Whitney first. She also called the people spreading rumors pigs.",
+    "es": "¡Bueno, bueno... te tengo tremendo chisme! En internet empezó un rumor gigante sobre Miranda Cosgrove y Awkwafina. La gente en redes decía que las dos actrices estaban saliendo en secreto. Pero la comediante Whitney Cummings hizo un video gracioso para frenar el chisme. Bromeó diciendo que si a Miranda le gustaran las mujeres, se casaría primero con Whitney. También llamó cerdos a los que regaban los rumores.",
+    "keywords": [
+     {
+      "en": "rumor",
+      "es": "rumor / chisme"
+     },
+     {
+      "en": "secretly",
+      "es": "en secreto"
+     },
+     {
+      "en": "dating",
+      "es": "saliendo en plan romántico"
+     },
+     {
+      "en": "gossip",
+      "es": "chisme / chismorreo"
+     },
+     {
+      "en": "spreading",
+      "es": "difundiendo / regando"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué rumor empezó a circular en redes sobre Miranda Cosgrove y Awkwafina?",
+      "options": [
+       "That they hated each other",
+       "That they were secretly dating",
+       "That they were starring in a new show",
+       "That they bought a house together"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Quién intervino públicamente con un video para desmentir la especulación?",
+      "options": [
+       "Whitney Cummings",
+       "Jon M. Chu",
+       "Harry Shum Jr.",
+       "Emma Stone"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... here is some hilarious Hollywood gossip for your afternoon. A crazy rumor exploded online claiming that 'iCarly' star Miranda Cosgrove was secretly dating actress Awkwafina. The gossip started after an anonymous post went viral, and fans found old red-carpet pictures of them hanging out together. The internet went crazy thinking they were engaged! However, comedian Whitney Cummings quickly stepped in to shut down the madness. She posted a TikTok video alongside Miranda, joking that if the actress were ever getting married to a woman, Whitney would be the lucky bride. She also bluntly called the gossipers 'pigs,' which immediately caused another wave of memes online.",
+    "es": "Bueno, aquí va un chisme de Hollywood de lo más chistoso para la tarde. Un rumor loquísimo estalló en redes asegurando que la estrella de 'iCarly', Miranda Cosgrove, estaba saliendo en secreto con la actriz Awkwafina. El chisme comenzó tras viralizarse una publicación anónima, y los fanáticos encontraron fotos viejas de alfombra roja donde aparecían pasando el rato juntas. ¡Todo el mundo enloqueció creyendo que estaban comprometidas! Sin embargo, la comediante Whitney Cummings intervino de una para frenar la locura. Publicó un video de TikTok junto a Miranda, bromeando con que si la actriz alguna vez se fuera a casar con una mujer, Whitney sería la afortunada novia. También llamó 'cerdos' sin rodeos a los chismosos, desatando de inmediato otra ola de memes.",
+    "keywords": [
+     {
+      "en": "hanging out",
+      "es": "pasando el rato / parchando"
+     },
+     {
+      "en": "engaged",
+      "es": "comprometidas para casarse"
+     },
+     {
+      "en": "stepped in",
+      "es": "intervino / metió la mano"
+     },
+     {
+      "en": "shut down",
+      "es": "frenar / desmentir tajantemente"
+     },
+     {
+      "en": "bluntly",
+      "es": "sin rodeos / tajantemente"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué creyeron algunos usuarios que Miranda y Awkwafina estaban saliendo?",
+      "options": [
+       "Because of an anonymous post and old public photos together",
+       "Because they announced their wedding in a magazine",
+       "Because Awkwafina dedicated a song to Miranda",
+       "Because they moved to New York together"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué palabra desató críticas y memes cuando Whitney Cummings defendió a su amiga?",
+      "options": [
+       "Fools",
+       "Clowns",
+       "Pigs",
+       "Liars"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... grab your popcorn, because Hollywood rumor mills have officially lost their minds this week! Social media went into total overdrive when an anonymous blind item alleged that a former child star was secretly engaged to a woman. Internet sleuths instantly connected the vague clues to Miranda Cosgrove and Awkwafina, unearthing old photos of them attending red-carpet events and television tapings together. Before the speculation could spiral completely out of hand, comedian Whitney Cummings decided to jump into the fray to set the record straight. She posted a tongue-in-cheek TikTok video featuring Cosgrove, quipping that if the Nickelodeon icon were ever to tie the knot with a woman, she would definitely be the one walking down the aisle with her. Whitney also ruffled a few feathers by candidly branding gossipmongers as 'pigs,' inadvertently triggering a whole new wave of online discourse. Leave it to the internet to turn casual friendship into a full-blown romantic saga overnight!",
+    "es": "¡Preparen las crispetas, porque los molinos de chismes de Hollywood perdieron la cabeza esta semana! Las redes sociales entraron en frenesí total cuando un chisme a ciegas anónimo afirmó que una exestrella infantil estaba secretamente comprometida con una mujer. Los detectives cibernéticos asociaron al instante las pistas difusas con Miranda Cosgrove y Awkwafina, desempolvando fotos antiguas de ambas en alfombras rojas y grabaciones de televisión. Antes de que la especulación se saliera de control, la comediante Whitney Cummings decidió meterse al ruedo para aclarar las cosas. Publicó un video sarcástico en TikTok junto a Cosgrove, bromeando con que si el ícono de Nickelodeon alguna vez contrajera matrimonio con una mujer, sin duda sería ella quien iría al altar a su lado. Whitney también levantó ampollas al calificar abiertamente a los chismosos de 'cerdos', provocando sin querer una nueva oleada de debates virtuales. ¡Solo internet convierte una simple amistad en una novela romántica de la noche a la mañana!",
+    "keywords": [
+     {
+      "en": "lost their minds",
+      "es": "perdieron la cabeza / enloquecieron"
+     },
+     {
+      "en": "blind item",
+      "es": "chisme de farándula sin nombres propios"
+     },
+     {
+      "en": "jump into the fray",
+      "es": "saltar al ruedo / meterse en la disputa"
+     },
+     {
+      "en": "tie the knot",
+      "es": "casarse / dar el sí"
+     },
+     {
+      "en": "ruffled a few feathers",
+      "es": "levantó ampollas / incomodó a varios"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué expresión en inglés se usó en el texto para referirse a contraer matrimonio?",
+      "options": [
+       "Jump into the fray",
+       "Set the record straight",
+       "Tie the knot",
+       "Turn casual friendship"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué desató originalmente la teoría sobre el compromiso de las dos actrices?",
+      "options": [
+       "A viral TikTok live from Awkwafina",
+       "An official press release from their agency",
+       "A paparazzi video at an airport",
+       "An anonymous blind item circulating online"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  }
+ ]
+}
