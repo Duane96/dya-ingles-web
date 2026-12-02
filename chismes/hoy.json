@@ -1,7 +1,2302 @@
 {
- "generated": "2026-12-01T19:51-05:00",
+ "generated": "2026-12-01T19:59-05:00",
  "model": "gemini-flash-latest",
  "items": [
+  {
+   "id": "amor-destapado-llane-y-tuti-vargas-confirman-su-romance-tra",
+   "topic": "Farándula",
+   "title_es": "¡Amor destapado! Llane y Tuti Vargas confirman su romance tras viaje secreto",
+   "intro_es": "¡Ay, mi gente, guarden el babero porque estos dos ya no se esconden más detrás de las historias de Instagram!",
+   "when": "30 nov 2026",
+   "source": "El Universal",
+   "basico": {
+    "text": "Singer Llane and influencer Tuti Vargas are officially in love! People suspected their romance for weeks. Now, they shared romantic photos together on Instagram from a private trip. Fans are talking non-stop about this new celebrity couple.",
+    "es": "¡El cantante Llane y la influenciadora Tuti Vargas están oficialmente enamorados! La gente sospechaba de su romance desde hacía semanas. Ahora, compartieron fotos románticas juntos en Instagram de un viaje privado. Los fanáticos no paran de hablar de esta nueva pareja de famosos.",
+    "keywords": [
+     {
+      "en": "singer",
+      "es": "cantante"
+     },
+     {
+      "en": "in love",
+      "es": "enamorado(a)"
+     },
+     {
+      "en": "suspected",
+      "es": "sospechaban"
+     },
+     {
+      "en": "private trip",
+      "es": "viaje privado"
+     },
+     {
+      "en": "couple",
+      "es": "pareja"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde confirmaron su relación amorosa?",
+      "options": [
+       "On television",
+       "On Instagram",
+       "In a magazine interview",
+       "On a radio podcast"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Quiénes son los protagonistas de este romance?",
+      "options": [
+       "Llane and Tuti Vargas",
+       "Jessi Uribe and Sandra Barrios",
+       "Beéle and Cara Rodríguez",
+       "Feid and Karol G"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "The cat is finally out of the bag! Former Piso 21 singer Llane and digital creator Tuti Vargas have made headlines by going Instagram official. After weeks of subtle hints, cryptic photos, and rumors among their followers, the pair posted romantic pictures from a getaway together. Their fans flooded the comment section with congratulations and playful reactions about how well they kept the secret until now.",
+    "es": "¡Por fin se destapó la olla! El exintegrante de Piso 21, Llane, y la creadora digital Tuti Vargas acapararon los titulares al hacer oficial su relación en Instagram. Tras semanas de indirectas sutiles, fotos enigmáticas y rumores entre sus seguidores, la pareja publicó fotos románticas de una escapada juntos. Sus fanáticos inundaron los comentarios con felicitaciones y reacciones juguetonas sobre lo bien que guardaron el secreto hasta ahora.",
+    "keywords": [
+     {
+      "en": "the cat is out of the bag",
+      "es": "el secreto se reveló / se destapó la olla"
+     },
+     {
+      "en": "subtle hints",
+      "es": "indirectas sutiles"
+     },
+     {
+      "en": "getaway",
+      "es": "escapada / viaje corto"
+     },
+     {
+      "en": "flooded",
+      "es": "inundaron"
+     },
+     {
+      "en": "playful",
+      "es": "juguetonas"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué publicaron Llane y Tuti para oficializar el romance?",
+      "options": [
+       "A formal press release",
+       "A new music video together",
+       "Romantic pictures from a getaway",
+       "A podcast episode discussing their exes"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cómo reaccionaron los fanáticos en redes?",
+      "options": [
+       "They unfollowed both celebrities immediately",
+       "They flooded the comments with congratulations",
+       "They criticized their choice of destination",
+       "They claimed the pictures were AI generated"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Well, folks, cupids are working overtime in the Colombian spotlight! Pop artist Llane and content creator Tuti Vargas have officially pulled back the curtain on their romance. What started as subtle digital breadcrumbs and eagle-eyed fans connecting the dots across mysterious snapshots finally culminated in an undeniable confirmation on social media. The couple shared picturesque frames from an intimate trip, proving that sparks were definitely flying. Naturally, the Colombian gossip mill went into overdrive, celebrating one of the most unexpected match-ups to wrap up the year.",
+    "es": "Bueno, mi gente, ¡Cupido anda haciendo horas extras en la farándula colombiana! El artista pop Llane y la creadora de contenido Tuti Vargas revelaron oficialmente su romance. Lo que comenzó como sutiles pistas digitales y fanáticos con vista de águila atando cabos a través de fotos misteriosas culminó finalmente en una confirmación innegable en redes sociales. La pareja compartió postales de ensueño de un viaje íntimo, demostrando que saltaban chispas de amor. Como era de esperarse, el chismógrafo colombiano ardió, celebrando una de las uniones más inesperadas para cerrar el año.",
+    "keywords": [
+     {
+      "en": "working overtime",
+      "es": "trabajando horas extras"
+     },
+     {
+      "en": "pull back the curtain",
+      "es": "revelar / destapar el misterio"
+     },
+     {
+      "en": "digital breadcrumbs",
+      "es": "pistas o migajas digitales"
+     },
+     {
+      "en": "eagle-eyed",
+      "es": "con vista de águila / muy observador"
+     },
+     {
+      "en": "went into overdrive",
+      "es": "se aceleró al máximo / ardió"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué desató inicialmente las sospechas de los fanáticos?",
+      "options": [
+       "Subtle digital clues and mysterious matching photos",
+       "A live concert announcement in Bogota",
+       "A televised interview on a morning show",
+       "A legal marriage contract leaked online"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "Según el texto, ¿cómo reaccionó el mundo de la farándula colombiana ante la noticia?",
+      "options": [
+       "It completely ignored the revelation",
+       "It went into overdrive celebrating the unexpected pairing",
+       "It demanded an official press conference",
+       "It filed copyright complaints against the photos"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "herencia-vallenata-en-el-altar-samuel-morales-se-casa-cantan",
+   "topic": "Farándula",
+   "title_es": "Herencia vallenata en el altar: Samuel Morales se casa cantando tema de su papá Kaleth",
+   "intro_es": "¡Preparen el pañuelo porque este matrimonio vallenato tuvo más sentimiento y despecho que parranda en festival!",
+   "when": "30 nov 2026",
+   "source": "Caracol Televisión",
+   "basico": {
+    "text": "Samuel Morales, the son of late vallenato legend Kaleth Morales, got married in Barranquilla to Indira Santamaría. During the party, Samuel surprised everybody. He entered the reception singing one of his father's most famous classic songs. Guests felt emotional, and the video immediately went viral on social media.",
+    "es": "Samuel Morales, el hijo de la fallecida leyenda del vallenato Kaleth Morales, se casó en Barranquilla con Indira Santamaría. Durante la fiesta, Samuel sorprendió a todos. Entró a la recepción cantando una de las canciones clásicas más famosas de su padre. Los invitados se emocionaron y el video se volvió viral de inmediato en redes sociales.",
+    "keywords": [
+     {
+      "en": "late",
+      "es": "fallecido(a)"
+     },
+     {
+      "en": "got married",
+      "es": "se casó"
+     },
+     {
+      "en": "reception",
+      "es": "recepción / fiesta de bodas"
+     },
+     {
+      "en": "guests",
+      "es": "invitados"
+     },
+     {
+      "en": "went viral",
+      "es": "se volvió viral"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué ciudad se celebró el matrimonio de Samuel Morales?",
+      "options": [
+       "Medellín",
+       "Valledupar",
+       "Barranquilla",
+       "Bogotá"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cómo sorprendió Samuel a los invitados en la fiesta?",
+      "options": [
+       "By announcing a world tour",
+       "By singing a classic song from his late father",
+       "By performing a comedy stand-up show",
+       "By hiring a famous pop group"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Vallenato fans are tearing up this week after seeing Samuel Morales walk down the aisle. The talented heir to the beloved Kaleth Morales tied the knot with his bride, Indira Santamaría, in Barranquilla. The standout moment came right as they entered the banquet hall: instead of playing traditional wedding music, Samuel took the microphone and belted out an emotional classic written by his late dad. Videos of the tribute quickly flooded Colombian social feeds, moving family members, colleagues, and music enthusiasts to tears.",
+    "es": "Los fanáticos del vallenato están conmovidos esta semana tras ver a Samuel Morales llegar al altar. El talentoso heredero del recordado Kaleth Morales se casó con su novia, Indira Santamaría, en Barranquilla. El momento más destacado llegó justo al entrar al salón de eventos: en lugar de poner la tradicional música de bodas, Samuel tomó el micrófono e interpretó a todo pulmón un clásico emotivo compuesto por su difunto padre. Los videos del homenaje inundaron rápidamente las redes colombianas, conmoviendo hasta las lágrimas a familiares, colegas y apasionados por la música.",
+    "keywords": [
+     {
+      "en": "tearing up",
+      "es": "al borde de las lágrimas / llorando"
+     },
+     {
+      "en": "walk down the aisle",
+      "es": "ir hacia el altar"
+     },
+     {
+      "en": "tied the knot",
+      "es": "se casó / contrajo matrimonio"
+     },
+     {
+      "en": "belted out",
+      "es": "cantó con fuerza / a todo pulmón"
+     },
+     {
+      "en": "tribute",
+      "es": "homenaje"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Con quién contrajo matrimonio Samuel Morales?",
+      "options": [
+       "Tuti Vargas",
+       "Indira Santamaría",
+       "Sandra Barrios",
+       "Valentina Ferrer"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Por qué el video de entrada a la fiesta conmovió tanto a la gente?",
+      "options": [
+       "Because he suffered a terrible fall on stage",
+       "Because he forgot his wedding vows in front of the priest",
+       "Because he sang his father's classic song as a musical tribute",
+       "Because the wedding ceremony was cancelled at the last second"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Talk about honoring musical royalty on your big day! Samuel Morales, the rising singer and son of the immortal 'King of the New Wave' Kaleth Morales, tied the knot with Indira Santamaría in a lavish ceremony in Barranquilla. Stealing the show entirely, the groom bypassed the usual fanfare at the reception and instead made a grand entrance belting out one of his late father's iconic anthems with raw emotion. It was equal parts touching nostalgia and celebratory joy, prompting a tidal wave of heartfelt reactions online. Fans unanimously praised him for keeping the cherished Morales musical dynasty alive and kicking.",
+    "es": "¡Eso sí que es honrar la realeza musical en tu gran día! Samuel Morales, el cantante en ascenso e hijo del inmortal 'Rey de la Nueva Ola' Kaleth Morales, contrajo nupcias con Indira Santamaría en una elegante ceremonia en Barranquilla. Robándose el espectáculo por completo, el novio dejó de lado la fanfarria habitual en la recepción y prefirió hacer una entrada triunfal cantando a viva voz uno de los himnos icónicos de su difunto padre con pura emoción. Fue una mezcla perfecta de conmovedora nostalgia y euforia festiva que desató una ola de reacciones en redes. Los fans aplaudieron por unanimidad que mantenga más viva que nunca la querida dinastía Morales.",
+    "keywords": [
+     {
+      "en": "stealing the show",
+      "es": "robándose el espectáculo"
+     },
+     {
+      "en": "bypassed",
+      "es": "dejó de lado / esquivó"
+     },
+     {
+      "en": "anthems",
+      "es": "himnos musicales"
+     },
+     {
+      "en": "raw emotion",
+      "es": "pura emoción / emoción a flor de piel"
+     },
+     {
+      "en": "alive and kicking",
+      "es": "vivito y coleando / más vivo que nunca"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué decisión tomó Samuel al hacer su entrada triunfal a la recepción?",
+      "options": [
+       "He entered silently while playing the accordion",
+       "He opted out of usual wedding fanfare to sing an iconic track by Kaleth Morales",
+       "He played an electronic remix of modern urban songs",
+       "He invited only musicians to dance on stage"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué significado le dieron los seguidores al gesto de Samuel en su boda?",
+      "options": [
+       "They praised him for keeping his family's legendary musical legacy alive",
+       "They criticized him for turning a wedding into a public concert",
+       "They considered it an attempt to sell more tickets for upcoming festivals",
+       "They thought it was a marketing stunt for a new streaming documentary"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "chao-por-estudioso-renuncia-el-director-de-coljuegos-tras-d",
+   "topic": "Colombia",
+   "title_es": "¡Chao por 'estudioso'! Renuncia el director de Coljuegos tras destaparse su posgrado exprés",
+   "intro_es": "¡Ay, mi gente! Si a usted le tocó trasnochar años para graduarse, prepárese para llorar de la risa con el diplomita milagroso que le costó el puesto al jefe de Coljuegos.",
+   "when": "30 nov 2026",
+   "source": "El Tiempo",
+   "basico": {
+    "text": "Jaime Vives had to resign as president of Coljuegos. A media investigation revealed a huge problem with his university degree. To get the important government job, he needed a postgraduate diploma. He allegedly got a full specialist degree in just twenty-one days! The Minister of Finance accepted his official exit immediately.",
+    "es": "Jaime Vives tuvo que renunciar como presidente de Coljuegos. Una investigación de medios reveló un gran problema con su título universitario. Para obtener el importante cargo en el gobierno, él necesitaba un diploma de posgrado. ¡Supuestamente obtuvo un título completo de especialista en solo veintiún días! El ministro de Hacienda aceptó su salida oficial de inmediato.",
+    "keywords": [
+     {
+      "en": "resign",
+      "es": "renunciar"
+     },
+     {
+      "en": "revealed",
+      "es": "reveló"
+     },
+     {
+      "en": "degree",
+      "es": "título universitario"
+     },
+     {
+      "en": "postgraduate",
+      "es": "posgrado"
+     },
+     {
+      "en": "accepted",
+      "es": "aceptó"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué tuvo que renunciar Jaime Vives a Coljuegos?",
+      "options": [
+       "He was caught stealing money from public schools",
+       "He obtained an irregular postgraduate degree in 21 days",
+       "He refused to sign new gambling licenses",
+       "He moved to another country without permission"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Quién aceptó formalmente la salida del funcionario?",
+      "options": [
+       "The Minister of Defense",
+       "The Mayor of Bogota",
+       "The Minister of Finance",
+       "The Rector of the National University"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so grab your coffee because Colombian bureaucracy never disappoints! Jaime Vives, the head of Coljuegos, officially stepped down following a massive scandal regarding his academic credentials. To meet the legal requirements for his presidential appointment, he urgently needed a postgraduate specialization. According to journalistic reports and public denunciations by congresswoman Jennifer Pedraza, Vives miraculously obtained an executive diploma from Universidad del Magdalena in a mere twenty-one days after paying a hefty fee. Following heavy public scrutiny, the Ministry of Finance formalized his departure through an official decree.",
+    "es": "Bueno, ¡tomen su café porque la burocracia colombiana nunca decepciona! Jaime Vives, el director de Coljuegos, renunció oficialmente tras un escándalo masivo sobre sus credenciales académicas. Para cumplir con los requisitos legales para su nombramiento presidencial, necesitaba con urgencia una especialización de posgrado. Según reportes periodísticos y denuncias públicas de la congresista Jennifer Pedraza, Vives obtuvo milagrosamente un diploma ejecutivo de la Universidad del Magdalena en apenas veintiún días tras pagar una jugosa suma. Tras un fuerte escrutinio público, el Ministerio de Hacienda oficializó su salida mediante decreto.",
+    "keywords": [
+     {
+      "en": "stepped down",
+      "es": "dimitió / dejó el cargo"
+     },
+     {
+      "en": "credentials",
+      "es": "credenciales / títulos"
+     },
+     {
+      "en": "appointment",
+      "es": "nombramiento"
+     },
+     {
+      "en": "hefty",
+      "es": "elevado / cuantioso"
+     },
+     {
+      "en": "scrutiny",
+      "es": "escrutinio / vigilancia minuciosa"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué congresista denunció públicamente el posgrado exprés de Jaime Vives?",
+      "options": [
+       "Jennifer Pedraza",
+       "Isabel Zuleta",
+       "Paloma Valencia",
+       "Claudia Carrasquilla"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Cuánto tiempo tardó supuestamente el funcionario en cursar su especialización?",
+      "options": [
+       "Six months",
+       "Two full years",
+       "Only twenty-one days",
+       "A single afternoon"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Alright, listen up, because the political tightrope just snapped for another high-ranking official! Jaime Vives, the embattled chief of Coljuegos, was ousted from his post after an explosive exposé by La Silla Vacía tore through his academic resume. As it turns out, Vives desperately needed an advanced degree on paper to legitimize his appointment at the helm of the multi-billion-peso gaming regulator. Lo and behold, he managed to pull off an academic miracle by securing a postgrad diploma from Universidad del Magdalena in an eye-popping twenty-one days. The lightning-fast certification sparked fierce backlash in Congress, with lawmakers slamming the blatant shortcut. Backed into a corner by blistering public uproar, the Ministry of Finance finally pulled the plug, signing Decree 1817 to accept his resignation and designate an interim successor.",
+    "es": "Muy bien, ¡escuchen esto, porque la cuerda floja política se le acaba de romper a otro alto funcionario! Jaime Vives, el asediado jefe de Coljuegos, fue apartado de su cargo luego de que una explosiva revelación de La Silla Vacía destrozara su hoja de vida académica. Resulta que Vives necesitaba desesperadamente un título avanzado en papel para legitimar su nombramiento al frente del regulador de juegos de azar. Y como por arte de magia, logró un milagro académico asegurándose un diploma de posgrado de la Universidad del Magdalena en unos asombrosos veintiún días. La certificación relámpago desató una feroz reacción en el Congreso, donde los legisladores criticaron el descarado atajo. Acorralado por la indignación pública, el Ministerio de Hacienda finalmente le bajó el pulgar, firmando el Decreto 1817 para aceptar su renuncia y designar un sucesor interino.",
+    "keywords": [
+     {
+      "en": "embattled",
+      "es": "asediado / en aprietos"
+     },
+     {
+      "en": "ousted",
+      "es": "expulsado / destituido"
+     },
+     {
+      "en": "helm",
+      "es": "timón / dirección de una entidad"
+     },
+     {
+      "en": "pull off",
+      "es": "lograr algo difícil con éxito o astucia"
+     },
+     {
+      "en": "pulled the plug",
+      "es": "cortó de raíz / puso fin"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué medio de comunicación reveló inicialmente el caso del título exprés de Jaime Vives?",
+      "options": [
+       "El Espectador",
+       "Semana",
+       "Caracol Noticias",
+       "La Silla Vacía"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Cuál fue el mecanismo legal utilizado por el Ministerio de Hacienda para oficializar su salida?",
+      "options": [
+       "Signing Decree 1817",
+       "A public disciplinary trial",
+       "A Supreme Court sentencing",
+       "A police intervention"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "golpe-al-guaro-chiviado-y-a-la-p-lvora-gal-n-arranca-diciemb",
+   "topic": "Colombia",
+   "title_es": "Golpe al 'guaro chiviado' y a la pólvora: Galán arranca diciembre limpiando Los Mártires",
+   "intro_es": "¡Pilas con ese brindis, mis reyes! La Alcaldía de Bogotá amaneció decomisando más de media tonelada de pólvora y un mar de trago chimbo para que nadie termine cantando villancicos en el hospital.",
+   "when": "01 dic 2026",
+   "source": "El Nuevo Siglo",
+   "basico": {
+    "text": "December arrived in Bogota, and Mayor Carlos Fernando Galan launched big security operations. Police raided illegal spots in the locality of Los Martires. They seized six hundred kilograms of dangerous fireworks. Authorities also dismantled a criminal gang that produced fake alcohol. Thanks to these early controls, Bogota started the month with zero burn injuries from gunpowder.",
+    "es": "Diciembre llegó a Bogotá y el alcalde Carlos Fernando Galán lanzó grandes operativos de seguridad. La policía allanó lugares ilegales en la localidad de Los Mártires. Incautaron seiscientos kilogramos de pólvora peligrosa. Las autoridades también desarticularon una banda criminal que producía alcohol adulterado. Gracias a estos controles tempranos, Bogotá comenzó el mes sin heridos por quemaduras de pólvora.",
+    "keywords": [
+     {
+      "en": "launched",
+      "es": "lanzó / inició"
+     },
+     {
+      "en": "raided",
+      "es": "allanó / intervino"
+     },
+     {
+      "en": "seized",
+      "es": "incautó / decomisó"
+     },
+     {
+      "en": "fireworks",
+      "es": "juegos pirotécnicos / pólvora"
+     },
+     {
+      "en": "dismantled",
+      "es": "desarticuló"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuánta pólvora ilegal incautaron las autoridades en Los Mártires?",
+      "options": [
+       "Fifty kilograms",
+       "Six hundred kilograms",
+       "Two hundred liters",
+       "Three tons"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué resultado positivo destacó la ciudad al inicio de diciembre frente a la pólvora?",
+      "options": [
+       "Zero burn injuries were reported",
+       "All liquor factories were closed",
+       "Transmilenio offered free rides",
+       "The lights festival was cancelled"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "December just kicked off, and Bogota's authorities are on high alert to keep holiday celebrations safe! Mayor Carlos Fernando Galan announced major raids targeting bootleg alcohol rings and illegal fireworks in Los Martires. During overnight stings, police dismantled a criminal outfit brewing counterfeit liquor destined for festive parties. Officers also confiscated six hundred kilograms of illicit fireworks. Health officials confirmed that Bogota began December with zero reported gunpowder burn injuries, unlike past years. Galan warned citizens to purchase booze only in trusted stores because drinking adulterated liquor can cause severe poisoning or permanent blindness. Party hard, but play it safe!",
+    "es": "¡Diciembre acaba de arrancar y las autoridades de Bogotá están en máxima alerta para mantener las celebraciones navideñas seguras! El alcalde Carlos Fernando Galán anunció importantes allanamientos contra redes de licor adulterado y pólvora ilegal en Los Mártires. Durante operativos nocturnos, la policía desarticuló una organización criminal que fabricaba licor falsificado destinado a fiestas navideñas. Los uniformados también decomisaron seiscientos kilogramos de pirotecnia ilícita. Funcionarios de salud confirmaron que Bogotá inició diciembre sin personas quemadas por pólvora, a diferencia de años anteriores. Galán advirtió a los ciudadanos comprar trago únicamente en tiendas de confianza, ya que el licor adulterado causa intoxicaciones graves o ceguera permanente. ¡Rumbien sabroso, pero con cuidado!",
+    "keywords": [
+     {
+      "en": "kicked off",
+      "es": "arrancó / empezó"
+     },
+     {
+      "en": "bootleg",
+      "es": "adulterado / de contrabando"
+     },
+     {
+      "en": "stings",
+      "es": "redadas policiales"
+     },
+     {
+      "en": "counterfeit",
+      "es": "falsificado"
+     },
+     {
+      "en": "booze",
+      "es": "trago / licor"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué localidad de Bogotá se concentraron los operativos nocturnos?",
+      "options": [
+       "Chapinero",
+       "Usaquén",
+       "Suba",
+       "Los Mártires"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Cuál es uno de los graves riesgos para la salud que causa el licor adulterado según las autoridades?",
+      "options": [
+       "Sudden memory loss for one hour",
+       "Severe poisoning or permanent blindness",
+       "Mild headaches and fever",
+       "Temporary loss of taste"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Hold onto your holiday drinks, folks! As Bogota officially ushered in the yuletide season, Mayor Carlos Fernando Galan unleashed a sweeping blitz against toxic bootleg booze and clandestine pyrotechnics. In late-night raids concentrated in the Los Martires sector, metropolitan police dismantled a sophisticated counterfeit liquor ring caught red-handed recycling brand-name bottles with hazardous ethanol concoctions. On top of that, officers hauled away over six hundred kilograms of black-market fireworks primed for street distribution. The preemptive crackdown yielded immediate dividends: Bogota recorded a clean slate of zero firework-related burn injuries on December first, a stark and refreshing contrast to previous holiday spikes. City Hall emphasized that checkpoints will remain permanent throughout commercial hotspots to safeguard revelers from dodgy spirits.",
+    "es": "¡Aférrense a sus copas navideñas, mi gente! Justo cuando Bogotá le dio la bienvenida oficial a la temporada de fin de año, el alcalde Carlos Fernando Galán desplegó una contundente redada contra el trago adulterado y la pirotecnia clandestina. En operativos nocturnos concentrados en Los Mártires, la policía metropolitana desarticuló una sofisticada red de licor falsificado sorprendida con las manos en la masa reciclando botellas de marca con mezclas peligrosas de etanol. Por si fuera poco, los uniformados incautaron más de seiscientos kilos de fuegos artificiales del mercado negro listos para su distribución callejera. La ofensiva preventiva rindió frutos inmediatos: Bogotá reportó una pizarra limpia de cero quemados por pólvora el primero de diciembre, un marcado y refrescante contraste con los picos de navidades pasadas. La Alcaldía enfatizó que los retenes seguirán firmes en puntos comerciales para blindar a los rumberos de tragos chimbos.",
+    "keywords": [
+     {
+      "en": "ushered in",
+      "es": "inauguró / dio la bienvenida"
+     },
+     {
+      "en": "caught red-handed",
+      "es": "atrapados con las manos en la masa"
+     },
+     {
+      "en": "hauled away",
+      "es": "se llevaron / incautaron y trasladaron"
+     },
+     {
+      "en": "clean slate",
+      "es": "pizarra limpia / marcador en ceros"
+     },
+     {
+      "en": "revelers",
+      "es": "rumberos / personas de fiesta"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hacían los criminales de la banda desarticulada para engañar a los compradores de licor?",
+      "options": [
+       "They recycled branded bottles with toxic ethanol mixtures",
+       "They imported luxury whiskey from Europe without taxes",
+       "They served drinks directly at secret speakeasies",
+       "They sold imported fireworks disguised as champagne bottles"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué significado tiene la expresión idiomática 'clean slate' en el contexto del reporte?",
+      "options": [
+       "A complete absence of burn victims on the first day of December",
+       "A police station that was completely repainted",
+       "A legal forgiveness for all street vendors",
+       "A new permit to sell pyrotechnics downtown"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "timoth-e-chalamet-dej-plantada-a-la-hermana-por-irse-con-kyl",
+   "topic": "Farándula",
+   "title_es": "Timothée Chalamet dejó plantada a la hermana por irse con Kylie Jenner",
+   "intro_es": "Mijitos, uno sabe quién manda en la casa cuando el man prefiere mamarle gallo a la propia sangre con tal de no ver a la novia brava.",
+   "when": "1 dic 2026",
+   "source": "Kiss 108 / Jimmy Kimmel Live",
+   "basico": {
+    "text": "Timothée Chalamet spent Thanksgiving with Kylie Jenner and her famous family. But he had other plans first. Timothée told Jimmy Kimmel that he bailed on his sister Pauline. Why? The highway traffic was terrible. He wanted to make everyone happy, but he failed. Kylie and Timothée have been together for nearly four years.",
+    "es": "Timothée Chalamet pasó el Día de Acción de Gracias con Kylie Jenner y su famosa familia. Pero primero tenía otros planes. Timothée le contó a Jimmy Kimmel que le sacó el cuerpo a su hermana Pauline. ¿Por qué? El tráfico en la autopista estaba terrible. Quería hacer feliz a todo el mundo, pero falló. Kylie y Timothée llevan casi cuatro años juntos.",
+    "keywords": [
+     {
+      "en": "spent",
+      "es": "pasó (tiempo)"
+     },
+     {
+      "en": "bailed on",
+      "es": "le sacó el cuerpo a / dejó plantado a"
+     },
+     {
+      "en": "highway",
+      "es": "autopista"
+     },
+     {
+      "en": "traffic",
+      "es": "tráfico vehicular"
+     },
+     {
+      "en": "failed",
+      "es": "falló / fracasó"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué Timothée canceló los planes con su hermana?",
+      "options": [
+       "He was sick with flu",
+       "The traffic was terrible",
+       "He lost his passport",
+       "His sister was traveling"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿A quién dejó plantada el actor en la festividad?",
+      "options": [
+       "His mother",
+       "His manager",
+       "His sister Pauline",
+       "His director"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Timothée Chalamet made a rare public comment about his private life on Jimmy Kimmel Live. The star confessed that his Thanksgiving plans went completely sideways. He was supposed to spend the holiday with his sister, Pauline, but heavy traffic between Palm Springs and Santa Barbara stopped him in his tracks. Instead of fighting bumper-to-bumper cars, Timothée decided to bail and head straight to Kylie Jenner's dinner table. The actor joked that he tried to please everybody, but you just cannot keep everyone satisfied.",
+    "es": "Timothée Chalamet hizo un comentario público inusual sobre su vida privada en Jimmy Kimmel Live. La estrella confesó que sus planes de Acción de Gracias se torcieron por completo. Se suponía que pasaría la festividad con su hermana Pauline, pero el pesado tráfico entre Palm Springs y Santa Barbara lo frenó en seco. En vez de pelear contra el trancón de parachoques a parachoques, Timothée decidió sacar el cuerpo e irse directo a la mesa de Kylie Jenner. El actor bromeó diciendo que intentó complacer a todos, pero simplemente no se puede tener contento a todo el mundo.",
+    "keywords": [
+     {
+      "en": "rare",
+      "es": "inusual / poco común"
+     },
+     {
+      "en": "went sideways",
+      "es": "se torció / salió mal"
+     },
+     {
+      "en": "in his tracks",
+      "es": "en seco / en el acto"
+     },
+     {
+      "en": "bumper-to-bumper",
+      "es": "defensa con defensa / trancón total"
+     },
+     {
+      "en": "satisfied",
+      "es": "satisfecho / contento"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde hizo Timothée estas confesiones sobre su festividad?",
+      "options": [
+       "On Jimmy Kimmel Live",
+       "On a podcast with Kylie",
+       "During a press conference in Paris",
+       "On his personal TikTok profile"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué excusa principal dio el actor para cambiar de planes?",
+      "options": [
+       "A cancelled flight at JFK",
+       "Severe holiday road traffic",
+       "A broken car engine",
+       "A sudden film shoot"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Known for guarding his private life like a state secret, Timothée Chalamet offered a candid glimpse into his domestic dynamic during an appearance on Jimmy Kimmel's late-night show. The Oscar-nominated heartthrob confessed with self-deprecating laughter that he totally bailed on his sister, Pauline, this Thanksgiving. The notorious gridlock connecting Palm Springs and Santa Barbara prompted him to throw in the towel before even giving the drive an honest shot. Choosing convenience over family duty, Chalamet pivoted straight to Kylie Jenner’s lavish family gathering. With a cheeky grin, he chalked it up to the harsh reality that pleasing both sides is an exercise in futility.",
+    "es": "Conocido por cuidar su vida privada como un secreto de estado, Timothée Chalamet ofreció un vistazo sincero de su dinámica doméstica durante una aparición en el programa nocturno de Jimmy Kimmel. El galán nominado al Óscar confesó entre risas autocríticas que le sacó el cuerpo por completo a su hermana Pauline este Día de Acción de Gracias. El tremendo embotellamiento que conecta Palm Springs con Santa Barbara lo llevó a tirar la toalla antes de siquiera intentar el viaje con seriedad. Prefiriendo la comodidad antes que el deber familiar, Chalamet giró derechito hacia la lujosa reunión familiar de Kylie Jenner. Con una sonrisa pícara, lo atribuyó a la dura realidad de que complacer a ambos lados es un esfuerzo inútil.",
+    "keywords": [
+     {
+      "en": "guarding",
+      "es": "custodiando / protegiendo celosamente"
+     },
+     {
+      "en": "self-deprecating",
+      "es": "autocrítico / que se burla de sí mismo"
+     },
+     {
+      "en": "gridlock",
+      "es": "embotellamiento total / trancón monumental"
+     },
+     {
+      "en": "throw in the towel",
+      "es": "tirar la toalla / darse por vencido"
+     },
+     {
+      "en": "chalked it up to",
+      "es": "lo atribuyó a"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "According to the advanced text, how does Timothée usually handle his personal life?",
+      "options": [
+       "He sells exclusive tabloid pictures weekly",
+       "He hosts a reality show about his home life",
+       "He lives completely offline without any phone",
+       "He guards it like a state secret"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué modismo en inglés usó el Profe Arepa para describir que Timothée se rindió?",
+      "options": [
+       "Throw in the towel",
+       "Bite the dust",
+       "Burn the candle",
+       "Spill the beans"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "batalla-legal-por-la-fortuna-de-patty-hearst-contra-su-novio",
+   "topic": "Farándula",
+   "title_es": "Batalla legal por la fortuna de Patty Hearst contra su novio",
+   "intro_es": "¡Ojo al avivato! La familia de Patty Hearst tuvo que llamar a los jueces porque el novio andaba manejándole la billetera y dejándola sin un peso.",
+   "when": "1 dic 2026",
+   "source": "TMZ / Page Six",
+   "basico": {
+    "text": "Patty Hearst is a very famous heiress. Now, her family is fighting in court against her boyfriend, Jamie Figg. A New York judge blocked Jamie from controlling her money and decisions. Her daughter Lydia Hearst asked for protection. The family says Jamie isolated the 72-year-old woman. A new court date is set for January.",
+    "es": "Patty Hearst es una heredera muy famosa. Ahora, su familia está peleando en la corte contra su novio, Jamie Figg. Un juez de Nueva York le prohibió a Jamie controlar su dinero y sus decisiones. Su hija Lydia Hearst pidió protección. La familia dice que Jamie aisló a la mujer de 72 años. Una nueva audiencia en la corte está programada para enero.",
+    "keywords": [
+     {
+      "en": "heiress",
+      "es": "heredera"
+     },
+     {
+      "en": "blocked",
+      "es": "bloqueó / prohibió"
+     },
+     {
+      "en": "decisions",
+      "es": "decisiones"
+     },
+     {
+      "en": "isolated",
+      "es": "aisló"
+     },
+     {
+      "en": "hearing",
+      "es": "audiencia judicial"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A quién le frenó la justicia el control de los bienes?",
+      "options": [
+       "Jamie Figg",
+       "Her ex-husband",
+       "Her bodyguard",
+       "Her lawyer"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Quién solicitó la tutela de emergencia para proteger a Patty Hearst?",
+      "options": [
+       "Her daughter Lydia",
+       "Her personal assistant",
+       "Her former prison guard",
+       "Her bank manager"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Dramatic legal fireworks erupted in New York over heiress Patty Hearst. A judge officially stepped in to strip her long-time boyfriend, Jamie Figg, of control over her wealth and medical choices. Hearst’s daughter, Lydia, filed emergency paperwork claiming Figg was taking advantage of her mother's declining health. The court order strictly forbids Figg from transferring assets or keeping family members away from the 72-year-old icon. Insiders revealed that relatives felt Patty was basically being controlled in her own home. A heated court showdown will take place in early January to decide permanent guardianship.",
+    "es": "Hubo tremendo tiroteo legal en Nueva York por la heredera Patty Hearst. Un juez intervino oficialmente para despojar a su novio de años, Jamie Figg, del control sobre su fortuna y decisiones médicas. La hija de Hearst, Lydia, radicó documentos de emergencia alegando que Figg se estaba aprovechando del deterioro de salud de su madre. La orden judicial le prohíbe tajantemente a Figg transferir bienes o alejar a familiares de la ícono de 72 años. Fuentes revelaron que los parientes sentían que Patty estaba prácticamente controlada en su propia casa. Un tenso duelo judicial se llevará a cabo a principios de enero para definir la tutela definitiva.",
+    "keywords": [
+     {
+      "en": "stepped in",
+      "es": "intervino"
+     },
+     {
+      "en": "strip",
+      "es": "despojar / quitar"
+     },
+     {
+      "en": "forbids",
+      "es": "prohíbe"
+     },
+     {
+      "en": "assets",
+      "es": "bienes / activos financieros"
+     },
+     {
+      "en": "guardianship",
+      "es": "tutela legal / curaduría"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué tiene prohibido Jamie Figg según el dictamen judicial?",
+      "options": [
+       "Appearing on reality television",
+       "Transferring assets and making medical choices",
+       "Leaving the state of Florida",
+       "Writing a book about the Hearst dynasty"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuándo se realizará la audiencia judicial definitiva?",
+      "options": [
+       "In early January",
+       "Next December",
+       "In three weeks",
+       "Tomorrow morning"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "A bitter family feud has spilled into Manhattan courtrooms involving American publishing royalty. A New York judge pulled the plug on Jamie Figg's financial influence over 72-year-old heiress Patty Hearst, granting temporary guardianship to her daughter Lydia. Legal filings allege that Figg had been systematically brainwashing and stonewalling family members while exploiting Hearst's dwindling cognitive capacity. Under the emergency injunction, Figg cannot offload properties, touch accounts, or obstruct loved ones from visiting. Given Hearst's haunting history as a 1974 kidnapping captive, insiders noted the chilling irony of relatives suspecting she was once again being manipulated under duress.",
+    "es": "Una agria disputa familiar se trasladó a los juzgados de Manhattan involucrando a la realeza editorial estadounidense. Un juez de Nueva York le cortó el chorro a la influencia financiera de Jamie Figg sobre la heredera de 72 años Patty Hearst, otorgándole la tutela temporal a su hija Lydia. Los alegatos legales afirman que Figg había estado lavándole el cerebro sistemáticamente y bloqueando a los miembros de la familia mientras explotaba la menguante capacidad cognitiva de Hearst. Bajo la medida cautelar de emergencia, Figg no puede deshacerse de propiedades, tocar cuentas ni impedir las visitas de sus seres queridos. Dado el desgarrador historial de Hearst como víctima de secuestro en 1974, fuentes cercanas señalaron la escalofriante ironía de que sus familiares sospechen que estaba siendo manipulada bajo coacción una vez más.",
+    "keywords": [
+     {
+      "en": "pulled the plug",
+      "es": "le cortó las alas / acabó de tajo con"
+     },
+     {
+      "en": "stonewalling",
+      "es": "bloqueando / haciendo la pared a"
+     },
+     {
+      "en": "dwindling",
+      "es": "menguante / en decadencia"
+     },
+     {
+      "en": "offload",
+      "es": "deshacerse de / vender a toda prisa"
+     },
+     {
+      "en": "under duress",
+      "es": "bajo coacción / amenazado"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "What historical irony was highlighted regarding Patty Hearst's current situation?",
+      "options": [
+       "She previously worked in a corporate bank",
+       "She wrote books on modern stock trading",
+       "Her prior past as a 1974 kidnapping victim",
+       "She owned a global network of hospitals"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué término en inglés se utilizó en el texto avanzado para describir 'medida cautelar de emergencia'?",
+      "options": [
+       "Financial bailout",
+       "Probation verdict",
+       "Emergency injunction",
+       "Settlement penalty"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "neymar-destapa-la-olla-celos-de-mbapp-por-messi-y-falta-de-c",
+   "topic": "Fútbol y deportes",
+   "title_es": "Neymar 'destapa la olla': celos de Mbappé por Messi y 'falta de cariño' de Ancelotti",
+   "intro_es": "¡Uy, quieto! Neymar soltó la lengua sin filtro y ventiló que Mbappé no soportó la llegada de Messi y que Ancelotti casi ni le daba cariño, ¡tremendo drama de estrellas!",
+   "when": "1 dic 2026",
+   "source": "Diario AS",
+   "basico": {
+    "text": "Neymar gave a big interview on Tuesday. He talked about Paris Saint-Germain and Kylian Mbappé. Neymar said their friendship broke when Lionel Messi arrived. He also complained about manager Carlo Ancelotti. Neymar felt sad because Ancelotti did not show him love or talk honestly. He claimed he still plays at a top level.",
+    "es": "Neymar dio una gran entrevista el martes. Habló sobre el París Saint-Germain y Kylian Mbappé. Neymar dijo que su amistad se rompió cuando llegó Lionel Messi. También se quejó del entrenador Carlo Ancelotti. Neymar se sintió triste porque Ancelotti no le mostró cariño ni le habló con sinceridad. Afirmó que todavía juega a un nivel superior.",
+    "keywords": [
+     {
+      "en": "interview",
+      "es": "entrevista"
+     },
+     {
+      "en": "friendship",
+      "es": "amistad"
+     },
+     {
+      "en": "arrived",
+      "es": "llegó"
+     },
+     {
+      "en": "complained",
+      "es": "se quejó"
+     },
+     {
+      "en": "honestly",
+      "es": "sinceramente"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué provocó la ruptura de la amistad entre Neymar y Mbappé según la entrevista?",
+      "options": [
+       "A missed penalty in Brazil",
+       "The arrival of Lionel Messi",
+       "A fight during training in Spain",
+       "A disagreement about money"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿De qué se quejó Neymar con respecto a Carlo Ancelotti?",
+      "options": [
+       "He made him run too much",
+       "He refused to pay his salary",
+       "He did not show love or speak honestly",
+       "He traded him to another club"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Neymar opened up during a television interview and shared some spicy backstage secrets. The Brazilian star confessed that his close friendship with Kylian Mbappé collapsed completely at PSG after Lionel Messi signed with the squad. According to Neymar, jealousy and rising tension divided the locker room until he was forced to pack his bags and leave for Saudi Arabia. But he didn't stop there. Neymar also criticized coach Carlo Ancelotti, stating that the manager lacked empathy and clarity regarding his role in the national team. He claimed that honest communication would have changed everything.",
+    "es": "Neymar se sinceró durante una entrevista televisiva y compartió secretos picantes de camerino. La estrella brasileña confesó que su estrecha amistad con Kylian Mbappé se derrumbó por completo en el PSG después de que Lionel Messi firmó con el equipo. Según Neymar, los celos y la creciente tensión dividieron el vestuario hasta que se vio obligado a empacar maletas e irse a Arabia Saudita. Pero no se detuvo ahí. Neymar también criticó al técnico Carlo Ancelotti, afirmando que al entrenador le faltó empatía y claridad sobre su papel en la selección. Afirmó que una comunicación sincera lo habría cambiado todo.",
+    "keywords": [
+     {
+      "en": "spicy",
+      "es": "picante"
+     },
+     {
+      "en": "collapsed",
+      "es": "se derrumbó"
+     },
+     {
+      "en": "jealousy",
+      "es": "celos"
+     },
+     {
+      "en": "locker room",
+      "es": "vestuario"
+     },
+     {
+      "en": "lacked",
+      "es": "carecía de"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Hacia dónde terminó saliendo Neymar tras las tensiones en el PSG?",
+      "options": [
+       "Saudi Arabia",
+       "England",
+       "Argentina",
+       "Germany"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué habría cambiado la situación con Carlo Ancelotti según Neymar?",
+      "options": [
+       "Winning a championship earlier",
+       "A much higher financial bonus",
+       "Honest communication and clarity",
+       "Changing his tactical position"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "In a tell-all interview that sent shockwaves across the footballing world, Neymar pulled no punches regarding his bitter fallout with Kylian Mbappé. The Brazilian forward revealed that their once-unshakable camaraderie disintegrated when Lionel Messi arrived in Paris, sparking simmering egos, tactical squabbles over penalties, and an insurmountable rift. Neymar lamented that Leonardo, then sporting director, urged him to look after Mbappé, only for subtle animosities to fester until staying became untenable. Adding fuel to the fire, Neymar took aim at Carlo Ancelotti's stewardship of the Seleção, bluntly asserting that an utter absence of warmth and transparent communication derailed his mindset. Far from sugarcoating his grievances, the playmaker insisted he would walk into the starting lineup today, dismissing lingering doubts about his durability and claiming managerial coldness sabotaged his peace of mind.",
+    "es": "En una reveladora entrevista que causó revuelo en el mundo del fútbol, Neymar no se guardó nada sobre su amarga ruptura con Kylian Mbappé. El delantero brasileño reveló que su otrora inquebrantable camaradería se desintegró cuando Lionel Messi llegó a París, desatando egos latentes, riñas tácticas por los penaltis y una brecha insalvable. Neymar lamentó que Leonardo, entonces director deportivo, le instó a cuidar de Mbappé, solo para que sutiles animosidades se enconaran hasta que quedarse se volvió insostenible. Añadiendo leña al fuego, Neymar apuntó contra la gestión de Carlo Ancelotti en la Canarinha, aseverando tajantemente que la total falta de calidez y comunicación transparente descarriló su mentalidad. Lejos de maquillar sus quejas, el creador de juego insistió en que hoy sería titular indiscutible, desestimando las dudas sobre su condición física y acusando a la frialdad directiva de sabotear su tranquilidad.",
+    "keywords": [
+     {
+      "en": "pulled no punches",
+      "es": "no se guardó nada"
+     },
+     {
+      "en": "camaraderie",
+      "es": "camaradería"
+     },
+     {
+      "en": "simmering",
+      "es": "latente"
+     },
+     {
+      "en": "untenable",
+      "es": "insostenible"
+     },
+     {
+      "en": "sugarcoating",
+      "es": "maquillar o suavizar"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "What does the expression 'pulled no punches' indicate about Neymar's interview?",
+      "options": [
+       "He was unusually polite and cautious",
+       "He spoke directly without holding anything back",
+       "He avoided answering sensitive football questions",
+       "He got into a physical altercation on television"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué tarea previa le había pedido el director deportivo Leonardo a Neymar sobre Mbappé?",
+      "options": [
+       "To convince him to sign with Real Madrid",
+       "To let him take every single penalty",
+       "To stay close and look after him",
+       "To avoid passing the ball to Messi"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "milagro-en-armenia-deportes-quind-o-asciende-a-la-a-y-su-dt",
+   "topic": "Fútbol y deportes",
+   "title_es": "¡Milagro en Armenia! Deportes Quindío asciende a la A y su DT contempla fichar al hijo",
+   "intro_es": "¿Quién dijo que los milagros no existen? El Quindío por fin salió del infierno de la B y el técnico Harold Rivera ya le está haciendo ojitos a su propio hijo como refuerzo, ¡negocio de familia!",
+   "when": "30 nov 2026",
+   "source": "Radio Nacional de Colombia",
+   "basico": {
+    "text": "Deportes Quindío is finally back in the first division. After five long years in the second tier, the team won the title against Boca Juniors de Cali. Coach Harold Rivera celebrated this great achievement. Now, he wants new players for next season. He even said he might sign his own son, Harold Rivera Jr., who just left Junior.",
+    "es": "Deportes Quindío finalmente está de regreso en la primera división. Tras cinco largos años en la segunda categoría, el equipo ganó el título contra Boca Juniors de Cali. El técnico Harold Rivera celebró este gran logro. Ahora quiere nuevos jugadores para la próxima temporada. Incluso dijo que podría fichar a su propio hijo, Harold Rivera Jr., quien acaba de salir del Junior.",
+    "keywords": [
+     {
+      "en": "finally",
+      "es": "finalmente"
+     },
+     {
+      "en": "second tier",
+      "es": "segunda división"
+     },
+     {
+      "en": "achievement",
+      "es": "logro"
+     },
+     {
+      "en": "sign",
+      "es": "fichar o contratar"
+     },
+     {
+      "en": "left",
+      "es": "dejó o salió de"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántos años pasó el Deportes Quindío en la segunda división antes de ascender?",
+      "options": [
+       "Ten years",
+       "Five years",
+       "Two years",
+       "Seven years"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿A quién venció Deportes Quindío en la final del torneo?",
+      "options": [
+       "Boca Juniors de Cali",
+       "Real Cartagena",
+       "Envigado FC",
+       "Deportivo Pasto"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Armenia is in full party mode after Deportes Quindío sealed their promotion to the top tier of Colombian football. The club defeated Boca Juniors de Cali with an aggregate score of 3-1, ending five grueling years in the second division. Tactician Harold Rivera has now achieved two career promotions, consolidating his reputation as a promotion specialist. However, the biggest chatter in the streets focuses on future signings. When asked about potential reinforcements, Rivera hinted that his son, midfielder Harold Rivera Jr., could join the squad after finishing his contract with Junior de Barranquilla. Talk about keeping glory inside the family!",
+    "es": "Armenia está en modo fiesta total después de que Deportes Quindío selló su ascenso a la máxima categoría del fútbol colombiano. El club venció a Boca Juniors de Cali con un marcador global de 3-1, poniendo fin a cinco duros años en la segunda división. El estratega Harold Rivera ha logrado ya dos ascensos en su carrera, consolidando su reputación de especialista en ascensos. Sin embargo, el mayor chisme en las calles se centra en los futuros fichajes. Al ser preguntado por posibles refuerzos, Rivera insinuó que su hijo, el mediocampista Harold Rivera Jr., podría unirse al plantel tras finalizar su contrato con Junior de Barranquilla. ¡Eso sí es mantener la gloria en familia!",
+    "keywords": [
+     {
+      "en": "promotion",
+      "es": "ascenso"
+     },
+     {
+      "en": "aggregate score",
+      "es": "marcador global"
+     },
+     {
+      "en": "grueling",
+      "es": "agotador o arduo"
+     },
+     {
+      "en": "reinforcements",
+      "es": "refuerzos"
+     },
+     {
+      "en": "hinted",
+      "es": "insinuó"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué rumor de fichaje llamó la atención tras el ascenso del Quindío?",
+      "options": [
+       "The return of Hugo Rodallega",
+       "The arrival of the coach's son, Harold Rivera Jr.",
+       "Signing a foreign goalkeeper from Argentina",
+       "Buying back their old stadium"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuál fue el resultado global de la final contra Boca Juniors de Cali?",
+      "options": [
+       "2-0",
+       "4-1",
+       "3-1",
+       "1-0"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Euphoria gripped the city of Armenia as Deportes Quindío clinched their long-awaited resurrection back into Colombia’s elite tier, prevailing over Boca Juniors de Cali with a commanding 3-1 aggregate triumph. Striker José Lloreda stepped up as the pivotal hero, netting three decisive goals across the tie and triggering rapturous celebrations at the Centenario stadium. At the helm of this hard-fought campaign was Harold Rivera, who cemented his status as a consummate mastermind for resurrecting struggling franchises, having previously pulled off a similar masterstroke with Unión Magdalena. Yet, before the champagne had even dried, the managerial grapevine went into overdrive when Rivera openly flirted with bringing his son, Harold Rivera Jr., into the fold now that the midfielder’s stint with Junior de Barranquilla has expired. While the gaffer maintained that meritocracy would dictate any roster decision, supporters are already debating whether nepotism or strategic shrewdness will dictate Quindío's top-flight survival bid.",
+    "es": "La euforia se apoderó de la ciudad de Armenia cuando el Deportes Quindío aseguró su tan ansiada resurrección en la categoría de élite de Colombia, imponiéndose sobre Boca Juniors de Cali con un contundente triunfo global de 3-1. El delantero José Lloreda se erigió como el héroe decisivo, anotando tres goles clave a lo largo de la serie y desatando celebraciones delirantes en el estadio Centenario. Al mando de esta reñida campaña estuvo Harold Rivera, quien consolidó su estatus de estratega consumado para rescatar franquicias en apuros, habiendo logrado previamente una hazaña similar con Unión Magdalena. Sin embargo, antes de que el champán se secara, el mundillo futbolero estalló en rumores cuando Rivera coqueteó abiertamente con incorporar a su hijo, Harold Rivera Jr., ahora que expiró el contrato del volante con Junior de Barranquilla. Aunque el timonel sostuvo que la meritocracia dictará cualquier fichaje, la afición ya debate si el nepotismo o la astucia estratégica guiarán la lucha del Quindío por mantenerse en primera.",
+    "keywords": [
+     {
+      "en": "clinched",
+      "es": "aseguró o amarró"
+     },
+     {
+      "en": "mastermind",
+      "es": "mente maestra"
+     },
+     {
+      "en": "into overdrive",
+      "es": "a toda marcha / dispararse"
+     },
+     {
+      "en": "flirted with",
+      "es": "coqueteó con la idea de"
+     },
+     {
+      "en": "shrewdness",
+      "es": "astucia o sagacidad"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "Who stood out as the pivotal on-pitch hero by scoring three goals across the promotion tie?",
+      "options": [
+       "Deiman Cortés",
+       "Harold Rivera Jr.",
+       "José Lloreda",
+       "Freddy Hurtado"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "What does the phrase 'went into overdrive' imply in this context?",
+      "options": [
+       "The team bus broke down on the road",
+       "The rumors and gossip intensified rapidly",
+       "The players stopped training for a week",
+       "The club was penalized by the league"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "silvestre-dangond-conquista-vi-a-del-mar-y-cantar-junto-a-l",
+   "topic": "Música",
+   "title_es": "¡Silvestre Dangond conquista Viña del Mar y cantará junto a Laura Pausini!",
+   "intro_es": "¡Ay mi gente, preparen el whisky y la mochila arhuaca porque el 'Monstruo' de Viña del Mar va a recibir su buena dosis de pase del chulo con Silvestre!",
+   "when": "30 nov 2026",
+   "source": "El Tiempo",
+   "basico": {
+    "text": "Silvestre Dangond has huge news for his fans. The Colombian vallenato star will perform at the Viña del Mar Festival in Chile. He will debut on the Quinta Vergara stage on February 22, 2027. He shares the opening night with Italian pop icon Laura Pausini. Fans are super excited about this big show.",
+    "es": "Silvestre Dangond tiene grandes noticias para sus fans. La estrella colombiana del vallenato se presentará en el Festival de Viña del Mar en Chile. Debutará en el escenario de la Quinta Vergara el 22 de febrero de 2027. Comparte la noche inaugural con el ícono pop italiano Laura Pausini. Los fanáticos están súper emocionados por este gran espectáculo.",
+    "keywords": [
+     {
+      "en": "huge news",
+      "es": "grandes noticias"
+     },
+     {
+      "en": "perform",
+      "es": "presentarse / cantar"
+     },
+     {
+      "en": "debut",
+      "es": "debutar / estrenarse"
+     },
+     {
+      "en": "stage",
+      "es": "escenario"
+     },
+     {
+      "en": "opening night",
+      "es": "noche inaugural"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué escenario chileno debutará Silvestre Dangond?",
+      "options": [
+       "Atanasio Girardot",
+       "Quinta Vergara",
+       "Madison Square Garden",
+       "Movistar Arena"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Con qué estrella internacional compartirá la fecha de apertura?",
+      "options": [
+       "Laura Pausini",
+       "Taylor Swift",
+       "Shakira",
+       "Dua Lipa"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, sit down because the vallenato world is buzzing right now! Silvestre Dangond has officially been confirmed for the historic Viña del Mar International Song Festival in Chile. The singer from La Guajira will step onto the mythical Quinta Vergara for the very first time on February 22, 2027. Silvestre is set to headline the opening night alongside Italian pop superstar Laura Pausini. Performing before the famous 'El Monstruo' crowd is a dream come true, and fans across Latin America are eager to see if he can take home a Gaviota trophy with his fiery accordion hits.",
+    "es": "¡Bueno, siéntense porque el mundo del vallenato está alborotado ahora mismo! Silvestre Dangond ha sido confirmado oficialmente para el histórico Festival Internacional de la Canción de Viña del Mar en Chile. El cantante de La Guajira pisará la mítica Quinta Vergara por primera vez el 22 de febrero de 2027. Silvestre encabezará la noche inaugural junto a la superestrella del pop italiano Laura Pausini. Presentarse ante el famoso público de 'El Monstruo' es un sueño hecho realidad, y los fans de toda Latinoamérica están ansiosos por ver si se lleva a casa una Gaviota con sus movidos éxitos de acordeón.",
+    "keywords": [
+     {
+      "en": "buzzing",
+      "es": "alborotado / lleno de emoción"
+     },
+     {
+      "en": "step onto",
+      "es": "pisar / subir a"
+     },
+     {
+      "en": "headline",
+      "es": "encabezar cartel"
+     },
+     {
+      "en": "dream come true",
+      "es": "sueño hecho realidad"
+     },
+     {
+      "en": "eager",
+      "es": "ansioso / entusiasmado"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué es tan especial esta presentación para Silvestre?",
+      "options": [
+       "Será su concierto de despedida definitiva",
+       "Es su primera vez cantando en la Quinta Vergara",
+       "Grabará un álbum de reguetón en vivo",
+       "Ganó la presidencia del jurado del certamen"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué premio tradicional busca llevarse del festival?",
+      "options": [
+       "Un Grammy Latino",
+       "Un micrófono dorado",
+       "Una Gaviota",
+       "Un acordeón de platino"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Hold onto your sombreros because Silvestre Dangond has just pulled off a major milestone for Colombian music. The urumitero powerhouse was officially confirmed as one of the marquee acts for the prestigious 66th Viña del Mar International Song Festival in Chile. Silvestre is slated to kick off the festivities on February 22, 2027, sharing the coveted opening-night bill with Italian diva Laura Pausini. Conquering the amphitheater of Quinta Vergara is no walk in the park; its notoriously discerning crowd, famously dubbed 'El Monstruo', has reduced seasoned veterans to tears. Yet Silvestre's infectious charisma and chart-topping bangers like 'Cásate conmigo' might just sweep the audience off their feet. Social media blew up over this unexpected blend of high-octane vallenato and lush Italian pop ballads, but one thing is certain: Dangond is ready to bring the house down and snag those coveted Gaviota trophies.",
+    "es": "Agárrense de sus sombreros porque Silvestre Dangond acaba de lograr un hito importantísimo para la música colombiana. La potencia de Urumita fue confirmado oficialmente como uno de los actos principales de la 66ª edición del prestigioso Festival Internacional de la Canción de Viña del Mar en Chile. Silvestre está programado para abrir el certamen el 22 de febrero de 2027, compartiendo el codiciado cartel de la noche inaugural con la diva italiana Laura Pausini. Conquistar el anfiteatro de la Quinta Vergara no es pan comido; su público notoriamente exigente, apodado popularmente 'El Monstruo', ha hecho llorar a veteranos consagrados. Sin embargo, el carisma contagioso de Silvestre y sus exitazos como 'Cásate conmigo' podrían meterse al público al bolsillo. Las redes explotaron con esta inesperada mezcla de vallenato vibrante y exuberantes baladas pop italianas, pero una cosa es segura: Dangond está listo para botar la casa por la ventana y embolsillarse esas codiciadas Gaviotas.",
+    "keywords": [
+     {
+      "en": "marquee acts",
+      "es": "figuras principales / actos estelares"
+     },
+     {
+      "en": "no walk in the park",
+      "es": "no es nada fácil / no es pan comido"
+     },
+     {
+      "en": "discerning",
+      "es": "exigente / de buen criterio"
+     },
+     {
+      "en": "sweep off their feet",
+      "es": "deslumbrar / cautivar por completo"
+     },
+     {
+      "en": "bring the house down",
+      "es": "tumbar la casa / triunfar por todo lo alto"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué significado tiene la expresión idiomática 'no walk in the park' en el texto?",
+      "options": [
+       "Que el concierto se celebra al aire libre en un parque",
+       "Que enfrentar a ese público no será una tarea sencilla",
+       "Que los organizadores prohibieron caminar entre el público",
+       "Que no se consiguieron entradas para el evento"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cómo se conoce popularmente al exigente público de Viña del Mar según el texto?",
+      "options": [
+       "El Huracán",
+       "La Furia Roja",
+       "El Titán",
+       "El Monstruo"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "gesto-de-oro-israel-romero-le-regala-un-acorde-n-profesiona",
+   "topic": "Música",
+   "title_es": "¡Gesto de oro! Israel Romero le regala un acordeón profesional a un niño en pleno concierto",
+   "intro_es": "¡Se me aguó el ojo, muchachos! Dejen a un lado el veneno por cinco minutos porque El Pollo Irra acaba de hacer llorar a medio Poliedro de Caracas con tremendo detalle.",
+   "when": "01 dic 2026",
+   "source": "Intervallenato",
+   "basico": {
+    "text": "The Binomio de Oro gave a wonderful gift to a young fan. During a massive concert in Caracas, Israel Romero stopped the show. He brought a sweet Venezuelan boy onto the stage. The boy's father had bought him a small toy accordion, so Israel surprised him with a real professional accordion. The crowd cried and cheered with joy.",
+    "es": "El Binomio de Oro le dio un regalo maravilloso a un joven fanático. Durante un concierto multitudinario en Caracas, Israel Romero detuvo el espectáculo. Subió a un tierno niño venezolano al escenario. El papá del niño le había comprado un pequeño acordeón de juguete, así que Israel lo sorprendió con un acordeón profesional de verdad. El público lloró y celebró con alegría.",
+    "keywords": [
+     {
+      "en": "wonderful gift",
+      "es": "regalo maravilloso"
+     },
+     {
+      "en": "stopped the show",
+      "es": "detuvo el concierto"
+     },
+     {
+      "en": "surprised",
+      "es": "sorprendió"
+     },
+     {
+      "en": "toy",
+      "es": "juguete"
+     },
+     {
+      "en": "crowd",
+      "es": "multitud / público"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué ciudad ocurrió el emotivo momento del concierto?",
+      "options": [
+       "Medellín",
+       "Barranquilla",
+       "Caracas",
+       "Miami"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué instrumento profesional le regaló Israel Romero al niño?",
+      "options": [
+       "Una guitarra",
+       "Un acordeón",
+       "Un piano",
+       "Una caja vallenata"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Grab a tissue, because this music story will melt your heart! During the massive 'La Cantina de Oro' concert at the Poliedro in Caracas, El Binomio de Oro stole the spotlight. The legendary maestro Israel Romero learned about a Venezuelan kid whose dad had made a huge sacrifice to buy him a modest beginner accordion. Touched by the viral story, Romero invited the child and his father backstage and then welcomed them on stage. In front of thousands of screaming fans, Romero handed the boy a shiny, brand-new professional accordion. The heartwarming gesture brought the emotional arena to tears and went viral instantly.",
+    "es": "¡Agarren un pañuelo, porque esta historia musical les derretirá el corazón! Durante el masivo concierto 'La Cantina de Oro' en el Poliedro de Caracas, El Binomio de Oro se robó el show. El legendario maestro Israel Romero se enteró de un niño venezolano cuyo papá había hecho un enorme sacrificio para comprarle un modesto acordeón de principiante. Conmovido por la historia viral, Romero invitó al niño y a su padre al backstage y luego los subió a la tarima. Frente a miles de fanáticos que gritaban, Romero le entregó al pequeño un flamante acordeón profesional completamente nuevo. El emotivo gesto sacó lágrimas en el recinto y se viralizó al instante.",
+    "keywords": [
+     {
+      "en": "melt your heart",
+      "es": "derretirte el corazón"
+     },
+     {
+      "en": "stole the spotlight",
+      "es": "se robó el protagonismo"
+     },
+     {
+      "en": "touched by",
+      "es": "conmovido por"
+     },
+     {
+      "en": "brand-new",
+      "es": "totalmente nuevo / flamante"
+     },
+     {
+      "en": "heartwarming",
+      "es": "conmovedor / reconfortante"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué motivó a Israel Romero a invitar al niño a la tarima?",
+      "options": [
+       "El niño ganó un sorteo en la radio",
+       "Conoció el esfuerzo y sacrificio de su papá para comprarle un primer acordeón",
+       "El niño era sobrino de un organizador del evento",
+       "Querían contratarlo como corista permanente"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué significa 'melt your heart' en este contexto?",
+      "options": [
+       "Causar rabia o indignación",
+       "Producir ternura y conmover profundamente",
+       "Generar calor por el clima",
+       "Hacer olvidar una canción"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Amidst typical industry gossip, a genuinely heartwarming moment emerged from Caracas that reminds us why live music still matters. The legendary Colombian vallenato institution, El Binomio de Oro, took the stage at the iconic Poliedro de Caracas. Frontman and master accordionist Israel Romero, affectionately nicknamed 'El Pollo Irra', brought the entire venue to an emotional standstill. Days prior, a tender clip of an underprivileged Venezuelan father scraping money together to buy his young son an entry-level accordion had circulated online. Romero tracked down the family, flew them out, and ushered the wide-eyed boy straight onto center stage. In a tear-jerking climax, Romero presented him with a top-tier, custom professional accordion, urging him to pursue his dreams fearlessly. There was hardly a dry eye left in the house as thousands gave a standing ovation. In an era often dominated by manufactured stunts, this spontaneous act of benevolence struck all the right chords across social media.",
+    "es": "En medio del chisme habitual de la farándula, surgió un momento genuinamente conmovedor desde Caracas que nos recuerda por qué la música en vivo todavía vale la pena. La legendaria institución del vallenato colombiano, El Binomio de Oro, subió al escenario en el icónico Poliedro de Caracas. Su líder y maestro acordeonero Israel Romero, apodado cariñosamente 'El Pollo Irra', paralizó de emoción a todo el recinto. Días antes, circuló en redes un video entrañable de un padre venezolano de escasos recursos que ahorró peso tras peso para comprarle a su hijito un acordeón básico. Romero rastreó a la familia, los llevó al show y subió al asombrado pequeño directo al centro del escenario. En un clímax emocionante, Romero le obsequió un acordeón profesional de alta gama hecho a medida, animándolo a seguir sus sueños sin miedo. Prácticamente no quedó un solo ojo seco entre el público mientras miles aplaudían de pie. En una época dominada por escándalos armados, este acto espontáneo de benevolencia dio justo en la fibra sensible de las redes sociales.",
+    "keywords": [
+     {
+      "en": "scraping together",
+      "es": "juntar con mucho esfuerzo / arañar recursos"
+     },
+     {
+      "en": "ushered",
+      "es": "hizo pasar / condujo"
+     },
+     {
+      "en": "tear-jerking",
+      "es": "lacrimógeno / conmovedor hasta el llanto"
+     },
+     {
+      "en": "hardly a dry eye",
+      "es": "casi nadie sin llorar"
+     },
+     {
+      "en": "struck all the right chords",
+      "es": "dio en el clavo / tocó las fibras correctas"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué significado tiene la frase 'hardly a dry eye left in the house'?",
+      "options": [
+       "Que el aire acondicionado del recinto falló",
+       "Que casi todo el público estaba llorando de la emoción",
+       "Que la lluvia inundó el coliseo",
+       "Que el espectáculo duró demasiadas horas"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué adjetivo describe el instrumento entregado por Romero según el texto avanzado?",
+      "options": [
+       "A cheap acoustic toy",
+       "A second-hand vintage prop",
+       "A broken digital keyboard",
+       "A top-tier, custom professional accordion"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "luto-en-hollywood-fallece-michael-caine-el-legendario-alfred",
+   "topic": "Series y cine",
+   "title_es": "Luto en Hollywood: Fallece Michael Caine, el legendario Alfred de Batman",
+   "intro_es": "¡Ay, mi gente, alisten los pañuelos porque se nos fue el mayordomo más querido de todo el cine mundial!",
+   "when": "1 de diciembre de 2026",
+   "source": "The Guardian",
+   "basico": {
+    "text": "Okay, so... I have sad news for movie fans today. The legendary British actor Sir Michael Caine died on December 1 at age 93. His family said he died peacefully at home with his wife Shakira. He was very famous for movies like The Dark Knight and Alfie. Michael won two Academy Awards during his long acting career.",
+    "es": "Bueno, entonces... tengo noticias tristes para los cinéfilos hoy. El legendario actor británico Sir Michael Caine murió el 1 de diciembre a los 93 años. Su familia dijo que murió tranquilamente en casa con su esposa Shakira. Era muy famoso por películas como The Dark Knight y Alfie. Michael ganó dos premios de la Academia durante su larga carrera actoral.",
+    "keywords": [
+     {
+      "en": "peacefully",
+      "es": "tranquilamente / en paz"
+     },
+     {
+      "en": "legendary",
+      "es": "legendario"
+     },
+     {
+      "en": "movie fans",
+      "es": "cinéfilos / fanáticos del cine"
+     },
+     {
+      "en": "acting career",
+      "es": "carrera actoral"
+     },
+     {
+      "en": "sad news",
+      "es": "noticias tristes"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántos premios Óscar ganó Michael Caine en su carrera?",
+      "options": [
+       "Four awards",
+       "No awards",
+       "Two awards",
+       "One award"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Con quién estaba Michael Caine en su casa al momento de fallecer?",
+      "options": [
+       "With his director",
+       "With his wife Shakira and family",
+       "With his bodyguard",
+       "With his manager"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... Hollywood and cinema fans worldwide are mourning today. The iconic British actor Sir Michael Caine passed away on Tuesday, December 1, at the venerable age of 93. His family confirmed in an emotional statement that he died peacefully at his home, surrounded by his wife Shakira, his children, and grandchildren. Across a remarkable career spanning more than seven decades and over 130 films, Caine picked up two Academy Awards for Hannah and Her Sisters and The Cider House Rules. Millions of younger fans also adore him as Bruce Wayne's wise butler, Alfred, in Christopher Nolan's Batman trilogy. Hollywood legends like Sandra Bullock and Anthony Hopkins quickly posted tributes honoring his incredible legacy.",
+    "es": "Bueno, entonces... Hollywood y los cinéfilos de todo el mundo están de luto hoy. El icónico actor británico Sir Michael Caine falleció el martes 1 de diciembre a la respetable edad de 93 años. Su familia confirmó en un emotivo comunicado que murió pacíficamente en su casa, rodeado de su esposa Shakira, sus hijos y nietos. A lo largo de una notable carrera de más de siete décadas y más de 130 películas, Caine se llevó dos premios Óscar por Hannah and Her Sisters y The Cider House Rules. Millones de fanáticos más jóvenes también lo adoran como Alfred, el sabio mayordomo de Bruce Wayne, en la trilogía de Batman de Christopher Nolan. Leyendas de Hollywood como Sandra Bullock y Anthony Hopkins no tardaron en publicar homenajes en honor a su increíble legado.",
+    "keywords": [
+     {
+      "en": "passed away",
+      "es": "falleció"
+     },
+     {
+      "en": "mourning",
+      "es": "estando de luto"
+     },
+     {
+      "en": "remarkable",
+      "es": "notable / extraordinario"
+     },
+     {
+      "en": "butler",
+      "es": "mayordomo"
+     },
+     {
+      "en": "tributes",
+      "es": "homenajes"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué papel en la trilogía de Batman hizo a Michael Caine muy querido por las generaciones más jóvenes?",
+      "options": [
+       "The Joker",
+       "Jim Gordon",
+       "Alfred the butler",
+       "Lucius Fox"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué actores famosos publicaron homenajes inmediatamente tras enterarse de la noticia?",
+      "options": [
+       "Sandra Bullock and Anthony Hopkins",
+       "Leonardo DiCaprio and Brad Pitt",
+       "Tom Cruise and Nicole Kidman",
+       "Zendaya and Timothée Chalamet"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... pour one out for pure British cinema royalty because Sir Michael Caine has officially taken his final bow. The two-time Oscar-winning powerhouse died peacefully at his London residence on December 1 at the grand age of 93, with his beloved wife Shakira and family by his side. Over a sparkling career that spanned nearly seven decades, Maurice Micklewhite—his real name before becoming a global household sensation—broke boundaries with his unmistakable Cockney swagger in sixties staples like Alfie and The Italian Job. Later on, he completely reinvented himself for modern cinephiles, cementing an unforgettable partnership with auteur Christopher Nolan as the poignant heartbeat of the Dark Knight trilogy. Winning supporting actor Oscars for both Hannah and Her Sisters and The Cider House Rules, Caine never lost touch with his blue-collar roots despite being knighted by Queen Elizabeth II. As tributes flood in from co-stars like Sandra Bullock, movie buffs everywhere agree that a truly irreplaceable titan of screen history has signed off.",
+    "es": "Bueno, entonces... sírvanse un trago en honor a la realeza pura del cine británico, porque Sir Michael Caine ha hecho oficialmente su reverencia final. El dos veces ganador del Óscar y portento de la actuación murió pacíficamente en su residencia de Londres el 1 de diciembre a la gran edad de 93 años, junto a su amada esposa Shakira y su familia. A lo largo de una brillante carrera de casi siete décadas, Maurice Micklewhite —su verdadero nombre antes de volverse una sensación global— rompió esquemas con su inconfundible estilo Cockney en clásicos de los sesenta como Alfie y The Italian Job. Más tarde, se reinventó por completo para los cinéfilos modernos, consolidando una colaboración inolvidable con el director Christopher Nolan como el emotivo corazón de la trilogía de Dark Knight. Tras ganar premios Óscar a mejor actor de reparto tanto por Hannah and Her Sisters como por The Cider House Rules, Caine jamás se desprendió de sus raíces trabajadoras a pesar de ser nombrado caballero por la reina Isabel II. Mientras llueven homenajes de coprotagonistas como Sandra Bullock, cinéfilos de todas partes coinciden en que un titán verdaderamente insustituible de la pantalla grande se ha despedido.",
+    "keywords": [
+     {
+      "en": "taken his final bow",
+      "es": "hacer su última reverencia / despedirse"
+     },
+     {
+      "en": "household sensation",
+      "es": "sensación popular / nombre muy conocido"
+     },
+     {
+      "en": "swagger",
+      "es": "porte / estilo desenfadado y seguro"
+     },
+     {
+      "en": "blue-collar roots",
+      "es": "raíces de clase trabajadora"
+     },
+     {
+      "en": "signed off",
+      "es": "despedirse / cerrar ciclo"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuál era el nombre de pila original de Sir Michael Caine antes de alcanzar la fama?",
+      "options": [
+       "Charles Spencer",
+       "Arthur Pendelton",
+       "Maurice Micklewhite",
+       "William Darcy"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Por qué películas ganó Michael Caine sus dos premios Óscar a mejor actor de reparto?",
+      "options": [
+       "Hannah and Her Sisters and The Cider House Rules",
+       "Inception and Interstellar",
+       "The Italian Job and Alfie",
+       "The Dark Knight and Zulu"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "lluvia-de-empates-y-golpe-de-mesa-indie-the-invite-y-pen-lop",
+   "topic": "Series y cine",
+   "title_es": "Lluvia de empates y golpe de mesa indie: 'The Invite' y Penélope Cruz arrasan en los Gotham Awards",
+   "intro_es": "¡Mijitos, arrancó la temporada de premios del cine y los jueces estaban tan indecisos que prefirieron repartir estatuillas como si fuera piñata!",
+   "when": "30 de noviembre de 2026",
+   "source": "Haute Living / Deadline",
+   "basico": {
+    "text": "Okay, so... awards season started last night in New York City! The 36th Gotham Independent Film Awards took place on Monday, November 30. The dark comedy The Invite won the top prize for Best Feature. Also, famous Spanish actress Penélope Cruz won an award for her great performance in that movie. The ceremony had many surprising ties in several categories.",
+    "es": "Bueno, entonces... ¡la temporada de premios comenzó anoche en la ciudad de Nueva York! La 36ª entrega de los Gotham Independent Film Awards se celebró el lunes 30 de noviembre. La comedia negra The Invite ganó el premio mayor a Mejor Película. Además, la famosa actriz española Penélope Cruz ganó un premio por su gran actuación en esa película. La ceremonia tuvo muchos empates sorprendentes en varias categorías.",
+    "keywords": [
+     {
+      "en": "awards season",
+      "es": "temporada de premios"
+     },
+     {
+      "en": "dark comedy",
+      "es": "comedia negra"
+     },
+     {
+      "en": "top prize",
+      "es": "premio mayor / premio principal"
+     },
+     {
+      "en": "took place",
+      "es": "se llevó a cabo / tuvo lugar"
+     },
+     {
+      "en": "ties",
+      "es": "empates"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué película dirigida por Olivia Wilde se llevó el premio a Mejor Película en los Gotham Awards?",
+      "options": [
+       "Clarissa",
+       "Teenage Sex and Death",
+       "Possible Love",
+       "The Invite"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿En qué ciudad se celebró la gala de los Gotham Awards?",
+      "options": [
+       "London",
+       "New York City",
+       "Los Angeles",
+       "Chicago"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... the race to the Oscars officially kicked off on Monday night at Cipriani Wall Street with the 36th annual Gotham Awards! Olivia Wilde's sharp dark comedy, The Invite, produced by A24, scored the evening's biggest victory by taking home Best Feature. Spanish superstar Penélope Cruz also shined bright, snagging Outstanding Supporting Performance for her hilarious turn in the same picture. But the talk of the town wasn't just the wins; it was the wild amount of ties! The juries simply couldn't make up their minds, splitting awards for Best Director, Best International Feature, and even Best Lead Performance between heavyweights Julianne Moore and John Malkovich.",
+    "es": "Bueno, entonces... ¡la carrera hacia los Óscar arrancó oficialmente el lunes por la noche en Cipriani Wall Street con la 36ª edición anual de los Gotham Awards! La mordaz comedia negra de Olivia Wilde, The Invite, producida por A24, se anotó la mayor victoria de la velada al llevarse a casa el premio a Mejor Película. La superestrella española Penélope Cruz también brilló, embolsándose el galardón a Mejor Actuación de Reparto por su divertidísimo papel en la misma cinta. Pero el chisme de la noche no fueron solo los triunfos, ¡sino la loca cantidad de empates! Los jurados simplemente no lograron decidirse y dividieron los premios a Mejor Director, Mejor Película Internacional e incluso Mejor Actuación Protagónica entre los pesos pesados Julianne Moore y John Malkovich.",
+    "keywords": [
+     {
+      "en": "kicked off",
+      "es": "arrancó / dio inicio"
+     },
+     {
+      "en": "snagging",
+      "es": "embolsándose / llevándose"
+     },
+     {
+      "en": "talk of the town",
+      "es": "la comidilla / el tema del que todos hablan"
+     },
+     {
+      "en": "make up their minds",
+      "es": "decidirse / ponerse de acuerdo"
+     },
+     {
+      "en": "heavyweights",
+      "es": "pesos pesados / figuras de gran peso"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué actriz española ganó el galardón de actuación de reparto por la película The Invite?",
+      "options": [
+       "Paz Vega",
+       "Penélope Cruz",
+       "Aitana Sánchez-Gijón",
+       "Rossy de Palma"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué dos grandes estrellas terminaron en empate en la categoría de actuación protagónica?",
+      "options": [
+       "Julianne Moore and John Malkovich",
+       "Mahershala Ali and Gillian Anderson",
+       "Andrew Scott and Sophie Okonedo",
+       "Adam Driver and Penélope Cruz"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... if you thought Hollywood awards ceremonies were predictable snooze-fests, the 36th annual Gotham Awards at Cipriani Wall Street just tore up that rulebook! As the premier bellwether for independent cinema and early Oscar momentum, the ceremony saw Olivia Wilde's satirical gem The Invite take the marquee crown for Best Feature, while Penélope Cruz pulled off a stellar coup by clinching an Outstanding Supporting Performance trophy. But what really set social media abuzz was the jury's blatant refusal to crown single winners: ties practically became the gala's unofficial mandate. Best Director honors were divvied up between Andrey Zvyagintsev and Jane Schoenbrun, the International Feature category deadlocked between South Korea's Possible Love and Rwanda's Ben'Imana, and John Malkovich ended up sharing the lead acting podium with Julianne Moore. It was equal parts exhilarating chaos and a high-stakes signal to Oscar prognosticators that this race is wide open.",
+    "es": "Bueno, entonces... si creían que las entregas de premios de Hollywood eran somníferos predecibles, ¡la 36ª gala anual de los Gotham Awards en Cipriani Wall Street acaba de destrozar ese libreto! Como el termómetro indiscutible del cine independiente y del impulso temprano rumbo a los Óscar, la ceremonia vio cómo la joya satírica de Olivia Wilde, The Invite, se quedó con la corona principal a Mejor Película, mientras Penélope Cruz logró un golpe maestro al asegurarse el trofeo a Mejor Actuación de Reparto. Pero lo que de verdad encendió las redes sociales fue la descarada negativa del jurado a elegir ganadores únicos: los empates prácticamente se convirtieron en el mandato no oficial de la velada. El premio a Mejor Director se repartió entre Andrey Zvyagintsev y Jane Schoenbrun, la categoría de Película Internacional quedó estancada entre Possible Love de Corea del Sur y Ben'Imana de Ruanda, y John Malkovich terminó compartiendo el podio de actuación protagónica con Julianne Moore. Fue una mezcla de caos electrizante y un campanazo de alta tensión para los expertos en pronosticar el Óscar de que la carrera está completamente abierta.",
+    "keywords": [
+     {
+      "en": "snooze-fests",
+      "es": "eventos aburridos / somníferos"
+     },
+     {
+      "en": "bellwether",
+      "es": "termómetro / indicador guía"
+     },
+     {
+      "en": "set social media abuzz",
+      "es": "alborotar las redes sociales"
+     },
+     {
+      "en": "divvied up",
+      "es": "repartido / dividido"
+     },
+     {
+      "en": "deadlocked",
+      "es": "empatado en punto muerto / sin desempate"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué llamaron tanto la atención las decisiones del jurado en esta edición de los Gotham Awards?",
+      "options": [
+       "They canceled the main award categories",
+       "They declared ties in multiple major categories including Director and Lead Actor",
+       "Only foreign non-English films were allowed to win",
+       "The public voted live during the banquet to overturn jury picks"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué dos películas protagonizaron el insólito empate a Mejor Película Internacional?",
+      "options": [
+       "Possible Love and Ben'Imana",
+       "Clarissa and Paper Tiger",
+       "La Gradiva and Minotaur",
+       "The Debut and Queen at Sea"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "lleg-el-youtube-recap-y-ahora-todo-el-mundo-sabe-tus-gustos",
+   "topic": "Tecnología",
+   "title_es": "Llegó el YouTube Recap y ahora todo el mundo sabe tus gustos culposos",
+   "intro_es": "¡Mijitos, prepárense para la boleta! YouTube sacó su propio resumen anual y va a delatar hasta esos tutoriales vergonzosos que vieron a las tres de la mañana.",
+   "when": "1 de diciembre de 2026",
+   "source": "Mashable / 9to5Google",
+   "basico": {
+    "text": "Okay, so... I have got some fresh tea for you! YouTube just launched its annual Recap on December 1st. Now everybody can see your secret video habits. The app shows what you watch in the morning and at night. It even has a fun quiz about your favorite clips. Do not feel bad if you watched weird cat videos all year!",
+    "es": "Bueno, entonces... ¡les tengo un chismecito fresco! YouTube acaba de lanzar su Recap anual el 1 de diciembre. Ahora todo el mundo puede ver tus hábitos secretos con los videos. La aplicación muestra qué miras por la mañana y por la noche. Incluso tiene un cuestionario divertido sobre tus clips favoritos. ¡No te sientas mal si viste videos raros de gatos todo el año!",
+    "keywords": [
+     {
+      "en": "fresh tea",
+      "es": "chisme fresco"
+     },
+     {
+      "en": "launched",
+      "es": "lanzó"
+     },
+     {
+      "en": "habits",
+      "es": "hábitos"
+     },
+     {
+      "en": "quiz",
+      "es": "cuestionario o prueba corta"
+     },
+     {
+      "en": "weird",
+      "es": "raro o extraño"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuándo lanzó YouTube su función de resumen anual?",
+      "options": [
+       "On December 1st",
+       "On October 15th",
+       "On January 1st",
+       "On November 10th"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué juego incluye la aplicación para los usuarios?",
+      "options": [
+       "A dancing competition",
+       "A trivia quiz about favorite clips",
+       "A video poker tournament",
+       "A typing speed contest"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... I've got some tea for you, my people! Move over Spotify Wrapped, because YouTube officially rolled out its 2026 Recap on December 1st. The video platform is exposing our deepest internet guilty pleasures. This year, they created up to thirteen personalized cards that break down your daily viewing patterns from morning until bedtime. It even introduces interactive trivia that quizzes you on clips you watched months ago. The coolest update is a digital scrapbook showing how your tastes evolved over six years. People are already posting their embarrassing stats all over Instagram and TikTok, so get ready to laugh at your friends!",
+    "es": "Bueno, entonces... ¡les tengo un chisme, mi gente! Hágase a un lado el Spotify Wrapped, porque YouTube lanzó oficialmente su Recap 2026 el 1 de diciembre. La plataforma de video está exponiendo nuestros gustos culposos más profundos de internet. Este año, crearon hasta trece tarjetas personalizadas que desglosan tus patrones diarios de visualización desde la mañana hasta la hora de dormir. Incluso introduce trivias interactivas que te ponen a prueba sobre clips que viste hace meses. La actualización más genial es un álbum digital que muestra cómo evolucionaron tus gustos a lo largo de seis años. La gente ya está publicando sus vergonzosas estadísticas por todo Instagram y TikTok, ¡así que prepárense para reírse de sus amigos!",
+    "keywords": [
+     {
+      "en": "guilty pleasures",
+      "es": "gustos culposos"
+     },
+     {
+      "en": "rolled out",
+      "es": "lanzó o desplegó"
+     },
+     {
+      "en": "scrapbook",
+      "es": "álbum de recuerdos"
+     },
+     {
+      "en": "quizzes",
+      "es": "evalúa o interroga"
+     },
+     {
+      "en": "embarrassing",
+      "es": "vergonzoso"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántas tarjetas personalizadas puede recibir un usuario en este resumen?",
+      "options": [
+       "Exactly five cards",
+       "Up to thirteen cards",
+       "Only one card",
+       "Around twenty-five cards"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿De cuántos años atrás puede mostrar información el nuevo álbum de recuerdos digital?",
+      "options": [
+       "Ten full years",
+       "Two months",
+       "Up to six years",
+       "Fifteen years"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... I've got some juicy tea for you, guys! If you thought your bizarre rabbit holes were safe, think again. On December 1st, YouTube pulled back the curtain with the worldwide launch of its 2026 Recap. Designed to give Spotify Wrapped a run for its money, this edition takes zero prisoners when dissecting your watch history. Armed with up to thirteen vibrant cards, it scrutinizes your daily rhythm, cataloging the niche content you binge before breakfast versus late-night guilty pleasures. The platform also introduced scratch-off trivia challenges to test your memory and a multi-year digital scrapbook tracing changes in taste over six years. Naturally, social media feeds are inundated with hilarious badges, proving once and for all that nobody actually watches intellectual documentaries all day.",
+    "es": "Bueno, entonces... ¡les tengo tremendo chisme, muchachos! Si pensaban que sus extrañas obsesiones nocturnas estaban a salvo, piénsenlo dos veces. El 1 de diciembre, YouTube abrió el telón con el lanzamiento mundial de su Recap 2026. Diseñado para darle la pelea al Spotify Wrapped, esta edición no tiene piedad al desmenuzar tu historial de reproducción. Con hasta trece tarjetas llamativas, examina tu ritmo diario, catalogando el contenido de nicho que devoras antes de desayunar frente a los gustos culposos de medianoche. La plataforma también incluyó trivias tipo 'raspa y gana' para evaluar tu memoria y un álbum digital multianual que rastrea los cambios de gustos a lo largo de seis años. Como era de esperarse, las redes están inundadas de insignias divertidísimas, demostrando de una vez por todas que nadie se la pasa viendo documentales intelectuales todo el día.",
+    "keywords": [
+     {
+      "en": "pulled back the curtain",
+      "es": "abrió el telón o reveló el secreto"
+     },
+     {
+      "en": "give a run for its money",
+      "es": "dar la pelea o ser un rival digno"
+     },
+     {
+      "en": "rabbit holes",
+      "es": "obsesiones profundas e interminables en internet"
+     },
+     {
+      "en": "takes zero prisoners",
+      "es": "no tiene piedad o no perdona a nadie"
+     },
+     {
+      "en": "binge",
+      "es": "consumir en exceso o maratonear"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "Según el texto avanzado, ¿cuál es el objetivo implícito de YouTube al lanzar este formato?",
+      "options": [
+       "To compete directly with Spotify Wrapped",
+       "To force users to delete their account history",
+       "To hide videos from public view",
+       "To replace television news channels"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué tipo de reto interactivo añadieron para evaluar la memoria de los usuarios?",
+      "options": [
+       "Live karaoke battles",
+       "Scratch-off trivia challenges",
+       "Speed coding puzzles",
+       "Virtual boxing matches"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "el-misterio-de-la-carne-menguante-el-brisket-de-buc-ee-s-des",
+   "topic": "Noticias del mundo",
+   "title_es": "El misterio de la carne menguante: el brisket de Buc-ee's desata burlas virales",
+   "intro_es": "¡Mijo, a ese pedazo de carne le hicieron brujería o se lo comió la inflación en vivo y en directo!",
+   "when": "30 nov 2026",
+   "source": "MySA / Instagram",
+   "basico": {
+    "text": "Okay, so... I have crazy food tea for you! A food influencer visited Buc-ee's in Texas. He filmed a worker preparing a huge smoked brisket. But then, something strange happened. The worker trimmed almost all the meat off! In the end, only a tiny strip remained. The funny video got over twelve million views in two days. People are making non-stop barbecue jokes online.",
+    "es": "¡Bueno, tengo un chisme loco de comida para ti! Un influencer de comida visitó un Buc-ee's en Texas. Grabó a un empleado preparando un enorme brisket ahumado. Pero entonces, algo raro pasó. ¡El trabajador recortó casi toda la carne! Al final, solo quedó una tira diminuta. El gracioso video consiguió más de doce millones de vistas en dos días. La gente no para de hacer chistes de asados en internet.",
+    "keywords": [
+     {
+      "en": "brisket",
+      "es": "pecho de res / corte de carne"
+     },
+     {
+      "en": "strange",
+      "es": "extraño o raro"
+     },
+     {
+      "en": "trimmed",
+      "es": "recortó o quitó los bordes"
+     },
+     {
+      "en": "tiny",
+      "es": "diminuto"
+     },
+     {
+      "en": "views",
+      "es": "reproducciones o vistas"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué pasó con la carne después de que el trabajador la cortó?",
+      "options": [
+       "It burned completely on the grill",
+       "Only a tiny strip remained",
+       "It fell accidentally on the floor",
+       "The customer refused to pay for it"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuántas reproducciones acumuló el video rápidamente?",
+      "options": [
+       "Over fifty thousand views",
+       "Exactly five million views",
+       "Over twelve million views",
+       "Nearly one million views"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... I've got some hilarious viral tea for you! The famous gas station Buc-ee's is legendary for its fresh barbecue, but a new video broke the internet for all the wrong reasons. A popular food creator named Ruben Maislos posted a clip from their Luling store. A worker unwrapped a massive brisket, but it had an odd flap of meat. When he started slicing, he kept removing massive chunks until virtually nothing was left on the cutting board! Naturally, social media exploded. Commenters roasted the chain relentlessly, comparing the meat to playdough and leather belts. Over twelve million people watched the brisket vanish into thin air!",
+    "es": "¡Bueno, te tengo un chisme viral divertidísimo! La famosa estación de gasolina Buc-ee's es legendaria por sus asados frescos, pero un nuevo video rompió internet por las razones equivocadas. Un popular creador gastronómico llamado Ruben Maislos publicó un video desde la tienda de Luling. Un empleado desenvolvió un brisket gigante, pero tenía un colgajo de carne muy raro. Cuando empezó a rebanar, ¡siguió cortando pedazos enormes hasta que casi no quedó nada en la tabla! Como era de esperarse, las redes explotaron. Los comentaristas destrozaron a la cadena sin piedad, comparando la carne con plastilina y cinturones de cuero. ¡Más de doce millones de personas vieron desaparecer el brisket como por arte de magia!",
+    "keywords": [
+     {
+      "en": "broke the internet",
+      "es": "rompió internet / causó furor viral"
+     },
+     {
+      "en": "odd flap",
+      "es": "colgajo o solapa extraña"
+     },
+     {
+      "en": "roasted",
+      "es": "se burlaron de / acribillaron con críticas"
+     },
+     {
+      "en": "relentlessly",
+      "es": "sin descanso / sin piedad"
+     },
+     {
+      "en": "vanish into thin air",
+      "es": "desaparecer como por arte de magia"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A qué compararon los usuarios la consistencia de la carne?",
+      "options": [
+       "To pure gold and diamonds",
+       "To frozen blocks of ice",
+       "To playdough and leather belts",
+       "To expensive restaurant steaks"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Quién grabó y publicó originalmente el clip viral?",
+      "options": [
+       "A popular creator named Ruben Maislos",
+       "An anonymous night-shift manager",
+       "A disgruntled former employee",
+       "A professional food safety inspector"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... buckle up because foodies are in an absolute frenzy! The cult-favorite Texas mega-convenience chain, Buc-ee's, usually enjoys glowing praise for its 'fresh brisket on the board' spectacle. However, a video shared by Instagram influencer Ruben Maislos went viral with over twelve million hits after capturing a truly baffling culinary debacle in Luling. The footage showcases a bewildered employee unwrapping a supposedly hefty brisket sporting an unsightly meat flap, only to aggressively butcher it until almost nothing salvageable remained. Barbecue aficionados had a field day in the comments section, mercilessly ripping into the product. One comedian quipped that the meat looked about as smoked as fast-food burgers are flame-grilled, while others lamented paying top dollar for trimmings that shrank into leather.",
+    "es": "¡Bueno, prepárate porque los amantes de la comida están en un completo frenesí! La cadena texana de tiendas gigantes Buc-ee's suele recibir elogios por su espectáculo de carne recién picada en la tabla. Sin embargo, un video compartido por el influencer Ruben Maislos se hizo viral con más de doce millones de visitas tras capturar un fiasco culinario desconcertante en Luling. La grabación muestra a un empleado perplejo desenvolviendo un brisket supuestamente robusto con un colgajo poco atractivo, para luego despedazarlo agresivamente hasta que casi no quedó nada rescatable. Los fanáticos del asado se dieron un festín en los comentarios destrozando el producto. Un comediante bromeó diciendo que la carne parecía tan ahumada como las hamburguesas de comida rápida a la parrilla, mientras otros se quejaban de pagar una fortuna por sobras reducidas a puro cuero.",
+    "keywords": [
+     {
+      "en": "baffling culinary debacle",
+      "es": "desconcertante fiasco o desastre culinario"
+     },
+     {
+      "en": "bewildered",
+      "es": "perplejo o confundido"
+     },
+     {
+      "en": "salvageable",
+      "es": "rescatable o aprovechable"
+     },
+     {
+      "en": "had a field day",
+      "es": "se dieron un festín / se hicieron el agosto"
+     },
+     {
+      "en": "mercilessly ripping into",
+      "es": "destrozando o criticando sin piedad"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué causó tanta controversia el video en las redes?",
+      "options": [
+       "Because an employee was fired on camera for spilling hot grease",
+       "Because a gigantic portion was cut down to almost nothing salvageable",
+       "Because the restaurant ran out of beef during Thanksgiving weekend",
+       "Because a famous chef claimed the recipe was secretly stolen"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué frase célebre suele gritar el personal de Buc-ee's al servir carne?",
+      "options": [
+       "Welcome to the greatest barbecue show",
+       "Get your cowboy steaks before they sell out",
+       "Watch out for the hot Texas smoke",
+       "Fresh brisket on the board"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
+  {
+   "id": "amor-fugaz-julianne-hough-y-su-misteriosa-ruptura-en-tiempo",
+   "topic": "Noticias del mundo",
+   "title_es": "¿Amor fugaz? Julianne Hough y su misteriosa ruptura en tiempo récord",
+   "intro_es": "¡Uy quieto, ese romance duró menos que un buñuelo en la puerta de un colegio!",
+   "when": "30 nov 2026",
+   "source": "TMZ / Reality Tea",
+   "basico": {
+    "text": "Okay, so... I have juicy celebrity tea! Julianne Hough is the famous co-host of Dancing with the Stars. Last week, media reported she was dating Peloton trainer Adrian Williams. They looked very happy together. But just one day later, they broke up! Julianne confirmed the split and posted sad messages about trust on Instagram. Nobody knows why they ended things so quickly.",
+    "es": "¡Bueno, tengo un chisme jugoso de celebridades! Julianne Hough es la famosa presentadora de Dancing with the Stars. La semana pasada, los medios reportaron que estaba saliendo con el entrenador de Peloton Adrian Williams. Se veían muy felices juntos. ¡Pero solo un día después, terminaron! Julianne confirmó la ruptura y publicó mensajes tristes sobre la confianza en Instagram. Nadie sabe por qué terminaron tan rápido.",
+    "keywords": [
+     {
+      "en": "juicy",
+      "es": "jugoso o sustancioso"
+     },
+     {
+      "en": "co-host",
+      "es": "copresentadora"
+     },
+     {
+      "en": "broke up",
+      "es": "terminaron la relación"
+     },
+     {
+      "en": "split",
+      "es": "ruptura o separación"
+     },
+     {
+      "en": "trust",
+      "es": "confianza"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A qué se dedica Adrian Williams?",
+      "options": [
+       "He is a movie director",
+       "He is a Broadway actor",
+       "He is a Peloton fitness instructor",
+       "He is a professional soccer player"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué publicó Julianne en sus redes tras confirmarse el fin de la relación?",
+      "options": [
+       "Messages about love and trust",
+       "Photos from a wild vacation party",
+       "An announcement about a new movie role",
+       "A video attacking her dance partner"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... hold on to your seats because Hollywood relationships move at lightning speed! Just days after sources confirmed that DWTS co-host Julianne Hough was happily dating handsome Peloton instructor Adrian Williams, the whole romance fell apart. Insiders revealed the pair had been seeing each other since summer, and Adrian even flew across the country to visit her on set. But literally twenty-four hours after making international headlines as a hot new couple, Julianne confirmed their abrupt split! To add more fuel to the fire, she started dropping cryptic quotes on Instagram about loyalty, stating that trust is the highest currency. Fans are desperately trying to connect the dots and figure out what went down.",
+    "es": "¡Bueno, agárrense porque las relaciones de Hollywood van a la velocidad de la luz! Pocos días después de que fuentes confirmaran que la presentadora de DWTS Julianne Hough estaba saliendo felizmente con el apuesto instructor de Peloton Adrian Williams, todo el romance se vino abajo. Fuentes cercanas revelaron que salían desde el verano, e incluso Adrian cruzó el país en avión para visitarla en el set. ¡Pero literalmente veinticuatro horas después de ser titulares mundiales como la nueva pareja candente, Julianne confirmó su abrupta ruptura! Para echar más leña al fuego, empezó a publicar frases crípticas en Instagram sobre la lealtad, afirmando que la confianza es la moneda más valiosa. Los fanáticos están intentando atar cabos desesperadamente para entender qué fue lo que pasó.",
+    "keywords": [
+     {
+      "en": "lightning speed",
+      "es": "velocidad del rayo"
+     },
+     {
+      "en": "fell apart",
+      "es": "se desmoronó o colapsó"
+     },
+     {
+      "en": "abrupt split",
+      "es": "ruptura abrupta o repentina"
+     },
+     {
+      "en": "cryptic quotes",
+      "es": "frases misteriosas o crípticas"
+     },
+     {
+      "en": "connect the dots",
+      "es": "atar cabos o unir las pistas"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuánto tiempo pasó entre la confirmación pública del romance y su final?",
+      "options": [
+       "Around five long months",
+       "Just about twenty-four hours",
+       "Exactly two whole years",
+       "Nearly three full weeks"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué hacía Adrian Williams para ver a Julianne mientras salían?",
+      "options": [
+       "He hired private detectives to watch her",
+       "He quit his main job in New York",
+       "He secretly joined the dancing competition as a judge",
+       "He flew across the country to visit her set in Los Angeles"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... if you thought your dating life was chaotic, wait until you hear about Julianne Hough's record-breaking situationship! The Dancing with the Stars co-host had internet sleuths buzzing when outlets officially confirmed her low-key summer fling with celebrity Peloton instructor Adrian Williams. The romance seemed rock-solid, complete with backstage visits and Instagram cameos featuring Hough's beloved pet dog. Astonishingly, barely a single day after the press broke the romance news worldwide, the entire thing imploded overnight! Julianne confirmed the sudden fallout to TMZ, sending gossip forums into overdrive. She then poured gasoline on the gossip mill by plastering enigmatic quotes by author Yung Pueblo on her stories, emphatically arguing that trust—not mere attention—is life's ultimate currency. The lightning-fast transition from relationship debut to bitter breakup has everyone convinced substantial drama unfolded behind closed doors.",
+    "es": "¡Bueno, si pensabas que tu vida amorosa era un desastre, espera a escuchar la relación fugaz de Julianne Hough que batió récords! La presentadora de Dancing with the Stars puso a especular a los detectives de internet cuando varios medios confirmaron su romance veraniego de bajo perfil con el famoso entrenador de Peloton Adrian Williams. Todo parecía viento en popa, con visitas tras bambalinas y apariciones en Instagram junto al perrito de Julianne. Sorprendentemente, ¡apenas un día después de que la prensa revelara la noticia mundialmente, todo implosionó de la noche a la mañana! Julianne confirmó la repentina ruptura a TMZ, enloqueciendo los foros de chismes. Luego le echó más leña al fuego publicando frases enigmáticas del autor Yung Pueblo en sus historias, asegurando con vehemencia que la confianza, y no la simple atención, es la verdadera moneda de cambio. La velocidad vertiginosa entre debutar como pareja y terminar mal tiene a todo el mundo convencido de que hubo tremendo drama a puerta cerrada.",
+    "keywords": [
+     {
+      "en": "situationship",
+      "es": "relación informal o casi-algo"
+     },
+     {
+      "en": "sleuths",
+      "es": "detectives o sabuesos"
+     },
+     {
+      "en": "imploded overnight",
+      "es": "implosionó de la noche a la mañana"
+     },
+     {
+      "en": "gossip mill",
+      "es": "fábrica de chismes / rumorología"
+     },
+     {
+      "en": "behind closed doors",
+      "es": "a puerta cerrada o en privado"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A qué autor citó Julianne en sus enigmáticas publicaciones tras el truene?",
+      "options": [
+       "Yung Pueblo",
+       "Paulo Coelho",
+       "Malcolm Gladwell",
+       "Brené Brown"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Cuál fue el principal motivo por el que los seguidores sospecharon de un drama grave?",
+      "options": [
+       "They announced a lawsuit over joint fitness royalties",
+       "Adrian Williams deleted all his social media profiles immediately",
+       "The lightning-fast breakup was accompanied by cryptic quotes about trust",
+       "Julianne resigned on live television during the season finals"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "day": "2026-12-01"
+  },
   {
    "id": "yeferson-cossio-pillado-a-besos-con-misteriosa-mujer-tras-ro",
    "topic": "Farándula",
@@ -3210,771 +5505,6 @@
        "They think it was an advertisement for a beverage brand"
       ],
       "answer": 2
-     }
-    ]
-   },
-   "day": "2026-12-01"
-  },
-  {
-   "id": "del-odio-al-perreo-aleks-syntek-cant-con-dani-flow-en-pleno",
-   "topic": "Música",
-   "title_es": "Del odio al perreo: Aleks Syntek cantó con Dani Flow en pleno Flow Fest",
-   "intro_es": "¡Cae más rápido un hablador que un cojo! Don Aleks Syntek juró que el reguetón era veneno y mírenlo ahora cantando con el propio Rey del Morbo.",
-   "when": "29 nov 2026",
-   "source": "Infobae",
-   "basico": {
-    "text": "Okay, so... I have funny tea for you! Pop singer Aleks Syntek hated reggaeton for many years. He criticized urban songs all the time. But on Saturday, he surprised everyone at Mexico's biggest reggaeton festival, Flow Fest! Reggaeton star Dani Flow invited Syntek on stage. Syntek sang his classic hit song, Duele el amor. The crowd cheered and sang along in the rain!",
-    "es": "Bueno, bueno... ¡les tengo un chisme muy chistoso! El cantante de pop Aleks Syntek odió el reguetón durante muchísimos años. Criticaba las canciones urbanas todo el tiempo. Pero el sábado sorprendió a todos en el festival de reguetón más grande de México, ¡el Flow Fest! La estrella del reguetón Dani Flow invitó a Syntek a la tarima. Syntek cantó su clásico éxito, Duele el amor. ¡El público aplaudió y coreó bajo la lluvia!",
-    "keywords": [
-     {
-      "en": "hated",
-      "es": "odiaba o detestaba"
-     },
-     {
-      "en": "criticized",
-      "es": "criticó o criticaba"
-     },
-     {
-      "en": "surprised",
-      "es": "sorprendió"
-     },
-     {
-      "en": "crowd",
-      "es": "la multitud o el público"
-     },
-     {
-      "en": "sang along",
-      "es": "coreó o cantó al mismo tiempo"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuál clásico pop cantó Aleks Syntek sobre la tarima del festival?",
-      "options": [
-       "Gasolina",
-       "Duele el amor",
-       "Corazón partío",
-       "Bulería"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Quién invitó a Aleks Syntek a subir al escenario en el Flow Fest?",
-      "options": [
-       "Bad Bunny",
-       "J Balvin",
-       "Dani Flow",
-       "Maluma"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... you will not believe this tea! For years, Mexican pop singer Aleks Syntek attacked reggaeton music, calling it vulgar and harmful. Well, guess what happened this weekend? He walked straight into the lion's den! At the Coca-Cola Flow Fest in Mexico City, Syntek made a shock appearance during Uzielito Mix's set. Even crazier, reggaeton artist Dani Flow introduced Syntek as the king of Mexican pop. Syntek performed his new urban experiment and then belted out his legendary ballad Duele el amor. Fans went wild singing along in the cold rain. After years of brutal online beef, they finally made peace on the ultimate perreo stage.",
-    "es": "Oigan, ¡no van a creerse este chisme! Durante años, el cantante de pop mexicano Aleks Syntek atacó la música de reguetón, calificándola de vulgar y nociva. Pues adivinen qué pasó este fin de semana: ¡se metió derechito a la boca del lobo! En el Coca-Cola Flow Fest de la Ciudad de México, Syntek hizo una aparición sorpresa durante el show de Uzielito Mix. Y lo más loco: el reguetonero Dani Flow presentó a Syntek como el rey del pop mexicano. Syntek cantó su nuevo experimento urbano y luego se despachó con su legendaria balada Duele el amor. Los fanáticos enloquecieron cantando bajo la lluvia fría. Tras años de peleas brutales en redes, por fin hicieron las paces en el templo del perreo.",
-    "keywords": [
-     {
-      "en": "believe",
-      "es": "creer"
-     },
-     {
-      "en": "lion's den",
-      "es": "la boca del lobo (la guarida del león)"
-     },
-     {
-      "en": "shock appearance",
-      "es": "aparición impactante o sorpresiva"
-     },
-     {
-      "en": "belted out",
-      "es": "cantó con toda la fuerza / entonó a todo pulmón"
-     },
-     {
-      "en": "made peace",
-      "es": "hicieron las paces"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cómo presentó Dani Flow a Aleks Syntek frente al público urbano?",
-      "options": [
-       "As the new king of trap",
-       "As his worst enemy in music",
-       "As an undercover music critic",
-       "As the king of Mexican pop"
-      ],
-      "answer": 3
-     },
-     {
-      "q_es": "¿Por qué resultó tan contradictoria la presencia de Syntek en el evento?",
-      "options": [
-       "Because he had spent years criticizing and attacking reggaeton",
-       "Because he had announced his retirement twenty years ago",
-       "Because he cannot sing live in front of big audiences",
-       "Because he had never visited Mexico City before"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... brace yourselves because I've got some unbelievable tea that will make your jaw drop! For nearly a decade, Mexican pop veteran Aleks Syntek was public enemy number one for urban music lovers, constantly lambasting reggaeton lyrics and clashing publicly with genre icons. Yet, hell seemingly froze over this past weekend at the Coca-Cola Flow Fest in Mexico City. In the ultimate plot twist, Syntek took the stage alongside none other than Dani Flow, famously known as the 'King of Morbo.' Dani Flow graciously hailed Syntek as the monarch of Mexican pop before they teamed up during producer Uzielito Mix's set. Despite the freezing rain, the massive festival crowd erupted in nostalgic euphoria when Syntek launched into his pop anthem 'Duele el amor.' After exchanging ferocious barbs on social media for months, this unexpected truce shows that in the music industry, yesterday's sworn enemies can effortlessly turn into tomorrow's headlining collaborators. Talk about swallowing your pride in front of thousands!",
-    "es": "Bueno, ¡prepárense porque les traigo un chisme de no creer que los va a dejar boquiabiertos! Por casi una década, el veterano del pop mexicano Aleks Syntek fue el enemigo público número uno de los amantes de la música urbana, criticando duramente las letras de reguetón y chocando de frente con íconos del género. Sin embargo, parece que cayó nieve en el infierno este fin de semana en el Coca-Cola Flow Fest de Ciudad de México. En el giro de tuerca definitivo, Syntek subió a la tarima junto a nadie más que Dani Flow, conocido popularmente como el 'Rey del Morbo'. Dani Flow presentó cortésmente a Syntek como el monarca del pop mexicano antes de unirse durante el set del productor Uzielito Mix. Pese a la lluvia helada, la multitud vibró en euforia nostálgica cuando Syntek entonó su himno pop 'Duele el amor'. Tras lanzarse pullas feroces en redes durante meses, esta insólita tregua demuestra que, en la música, los enemigos jurados de ayer se convierten fácilmente en los colaboradores estelares de mañana. ¡Eso sí es tragarse el orgullo ante miles de almas!",
-    "keywords": [
-     {
-      "en": "jaw drop",
-      "es": "dejar con la boca abierta (boquiabierto)"
-     },
-     {
-      "en": "lambasting",
-      "es": "fustigar o criticar severamente"
-     },
-     {
-      "en": "hell seemingly froze over",
-      "es": "ocurrió algo casi imposible (el infierno se congeló)"
-     },
-     {
-      "en": "plot twist",
-      "es": "giro inesperado de la trama"
-     },
-     {
-      "en": "swallowing your pride",
-      "es": "tragarse el orgullo"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué frase idiomática usa el Profe Arepa para indicar que ocurrió algo prácticamente imposible?",
-      "options": [
-       "Hell seemingly froze over",
-       "Swallowing your pride",
-       "Exchanging ferocious barbs",
-       "Taking the stage"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿Durante el set de cuál productor musical ocurrió la colaboración en el festival?",
-      "options": [
-       "Bizarrap",
-       "Uzielito Mix",
-       "Tainy",
-       "Metro Boomin"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "day": "2026-12-01"
-  },
-  {
-   "id": "brujer-a-y-fracaso-la-nueva-pel-cula-de-200-millones-de-disn",
-   "topic": "Series y cine",
-   "title_es": "Brujería y fracaso: la nueva película de 200 millones de Disney se estrella en taquilla",
-   "intro_es": "¡Ay mis amores, al ratón Mickey le echaron brujería brava este puente festivo y esa millonada se esfumó como por arte de magia!",
-   "when": "30 nov 2026",
-   "source": "Variety / A.V. Club",
-   "basico": {
-    "text": "Okay, so I have some tea for you! Disney spent 200 million dollars on a new animated movie called Hexed. Hailee Steinfeld and Rashida Jones are the voices. But oh boy, nobody went to see it! It made only 32 million dollars this weekend. Instead, people ran to watch the new Hunger Games movie. What a total disaster for Mickey Mouse!",
-    "es": "¡Bueno, tengo un chisme para ti! Disney gastó 200 millones de dólares en una nueva película animada llamada Hexed. Hailee Steinfeld y Rashida Jones hacen las voces. ¡Pero ay Dios, nadie fue a verla! Hizo solo 32 millones de dólares este fin de semana. En su lugar, la gente corrió a ver la nueva película de Los Juegos del Hambre. ¡Qué desastre total para el ratón Mickey!",
-    "keywords": [
-     {
-      "en": "tea",
-      "es": "chisme"
-     },
-     {
-      "en": "spent",
-      "es": "gastó"
-     },
-     {
-      "en": "animated movie",
-      "es": "película animada"
-     },
-     {
-      "en": "voices",
-      "es": "voces"
-     },
-     {
-      "en": "disaster",
-      "es": "desastre"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuánto dinero le costó a Disney hacer la película Hexed?",
-      "options": [
-       "32 million dollars",
-       "200 million dollars",
-       "57 million dollars",
-       "83 million dollars"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué película prefirió ver la gente en las salas de cine?",
-      "options": [
-       "A new Mickey Mouse film",
-       "A comedy with Rashida Jones",
-       "The new Hunger Games movie",
-       "An animated project by Pixar"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Listen up, my people, because Disney executives are crying into their cereal right now. They just released their huge original animated film, Hexed, featuring voices from Hailee Steinfeld and Rashida Jones. The studio poured 200 million dollars into production, expecting a massive Thanksgiving hit. Instead, the movie completely crashed at the box office, earning an embarrassing 32 million dollars domestically over five days. Meanwhile, The Hunger Games: Sunrise on the Reaping absolutely destroyed the competition, grabbing over 83 million dollars during the same holiday window. Industry experts are already calling Hexed one of the biggest box office flops of the year. It turns out audiences only want sequels nowadays, and Disney's magic spell totally backfired!",
-    "es": "Escuchen, mi gente, porque los ejecutivos de Disney están llorando sobre el cereal ahora mismo. Acaban de estrenar su enorme película animada original, Hexed, con las voces de Hailee Steinfeld y Rashida Jones. El estudio le metió 200 millones de dólares a la producción esperando un taquillazo para Acción de Gracias. En cambio, la película se estrelló completamente en taquilla, recaudando unos vergonzosos 32 millones de dólares a nivel local en cinco días. Mientras tanto, Los Juegos del Hambre destruyó a la competencia recogiendo más de 83 millones de dólares en el mismo festivo. ¡Los expertos ya llaman a Hexed uno de los mayores fracasos del año!",
-    "keywords": [
-     {
-      "en": "poured",
-      "es": "invirtió / metió a chorros"
-     },
-     {
-      "en": "crashed",
-      "es": "se estrelló"
-     },
-     {
-      "en": "box office flops",
-      "es": "fracasos de taquilla"
-     },
-     {
-      "en": "destroyed the competition",
-      "es": "destruyó a la competencia"
-     },
-     {
-      "en": "backfired",
-      "es": "salió el tiro por la culata"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Por qué el resultado de Hexed es considerado vergonzoso en Hollywood?",
-      "options": [
-       "Solo recaudó 32 millones tras haber costado 200 millones",
-       "No contrataron actrices reconocidas para los roles protagónicos",
-       "La película fue retirada de los cines antes de su estreno oficial",
-       "Sufrió problemas técnicos en todas las proyecciones digitales"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "Según el chisme, ¿qué parece preferir la gente hoy en día en las salas de cine?",
-      "options": [
-       "Comedias independientes de bajo presupuesto",
-       "Proyectos de animación sin actores de voz famosos",
-       "Secuelas de franquicias ya conocidas",
-       "Documentales sobre la naturaleza y el medio ambiente"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Gather round, mis parceros, because the mighty house of mouse just fell flat on its face! Disney thought it had Thanksgiving in the bag with Hexed, a brand-new animated spectacle starring Hailee Steinfeld and Rashida Jones. With a jaw-dropping production budget of two hundred million dollars, executives banked on pulling in families by the truckload. Well, talk about a rude awakening: the movie bombed horribly, scrounging up a pitiful thirty-two million dollars over the five-day holiday frame. To add insult to injury, Lionsgate's The Hunger Games: Sunrise on the Reaping wiped the floor with it, effortlessly raking in over eighty-three million dollars and crossing four hundred million globally. The buzz on Hollywood Boulevard is brutally clear: audiences simply refuse to shell out thirty bucks for original intellectual property when they can just wait for streaming. While Disney strikes gold with nostalgic sequels like Inside Out or Zootopia, dropping massive stacks of cash on untested original ideas has officially become their biggest financial nightmare. Heads are definitely going to roll in the executive suites!",
-    "es": "¡Reúnanse, mis parceros, porque la poderosa casa del ratón acaba de caerse de jeta! Disney juraba que tenía Acción de Gracias en el bolsillo con Hexed, un espectáculo animado con Hailee Steinfeld y Rashida Jones. Con un presupuesto de doscientos millones de dólares, los ejecutivos contaban con llenar salas familiares a montones. Tremendo golpe de realidad: la película fracasó estrepitosamente, arañando unos miserables treinta y dos millones en el puente festivo. Para colmo, Los Juegos del Hambre le barrió el piso, recaudando más de ochenta y tres millones. El rumor en Hollywood es contundente: el público no suelta plata por historias originales cuando puede esperar a verlas en streaming. ¡Van a rodar cabezas entre los directivos!",
-    "keywords": [
-     {
-      "en": "fell flat on its face",
-      "es": "se cayó de jeta / fracasó estrepitosamente"
-     },
-     {
-      "en": "in the bag",
-      "es": "en el bolsillo / asegurado"
-     },
-     {
-      "en": "rude awakening",
-      "es": "golpe de realidad / despertar amargo"
-     },
-     {
-      "en": "wiped the floor with it",
-      "es": "le barrió el piso / la superó con creces"
-     },
-     {
-      "en": "shell out",
-      "es": "soltar la plata / aflojar el bolsillo"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿A qué dilema comercial se enfrenta Disney según el comentario del Profe Arepa?",
-      "options": [
-       "El público prefiere ver documentales históricos en cine",
-       "La audiencia no quiere pagar boletas caras por ideas originales si puede esperar al streaming",
-       "Los cines independientes boicotearon el estreno de películas animadas",
-       "Las actrices principales exigieron comisiones sobre la taquilla internacional"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué significa la expresión 'heads are definitely going to roll'?",
-      "options": [
-       "Que habrá despidos y consecuencias severas para los directivos",
-       "Que van a cambiar el elenco para una segunda parte inmediata",
-       "Que los animadores renunciaron en protesta masiva",
-       "Que la compañía cerrará su división de animación tradicional"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "day": "2026-12-01"
-  },
-  {
-   "id": "guerra-de-navidad-los-cines-arden-contra-netflix-por-la-nuev",
-   "topic": "Series y cine",
-   "title_es": "Guerra de Navidad: Los cines arden contra Netflix por la nueva película de Brad Pitt",
-   "intro_es": "¡Agárrense de la silla, mis parceros, porque los dueños de los teatros le están mentando la madre a Netflix por culpa del mismísimo Brad Pitt!",
-   "when": "01 dic 2026",
-   "source": "Los Angeles Times / Variety",
-   "basico": {
-    "text": "Okay, so here is some crazy Hollywood drama! Netflix spent big money on a new Brad Pitt movie. It is called The Further Mis-Adventures of Cliff Booth. David Fincher directed it and Quentin Tarantino wrote it! But cinema owners are very angry. Why? Because the movie will only stay in theaters for two weeks before streaming on Netflix!",
-    "es": "¡Bueno, aquí hay un drama loco de Hollywood! Netflix gastó un dineral en una nueva película de Brad Pitt. Se llama The Further Mis-Adventures of Cliff Booth. ¡David Fincher la dirigió y Quentin Tarantino la escribió! Pero los dueños de los cines están muy furiosos. ¿Por qué? ¡Porque la película solo estará en cines por dos semanas antes de emitirse en Netflix!",
-    "keywords": [
-     {
-      "en": "crazy",
-      "es": "loco / increíble"
-     },
-     {
-      "en": "spent",
-      "es": "gastó"
-     },
-     {
-      "en": "directed",
-      "es": "dirigió"
-     },
-     {
-      "en": "cinema owners",
-      "es": "dueños de salas de cine"
-     },
-     {
-      "en": "angry",
-      "es": "enojados / furiosos"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Quién escribió el guion de esta nueva película protagonizada por Brad Pitt?",
-      "options": [
-       "David Fincher",
-       "Martin Scorsese",
-       "Quentin Tarantino",
-       "Christopher Nolan"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Por qué están indignados los dueños de los cines con Netflix?",
-      "options": [
-       "Porque la película no cuenta con doblaje oficial",
-       "Porque la cinta solo estará dos semanas en cartelera antes de ir a streaming",
-       "Porque las boletas de cine serán gratuitas para suscriptores",
-       "Porque cancelaron el estreno a nivel mundial sin previo aviso"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Hold on to your seats, folks, because the war between streaming platforms and traditional cinemas is burning hot! Brad Pitt is officially back as Cliff Booth in a brand-new crime comedy directed by David Fincher and written by Quentin Tarantino. Sounds like absolute cinematic gold, right? Well, Netflix financed the entire project. But here is the juicy controversy: theater owners are completely furious. Variety revealed that the film will only play in IMAX theaters for two short weeks before premiering worldwide on Netflix on December 23. Movie theater chains were desperate for a full, wide theatrical run during Christmas, but Netflix refuses to budge. The red giant wants all those holiday subscribers for itself!",
-    "es": "¡Agárrense de la silla, mi gente, porque la guerra entre las plataformas de streaming y los cines tradicionales está al rojo vivo! Brad Pitt regresó oficialmente como Cliff Booth en una comedia criminal dirigida por David Fincher y escrita por Quentin Tarantino. Suena a joya cinematográfica pura, ¿cierto? Pues bien, Netflix financió todo el proyecto. Pero aquí está la controversia jugosa: los dueños de los cines están furiosos. Variety reveló que la película solo se proyectará en salas IMAX por dos cortas semanas antes de estrenarse a nivel mundial en Netflix el 23 de diciembre. Las cadenas querían un estreno amplio navideño, ¡pero Netflix se niega a dar el brazo a torcer!",
-    "keywords": [
-     {
-      "en": "burning hot",
-      "es": "al rojo vivo"
-     },
-     {
-      "en": "juicy controversy",
-      "es": "controversia jugosa"
-     },
-     {
-      "en": "theater owners",
-      "es": "dueños de cines"
-     },
-     {
-      "en": "wide theatrical run",
-      "es": "estreno comercial amplio en salas"
-     },
-     {
-      "en": "refuses to budge",
-      "es": "se niega a dar el brazo a torcer"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿En qué fecha llegará la película al catálogo global de Netflix?",
-      "options": [
-       "El 30 de noviembre",
-       "El 23 de diciembre",
-       "El 15 de enero",
-       "El 25 de diciembre"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué reclaman las grandes cadenas de exhibición cinematográfica?",
-      "options": [
-       "Querían un estreno tradicional completo en salas en lugar de una ventana de apenas dos semanas",
-       "Exigen que David Fincher filme nuevas escenas exclusivas para salas convencionales",
-       "Pedían que Quentin Tarantino actuara en un papel de reparto para atraer taquilla",
-       "Reclamaban que la suscripción de streaming fuera cancelada en diciembre"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Grab your popcorn and listen closely, because Hollywood's biggest titans are at each other's throats again! Imagine pairing David Fincher's meticulous direction with Quentin Tarantino's razor-sharp script and Brad Pitt reprising his Oscar-winning role as Cliff Booth. Sounds like a bona fide box office juggernaut, doesn't it? Well, Netflix bankrolled the big-budget spin-off, titled The Further Mis-Adventures of Cliff Booth, but theater owners are seeing red. Cinema chains were practically begging for a conventional worldwide theatrical release. Instead, Netflix gave them the cold shoulder, restricting its big-screen run to a stingy two-week IMAX stint before dropping it on streaming on December 23. Theater executives are crying foul, claiming that hoarding such a surefire crowd-pleaser on home screens leaves movie theaters completely high and dry right before the holidays. But can you really blame Netflix? The streaming giant did not invest over a hundred million dollars just to help traditional cinemas make bank. They want all those subscribers glued to their couch with a bowl of natilla on Christmas Eve!",
-    "es": "¡Agarren crispetas y escuchen bien, porque los pesos pesados de Hollywood se están sacando los ojos otra vez! Imagínense juntar la dirección milimétrica de David Fincher, el guion afilado de Quentin Tarantino y a Brad Pitt repitiendo su papel de Cliff Booth. Pinta para ser un taquillazo indiscutible, ¿verdad? Pues Netflix financió este proyecto multimillonario, pero los dueños de los cines echan chispas. Las cadenas suplicaban por un estreno formal en cartelera mundial. En cambio, Netflix les dio la espalda, restringiendo su paso por cines a un tacaño ciclo de dos semanas en IMAX antes de tirarla a streaming el 23 de diciembre. Los exhibidores pegan el grito en el cielo, quejándose de que acaparar semejante éxito los deja con los crespos hechos en plena temporada navideña. ¿Pero quién culpa a Netflix? No invirtieron más de cien millones para enriquecer a las salas viejas. ¡Quieren a millones pegados al sillón comiendo natilla en Nochebuena!",
-    "keywords": [
-     {
-      "en": "at each other's throats",
-      "es": "agarrados de las mechas / en guerra"
-     },
-     {
-      "en": "seeing red",
-      "es": "furiosos / echando chispas"
-     },
-     {
-      "en": "gave them the cold shoulder",
-      "es": "les dio la espalda / los ignoró"
-     },
-     {
-      "en": "crying foul",
-      "es": "pegando el grito en el cielo / protestando indignados"
-     },
-     {
-      "en": "high and dry",
-      "es": "con los crespos hechos / desamparados"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Por qué los ejecutivos de los cines están 'seeing red' contra la plataforma?",
-      "options": [
-       "Porque la película fue calificada exclusivamente para mayores de 25 años",
-       "Porque Netflix limitó su paso por salas a solo dos semanas en IMAX para privilegiar su plataforma",
-       "Porque el estudio vendió los derechos a otra cadena televisiva extranjera",
-       "Porque David Fincher prohibió la venta de palomitas de maíz durante las funciones"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué significa el modismo 'high and dry' en el contexto del relato?",
-      "options": [
-       "Dejados en el abandono y sin los beneficios esperados",
-       "Ubicados en salas con aire acondicionado a máxima potencia",
-       "Con un éxito descomunal que sobrepasó cualquier pronóstico financiero",
-       "En una celebración desmedida llena de tragos y comida navideña"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "day": "2026-12-01"
-  },
-  {
-   "id": "bob-esponja-de-gira-el-tremendo-fail-de-moda-de-harry-style",
-   "topic": "Noticias del mundo",
-   "title_es": "¿Bob Esponja de gira? El tremendo 'fail' de moda de Harry Styles",
-   "intro_es": "¡Mijo, uno pagando boletas millonarias para que Harry Styles salga vestido idéntico al mismísimo Bob Esponja en pantaloncitos!",
-   "when": "01 dic 2026",
-   "source": "iHeart / KIIS-FM",
-   "basico": {
-    "text": "Okay, so... I've got some tea for you! Harry Styles had a concert in Melbourne, Australia. He walked on stage in a very weird outfit. He wore a yellow shirt, brown shorts, and a red tie. Suddenly, a fan shouted, 'You look like SpongeBob!' Harry looked at his clothes and laughed. He told the crowd, 'I can't unsee it! It is an absolute disaster!'",
-    "es": "¡Bueno, bueno... te tengo un chisme! Harry Styles tuvo un concierto en Melbourne, Australia. Salió al escenario con un atuendo muy raro. Llevaba una camisa amarilla, pantalones cortos cafés y una corbata roja. De repente, un fan gritó: '¡Te ves como Bob Esponja!' Harry se miró la ropa y se rio. Le dijo al público: '¡Ya no puedo dejar de verlo! ¡Es un desastre absoluto!'",
-    "keywords": [
-     {
-      "en": "outfit",
-      "es": "conjunto de ropa / atuendo"
-     },
-     {
-      "en": "shouted",
-      "es": "gritó"
-     },
-     {
-      "en": "crowd",
-      "es": "multitud / público"
-     },
-     {
-      "en": "unsee",
-      "es": "borrar de la mente / 'desver'"
-     },
-     {
-      "en": "disaster",
-      "es": "desastre"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿En qué ciudad ocurrió este momento viral durante el concierto de Harry Styles?",
-      "options": [
-       "Melbourne",
-       "London",
-       "New York",
-       "Sydney"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿Con qué personaje animado comparó el fan a Harry Styles?",
-      "options": [
-       "Mickey Mouse",
-       "SpongeBob",
-       "Homer Simpson",
-       "Patrick Star"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... sit down because this fashion fail is pure gold. Pop superstar Harry Styles was performing at Marvel Stadium in Melbourne during his tour. Everything seemed totally normal until a fan in the crowd screamed something hilarious: 'You look like SpongeBob!' Harry stopped the show and looked down at what he was wearing. Believe it or not, he had on a yellow buttoned shirt, brown shorts, a red tie, white crew socks, and black shoes. He literally copied SpongeBob SquarePants without realizing it! Harry started laughing and admitted to the entire audience, 'I can't unsee it now! It's an absolute disaster!' The clip blew up immediately on TikTok.",
-    "es": "Bueno, siéntate porque esta metida de pata de la moda vale oro. La superestrella del pop Harry Styles se estaba presentando en el Marvel Stadium de Melbourne durante su gira. Todo parecía totalmente normal hasta que un fan entre el público gritó algo chistosísimo: '¡Te ves como Bob Esponja!' Harry detuvo el show y miró hacia abajo lo que llevaba puesto. Créanlo o no, tenía puesta una camisa abotonada amarilla, bermudas cafés, corbata roja, medias blancas largas y zapatos negros. ¡Literalmente copió a Bob Esponja sin darse cuenta! Harry se echó a reír y le admitió a toda la audiencia: '¡Ya no puedo dejar de verlo! ¡Es un desastre absoluto!' El video explotó de inmediato en TikTok.",
-    "keywords": [
-     {
-      "en": "fashion fail",
-      "es": "metida de pata de la moda"
-     },
-     {
-      "en": "buttoned shirt",
-      "es": "camisa abotonada"
-     },
-     {
-      "en": "crew socks",
-      "es": "medias de caña media / calcetines clásicos"
-     },
-     {
-      "en": "realizing",
-      "es": "dándose cuenta"
-     },
-     {
-      "en": "blew up",
-      "es": "se volvió viral / explotó"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué prenda NO formaba parte de la vestimenta de Harry?",
-      "options": [
-       "A red tie",
-       "A green jacket",
-       "Brown shorts",
-       "White crew socks"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Cómo reaccionó Harry cuando el fan le gritó desde el público?",
-      "options": [
-       "He got offended and left",
-       "He pretended not to hear anything",
-       "He laughed and called it an absolute disaster",
-       "He immediately ordered new clothes"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... buckle up, because the internet is having a field day with Harry Styles' latest sartorial choice! The pop sensation took the stage at Marvel Stadium in Melbourne for his 'Together, Together Tour,' rocking what he probably thought was an avant-garde ensemble. However, an eagle-eyed concertgoer completely burst his bubble by heckling him from the pit: 'You look like SpongeBob!' When Harry glanced down, the uncanny resemblance hit him like a ton of bricks. He was genuinely sporting a crisp yellow button-up shirt, high-waisted brown shorts, a bright red tie, pulled-up white socks, and chunky black dress shoes. It was practically a carbon copy of Fondo de Bikini's most famous resident! Instead of brushing it off, the singer leaned right into the mockery, telling the screaming arena, 'Well, I can't unsee it now... it's an absolute disaster!' The uproarious interaction went viral within minutes, sparking an avalanche of side-by-side memes. Talk about an inadvertent fashion nightmare turning into top-tier internet comedy!",
-    "es": "¡Abróchense los cinturones, porque internet se está dando un banquete con la última elección de vestuario de Harry Styles! La sensación del pop subió al escenario del Marvel Stadium en Melbourne en su gira, luciendo lo que probablemente pensó que era un conjunto vanguardista. Sin embargo, un asistente con ojo de águila le pinchó el globo por completo gritándole desde la platea: '¡Te ves como Bob Esponja!' Cuando Harry bajó la mirada, el asombroso parecido le cayó como un baldado de agua fría. Llevaba impecablemente puesta una camisa abotonada amarilla, bermudas cafés de tiro alto, corbata roja brillante, medias blancas subidas y zapatos negros de vestir. ¡Era prácticamente una copia idéntica del habitante más célebre de Fondo de Bikini! En lugar de ignorarlo, el cantante le siguió la cuerda a la burla y le dijo al estadio: 'Bueno, ya no puedo dejar de verlo... ¡es un desastre absoluto!' La desternillante interacción se viralizó en minutos desatando una avalancha de memes comparativos.",
-    "keywords": [
-     {
-      "en": "sartorial",
-      "es": "relativo a la moda o vestimenta"
-     },
-     {
-      "en": "burst his bubble",
-      "es": "pincharle el globo / bajarlo de la nube"
-     },
-     {
-      "en": "uncanny resemblance",
-      "es": "parecido asombroso / idéntico"
-     },
-     {
-      "en": "carbon copy",
-      "es": "copia idéntica / calco"
-     },
-     {
-      "en": "leaned right into",
-      "es": "le siguió la corriente a / abrazó con humor"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué modismo en el texto describe el momento de impacto en el que Harry notó el parecido de su ropa?",
-      "options": [
-       "A field day",
-       "Hit him like a ton of bricks",
-       "Carbon copy",
-       "Sartorial choice"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué consecuencia inmediata tuvo el comentario viral en las redes sociales?",
-      "options": [
-       "An avalanche of side-by-side memes",
-       "A lawsuit from the animation studio",
-       "A complete redesign of his album cover",
-       "A feud between Harry and his stylist"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "day": "2026-12-01"
-  },
-  {
-   "id": "romance-secreto-el-enredo-entre-miranda-cosgrove-y-awkwafin",
-   "topic": "Noticias del mundo",
-   "title_es": "¿Romance secreto? El enredo entre Miranda Cosgrove y Awkwafina que prendió las redes",
-   "intro_es": "¡Ay virgen santa, la gente en Twitter no perdona una foto junta porque ya le inventan a uno matrimonio secreto y hasta luna de miel!",
-   "when": "30 nov 2026",
-   "source": "Parade / Indiatimes",
-   "basico": {
-    "text": "Okay, so... I've got some wild tea for you! The internet started a huge rumor about Miranda Cosgrove and Awkwafina. People online said the two actresses were secretly dating. But comedian Whitney Cummings made a funny video to stop the gossip. She joked that if Miranda liked women, she would marry Whitney first. She also called the people spreading rumors pigs.",
-    "es": "¡Bueno, bueno... te tengo tremendo chisme! En internet empezó un rumor gigante sobre Miranda Cosgrove y Awkwafina. La gente en redes decía que las dos actrices estaban saliendo en secreto. Pero la comediante Whitney Cummings hizo un video gracioso para frenar el chisme. Bromeó diciendo que si a Miranda le gustaran las mujeres, se casaría primero con Whitney. También llamó cerdos a los que regaban los rumores.",
-    "keywords": [
-     {
-      "en": "rumor",
-      "es": "rumor / chisme"
-     },
-     {
-      "en": "secretly",
-      "es": "en secreto"
-     },
-     {
-      "en": "dating",
-      "es": "saliendo en plan romántico"
-     },
-     {
-      "en": "gossip",
-      "es": "chisme / chismorreo"
-     },
-     {
-      "en": "spreading",
-      "es": "difundiendo / regando"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué rumor empezó a circular en redes sobre Miranda Cosgrove y Awkwafina?",
-      "options": [
-       "That they hated each other",
-       "That they were secretly dating",
-       "That they were starring in a new show",
-       "That they bought a house together"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Quién intervino públicamente con un video para desmentir la especulación?",
-      "options": [
-       "Whitney Cummings",
-       "Jon M. Chu",
-       "Harry Shum Jr.",
-       "Emma Stone"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... here is some hilarious Hollywood gossip for your afternoon. A crazy rumor exploded online claiming that 'iCarly' star Miranda Cosgrove was secretly dating actress Awkwafina. The gossip started after an anonymous post went viral, and fans found old red-carpet pictures of them hanging out together. The internet went crazy thinking they were engaged! However, comedian Whitney Cummings quickly stepped in to shut down the madness. She posted a TikTok video alongside Miranda, joking that if the actress were ever getting married to a woman, Whitney would be the lucky bride. She also bluntly called the gossipers 'pigs,' which immediately caused another wave of memes online.",
-    "es": "Bueno, aquí va un chisme de Hollywood de lo más chistoso para la tarde. Un rumor loquísimo estalló en redes asegurando que la estrella de 'iCarly', Miranda Cosgrove, estaba saliendo en secreto con la actriz Awkwafina. El chisme comenzó tras viralizarse una publicación anónima, y los fanáticos encontraron fotos viejas de alfombra roja donde aparecían pasando el rato juntas. ¡Todo el mundo enloqueció creyendo que estaban comprometidas! Sin embargo, la comediante Whitney Cummings intervino de una para frenar la locura. Publicó un video de TikTok junto a Miranda, bromeando con que si la actriz alguna vez se fuera a casar con una mujer, Whitney sería la afortunada novia. También llamó 'cerdos' sin rodeos a los chismosos, desatando de inmediato otra ola de memes.",
-    "keywords": [
-     {
-      "en": "hanging out",
-      "es": "pasando el rato / parchando"
-     },
-     {
-      "en": "engaged",
-      "es": "comprometidas para casarse"
-     },
-     {
-      "en": "stepped in",
-      "es": "intervino / metió la mano"
-     },
-     {
-      "en": "shut down",
-      "es": "frenar / desmentir tajantemente"
-     },
-     {
-      "en": "bluntly",
-      "es": "sin rodeos / tajantemente"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Por qué creyeron algunos usuarios que Miranda y Awkwafina estaban saliendo?",
-      "options": [
-       "Because of an anonymous post and old public photos together",
-       "Because they announced their wedding in a magazine",
-       "Because Awkwafina dedicated a song to Miranda",
-       "Because they moved to New York together"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿Qué palabra desató críticas y memes cuando Whitney Cummings defendió a su amiga?",
-      "options": [
-       "Fools",
-       "Clowns",
-       "Pigs",
-       "Liars"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... grab your popcorn, because Hollywood rumor mills have officially lost their minds this week! Social media went into total overdrive when an anonymous blind item alleged that a former child star was secretly engaged to a woman. Internet sleuths instantly connected the vague clues to Miranda Cosgrove and Awkwafina, unearthing old photos of them attending red-carpet events and television tapings together. Before the speculation could spiral completely out of hand, comedian Whitney Cummings decided to jump into the fray to set the record straight. She posted a tongue-in-cheek TikTok video featuring Cosgrove, quipping that if the Nickelodeon icon were ever to tie the knot with a woman, she would definitely be the one walking down the aisle with her. Whitney also ruffled a few feathers by candidly branding gossipmongers as 'pigs,' inadvertently triggering a whole new wave of online discourse. Leave it to the internet to turn casual friendship into a full-blown romantic saga overnight!",
-    "es": "¡Preparen las crispetas, porque los molinos de chismes de Hollywood perdieron la cabeza esta semana! Las redes sociales entraron en frenesí total cuando un chisme a ciegas anónimo afirmó que una exestrella infantil estaba secretamente comprometida con una mujer. Los detectives cibernéticos asociaron al instante las pistas difusas con Miranda Cosgrove y Awkwafina, desempolvando fotos antiguas de ambas en alfombras rojas y grabaciones de televisión. Antes de que la especulación se saliera de control, la comediante Whitney Cummings decidió meterse al ruedo para aclarar las cosas. Publicó un video sarcástico en TikTok junto a Cosgrove, bromeando con que si el ícono de Nickelodeon alguna vez contrajera matrimonio con una mujer, sin duda sería ella quien iría al altar a su lado. Whitney también levantó ampollas al calificar abiertamente a los chismosos de 'cerdos', provocando sin querer una nueva oleada de debates virtuales. ¡Solo internet convierte una simple amistad en una novela romántica de la noche a la mañana!",
-    "keywords": [
-     {
-      "en": "lost their minds",
-      "es": "perdieron la cabeza / enloquecieron"
-     },
-     {
-      "en": "blind item",
-      "es": "chisme de farándula sin nombres propios"
-     },
-     {
-      "en": "jump into the fray",
-      "es": "saltar al ruedo / meterse en la disputa"
-     },
-     {
-      "en": "tie the knot",
-      "es": "casarse / dar el sí"
-     },
-     {
-      "en": "ruffled a few feathers",
-      "es": "levantó ampollas / incomodó a varios"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué expresión en inglés se usó en el texto para referirse a contraer matrimonio?",
-      "options": [
-       "Jump into the fray",
-       "Set the record straight",
-       "Tie the knot",
-       "Turn casual friendship"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Qué desató originalmente la teoría sobre el compromiso de las dos actrices?",
-      "options": [
-       "A viral TikTok live from Awkwafina",
-       "An official press release from their agency",
-       "A paparazzi video at an airport",
-       "An anonymous blind item circulating online"
-      ],
-      "answer": 3
      }
     ]
    },
