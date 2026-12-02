@@ -69,12 +69,19 @@ if(!tts&&'speechSynthesis' in window){
    Lines that aren't recorded (names, free chat) use the device voice. ---- */
 let AIDX=null;const aidxReady=fetch('audio/index.json').then(r=>r.ok?r.json():{}).then(j=>{AIDX=j||{}}).catch(()=>{AIDX={}});
 function recVoice(lang,voice){if(String(lang||'en').startsWith('es'))return 'em_alex';return (!voice||voice==='rounded'||voice==='profe-es')?'am_michael':voice}
-function recFile(text,lang,voice){if(!AIDX)return null;const r=AIDX[recVoice(lang,voice)+'|'+String(text||'').replace(/\s+/g,' ').trim()];return r?'audio/'+r+'.mp3':null}
+// the profe's new voice (DyA voice engine, tools/make_audio_dya.py, recorded world by world in audio-dya/): only when
+// «Voz nueva del profe» is on in Ajustes, until Duane approves it; lines it doesn't have yet use the voice above
+const vozNueva=()=>{try{return localStorage.getItem('dya-voz-nueva')==='1'}catch(e){return false}};
+let AIDX2=null;const aidx2Ready=fetch('audio-dya/index.json').then(r=>r.ok?r.json():{}).then(j=>{AIDX2=j||{}}).catch(()=>{AIDX2={}});
+window.vozNuevaLista=async()=>{await aidx2Ready;return Object.keys(AIDX2||{}).length};
+function recFile(text,lang,voice){const k=recVoice(lang,voice)+'|'+String(text||'').replace(/\s+/g,' ').trim();
+ if(AIDX2&&vozNueva()&&AIDX2[k])return 'audio-dya/'+AIDX2[k]+'.mp3';
+ if(!AIDX)return null;const r=AIDX[k];return r?'audio/'+r+'.mp3':null}
 window.recFile=recFile;
 {const base=tts;let gen=0,cur=null;const stateH=[];const setState=(st,r)=>stateH.forEach(h=>{try{h({state:st,reason:r})}catch(e){}});
  const playFile=(src,rate,my)=>new Promise(res=>{if(my!==gen)return res(false);const a=new Audio(src);cur=a;a.playbackRate=Math.max(0.5,Math.min(2,rate||1));
   let done=false;const fin=ok=>{if(done)return;done=true;if(cur===a)cur=null;res(ok)};a.onended=()=>fin(true);a.onerror=()=>fin(false);a.play().catch(()=>fin(false))});
- async function speakAll(what,opts){opts=opts||{};await aidxReady;const lines=typeof what==='string'?[{text:what}]:what;const my=++gen;if(base)base.stop().catch(()=>{});if(cur){cur.pause();cur=null}setState('speaking');
+ async function speakAll(what,opts){opts=opts||{};await aidxReady;if(vozNueva())await aidx2Ready;const lines=typeof what==='string'?[{text:what}]:what;const my=++gen;if(base)base.stop().catch(()=>{});if(cur){cur.pause();cur=null}setState('speaking');
   for(const l of lines){if(my!==gen)break;const lang=l.language||opts.language||'en';const voice=l.voice||opts.voice;const rate=l.rate||opts.rate||1;const f=recFile(l.text,lang,voice);
    let ok=false;if(f)ok=await playFile(f,rate,my);
    // not recorded (news, chat, translations…): the same voice, live, made on the device (voz/voz.js)
@@ -140,7 +147,7 @@ async function gemini(c,prompt,signal){
  const j=await r.json();return (j.candidates&&j.candidates[0]&&j.candidates[0].content&&(j.candidates[0].content.parts||[]).map(p=>p.text||'').join(''))||''}
 window.__gemBest=gemBest;
 async function callAI(prompt,opts){const c=window.AREPA_CFG;
- if(useLocal()){const signal=opts&&opts.signal;return BRAIN.ask(prompt+'\n\nResponde SOLO con el JSON pedido, sin texto antes ni después.',(opts&&opts.modelTier)==='quick'?400:1600,true,signal)}
+ if(useLocal()){const signal=opts&&opts.signal;return BRAIN.ask(prompt+'\n\nResponde SOLO con el JSON pedido, sin texto antes ni después.',(opts&&opts.modelTier)==='quick'?350:1000,true,signal)}
  if(!c.key)throw {code:'not_granted'};const signal=opts&&opts.signal;const tier=(opts&&opts.modelTier)||'default';
  if(c.provider==='gemini')return gemini(c,prompt,signal);
  const model=c.model||(tier==='quick'?'claude-haiku-5-5':'claude-sonnet-5-5');
