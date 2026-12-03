@@ -193,6 +193,411 @@
    ]
   },
   {
+   "id": "A1-x-el-alfabeto-deletrear-tu-nombre-y-tu-cor",
+   "stage": 0,
+   "title": "El alfabeto, deletrear tu nombre y tu correo",
+   "tip_es": "Para dar tus datos en un hotel o en el aeropuerto necesitas deletrear. La pregunta clave es: 'How do you spell that?' (¿Cómo se deletrea eso?). Cuando des tu correo electrónico, recuerda dos símbolos fundamentales: el arroba '@' se dice 'at', y el punto '.' en las direcciones web o de correo se dice 'dot'. Por ejemplo: 'C-A-R-L-O-S at gmail dot com' → Carlos arroba gmail punto com. Para pedir que repitan despacio: 'Can you repeat, please?' → ¿Puedes repetir, por favor?",
+   "vocab": [
+    {
+     "en": "spell",
+     "es": "deletrear"
+    },
+    {
+     "en": "letter",
+     "es": "letra"
+    },
+    {
+     "en": "email",
+     "es": "correo electrónico"
+    },
+    {
+     "en": "at",
+     "es": "arroba (@)"
+    },
+    {
+     "en": "dot",
+     "es": "punto (.)"
+    },
+    {
+     "en": "underscore",
+     "es": "guion bajo (_)"
+    },
+    {
+     "en": "hyphen",
+     "es": "guion (-)"
+    },
+    {
+     "en": "last name",
+     "es": "apellido"
+    },
+    {
+     "en": "first name",
+     "es": "primer nombre"
+    },
+    {
+     "en": "slowly",
+     "es": "despacio"
+    },
+    {
+     "en": "repeat",
+     "es": "repetir"
+    },
+    {
+     "en": "capital letter",
+     "es": "letra mayúscula"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "How do you spell your last name?",
+     "options_es": [
+      "¿Cuál es tu correo electrónico?",
+      "¿Puedes repetir tu primer nombre?",
+      "¿Cómo se deletrea tu apellido?",
+      "¿Cómo se escribe tu dirección?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice el símbolo '@' en un correo electrónico en inglés?",
+     "options": [
+      "dot",
+      "at",
+      "underscore",
+      "hyphen"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "My email is sofia ___ gmail dot com.",
+     "es": "Mi correo es sofia arroba gmail punto com.",
+     "options": [
+      "spell",
+      "letter",
+      "dot",
+      "at"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "please spell your first name slowly",
+     "es": "Por favor deletrea tu primer nombre despacio."
+    },
+    {
+     "type": "speak",
+     "en": "How do you spell that?",
+     "es": "¿Cómo se deletrea eso?"
+    },
+    {
+     "type": "dictation",
+     "en": "Write your email here.",
+     "es": "Escribe tu correo aquí."
+    },
+    {
+     "type": "translate",
+     "es": "¿Puedes repetir eso, por favor?",
+     "accepted": [
+      "Can you repeat that please?",
+      "Can you repeat that, please?",
+      "Could you repeat that please?",
+      "Could you repeat that, please?",
+      "Can you repeat that, please",
+      "Can you repeat that please"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Is that a capital ___ or small?",
+     "es": "¿Es esa una letra mayúscula o minúscula?",
+     "options": [
+      "email",
+      "dot",
+      "letter",
+      "hyphen"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "My last name is Gomez.",
+     "es": "Mi apellido es Gómez."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se lee en voz alta el punto en 'dyasingles.com'?",
+     "options": [
+      "dash",
+      "dot",
+      "point",
+      "at"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "my email has an underscore",
+     "es": "Mi correo tiene un guion bajo."
+    },
+    {
+     "type": "dictation",
+     "en": "That is with a hyphen.",
+     "es": "Eso es con un guion."
+    },
+    {
+     "type": "speak",
+     "en": "Can you speak slowly, please?",
+     "es": "¿Puedes hablar despacio, por favor?"
+    },
+    {
+     "type": "translate",
+     "es": "Mi apellido se deletrea R-O-D-R-I-G-U-E-Z.",
+     "accepted": [
+      "My last name is spelled R-O-D-R-I-G-U-E-Z.",
+      "My last name is spelled RODRIGUEZ.",
+      "My surname is spelled R-O-D-R-I-G-U-E-Z.",
+      "My surname is spelled RODRIGUEZ.",
+      "My last name is spelt R-O-D-R-I-G-U-E-Z.",
+      "My surname is spelt R-O-D-R-I-G-U-E-Z."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Receptionist",
+       "en": "Welcome to the hotel. What is your email address?"
+      }
+     ],
+     "you_es": "Es diego arroba hotmail punto com.",
+     "accepted": [
+      "It is diego at hotmail dot com.",
+      "It's diego at hotmail dot com.",
+      "Diego at hotmail dot com.",
+      "It is diego at hotmail dot com",
+      "It's diego at hotmail dot com",
+      "Diego at hotmail dot com"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Lucas is at a gaming event in Bogota. The organizer asks for his email to send the tournament link. Lucas says: 'It is lucas underscore gamer at outlook dot com.' The organizer asks him to spell Lucas slowly to confirm his badge.",
+     "q": "What symbol is in the middle of Lucas's username?",
+     "options": [
+      "A dot",
+      "An underscore",
+      "A hyphen",
+      "A capital letter"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "A1-x-paises-nacionalidades-e-idiomas",
+   "stage": 0,
+   "title": "Países, nacionalidades e idiomas",
+   "tip_es": "En inglés, a diferencia del español, los países, las nacionalidades y los idiomas SIEMPRE se escriben con mayúscula inicial. Para decir de qué país eres, usas el verbo 'to be' con 'from' (origen: 'I am from Colombia'), pero para tu nacionalidad o idioma no usas 'from' ('I am Colombian' → 'Soy colombiano/a', 'She speaks Spanish' → 'Ella habla español'). Recuerda que la palabra para la nacionalidad y el idioma muchas veces es idéntica.",
+   "vocab": [
+    {
+     "en": "Colombia",
+     "es": "Colombia"
+    },
+    {
+     "en": "Colombian",
+     "es": "colombiano/a"
+    },
+    {
+     "en": "Canada",
+     "es": "Canadá"
+    },
+    {
+     "en": "Canadian",
+     "es": "canadiense"
+    },
+    {
+     "en": "Japan",
+     "es": "Japón"
+    },
+    {
+     "en": "Japanese",
+     "es": "japonés/a"
+    },
+    {
+     "en": "Brazil",
+     "es": "Brasil"
+    },
+    {
+     "en": "Brazilian",
+     "es": "brasileño/a"
+    },
+    {
+     "en": "speak",
+     "es": "hablar"
+    },
+    {
+     "en": "Spanish",
+     "es": "español (idioma)"
+    },
+    {
+     "en": "English",
+     "es": "inglés (idioma)"
+    },
+    {
+     "en": "Portuguese",
+     "es": "portugués (idioma)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I speak Spanish and English.",
+     "options_es": [
+      "Yo viajo a España e Inglaterra.",
+      "Yo entiendo un poco de inglés.",
+      "Yo hablo español e inglés.",
+      "Yo estudio español e inglés."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice «Ella es de Japón»?",
+     "options": [
+      "She is from Japan.",
+      "She speaks Japan.",
+      "She is Japanese.",
+      "She is in Japan."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Luis Díaz is ___.",
+     "es": "Luis Díaz es colombiano.",
+     "options": [
+      "Canada",
+      "Spanish",
+      "Colombia",
+      "Colombian"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "We speak English in Canada.",
+     "es": "Hablamos inglés en Canadá."
+    },
+    {
+     "type": "speak",
+     "en": "I am Colombian.",
+     "es": "Soy colombiano."
+    },
+    {
+     "type": "dictation",
+     "en": "They speak Portuguese.",
+     "es": "Ellos hablan portugués."
+    },
+    {
+     "type": "translate",
+     "es": "Ella es japonesa.",
+     "accepted": [
+      "She is Japanese.",
+      "She's Japanese.",
+      "She is Japanese",
+      "She's Japanese"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Do you ___ Japanese?",
+     "es": "¿Hablas japonés?",
+     "options": [
+      "speak",
+      "from",
+      "is",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "Neymar is a famous Brazilian player.",
+     "es": "Neymar es un famoso jugador brasileño."
+    },
+    {
+     "type": "speak",
+     "en": "She is from Canada.",
+     "es": "Ella es de Canadá."
+    },
+    {
+     "type": "listen",
+     "en": "Are you Canadian?",
+     "options_es": [
+      "¿Vas para Canadá?",
+      "¿Vives en Canadá?",
+      "¿Eres canadiense?",
+      "¿Hablas con canadienses?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el idioma oficial de Brasil?",
+     "options": [
+      "Spanish",
+      "English",
+      "Brazilian",
+      "Portuguese"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "We are in Colombia.",
+     "es": "Estamos en Colombia."
+    },
+    {
+     "type": "speak",
+     "en": "I speak Portuguese and English.",
+     "es": "Hablo portugués e inglés."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Alex",
+       "en": "Hi! Do you speak English?"
+      }
+     ],
+     "you_es": "Sí, hablo inglés y español.",
+     "accepted": [
+      "Yes, I speak English and Spanish.",
+      "Yes, I speak English and Spanish",
+      "Yes I speak English and Spanish.",
+      "Yes I speak English and Spanish",
+      "Yes, I speak Spanish and English.",
+      "Yes, I speak Spanish and English"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Kenji is Japanese and he lives in Tokyo. He speaks Japanese and English very well. Now, he wants to visit Colombia and learn Spanish.",
+     "q": "What languages does Kenji speak?",
+     "options": [
+      "Only Spanish.",
+      "Japanese and English.",
+      "Portuguese and Japanese.",
+      "English and Spanish."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
    "id": "A1-2",
    "stage": 0,
    "title": "Números, edad, la hora y fechas",
@@ -384,6 +789,407 @@
    ]
   },
   {
+   "id": "A1-x-colores-ropa-y-lo-que-llevas-puesto",
+   "stage": 0,
+   "title": "Colores, ropa y lo que llevas puesto",
+   "tip_es": "En inglés, los colores van siempre antes de la ropa y nunca llevan plural. Decimos 'red shoes' y jamás 'shoes reds'. Para decir qué tienes puesto hoy, usamos 'have on' o 'wear' ('I have on a blue shirt' → tengo puesta una camisa azul) o 'put on' para la acción de ponerte algo. Por ejemplo: 'black jacket' → chaqueta negra; 'He puts on white sneakers' → él se pone tenis blancos.",
+   "vocab": [
+    {
+     "en": "shirt",
+     "es": "camisa"
+    },
+    {
+     "en": "t-shirt",
+     "es": "camiseta"
+    },
+    {
+     "en": "pants",
+     "es": "pantalones"
+    },
+    {
+     "en": "jacket",
+     "es": "chaqueta"
+    },
+    {
+     "en": "dress",
+     "es": "vestido"
+    },
+    {
+     "en": "shoes",
+     "es": "zapatos"
+    },
+    {
+     "en": "sneakers",
+     "es": "tenis"
+    },
+    {
+     "en": "blue",
+     "es": "azul"
+    },
+    {
+     "en": "red",
+     "es": "rojo"
+    },
+    {
+     "en": "green",
+     "es": "verde"
+    },
+    {
+     "en": "black",
+     "es": "negro"
+    },
+    {
+     "en": "white",
+     "es": "blanco"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I have on a black jacket",
+     "options_es": [
+      "Tengo puesta una chaqueta negra",
+      "Quiero una chaqueta roja",
+      "Tengo unos zapatos negros",
+      "Compré una camisa azul"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice «unos tenis blancos» en inglés?",
+     "options": [
+      "white sneakers",
+      "sneakers white",
+      "whites sneakers",
+      "sneakers whites"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "She has on a red ___ today.",
+     "es": "Ella tiene puesto un vestido rojo hoy.",
+     "options": [
+      "shoes",
+      "sneakers",
+      "pants",
+      "dress"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "he has on a blue shirt",
+     "es": "Él tiene puesta una camisa azul"
+    },
+    {
+     "type": "speak",
+     "en": "I like your green t-shirt",
+     "es": "Me gusta tu camiseta verde"
+    },
+    {
+     "type": "dictation",
+     "en": "clean white shoes",
+     "es": "zapatos blancos limpios"
+    },
+    {
+     "type": "translate",
+     "es": "Yo tengo unos pantalones negros.",
+     "accepted": [
+      "I have black pants.",
+      "I have got black pants.",
+      "I've got black pants.",
+      "I have a pair of black pants.",
+      "I have some black pants."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Carlos puts on his new ___ for the game.",
+     "es": "Carlos se pone sus tenis nuevos para el partido.",
+     "options": [
+      "dress",
+      "sneakers",
+      "shirt",
+      "jacket"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "my jacket is blue",
+     "es": "Mi chaqueta es azul"
+    },
+    {
+     "type": "listen",
+     "en": "She likes that red dress",
+     "options_es": [
+      "Ella tiene una camisa roja",
+      "A ella le gustan esos zapatos azules",
+      "Ella busca un vestido negro",
+      "A ella le gusta ese vestido rojo"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "she has on black pants",
+     "es": "ella tiene puestos unos pantalones negros"
+    },
+    {
+     "type": "order",
+     "en": "the green shoes are nice",
+     "es": "Los zapatos verdes son bonitos"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué color completa la frase? «The grass is ___» (El pasto es...)",
+     "options": [
+      "black",
+      "dress",
+      "red",
+      "green"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "I have on blue pants",
+     "es": "Tengo puestos unos pantalones azules"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Hey! Do you like my new jacket?"
+      }
+     ],
+     "you_es": "Sí, me gusta tu chaqueta negra.",
+     "accepted": [
+      "Yes, I like your black jacket.",
+      "Yes I like your black jacket.",
+      "Yeah, I like your black jacket.",
+      "Yeah I like your black jacket."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Mateo is ready for the music festival in Medellín. He has on a white t-shirt and blue pants. His sneakers are black and comfortable. He also brings a red jacket because the night is cold. He looks great and is excited.",
+     "q": "What color is Mateo's t-shirt?",
+     "options": [
+      "Red",
+      "White",
+      "Black",
+      "Blue"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "A1-x-objetos-del-dia-a-dia-a-an-y-plurales",
+   "stage": 0,
+   "title": "Objetos del día a día: a/an y plurales",
+   "tip_es": "En inglés usamos 'a' o 'an' para decir 'un' o 'una'. Usa 'a' antes de sonido de consonante (a book → un libro) y 'an' antes de sonido de vocal (an apple → una manzana). Para el plural, la regla general es sumar una -s (pens → lapiceros). Si la palabra termina en -ch, -sh, -s o -x, sumamos -es (watches → relojes). Pilas: ¡no usamos 'a' ni 'an' con plurales! Por ejemplo: a phone → un celular; two phones → dos celulares.",
+   "vocab": [
+    {
+     "en": "book",
+     "es": "libro"
+    },
+    {
+     "en": "pen",
+     "es": "lapicero"
+    },
+    {
+     "en": "notebook",
+     "es": "cuaderno"
+    },
+    {
+     "en": "key",
+     "es": "llave"
+    },
+    {
+     "en": "watch",
+     "es": "reloj de pulso"
+    },
+    {
+     "en": "bag",
+     "es": "maleta o bolso"
+    },
+    {
+     "en": "phone",
+     "es": "celular o teléfono"
+    },
+    {
+     "en": "apple",
+     "es": "manzana"
+    },
+    {
+     "en": "umbrella",
+     "es": "sombrilla"
+    },
+    {
+     "en": "box",
+     "es": "caja"
+    },
+    {
+     "en": "wallet",
+     "es": "billetera"
+    },
+    {
+     "en": "glasses",
+     "es": "gafas"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'una sombrilla' en inglés?",
+     "options": [
+      "an umbrella",
+      "umbrellas",
+      "a umbrella",
+      "the umbrella"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "I have ___ new phone in my pocket.",
+     "es": "Tengo un celular nuevo en mi bolsillo.",
+     "options": [
+      "an",
+      "the",
+      "a",
+      "two"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Three watches and two boxes.",
+     "options_es": [
+      "Tres llaves y dos maletas.",
+      "Tres relojes y dos cajas.",
+      "Tres billeteras y dos celulares.",
+      "Treinta relojes y dos cajas."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "I need an apple and two pens.",
+     "es": "Necesito una manzana y dos lapiceros."
+    },
+    {
+     "type": "order",
+     "en": "she has a wallet and keys",
+     "es": "Ella tiene una billetera y llaves."
+    },
+    {
+     "type": "fill",
+     "en_blank": "He carries two ___ to university every day.",
+     "es": "Él lleva dos cuadernos a la universidad todos los días.",
+     "options": [
+      "an notebook",
+      "notebooks",
+      "notebook",
+      "notebookes"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "an umbrella and a bag",
+     "es": "una sombrilla y una maleta"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es el plural correcto de 'watch'?",
+     "options": [
+      "an watch",
+      "watchies",
+      "watches",
+      "watchs"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "These glasses are very cool.",
+     "es": "Estas gafas son muy bacanas."
+    },
+    {
+     "type": "translate",
+     "es": "Yo tengo una manzana.",
+     "accepted": [
+      "I have an apple.",
+      "I have an apple",
+      "I got an apple.",
+      "I got an apple"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "four books and two pens",
+     "es": "cuatro libros y dos lapiceros"
+    },
+    {
+     "type": "order",
+     "en": "he buys an apple and a book",
+     "es": "Él compra una manzana y un libro."
+    },
+    {
+     "type": "read",
+     "text": "Mateo prepares his bag for class. In the bag, he has a notebook, two pens, and an apple. He also has his phone, car keys, and new glasses. He does not have an umbrella, but it is sunny in Medellín today.",
+     "q": "What fruit does Mateo have in his bag?",
+     "options": [
+      "An apple",
+      "A mango",
+      "A banana",
+      "An orange"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Where are my wallet and my phone?",
+     "es": "¿Dónde están mi billetera y mi celular?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "What do you have in your bag?"
+      }
+     ],
+     "you_es": "Tengo un cuaderno y dos llaves.",
+     "accepted": [
+      "I have a notebook and two keys.",
+      "I have a notebook and two keys",
+      "I have one notebook and two keys.",
+      "I have one notebook and two keys",
+      "I've got a notebook and two keys.",
+      "I've got a notebook and two keys"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "Selecciona la opción correcta: 'Carlos tiene ___ en la mesa.'",
+     "options": [
+      "a glasses",
+      "an keys",
+      "a boxes",
+      "three pens"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "A1-3",
    "stage": 0,
    "title": "Familia, posesivos (my, your, his, her) y this/that",
@@ -570,6 +1376,417 @@
       "That is my mom. Her name's Rosa.",
       "It's my mom. Her name is Rosa."
      ]
+    }
+   ]
+  },
+  {
+   "id": "A1-x-preguntas-basicas-what-where-who-how-old",
+   "stage": 1,
+   "title": "Preguntas básicas: what, where, who, how old",
+   "tip_es": "Las 'Wh- questions' sirven para pedir información puntual. Usa 'What' para cosas o acciones, 'Where' para lugares, 'Who' para personas y 'How old' para la edad. Recuerda poner el verbo to be (is / are) justo después de la palabra interrogativa. Ejemplos: 'Where is the concert?' → ¿Dónde es el concierto?, 'Who is your coach?' → ¿Quién es tu entrenador?, 'How old are you?' → ¿Cuántos años tienes? En inglés nunca decimos 'How many years do you have' para la edad.",
+   "vocab": [
+    {
+     "en": "what",
+     "es": "qué / cuál"
+    },
+    {
+     "en": "where",
+     "es": "dónde"
+    },
+    {
+     "en": "who",
+     "es": "quién"
+    },
+    {
+     "en": "how old",
+     "es": "cuántos años"
+    },
+    {
+     "en": "boss",
+     "es": "jefe"
+    },
+    {
+     "en": "singer",
+     "es": "cantante"
+    },
+    {
+     "en": "player",
+     "es": "jugador"
+    },
+    {
+     "en": "song",
+     "es": "canción"
+    },
+    {
+     "en": "stadium",
+     "es": "estadio"
+    },
+    {
+     "en": "office",
+     "es": "oficina"
+    },
+    {
+     "en": "favorite",
+     "es": "favorito"
+    },
+    {
+     "en": "team",
+     "es": "equipo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "___ is your favorite singer?",
+     "es": "¿Quién es tu cantante favorito?",
+     "options": [
+      "Where",
+      "How old",
+      "What",
+      "Who"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "Where is the new stadium?",
+     "options_es": [
+      "¿Cuándo abren el nuevo estadio?",
+      "¿Dónde está el nuevo estadio?",
+      "¿Quién está en el nuevo estadio?",
+      "¿Cómo es el nuevo estadio?"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "I love the Champions League!"
+      }
+     ],
+     "you_es": "Pregúntale: ¿Cuál es tu equipo favorito?",
+     "accepted": [
+      "What is your favorite team?",
+      "What's your favorite team?",
+      "Which is your favorite team?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "How old is your boss?",
+     "es": "¿Cuántos años tiene tu jefe?"
+    },
+    {
+     "type": "order",
+     "en": "where is the soccer player now",
+     "es": "¿Dónde está el jugador de fútbol ahora?"
+    },
+    {
+     "type": "dictation",
+     "en": "Who is at the office?",
+     "es": "¿Quién está en la oficina?"
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ is the office?",
+     "es": "¿Dónde queda la oficina?",
+     "options": [
+      "How old",
+      "Who",
+      "What",
+      "Where"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Look at that popular streamer on Twitch."
+      }
+     ],
+     "you_es": "Pregúntale: ¿Cuántos años tiene él?",
+     "accepted": [
+      "How old is he?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "¿Quién es el nuevo jugador?",
+     "accepted": [
+      "Who is the new player?",
+      "Who's the new player?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Where is your office?",
+     "es": "¿Dónde queda tu oficina?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "My brother is a huge gamer."
+      }
+     ],
+     "you_es": "Pregúntale: ¿Cuántos años tiene tu hermano?",
+     "accepted": [
+      "How old is your brother?",
+      "How old is he?"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "what is the best song on Spotify",
+     "es": "¿Cuál es la mejor canción en Spotify?"
+    },
+    {
+     "type": "dictation",
+     "en": "How old are you?",
+     "es": "¿Cuántos años tienes?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "I need to meet the manager today."
+      }
+     ],
+     "you_es": "Pregúntale: ¿Dónde está el jefe?",
+     "accepted": [
+      "Where is the boss?",
+      "Where's the boss?",
+      "Where is the manager?",
+      "Where's the manager?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Who is your favorite player?",
+     "es": "¿Quién es tu jugador favorito?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "I have two VIP tickets for tonight!"
+      }
+     ],
+     "you_es": "Pregúntale: ¿Dónde es el concierto?",
+     "accepted": [
+      "Where is the concert?",
+      "Where's the concert?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-x-los-dias-los-meses-y-el-clima",
+   "stage": 0,
+   "title": "Los días, los meses y el clima",
+   "tip_es": "Para hablar del tiempo y las fechas usamos preposiciones clave: con días usamos 'on' (on Friday → el viernes) y con meses usamos 'in' (in July → en julio). Para describir el clima actual usamos 'It is' o la contracción 'It's' seguida del adjetivo (It's sunny → está soleado; It's cold → hace frío). Recuerda que en inglés los días de la semana y los meses siempre inician con mayúscula obligatoria.",
+   "vocab": [
+    {
+     "en": "sunny",
+     "es": "soleado"
+    },
+    {
+     "en": "rainy",
+     "es": "lluvioso"
+    },
+    {
+     "en": "cold",
+     "es": "frío"
+    },
+    {
+     "en": "hot",
+     "es": "caluroso / caliente"
+    },
+    {
+     "en": "cloudy",
+     "es": "nublado"
+    },
+    {
+     "en": "windy",
+     "es": "ventoso / hace viento"
+    },
+    {
+     "en": "Friday",
+     "es": "viernes"
+    },
+    {
+     "en": "Sunday",
+     "es": "domingo"
+    },
+    {
+     "en": "Saturday",
+     "es": "sábado"
+    },
+    {
+     "en": "July",
+     "es": "julio"
+    },
+    {
+     "en": "December",
+     "es": "diciembre"
+    },
+    {
+     "en": "weather",
+     "es": "clima"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "It is very cold on Sunday.",
+     "options_es": [
+      "Hace mucho frío el domingo.",
+      "Está muy caliente el sábado.",
+      "Llueve mucho el viernes.",
+      "Hace viento el domingo."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice «El clima está soleado en julio»?",
+     "options": [
+      "The weather is hot at July.",
+      "The weather is cloudy on July.",
+      "The weather is sunny in July.",
+      "The weather is cold in Friday."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "It is ___ in Bogotá today.",
+     "es": "Está lluvioso en Bogotá hoy.",
+     "options": [
+      "Friday",
+      "weather",
+      "sunny",
+      "rainy"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "The final match is ___ Saturday.",
+     "es": "El partido final es el sábado.",
+     "options": [
+      "at",
+      "to",
+      "on",
+      "in"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "It is hot and sunny today.",
+     "es": "Está caluroso y soleado hoy."
+    },
+    {
+     "type": "order",
+     "en": "The weather is very windy today",
+     "es": "El clima está muy ventoso hoy"
+    },
+    {
+     "type": "dictation",
+     "en": "It is cold in December.",
+     "es": "Hace frío en diciembre."
+    },
+    {
+     "type": "translate",
+     "es": "El concierto es el viernes.",
+     "accepted": [
+      "The concert is on Friday.",
+      "The concert's on Friday.",
+      "The concert is on Friday",
+      "The concert's on Friday"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "December is a hot month in Cali.",
+     "options_es": [
+      "Diciembre es un mes caluroso en Cali.",
+      "El clima de Cali es ventoso en julio.",
+      "Julio es un mes lluvioso en Cali.",
+      "Diciembre es un mes frío en Bogotá."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción completa correctamente: «We travel ___ December»?",
+     "options": [
+      "is",
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "See you on Friday afternoon.",
+     "es": "Nos vemos el viernes en la tarde."
+    },
+    {
+     "type": "order",
+     "en": "Sunday is a rainy day here",
+     "es": "El domingo es un día lluvioso aquí"
+    },
+    {
+     "type": "dictation",
+     "en": "It is cloudy on Saturday.",
+     "es": "Está nublado el sábado."
+    },
+    {
+     "type": "speak",
+     "en": "The weather is nice in Medellín.",
+     "es": "El clima es agradable en Medellín."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "How is the weather in Santa Marta today?"
+      }
+     ],
+     "you_es": "Está muy caluroso y soleado.",
+     "accepted": [
+      "It is very hot and sunny.",
+      "It's very hot and sunny.",
+      "It is very hot and sunny",
+      "It's very hot and sunny",
+      "It is very sunny and hot.",
+      "It's very sunny and hot.",
+      "It is very sunny and hot",
+      "It's very sunny and hot"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "July is a great month for vacations in Colombia. On Friday and Saturday, the weather in Cartagena is hot and sunny. Families go outside and enjoy the beach. On Sunday, it is sometimes cloudy and windy, but people still have fun.",
+     "q": "How is the weather in Cartagena on Friday and Saturday?",
+     "options": [
+      "Windy and freezing",
+      "Cloudy and dark",
+      "Hot and sunny",
+      "Cold and rainy"
+     ],
+     "answer": 2
     }
    ]
   },
@@ -790,6 +2007,434 @@
    ]
   },
   {
+   "id": "A1-x-adverbios-de-frecuencia-always-usually-n",
+   "stage": 1,
+   "title": "Adverbios de frecuencia: always, usually, never",
+   "tip_es": "Usamos adverbios de frecuencia para indicar con qué regularidad hacemos algo. La regla básica para ubicarlos es muy sencilla: van ANTES del verbo principal, pero van DESPUÉS del verbo 'to be' (am, is, are). Por ejemplo: 'I always drink coffee' (Siempre tomo café); 'She is usually late' (Ella usualmente llega tarde); 'They never play games' (Ellos nunca juegan videojuegos).",
+   "vocab": [
+    {
+     "en": "always",
+     "es": "siempre"
+    },
+    {
+     "en": "usually",
+     "es": "usualmente / normalmente"
+    },
+    {
+     "en": "never",
+     "es": "nunca"
+    },
+    {
+     "en": "often",
+     "es": "a menudo / con frecuencia"
+    },
+    {
+     "en": "sometimes",
+     "es": "a veces"
+    },
+    {
+     "en": "drink",
+     "es": "tomar / beber"
+    },
+    {
+     "en": "listen",
+     "es": "escuchar"
+    },
+    {
+     "en": "travel",
+     "es": "viajar"
+    },
+    {
+     "en": "late",
+     "es": "tarde"
+    },
+    {
+     "en": "early",
+     "es": "temprano"
+    },
+    {
+     "en": "coffee",
+     "es": "café"
+    },
+    {
+     "en": "tinto",
+     "es": "tinto (café negro colombiano)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you drink tinto in the afternoon?"
+      }
+     ],
+     "you_es": "Yo siempre tomo café.",
+     "accepted": [
+      "I always drink coffee.",
+      "I always drink coffee",
+      "I always drink tinto.",
+      "I always drink tinto"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "She is usually late for the meeting",
+     "es": "Ella usualmente llega tarde a la reunión."
+    },
+    {
+     "type": "speak",
+     "en": "We never travel by plane.",
+     "es": "Nosotros nunca viajamos en avión."
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ drinks soda because he prefers water.",
+     "es": "Él nunca toma gaseosa porque prefiere agua.",
+     "options": [
+      "always",
+      "usually",
+      "never",
+      "is"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "I always listen to music.",
+     "es": "Siempre escucho música."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Are you early for your shifts?"
+      }
+     ],
+     "you_es": "Yo usualmente llego temprano.",
+     "accepted": [
+      "I am usually early.",
+      "I'm usually early.",
+      "I am usually early",
+      "I'm usually early"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "David always drinks coffee in the morning.",
+     "es": "David siempre toma café por la mañana."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "Do you watch series on your laptop?"
+      }
+     ],
+     "you_es": "Yo nunca veo series.",
+     "accepted": [
+      "I never watch series.",
+      "I never watch series"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "They ___ travel by bus to work.",
+     "es": "Ellos usualmente viajan en bus al trabajo.",
+     "options": [
+      "usually",
+      "drink",
+      "coffee",
+      "early"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "She is never late.",
+     "es": "Ella nunca llega tarde."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Tatiana",
+       "en": "Why are you so tired?"
+      }
+     ],
+     "you_es": "Yo nunca duermo temprano.",
+     "accepted": [
+      "I never sleep early.",
+      "I never sleep early"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I always buy coffee online.",
+     "es": "Siempre compro café por internet."
+    },
+    {
+     "type": "translate",
+     "es": "Nosotros usualmente escuchamos música.",
+     "accepted": [
+      "We usually listen to music.",
+      "We usually listen to music"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Do you travel to Medellín?"
+      }
+     ],
+     "you_es": "Nosotros siempre viajamos en bus.",
+     "accepted": [
+      "We always travel by bus.",
+      "We always travel by bus"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Laura works from home. She always drinks coffee in the morning and listens to music. She is usually early for meetings online. However, she never takes a break before lunchtime.",
+     "q": "What does Laura never do before lunchtime?",
+     "options": [
+      "She never drinks coffee.",
+      "She never listens to music.",
+      "She never works from home.",
+      "She never takes a break."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "A1-x-gustos-like-love-hate-ing",
+   "stage": 1,
+   "title": "Gustos: like, love, hate + -ing",
+   "tip_es": "Para hablar de las cosas que te apasionan, te gustan o detestas hacer, usamos verbos de preferencia seguidos de otra acción con la terminación -ing. En inglés, después de 'like' (gustar), 'love' (encantar) y 'hate' (odiar o detestar), el siguiente verbo casi siempre lleva -ing al final. Fíjate en estos ejemplos: 'I love dancing' → me encanta bailar; 'I like swimming' → me gusta nadar; 'I hate running' → odio correr. ¡Pilas! No dices 'I like dance', sino 'I like dancing'.",
+   "vocab": [
+    {
+     "en": "like",
+     "es": "gustar"
+    },
+    {
+     "en": "love",
+     "es": "encantar, amar"
+    },
+    {
+     "en": "hate",
+     "es": "odiar, detestar"
+    },
+    {
+     "en": "dancing",
+     "es": "bailar (actividad)"
+    },
+    {
+     "en": "singing",
+     "es": "cantar (actividad)"
+    },
+    {
+     "en": "running",
+     "es": "correr (actividad)"
+    },
+    {
+     "en": "swimming",
+     "es": "nadar (actividad)"
+    },
+    {
+     "en": "cleaning",
+     "es": "limpiar (actividad)"
+    },
+    {
+     "en": "working",
+     "es": "trabajar (actividad)"
+    },
+    {
+     "en": "driving",
+     "es": "manejar, conducir"
+    },
+    {
+     "en": "shopping",
+     "es": "hacer compras"
+    },
+    {
+     "en": "reading",
+     "es": "leer (actividad)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "I love ___ salsa on weekends.",
+     "es": "Me encanta bailar salsa los fines de semana.",
+     "options": [
+      "dance",
+      "dances",
+      "dancing",
+      "danced"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "She hates ___ the house on Sundays.",
+     "es": "Ella odia limpiar la casa los domingos.",
+     "options": [
+      "cleans",
+      "cleaned",
+      "clean",
+      "cleaning"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "We like swimming in the pool.",
+     "es": "Nos gusta nadar en la piscina."
+    },
+    {
+     "type": "speak",
+     "en": "I really like reading online articles.",
+     "es": "De verdad me gusta leer artículos en internet."
+    },
+    {
+     "type": "speak",
+     "en": "Do you like dancing reggaeton?",
+     "es": "¿Te gusta bailar reguetón?"
+    },
+    {
+     "type": "speak",
+     "en": "I hate driving in traffic.",
+     "es": "Odio manejar en el tráfico."
+    },
+    {
+     "type": "dictation",
+     "en": "I love shopping with my friends.",
+     "es": "Me encanta hacer compras con mis amigos."
+    },
+    {
+     "type": "dictation",
+     "en": "He hates running in the morning.",
+     "es": "Él odia correr por la mañana."
+    },
+    {
+     "type": "listen",
+     "en": "We love singing karaoke together.",
+     "options_es": [
+      "Nos encanta cantar karaoke juntos.",
+      "Odiamos cantar karaoke juntos.",
+      "Queremos cantar solos.",
+      "Nos gusta bailar en el karaoke."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices «A ellos no les gusta trabajar hasta tarde»?",
+     "options": [
+      "They like working late.",
+      "They not like work late.",
+      "They hates working late.",
+      "They do not like working late."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Me gusta correr por la mañana.",
+     "accepted": [
+      "I like running in the morning.",
+      "I like running in the mornings."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you want to drive to the mall?"
+      }
+     ],
+     "you_es": "No, odio manejar en la ciudad.",
+     "accepted": [
+      "No, I hate driving in the city.",
+      "No I hate driving in the city.",
+      "No, I hate driving in town.",
+      "No I hate driving in town."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "What do you like doing in your free time?"
+      }
+     ],
+     "you_es": "Me gusta leer artículos de tecnología.",
+     "accepted": [
+      "I like reading technology articles.",
+      "I like reading tech articles.",
+      "I like reading articles about technology."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "Let's go to the club tonight!"
+      }
+     ],
+     "you_es": "¡Genial, me encanta bailar!",
+     "accepted": [
+      "Great, I love dancing!",
+      "Cool, I love dancing!",
+      "Great! I love dancing.",
+      "Cool! I love dancing.",
+      "Awesome, I love dancing!",
+      "Awesome! I love dancing."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Do you enjoy video games?"
+      }
+     ],
+     "you_es": "Sí, me encanta jugar videojuegos.",
+     "accepted": [
+      "Yes, I love playing video games.",
+      "Yes I love playing video games.",
+      "Yes, I love playing videogames.",
+      "Yes I love playing videogames."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Paula",
+       "en": "Do you like shopping for clothes?"
+      }
+     ],
+     "you_es": "No, odio hacer compras.",
+     "accepted": [
+      "No, I hate shopping.",
+      "No I hate shopping.",
+      "No, I hate doing shopping."
+     ]
+    }
+   ]
+  },
+  {
    "id": "A1-5",
    "stage": 1,
    "title": "There is / there are: tu casa y tu barrio",
@@ -1002,6 +2647,434 @@
       "It has many cars in the street."
      ],
      "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "A1-x-preposiciones-de-lugar-in-on-under-next",
+   "stage": 0,
+   "title": "Preposiciones de lugar: in, on, under, next to",
+   "tip_es": "Usamos preposiciones para decir exactamente dónde están las cosas. 'In' significa dentro de un espacio cerrado o área: 'in the backpack' → 'en la maleta / morral'. 'On' se usa para superficies que sostienen algo: 'on the table' → 'sobre la mesa'. 'Under' significa debajo de algo: 'under the bed' → 'debajo de la cama'. 'Next to' indica que algo está al lado de otro objeto: 'next to the laptop' → 'al lado del portátil'. ¡Ojo con el falso amigo: 'in' y 'on' a menudo se traducen como 'en', pero su posición física es distinta!",
+   "vocab": [
+    {
+     "en": "table",
+     "es": "mesa"
+    },
+    {
+     "en": "desk",
+     "es": "escritorio"
+    },
+    {
+     "en": "chair",
+     "es": "silla"
+    },
+    {
+     "en": "bed",
+     "es": "cama"
+    },
+    {
+     "en": "sofa",
+     "es": "sofá"
+    },
+    {
+     "en": "backpack",
+     "es": "morral / maleta"
+    },
+    {
+     "en": "laptop",
+     "es": "portátil"
+    },
+    {
+     "en": "remote control",
+     "es": "control remoto"
+    },
+    {
+     "en": "headphones",
+     "es": "audífonos"
+    },
+    {
+     "en": "in",
+     "es": "en / dentro de"
+    },
+    {
+     "en": "on",
+     "es": "sobre / encima de"
+    },
+    {
+     "en": "under",
+     "es": "debajo de"
+    },
+    {
+     "en": "next to",
+     "es": "al lado de"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "The laptop is on the desk.",
+     "options_es": [
+      "El portátil está dentro de la maleta.",
+      "El portátil está sobre el escritorio.",
+      "El portátil está al lado de la cama.",
+      "El portátil está debajo de la mesa."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The headphones are ___ the backpack.",
+     "es": "Los audífonos están dentro de la maleta.",
+     "options": [
+      "under",
+      "next",
+      "in",
+      "on"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices «El control remoto está debajo del sofá»?",
+     "options": [
+      "The remote control is under the sofa.",
+      "The remote control is next the table.",
+      "The remote control is in the sofa.",
+      "The remote control is on the chair."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "The cat is under the bed.",
+     "es": "El gato está debajo de la cama."
+    },
+    {
+     "type": "order",
+     "en": "The tablet is next to the laptop",
+     "es": "La tableta está al lado del portátil."
+    },
+    {
+     "type": "dictation",
+     "en": "The charger is on the table.",
+     "es": "El cargador está sobre la mesa."
+    },
+    {
+     "type": "fill",
+     "en_blank": "My passport is ___ the desk drawer.",
+     "es": "Mi pasaporte está dentro del cajón del escritorio.",
+     "options": [
+      "under",
+      "next",
+      "on",
+      "in"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "The video game controller is next to the sofa.",
+     "options_es": [
+      "El control de videojuegos está dentro de la caja.",
+      "El control de videojuegos está al lado del sofá.",
+      "El control de videojuegos está debajo del sofá.",
+      "El control de videojuegos está sobre la mesa."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "My headphones are on the chair.",
+     "es": "Mis audífonos están sobre la silla."
+    },
+    {
+     "type": "translate",
+     "es": "El dinero está en la maleta.",
+     "accepted": [
+      "The money is in the backpack.",
+      "The money is in the bag.",
+      "The cash is in the backpack.",
+      "The cash is in the bag.",
+      "The money is inside the backpack.",
+      "The money is inside the bag."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The shoes are under the bed.",
+     "es": "Los zapatos están debajo de la cama."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Where is the TV remote control?"
+      }
+     ],
+     "you_es": "Está sobre la mesa.",
+     "accepted": [
+      "It is on the table.",
+      "It's on the table.",
+      "The remote control is on the table.",
+      "The TV remote control is on the table.",
+      "The remote is on the table."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "The ball is under the chair",
+     "es": "El balón está debajo de la silla."
+    },
+    {
+     "type": "speak",
+     "en": "The guitar is next to the desk.",
+     "es": "La guitarra está al lado del escritorio."
+    },
+    {
+     "type": "read",
+     "text": "Mateo is in his room. His new video game console is on the desk. The controllers are next to the screen. His favorite headphones are in the backpack, but his sneakers are under the bed. Everything is ready for a long gaming session tonight.",
+     "q": "Where are Mateo's controllers?",
+     "options": [
+      "On the chair.",
+      "In the backpack.",
+      "Next to the screen.",
+      "Under the bed."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "El celular está al lado del portátil.",
+     "accepted": [
+      "The phone is next to the laptop.",
+      "The cell phone is next to the laptop.",
+      "The cellphone is next to the laptop.",
+      "The mobile phone is next to the laptop.",
+      "The mobile is next to the laptop."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-x-la-ciudad-lugares-tiendas-y-servicios",
+   "stage": 1,
+   "title": "La ciudad: lugares, tiendas y servicios",
+   "tip_es": "Para moverte por la ciudad usamos frases simples para ubicar tiendas y servicios. Si necesitas dinero, dices 'The bank is open' (El banco está abierto). Cuando buscas un lugar, usa 'Excuse me, where is the...?' (Disculpe, ¿dónde queda el...?). Para hablar de tus compras o diligencias diarias, usamos verbos comunes como 'buy' (comprar) o 'need' (necesitar). Por ejemplo: 'I need medicine' → 'Necesito medicina'; 'The supermarket is big' → 'El supermercado es grande'. ¡Así te mueves fácil por cualquier ciudad del mundo!",
+   "vocab": [
+    {
+     "en": "bank",
+     "es": "banco"
+    },
+    {
+     "en": "supermarket",
+     "es": "supermercado"
+    },
+    {
+     "en": "pharmacy",
+     "es": "farmacia"
+    },
+    {
+     "en": "hospital",
+     "es": "hospital"
+    },
+    {
+     "en": "mall",
+     "es": "centro comercial"
+    },
+    {
+     "en": "bus stop",
+     "es": "parada de bus"
+    },
+    {
+     "en": "gym",
+     "es": "gimnasio"
+    },
+    {
+     "en": "hotel",
+     "es": "hotel"
+    },
+    {
+     "en": "cinema",
+     "es": "cine"
+    },
+    {
+     "en": "buy",
+     "es": "comprar"
+    },
+    {
+     "en": "open",
+     "es": "abierto"
+    },
+    {
+     "en": "closed",
+     "es": "cerrado"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Turista",
+       "en": "Excuse me, I need cash."
+      }
+     ],
+     "you_es": "El banco está abierto hoy.",
+     "accepted": [
+      "The bank is open today.",
+      "The bank is open today",
+      "The bank's open today.",
+      "The bank's open today"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "Where do you buy your food?"
+      }
+     ],
+     "you_es": "Yo compro comida en el supermercado.",
+     "accepted": [
+      "I buy food at the supermarket.",
+      "I buy food at the supermarket",
+      "I buy food in the supermarket.",
+      "I buy food in the supermarket"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Is the pharmacy open right now?"
+      }
+     ],
+     "you_es": "No, la farmacia está cerrada.",
+     "accepted": [
+      "No, the pharmacy is closed.",
+      "No, the pharmacy is closed",
+      "No, the pharmacy's closed.",
+      "No, the pharmacy's closed"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "David",
+       "en": "Do you want to see a movie tonight?"
+      }
+     ],
+     "you_es": "Sí, vamos al cine.",
+     "accepted": [
+      "Yes, let's go to the cinema.",
+      "Yes, let's go to the cinema",
+      "Yes, let us go to the cinema.",
+      "Yes, let us go to the cinema",
+      "Yes, let's go to the movies.",
+      "Yes, let's go to the movies"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ana",
+       "en": "Where is the bus stop?"
+      }
+     ],
+     "you_es": "La parada de bus está aquí.",
+     "accepted": [
+      "The bus stop is here.",
+      "The bus stop is here",
+      "The bus stop's here.",
+      "The bus stop's here"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "The new mall is very big.",
+     "es": "El nuevo centro comercial es muy grande."
+    },
+    {
+     "type": "order",
+     "en": "I go to the gym now.",
+     "es": "Voy al gimnasio ahora."
+    },
+    {
+     "type": "speak",
+     "en": "The hospital is open all day.",
+     "es": "El hospital está abierto todo el día."
+    },
+    {
+     "type": "speak",
+     "en": "I need to buy medicine at the pharmacy.",
+     "es": "Necesito comprar medicina en la farmacia."
+    },
+    {
+     "type": "speak",
+     "en": "This hotel is modern and clean.",
+     "es": "Este hotel es moderno y limpio."
+    },
+    {
+     "type": "listen",
+     "en": "The bank is closed on weekends.",
+     "options_es": [
+      "El banco está cerrado los fines de semana.",
+      "El banco abre todos los domingos.",
+      "El hotel está cerrado los viernes.",
+      "El hospital está lleno los fines de semana."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "She exercises at the ___ every morning.",
+     "es": "Ella hace ejercicio en el gimnasio todas las mañanas.",
+     "options": [
+      "cinema",
+      "bus stop",
+      "gym",
+      "bank"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "We can watch the new movie at the ___.",
+     "es": "Podemos ver la nueva película en el cine.",
+     "options": [
+      "hospital",
+      "cinema",
+      "pharmacy",
+      "supermarket"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "The supermarket is closed now.",
+     "es": "El supermercado está cerrado ahora."
+    },
+    {
+     "type": "dictation",
+     "en": "We wait at the bus stop.",
+     "es": "Esperamos en la parada de bus."
+    },
+    {
+     "type": "translate",
+     "es": "El centro comercial tiene un buen hotel.",
+     "accepted": [
+      "The mall has a good hotel.",
+      "The mall has a good hotel",
+      "The shopping mall has a good hotel.",
+      "The shopping mall has a good hotel",
+      "The shopping center has a good hotel.",
+      "The shopping center has a good hotel"
+     ]
     }
    ]
   },
@@ -1223,6 +3296,466 @@
    ]
   },
   {
+   "id": "A1-x-pedir-cosas-con-amabilidad-can-i-have-i",
+   "stage": 1,
+   "title": "Pedir cosas con amabilidad: can I have, I'd like",
+   "tip_es": "En inglés no decimos 'deme' o 'regáleme' de forma literal, ¡sonaría muy rudo! Para pedir cosas con educación en una tienda, cafetería o aeropuerto, usamos dos fórmulas mágicas: 'Can I have...?' (¿Me da...? / ¿Puedo pedir...?) y 'I'd like...' (quisiera... o me gustaría...). 'I'd like' es la contracción corta y natural de 'I would like'. Siempre puedes rematar con 'please' al final. Por ejemplo: 'Can I have a sandwich, please?' → ¿Me da un sándwich, por favor?; 'I'd like some sugar' → Quisiera un poco de azúcar.",
+   "vocab": [
+    {
+     "en": "sandwich",
+     "es": "sándwich"
+    },
+    {
+     "en": "sugar",
+     "es": "azúcar"
+    },
+    {
+     "en": "milk",
+     "es": "leche"
+    },
+    {
+     "en": "napkin",
+     "es": "servilleta"
+    },
+    {
+     "en": "cup",
+     "es": "taza"
+    },
+    {
+     "en": "glass",
+     "es": "vaso"
+    },
+    {
+     "en": "tea",
+     "es": "té"
+    },
+    {
+     "en": "snack",
+     "es": "pasabocas"
+    },
+    {
+     "en": "fork",
+     "es": "tenedor"
+    },
+    {
+     "en": "spoon",
+     "es": "cuchara"
+    },
+    {
+     "en": "receipt",
+     "es": "recibo"
+    },
+    {
+     "en": "bag",
+     "es": "bolsa"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Barista",
+       "en": "Hi! What can I get for you today?"
+      }
+     ],
+     "you_es": "Quisiera una taza de té, por favor.",
+     "accepted": [
+      "I'd like a cup of tea, please.",
+      "I'd like a cup of tea please.",
+      "I'd like a cup of tea, please",
+      "I'd like a cup of tea please",
+      "I would like a cup of tea, please.",
+      "I would like a cup of tea please.",
+      "I would like a cup of tea, please",
+      "I would like a cup of tea please"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Clerk",
+       "en": "Your total is twelve dollars. Anything else?"
+      }
+     ],
+     "you_es": "¿Me da una bolsa, por favor?",
+     "accepted": [
+      "Can I have a bag, please?",
+      "Can I have a bag please?",
+      "Can I have a bag, please",
+      "Can I have a bag please",
+      "Could I have a bag, please?",
+      "Could I have a bag please?",
+      "Can I get a bag, please?",
+      "Can I get a bag please?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Server",
+       "en": "Here is your sandwich and soup."
+      }
+     ],
+     "you_es": "¿Me da una cuchara, por favor?",
+     "accepted": [
+      "Can I have a spoon, please?",
+      "Can I have a spoon please?",
+      "Can I have a spoon, please",
+      "Can I have a spoon please",
+      "Could I have a spoon, please?",
+      "Could I have a spoon please?",
+      "Can I get a spoon, please?",
+      "Can I get a spoon please?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "We are ordering food online. What do you want?"
+      }
+     ],
+     "you_es": "Quisiera un sándwich grande.",
+     "accepted": [
+      "I'd like a big sandwich.",
+      "I'd like a big sandwich",
+      "I would like a big sandwich.",
+      "I would like a big sandwich",
+      "I'd like a large sandwich.",
+      "I'd like a large sandwich",
+      "I would like a large sandwich.",
+      "I would like a large sandwich"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Cashier",
+       "en": "Payment successful! Here is your card."
+      }
+     ],
+     "you_es": "¿Me da el recibo, por favor?",
+     "accepted": [
+      "Can I have the receipt, please?",
+      "Can I have the receipt please?",
+      "Can I have the receipt, please",
+      "Can I have the receipt please",
+      "Could I have the receipt, please?",
+      "Could I have the receipt please?",
+      "Can I get the receipt, please?",
+      "Can I get the receipt please?"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Can I ___ a glass of milk, please?",
+     "es": "¿Me da un vaso de leche, por favor?",
+     "options": [
+      "have",
+      "has",
+      "do",
+      "want"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "I'd ___ some sugar for my tea.",
+     "es": "Quisiera un poco de azúcar para mi té.",
+     "options": [
+      "likes",
+      "wanting",
+      "like",
+      "liking"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "I'd like a snack right now.",
+     "es": "Quisiera un pasabocas ahora mismo."
+    },
+    {
+     "type": "speak",
+     "en": "Can I have a fork, please?",
+     "es": "¿Me da un tenedor, por favor?"
+    },
+    {
+     "type": "speak",
+     "en": "I'd like some milk, please.",
+     "es": "Quisiera un poco de leche, por favor."
+    },
+    {
+     "type": "speak",
+     "en": "Can I have the receipt?",
+     "es": "¿Me da el recibo?"
+    },
+    {
+     "type": "dictation",
+     "en": "Can I have some sugar?",
+     "es": "¿Me da un poco de azúcar?"
+    },
+    {
+     "type": "dictation",
+     "en": "I'd like a glass of milk.",
+     "es": "Quisiera un vaso de leche."
+    },
+    {
+     "type": "translate",
+     "es": "Quisiera una taza de té.",
+     "accepted": [
+      "I'd like a cup of tea.",
+      "I'd like a cup of tea",
+      "I would like a cup of tea.",
+      "I would like a cup of tea"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Can I have a clean glass, please?",
+     "options_es": [
+      "¿Tiene una taza limpia?",
+      "¿Quiere un vaso de agua?",
+      "¿Puedo lavar este vaso?",
+      "¿Me da un vaso limpio, por favor?"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "A1-x-trabajos-y-profesiones",
+   "stage": 1,
+   "title": "Trabajos y profesiones",
+   "tip_es": "En inglés, cuando dices tu profesión o la de alguien más, SIEMPRE debes usar 'a' o 'an' antes del trabajo en singular. Usa 'a' con sonido de consonante (a teacher) y 'an' con sonido de vocal (an engineer). No decimos 'soy profesor' pelado, sino 'yo soy un profesor' (I am a teacher). Para preguntar a qué se dedica alguien, la pregunta más común y natural es 'What do you do?'. Ejemplos: I am a doctor → Soy médico. She is an engineer → Ella es ingeniera. What do you do? → ¿A qué te dedicas?",
+   "vocab": [
+    {
+     "en": "doctor",
+     "es": "médico"
+    },
+    {
+     "en": "nurse",
+     "es": "enfermero"
+    },
+    {
+     "en": "teacher",
+     "es": "profesor"
+    },
+    {
+     "en": "engineer",
+     "es": "ingeniero"
+    },
+    {
+     "en": "lawyer",
+     "es": "abogado"
+    },
+    {
+     "en": "police officer",
+     "es": "policía"
+    },
+    {
+     "en": "driver",
+     "es": "conductor"
+    },
+    {
+     "en": "cook",
+     "es": "cocinero"
+    },
+    {
+     "en": "designer",
+     "es": "diseñador"
+    },
+    {
+     "en": "job",
+     "es": "trabajo"
+    },
+    {
+     "en": "company",
+     "es": "empresa"
+    },
+    {
+     "en": "work",
+     "es": "trabajar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "She is ___ engineer at a tech startup.",
+     "es": "Ella es ingeniera en una empresa emergente de tecnología.",
+     "options": [
+      "the",
+      "an",
+      "a",
+      "one"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Carlos has a new ___ in Bogotá.",
+     "es": "Carlos tiene un nuevo trabajo en Bogotá.",
+     "options": [
+      "company",
+      "nurse",
+      "job",
+      "cook"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Hi! Nice to meet you. What do you do?"
+      }
+     ],
+     "you_es": "Soy diseñador.",
+     "accepted": [
+      "I am a designer.",
+      "I'm a designer.",
+      "I am a designer",
+      "I'm a designer"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Does your cousin work in a school?"
+      }
+     ],
+     "you_es": "No, él es abogado.",
+     "accepted": [
+      "No, he is a lawyer.",
+      "No, he's a lawyer.",
+      "No, he is a lawyer",
+      "No, he's a lawyer",
+      "No he is a lawyer",
+      "No he's a lawyer"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "My dad is a taxi driver in Medellín. And your dad?"
+      }
+     ],
+     "you_es": "Mi papá es médico.",
+     "accepted": [
+      "My dad is a doctor.",
+      "My dad is a doctor",
+      "My father is a doctor.",
+      "My father is a doctor"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Lucía",
+       "en": "Do you like your job?"
+      }
+     ],
+     "you_es": "Sí, trabajo en una gran empresa.",
+     "accepted": [
+      "Yes, I work at a big company.",
+      "Yes, I work in a big company.",
+      "Yes, I work for a big company.",
+      "Yes, I work at a big company",
+      "Yes, I work in a big company",
+      "Yes, I work for a big company",
+      "Yes I work at a big company",
+      "Yes I work in a big company",
+      "Yes I work for a big company"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Who works in the clinic?"
+      }
+     ],
+     "you_es": "Ella es enfermera.",
+     "accepted": [
+      "She is a nurse.",
+      "She's a nurse.",
+      "She is a nurse",
+      "She's a nurse"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "he is a great police officer",
+     "es": "Él es un gran policía."
+    },
+    {
+     "type": "order",
+     "en": "my sister is a good cook",
+     "es": "Mi hermana es una buena cocinera."
+    },
+    {
+     "type": "speak",
+     "en": "I am a teacher.",
+     "es": "Soy profesor."
+    },
+    {
+     "type": "speak",
+     "en": "What do you do?",
+     "es": "¿A qué te dedicas?"
+    },
+    {
+     "type": "speak",
+     "en": "She works in a company.",
+     "es": "Ella trabaja en una empresa."
+    },
+    {
+     "type": "dictation",
+     "en": "He is a driver.",
+     "es": "Él es conductor."
+    },
+    {
+     "type": "dictation",
+     "en": "I need a lawyer.",
+     "es": "Necesito un abogado."
+    },
+    {
+     "type": "listen",
+     "en": "She wants a new job.",
+     "options_es": [
+      "Ella busca a su jefe.",
+      "Ella trabaja en una tienda.",
+      "Ella tiene un trabajo difícil.",
+      "Ella quiere un nuevo trabajo."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Julián lives in Cali. He is an engineer and he creates video games. He works for a big tech company. Julián loves his job because he solves problems. His friend Camilo is a designer in the same company. They create cool games together every day.",
+     "q": "What is Julian's job?",
+     "options": [
+      "He is a doctor.",
+      "He is an engineer.",
+      "He is a designer.",
+      "He is a driver."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
    "id": "A1-7",
    "stage": 2,
    "title": "Presente continuo: qué estás haciendo ahora",
@@ -1412,6 +3945,463 @@
      "type": "order",
      "en": "My parents are traveling in Europe right now",
      "es": "Mis papás están viajando por Europa ahora mismo"
+    }
+   ]
+  },
+  {
+   "id": "A1-x-imperativos-instrucciones-y-senales",
+   "stage": 1,
+   "title": "Imperativos: instrucciones y señales",
+   "tip_es": "¡Pilas, parce! Para dar órdenes, instrucciones o entender señales en inglés usamos el imperativo. Es facilísimo: no usas pronombre (nada de 'you'), solo pones el verbo en su forma base. Por ejemplo: 'Stop!' → ¡Pare! / ¡Deténgase!. Para pedir algo amablemente, agrégale 'please': 'Sit down, please' → Siéntese, por favor. Y si es una prohibición o instrucción negativa, solo pones 'Don't' antes del verbo: 'Don't touch' → No toque. ¡Así de directo!",
+   "vocab": [
+    {
+     "en": "turn left",
+     "es": "gire a la izquierda"
+    },
+    {
+     "en": "turn right",
+     "es": "gire a la derecha"
+    },
+    {
+     "en": "stop",
+     "es": "pare / deténgase"
+    },
+    {
+     "en": "push",
+     "es": "empuje"
+    },
+    {
+     "en": "pull",
+     "es": "hale / jale"
+    },
+    {
+     "en": "enter",
+     "es": "entre"
+    },
+    {
+     "en": "press",
+     "es": "presione / oprima"
+    },
+    {
+     "en": "touch",
+     "es": "toque"
+    },
+    {
+     "en": "sit down",
+     "es": "siéntese"
+    },
+    {
+     "en": "stand up",
+     "es": "póngase de pie"
+    },
+    {
+     "en": "follow",
+     "es": "siga"
+    },
+    {
+     "en": "cross",
+     "es": "cruce"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Guía",
+       "en": "Welcome to the stadium tour."
+      }
+     ],
+     "you_es": "Por favor, sígame.",
+     "accepted": [
+      "Please follow me.",
+      "Follow me, please.",
+      "Follow me please.",
+      "Please, follow me."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ right at the corner.",
+     "es": "Gire a la derecha en la esquina.",
+     "options": [
+      "Turns",
+      "To turn",
+      "Turn",
+      "Turning"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Amigo",
+       "en": "The door is heavy."
+      }
+     ],
+     "you_es": "Empuje la puerta.",
+     "accepted": [
+      "Push the door.",
+      "Push the door, please.",
+      "Push the door please.",
+      "Please push the door.",
+      "Please, push the door."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Don't touch the screen.",
+     "options_es": [
+      "Limpie la pantalla rápido.",
+      "Mire la pantalla con cuidado.",
+      "No toque la pantalla.",
+      "Toque la pantalla ahora."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Stop here, please.",
+     "es": "Pare aquí, por favor."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Seguridad",
+       "en": "The museum is full right now."
+      }
+     ],
+     "you_es": "No entre.",
+     "accepted": [
+      "Don't enter.",
+      "Do not enter.",
+      "Don't enter, please.",
+      "Please don't enter.",
+      "Please do not enter."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Press the green button.",
+     "es": "Presione el botón verde."
+    },
+    {
+     "type": "order",
+     "en": "Cross the street with care",
+     "es": "Cruce la calle con cuidado."
+    },
+    {
+     "type": "speak",
+     "en": "Turn left at the traffic light.",
+     "es": "Gire a la izquierda en el semáforo."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profesor",
+       "en": "The video starts in one minute."
+      }
+     ],
+     "you_es": "Por favor, siéntense.",
+     "accepted": [
+      "Please sit down.",
+      "Sit down, please.",
+      "Sit down please.",
+      "Please, sit down."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ run in the corridor.",
+     "es": "No corra en el pasillo.",
+     "options": [
+      "Don't",
+      "No",
+      "Doesn't",
+      "Not"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "No pare.",
+     "accepted": [
+      "Don't stop.",
+      "Do not stop.",
+      "Don't stop!",
+      "Do not stop!"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Pull the handle to open.",
+     "es": "Hale la manija para abrir."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Entrenador",
+       "en": "Good rest, team."
+      }
+     ],
+     "you_es": "Pónganse de pie.",
+     "accepted": [
+      "Stand up.",
+      "Stand up, please.",
+      "Stand up please.",
+      "Please stand up.",
+      "Please, stand up."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Don't take photos here.",
+     "es": "No tome fotos aquí."
+    },
+    {
+     "type": "read",
+     "text": "Welcome to the gaming room. Please follow the safety rules. Don't touch the big screens with food. Press start on your controller to begin. Don't run inside the room. In an emergency, push the red exit door and walk outside.",
+     "q": "What should you do to begin your game?",
+     "options": [
+      "Push the red exit door.",
+      "Run inside the gaming room.",
+      "Touch the big screen.",
+      "Press start on your controller."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "A1-x-el-celular-internet-y-las-redes-sociales",
+   "stage": 1,
+   "title": "El celular, internet y las redes sociales",
+   "tip_es": "En internet y redes usamos preposiciones y verbos clave muy fáciles de aprender. Para decir que algo está en una red social o sitio web usamos 'on': on Instagram → en Instagram; on the internet → en internet. Para acciones cotidianas usamos verbos como send (enviar), post (publicar) o download (descargar): send a message → enviar un mensaje. Recuerda que con 'online' no usamos preposición: I am online → estoy conectado o en línea.",
+   "vocab": [
+    {
+     "en": "screen",
+     "es": "pantalla"
+    },
+    {
+     "en": "password",
+     "es": "contraseña"
+    },
+    {
+     "en": "message",
+     "es": "mensaje"
+    },
+    {
+     "en": "video",
+     "es": "video"
+    },
+    {
+     "en": "photo",
+     "es": "foto"
+    },
+    {
+     "en": "app",
+     "es": "aplicación"
+    },
+    {
+     "en": "link",
+     "es": "enlace"
+    },
+    {
+     "en": "battery",
+     "es": "batería"
+    },
+    {
+     "en": "charger",
+     "es": "cargador"
+    },
+    {
+     "en": "online",
+     "es": "conectado o en línea"
+    },
+    {
+     "en": "post",
+     "es": "publicar"
+    },
+    {
+     "en": "send",
+     "es": "enviar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "My battery is low.",
+     "options_es": [
+      "Mi batería está baja.",
+      "Mi aplicación no abre.",
+      "Mi pantalla está rota.",
+      "Mi cargador está dañado."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Please send the ___ to my WhatsApp.",
+     "es": "Por favor envía el enlace a mi WhatsApp.",
+     "options": [
+      "charger",
+      "link",
+      "battery",
+      "screen"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "Do you have the Wi-Fi password?"
+      }
+     ],
+     "you_es": "Sí, está aquí.",
+     "accepted": [
+      "Yes, it is here.",
+      "Yes it is here.",
+      "Yes, it's here.",
+      "Yes it's here."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Send me a message.",
+     "es": "Envíame un mensaje."
+    },
+    {
+     "type": "dictation",
+     "en": "I need my charger.",
+     "es": "Necesito mi cargador."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valeria",
+       "en": "Can you see my new photo on Instagram?"
+      }
+     ],
+     "you_es": "Sí, me gusta mucho.",
+     "accepted": [
+      "Yes, I like it a lot.",
+      "Yes I like it a lot.",
+      "Yes, I really like it.",
+      "Yes I really like it.",
+      "Yes, I like it very much.",
+      "Yes I like it very much."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "This new app is very fast",
+     "es": "Esta nueva aplicación es muy rápida"
+    },
+    {
+     "type": "speak",
+     "en": "Watch this funny video.",
+     "es": "Mira este video gracioso."
+    },
+    {
+     "type": "fill",
+     "en_blank": "She is ___ right now.",
+     "es": "Ella está conectada ahora mismo.",
+     "options": [
+      "charger",
+      "link",
+      "online",
+      "screen"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "Why is the screen black?"
+      }
+     ],
+     "you_es": "La batería está baja.",
+     "accepted": [
+      "The battery is low.",
+      "The battery is low",
+      "Because the battery is low.",
+      "Because the battery is low"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Check your messages.",
+     "es": "Revisa tus mensajes."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Did you post the video?"
+      }
+     ],
+     "you_es": "No, todavía no.",
+     "accepted": [
+      "No, not yet.",
+      "No not yet.",
+      "No, I didn't yet.",
+      "No, not yet"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Envíame el enlace.",
+     "accepted": [
+      "Send me the link.",
+      "Send me the link",
+      "Send the link to me.",
+      "Send the link to me"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "The screen is broken.",
+     "es": "La pantalla está rota."
+    },
+    {
+     "type": "read",
+     "text": "Lucas is at home in Medellín. His battery is low, but he cannot find his charger. He wants to send a message and post a photo on Instagram. He asks his sister for help. She gives him a charger and he is online again.",
+     "q": "Why is Lucas online again?",
+     "options": [
+      "He buys a new screen.",
+      "His sister gives him a charger.",
+      "He goes to an office.",
+      "He finds a cheap hotel."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Can you send the link now?"
+      }
+     ],
+     "you_es": "Sí, dame un minuto.",
+     "accepted": [
+      "Yes, give me a minute.",
+      "Yes give me a minute.",
+      "Yes, give me one minute.",
+      "Yes give me one minute.",
+      "Sure, give me a minute.",
+      "Sure give me a minute."
+     ]
     }
    ]
   },
@@ -1609,6 +4599,422 @@
    ]
   },
   {
+   "id": "A1-x-pasado-simple-primeros-verbos-regulares",
+   "stage": 2,
+   "title": "Pasado simple: primeros verbos regulares",
+   "tip_es": "Para hablar de acciones terminadas en pasado con verbos regulares, solo agregamos «-ed» al final del verbo (o solo «-d» si ya termina en «e»). Esta misma forma se usa con todas las personas: I, you, he, she, we, they. ¡No cambia según el sujeto! Ojo con la pronunciación: casi nunca decimos la «e» fuerte como en español. Por ejemplo: I cooked → yo cociné; they played → ellos jugaron; we visited → nosotros visitamos.",
+   "vocab": [
+    {
+     "en": "cooked",
+     "es": "cocinó / cociné"
+    },
+    {
+     "en": "played",
+     "es": "jugó / jugué"
+    },
+    {
+     "en": "visited",
+     "es": "visitó / visité"
+    },
+    {
+     "en": "watched",
+     "es": "miró / miré"
+    },
+    {
+     "en": "cleaned",
+     "es": "limpió / limpié"
+    },
+    {
+     "en": "walked",
+     "es": "caminó / caminé"
+    },
+    {
+     "en": "called",
+     "es": "llamó / llamé"
+    },
+    {
+     "en": "started",
+     "es": "empezó / empecé"
+    },
+    {
+     "en": "finished",
+     "es": "terminó / terminé"
+    },
+    {
+     "en": "worked",
+     "es": "trabajó / trabajé"
+    },
+    {
+     "en": "waited",
+     "es": "esperó / esperé"
+    },
+    {
+     "en": "listened",
+     "es": "escuchó / escuché"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "She ___ dinner for her family.",
+     "es": "Ella cocinó la cena para su familia.",
+     "options": [
+      "cooking",
+      "cooks",
+      "cook",
+      "cooked"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "We visited Cartagena together.",
+     "es": "Nosotros visitamos Cartagena juntos."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice «Ellos jugaron fútbol» en inglés?",
+     "options": [
+      "They playing soccer",
+      "They played soccer",
+      "They plays soccer",
+      "They play soccer"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "I called my mom.",
+     "es": "Llamé a mi mamá."
+    },
+    {
+     "type": "read",
+     "text": "Carlos had a very busy afternoon. He walked in the park for twenty minutes. Later, he called his best friend to talk about the match. Finally, he cleaned his house before the movie. He finished everything and rested comfortably.",
+     "q": "What did Carlos clean before the movie?",
+     "options": [
+      "His car",
+      "His park",
+      "His house",
+      "His phone"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Yo terminé la tarea.",
+     "accepted": [
+      "I finished the homework",
+      "I finished my homework",
+      "I finished the task",
+      "I finished the assignment"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "We ___ for the bus for thirty minutes.",
+     "es": "Nosotros esperamos el bus por treinta minutos.",
+     "options": [
+      "waited",
+      "waiting",
+      "wait",
+      "waits"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "He walked to the office.",
+     "es": "Él caminó a la oficina."
+    },
+    {
+     "type": "speak",
+     "en": "I cleaned my room.",
+     "es": "Yo limpié mi cuarto."
+    },
+    {
+     "type": "dictation",
+     "en": "The game started late.",
+     "es": "El juego empezó tarde."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Paula",
+       "en": "What did you do yesterday?"
+      }
+     ],
+     "you_es": "Yo jugué videojuegos.",
+     "accepted": [
+      "I played video games",
+      "I played videogames",
+      "I played games"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "They listened to modern pop music.",
+     "options_es": [
+      "Ellos escucharon música pop moderna.",
+      "Ellos cantaron canciones pop.",
+      "Ellos tocan música pop moderna.",
+      "Ellos van a bailar pop moderno."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Laura loved music and technology. Last week she downloaded a new app and listened to great songs all day. She also called her cousin in Cali to share her favorite playlist. They talked about bands for hours.",
+     "q": "Who did Laura call to share her playlist?",
+     "options": [
+      "Her cousin in Cali",
+      "Her sister",
+      "Her mother",
+      "Her teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "He worked all day.",
+     "es": "Él trabajó todo el día."
+    },
+    {
+     "type": "translate",
+     "es": "Nosotros vimos una serie.",
+     "accepted": [
+      "We watched a series",
+      "We watched a show",
+      "We watched a TV show"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Andrés prepared a big surprise yesterday. He cooked delicious food for six people and cleaned the big living space. His friends visited in the evening. The party started on time and everyone enjoyed the meal very much.",
+     "q": "When did the party start?",
+     "options": [
+      "Late",
+      "On time",
+      "At night only",
+      "In the morning"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "A1-x-hobbies-deportes-y-tiempo-libre",
+   "stage": 2,
+   "title": "Hobbies, deportes y tiempo libre",
+   "tip_es": "Para hablar de pasatiempos y deportes usamos tres verbos clave: 'play' para deportes con balón o juegos de mesa y videojuegos (play soccer → jugar fútbol), 'go' para actividades que terminan en -ing que implican desplazarse (go cycling → ir a montar bici), y 'do' para artes marciales o ejercicio individual (do yoga → hacer yoga). En tu tiempo libre, también puedes relajarte o salir con amigos: 'hang out' significa parchar o pasar el rato. ¡Así de fácil describes tu fin de semana!",
+   "vocab": [
+    {
+     "en": "soccer",
+     "es": "fútbol"
+    },
+    {
+     "en": "cycling",
+     "es": "ciclismo"
+    },
+    {
+     "en": "videogames",
+     "es": "videojuegos"
+    },
+    {
+     "en": "board game",
+     "es": "juego de mesa"
+    },
+    {
+     "en": "guitar",
+     "es": "guitarra"
+    },
+    {
+     "en": "free time",
+     "es": "tiempo libre"
+    },
+    {
+     "en": "hobby",
+     "es": "pasatiempo"
+    },
+    {
+     "en": "match",
+     "es": "partido"
+    },
+    {
+     "en": "hang out",
+     "es": "pasar el rato / parchar"
+    },
+    {
+     "en": "draw",
+     "es": "dibujar"
+    },
+    {
+     "en": "paint",
+     "es": "pintar"
+    },
+    {
+     "en": "swimsuit",
+     "es": "vestido de baño / pantaloneta"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'juego de mesa' en inglés?",
+     "options": [
+      "free time",
+      "guitar match",
+      "board game",
+      "video game"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "On weekends, I play ___ with my friends.",
+     "es": "Los fines de semana, juego fútbol con mis amigos.",
+     "options": [
+      "cycling",
+      "guitar",
+      "yoga",
+      "soccer"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Tengo un nuevo pasatiempo.",
+     "accepted": [
+      "I have a new hobby.",
+      "I have a new hobby",
+      "I've got a new hobby.",
+      "I've got a new hobby",
+      "I have got a new hobby.",
+      "I have got a new hobby"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I play soccer on Saturdays.",
+     "es": "Juego fútbol los sábados."
+    },
+    {
+     "type": "dictation",
+     "en": "I love playing videogames.",
+     "es": "Me encanta jugar videojuegos."
+    },
+    {
+     "type": "read",
+     "text": "Daniel is from Medellín. In his free time, he enjoys cycling in the mountains with his cousins. When it rains, he stays home and plays modern videogames on his console. He also likes music and practices guitar every evening. His weekends are very active and fun.",
+     "q": "What does Daniel do when it rains?",
+     "options": [
+      "He plays videogames at home.",
+      "He visits his cousins in Cali.",
+      "He buys a new guitar.",
+      "He goes cycling outside."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "do you have free time today",
+     "es": "¿Tienes tiempo libre hoy?"
+    },
+    {
+     "type": "fill",
+     "en_blank": "My brother likes to ___ with his friends at the mall.",
+     "es": "A mi hermano le gusta parchar con sus amigos en el centro comercial.",
+     "options": [
+      "hang out",
+      "cycling",
+      "draw",
+      "paint"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "We watch the soccer match together.",
+     "es": "Vemos el partido de fútbol juntos."
+    },
+    {
+     "type": "translate",
+     "es": "Ella toca la guitarra muy bien.",
+     "accepted": [
+      "She plays the guitar very well.",
+      "She plays the guitar very well",
+      "She plays guitar very well.",
+      "She plays guitar very well"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Do you play board games?",
+     "es": "¿Juegas juegos de mesa?"
+    },
+    {
+     "type": "listen",
+     "en": "Cycling is very popular in Colombia.",
+     "options_es": [
+      "El fútbol es muy famoso en Colombia.",
+      "Correr maratones es popular en Colombia.",
+      "El ciclismo es muy popular en Colombia.",
+      "Montar moto es común en Colombia."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Hey, do you want to play videogames now?"
+      }
+     ],
+     "you_es": "No, quiero tocar la guitarra.",
+     "accepted": [
+      "No, I want to play guitar.",
+      "No, I want to play the guitar.",
+      "No, I want to play guitar",
+      "No, I want to play the guitar",
+      "No I want to play guitar.",
+      "No I want to play the guitar.",
+      "No I want to play guitar",
+      "No I want to play the guitar"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Luisa has an interesting routine. During the week she works hard, but on Sundays she has free time. She loves art, so she chooses to draw and paint colorful pictures. Sometimes her family gathers around to play a fun board game. She says hobbies reduce her stress.",
+     "q": "What is Luisa's artistic hobby?",
+     "options": [
+      "Cycling around the neighborhood.",
+      "Drawing and painting colorful pictures.",
+      "Playing modern instruments.",
+      "Watching professional soccer matches."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "I need a swimsuit for the pool.",
+     "es": "Necesito un vestido de baño para la piscina."
+    },
+    {
+     "type": "read",
+     "text": "Many people in Bogotá enjoy cycling on the Ciclovía every Sunday morning. The main streets close for cars, and families hang out together. You can see children playing and athletes training. After exercising, people usually buy cold fruit juices and talk with their neighbors.",
+     "q": "Where do families hang out on Sunday mornings?",
+     "options": [
+      "At the stadium.",
+      "Inside the gym.",
+      "At the cinema.",
+      "On the Ciclovía."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "A1-9",
    "stage": 2,
    "title": "Describir personas y lugares con adjetivos",
@@ -1799,6 +5205,1051 @@
      "type": "order",
      "en": "My grandmother has short white hair",
      "es": "Mi abuela tiene el pelo corto y blanco"
+    }
+   ]
+  },
+  {
+   "id": "A1-x-el-cuerpo-y-como-te-sientes",
+   "stage": 2,
+   "title": "El cuerpo y cómo te sientes",
+   "tip_es": "Para hablar de cómo te sientes y de dolores físicos, usamos dos estructuras clave. Para sensaciones generales usamos el verbo to be con adjetivos: 'I am sick' → 'Estoy enfermo' o 'I am hungry' → 'Tengo hambre' (en inglés dices literalmente 'estoy hambriento'). Para dolores específicos usamos 'have' con sustantivos: 'I have a headache' → 'Tengo dolor de cabeza'. También puedes usar 'hurts' cuando una parte del cuerpo duele sola: 'My leg hurts' → 'Me duele la pierna'. ¡Pilas con esa diferencia!",
+   "vocab": [
+    {
+     "en": "head",
+     "es": "cabeza"
+    },
+    {
+     "en": "back",
+     "es": "espalda"
+    },
+    {
+     "en": "stomach",
+     "es": "estómago"
+    },
+    {
+     "en": "arm",
+     "es": "brazo"
+    },
+    {
+     "en": "leg",
+     "es": "pierna"
+    },
+    {
+     "en": "foot",
+     "es": "pie"
+    },
+    {
+     "en": "headache",
+     "es": "dolor de cabeza"
+    },
+    {
+     "en": "sick",
+     "es": "enfermo"
+    },
+    {
+     "en": "hurt",
+     "es": "doler"
+    },
+    {
+     "en": "hungry",
+     "es": "con hambre"
+    },
+    {
+     "en": "thirsty",
+     "es": "con sed"
+    },
+    {
+     "en": "fever",
+     "es": "fiebre"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "I have a terrible ___ today.",
+     "es": "Tengo un terrible dolor de cabeza hoy.",
+     "options": [
+      "arm",
+      "hungry",
+      "foot",
+      "headache"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "My back hurts a lot.",
+     "es": "Me duele mucho la espalda."
+    },
+    {
+     "type": "read",
+     "text": "Carlos played soccer with his friends in Medellín on Saturday. Now he feels very sick. His right leg hurts and he has a high fever. His mother called the clinic because he needs medicine and rest. He cannot play video games today.",
+     "q": "Why can Carlos not play video games?",
+     "options": [
+      "Because he dislikes games",
+      "Because he lost his phone",
+      "Because he is at work",
+      "Because he is sick and needs rest"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "I am thirsty and hungry.",
+     "es": "Tengo sed y hambre."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices «Tengo dolor de estómago»?",
+     "options": [
+      "I have hungry",
+      "I am stomach",
+      "I have a stomachache",
+      "My head is sick"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Me duele el brazo derecho.",
+     "accepted": [
+      "My right arm hurts.",
+      "My right arm hurts"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Are you sick today?",
+     "es": "¿Estás enfermo hoy?"
+    },
+    {
+     "type": "read",
+     "text": "Laura watches her favorite series every night on her tablet. But this evening her head hurts. She also has a stomachache after dinner. She wants to drink hot water and rest in silence. She hopes to feel better tomorrow morning.",
+     "q": "What problem does Laura have after dinner?",
+     "options": [
+      "A stomachache",
+      "A lost tablet",
+      "A broken leg",
+      "A cold shower"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "She has a high ___ and needs a doctor.",
+     "es": "Ella tiene fiebre alta y necesita un médico.",
+     "options": [
+      "thirsty",
+      "back",
+      "fever",
+      "foot"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "My left foot hurts today.",
+     "es": "Me duele el pie izquierdo hoy."
+    },
+    {
+     "type": "dictation",
+     "en": "She has a headache.",
+     "es": "Ella tiene dolor de cabeza."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa «My leg hurts»?",
+     "options": [
+      "Tengo dolor de espalda",
+      "Me duele la pierna",
+      "Mi brazo está cansado",
+      "Tengo fiebre alta"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Doctor",
+       "en": "How do you feel today?"
+      }
+     ],
+     "you_es": "Estoy enfermo y tengo fiebre.",
+     "accepted": [
+      "I am sick and I have a fever.",
+      "I am sick and I have a fever",
+      "I'm sick and I have a fever.",
+      "I'm sick and I have a fever",
+      "I'm sick and have a fever.",
+      "I'm sick and have a fever",
+      "I am sick and have a fever.",
+      "I am sick and have a fever"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I need water because I am thirsty.",
+     "es": "Necesito agua porque tengo sed."
+    },
+    {
+     "type": "read",
+     "text": "Diego works at a computer all day in Bogotá. His back hurts every afternoon. Today he also has a bad headache. He drinks water because he is thirsty. Diego needs to stand up and walk a little bit to feel good again.",
+     "q": "What part of Diego's body hurts every afternoon?",
+     "options": [
+      "His back",
+      "His leg",
+      "His foot",
+      "His stomach"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "¿Tienes hambre?",
+     "accepted": [
+      "Are you hungry?",
+      "Are you hungry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-x-some-any-y-cantidades-en-la-cocina",
+   "stage": 2,
+   "title": "Some / any y cantidades en la cocina",
+   "tip_es": "En la cocina usamos 'some' y 'any' para hablar de cantidades sin decir el número exacto. Usa 'some' en frases afirmativas: 'I have some cheese' → 'Tengo algo de queso'. Usa 'any' en frases negativas y en preguntas: 'There isn't any salt' → 'No hay nada de sal'; 'Do you have any eggs?' → '¿Tienes huevos?'. Ojo: si ofreces comida amablemente, usa 'some': 'Would you like some fruit?' → '¿Quieres algo de fruta?'.",
+   "vocab": [
+    {
+     "en": "cheese",
+     "es": "queso"
+    },
+    {
+     "en": "bread",
+     "es": "pan"
+    },
+    {
+     "en": "butter",
+     "es": "mantequilla"
+    },
+    {
+     "en": "salt",
+     "es": "sal"
+    },
+    {
+     "en": "pepper",
+     "es": "pimienta"
+    },
+    {
+     "en": "oil",
+     "es": "aceite"
+    },
+    {
+     "en": "onion",
+     "es": "cebolla"
+    },
+    {
+     "en": "tomato",
+     "es": "tomate"
+    },
+    {
+     "en": "meat",
+     "es": "carne"
+    },
+    {
+     "en": "egg",
+     "es": "huevo"
+    },
+    {
+     "en": "fridge",
+     "es": "nevera"
+    },
+    {
+     "en": "bowl",
+     "es": "tazón"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices: «No tenemos nada de queso»?",
+     "options": [
+      "We don't have some cheese.",
+      "We have not some cheese.",
+      "We no have any cheese.",
+      "We don't have any cheese."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "There is ___ butter in the fridge.",
+     "es": "Hay algo de mantequilla en la nevera.",
+     "options": [
+      "any",
+      "many",
+      "an",
+      "some"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Do we have any eggs?",
+     "es": "¿Tenemos huevos?"
+    },
+    {
+     "type": "dictation",
+     "en": "I need some salt.",
+     "es": "Necesito algo de sal."
+    },
+    {
+     "type": "read",
+     "text": "My roommate Carlos wants to make dinner tonight. He looks in the fridge. There is some meat and an onion, but there isn't any tomato or bread. We also need some oil for the pan. Carlos writes a quick grocery list on his phone before going out.",
+     "q": "What is inside the fridge?",
+     "options": [
+      "Cheese and butter",
+      "Bread and tomatoes",
+      "Some meat and an onion",
+      "Only oil"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "¿Hay algo de aceite?",
+     "accepted": [
+      "Is there any oil?",
+      "Is there some oil?",
+      "Do you have any oil?",
+      "Is there any oil",
+      "Is there some oil",
+      "Do you have any oil"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "We need some bread for breakfast.",
+     "es": "Necesitamos algo de pan para el desayuno."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Are there ___ tomatoes in the bowl?",
+     "es": "¿Hay tomates en el tazón?",
+     "options": [
+      "a",
+      "any",
+      "much",
+      "some"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "There is not any pepper.",
+     "es": "No hay nada de pimienta."
+    },
+    {
+     "type": "dictation",
+     "en": "She bought some fresh cheese.",
+     "es": "Ella compró algo de queso fresco."
+    },
+    {
+     "type": "read",
+     "text": "Sara wants to make arepas for her friends on Sunday. She checks the kitchen counter. There is some butter and salt in a bowl. However, there isn't any cheese in the fridge. She calls her friend Mateo and asks him to bring some cheese from the store.",
+     "q": "What does Sara ask Mateo to bring?",
+     "options": [
+      "An onion",
+      "Some salt",
+      "Some cheese",
+      "Some butter"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "We do not have any meat today.",
+     "options_es": [
+      "Tenemos algo de carne hoy.",
+      "No nos gusta la carne hoy.",
+      "Hoy no tenemos nada de carne.",
+      "Hoy comemos carne fresca."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Do we have any onions for the soup?"
+      }
+     ],
+     "you_es": "Sí, tenemos algunas cebollas.",
+     "accepted": [
+      "Yes, we have some onions.",
+      "Yes, we have some onions",
+      "Yes we have some onions.",
+      "Yes we have some onions",
+      "Yes, we have some.",
+      "Yes, we have some",
+      "Yes we have some.",
+      "Yes we have some"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Put some oil in the bowl.",
+     "es": "Pon algo de aceite en el tazón."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál oración es correcta para ofrecer comida?",
+     "options": [
+      "Would you like some bread?",
+      "Do you like any bread?",
+      "You want any bread?",
+      "Would you like any bread?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "David is cooking lunch in his apartment. He has some eggs, an onion, and some salt. He does not have any pepper or butter, so he uses oil instead. The food smells delicious, and his family is very excited to eat together.",
+     "q": "What does David use instead of butter?",
+     "options": [
+      "Pepper",
+      "Cheese",
+      "Water",
+      "Oil"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "A1-x-invitar-aceptar-y-rechazar-planes",
+   "stage": 2,
+   "title": "Invitar, aceptar y rechazar planes",
+   "tip_es": "Para hacer planes usamos frases muy comunes: 'Do you want to...?' (¿quieres...?) o 'Would you like to...?' (¿te gustaría...?). Para aceptar con entusiasmo di: 'Sure!' (¡claro!), 'Sounds good!' (¡suena bien!) o 'I'd love to' (me encantaría). Si no puedes, sé amable: da las gracias y di el motivo con 'I can't' (no puedo). Ejemplos: 'Do you want to hang out?' → '¿Quieres pasar el rato?', 'Sounds great!' → '¡Suena genial!', 'I'm busy, sorry' → 'Estoy ocupado, lo siento'.",
+   "vocab": [
+    {
+     "en": "hang out",
+     "es": "pasar el rato"
+    },
+    {
+     "en": "would you like to",
+     "es": "te gustaría"
+    },
+    {
+     "en": "do you want to",
+     "es": "quieres"
+    },
+    {
+     "en": "sounds good",
+     "es": "suena bien"
+    },
+    {
+     "en": "sure",
+     "es": "claro / seguro"
+    },
+    {
+     "en": "maybe next time",
+     "es": "tal vez la próxima vez"
+    },
+    {
+     "en": "I can't",
+     "es": "no puedo"
+    },
+    {
+     "en": "busy",
+     "es": "ocupado"
+    },
+    {
+     "en": "free",
+     "es": "libre / desocupado"
+    },
+    {
+     "en": "join us",
+     "es": "unirte a nosotros"
+    },
+    {
+     "en": "plans",
+     "es": "planes"
+    },
+    {
+     "en": "tomorrow",
+     "es": "mañana"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices de forma casual: '¿Quieres pasar el rato mañana?'?",
+     "options": [
+      "Would you like busy tomorrow?",
+      "Are you join tomorrow?",
+      "Do you want to hang out tomorrow?",
+      "Do you hang free tomorrow?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Would you ___ to grab lunch?",
+     "es": "¿Te gustaría almorzar?",
+     "options": [
+      "free",
+      "sure",
+      "like",
+      "want"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Hi Mateo! A few friends and I want to play video games tonight. Are you free? We have pizza and soda. You can join us at eight. Text me if you want to come!",
+     "q": "What is the invitation for?",
+     "options": [
+      "Playing video games",
+      "Cooking dinner",
+      "Studying English",
+      "Going to the gym"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Sounds good to me",
+     "es": "Me suena bien a mí"
+    },
+    {
+     "type": "dictation",
+     "en": "Are you free tonight?",
+     "es": "¿Estás libre esta noche?"
+    },
+    {
+     "type": "translate",
+     "es": "No puedo, estoy muy ocupado.",
+     "accepted": [
+      "I can't, I'm very busy.",
+      "I can't, I'm very busy",
+      "I cannot, I am very busy.",
+      "I cannot, I am very busy",
+      "I can't, I am very busy.",
+      "I can't, I am very busy",
+      "I cannot, I'm very busy.",
+      "I cannot, I'm very busy",
+      "I can't. I'm very busy.",
+      "I can't. I am very busy."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "I would love to, but maybe ___ time.",
+     "es": "Me encantaría, pero tal vez la próxima vez.",
+     "options": [
+      "free",
+      "near",
+      "sure",
+      "next"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "Do you want to join us?",
+     "es": "¿Quieres unirte a nosotros?"
+    },
+    {
+     "type": "speak",
+     "en": "Sure, I would love to",
+     "es": "Claro, me encantaría"
+    },
+    {
+     "type": "read",
+     "text": "Hey Andrea, do you have plans tomorrow? Shakira has a new music video and we want to watch it at my place. Let me know if you can make it!",
+     "q": "Why does the person invite Andrea?",
+     "options": [
+      "To record a dance",
+      "To clean the house",
+      "To watch a new music video",
+      "To buy concert tickets"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "Do you have plans tomorrow?",
+     "es": "¿Tienes planes mañana?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you want to see a movie tomorrow?"
+      }
+     ],
+     "you_es": "¡Claro! Suena bien.",
+     "accepted": [
+      "Sure! Sounds good.",
+      "Sure! Sounds good",
+      "Sure, sounds good.",
+      "Sure, sounds good",
+      "Of course! Sounds good.",
+      "Of course, sounds good.",
+      "Sure! Sounds great.",
+      "Sure, sounds great.",
+      "Sure! Sounds good to me.",
+      "Sure, sounds good to me."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Carlos, do you want to watch the soccer match tonight? Millonarios plays at seven. I have snacks at home. My brother is busy, so I am alone. Tell me soon!",
+     "q": "Why is Carlos invited?",
+     "options": [
+      "To play in a stadium",
+      "To watch a soccer match",
+      "To cook snacks together",
+      "To meet a famous player"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Sorry, I can't join you",
+     "es": "Lo siento, no puedo unirme a ustedes"
+    },
+    {
+     "type": "translate",
+     "es": "¿Te gustaría salir mañana?",
+     "accepted": [
+      "Would you like to go out tomorrow?",
+      "Would you like to go out tomorrow",
+      "Would you like to hang out tomorrow?",
+      "Would you like to hang out tomorrow",
+      "Do you want to go out tomorrow?",
+      "Do you want to go out tomorrow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-x-mi-fin-de-semana-contar-lo-que-hiciste",
+   "stage": 2,
+   "title": "Mi fin de semana: contar lo que hiciste",
+   "tip_es": "Para contar lo que hiciste el fin de semana, usamos verbos irregulares muy comunes en pasado. A diferencia de los regulares, estos cambian de forma y toca memorizarlos: 'went' (fui/fue), 'saw' (vi/vio), 'ate' (comí/comió) o 'had' (tuve/tuvo). Fíjate: 'I went to a restaurant' → 'Fui a un restaurante'; 'I saw a movie' → 'Vi una película'; 'I ate pizza' → 'Comí pizza'. Con estos cuatro verbos ya puedes armar casi cualquier plan de tu finde.",
+   "vocab": [
+    {
+     "en": "went",
+     "es": "fui / fue"
+    },
+    {
+     "en": "saw",
+     "es": "vi / vio"
+    },
+    {
+     "en": "ate",
+     "es": "comí / comió"
+    },
+    {
+     "en": "had",
+     "es": "tuve / tuvo"
+    },
+    {
+     "en": "stayed",
+     "es": "me quedé / se quedó"
+    },
+    {
+     "en": "bought",
+     "es": "compré / compró"
+    },
+    {
+     "en": "fun",
+     "es": "divertido"
+    },
+    {
+     "en": "quiet",
+     "es": "tranquilo"
+    },
+    {
+     "en": "great",
+     "es": "genial"
+    },
+    {
+     "en": "pizza",
+     "es": "pizza"
+    },
+    {
+     "en": "movie",
+     "es": "película"
+    },
+    {
+     "en": "match",
+     "es": "partido"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices: 'Fui a la casa de mi amigo'?",
+     "options": [
+      "I went to my friend's house",
+      "I had my friend's house",
+      "I saw my friend's house",
+      "I stayed my friend's house"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "We ___ a great soccer match on TV.",
+     "es": "Vimos un partido de fútbol genial en televisión.",
+     "options": [
+      "went",
+      "ate",
+      "saw",
+      "bought"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "I stayed home and relaxed.",
+     "es": "Me quedé en casa y descansé."
+    },
+    {
+     "type": "dictation",
+     "en": "I ate pizza with my family.",
+     "es": "Comí pizza con mi familia."
+    },
+    {
+     "type": "order",
+     "en": "we had a really fun weekend",
+     "es": "Tuvimos un fin de semana muy divertido"
+    },
+    {
+     "type": "translate",
+     "es": "Compré un videojuego nuevo.",
+     "accepted": [
+      "I bought a new video game",
+      "I bought a new video game.",
+      "I bought a new videogame",
+      "I bought a new videogame.",
+      "I bought a new game",
+      "I bought a new game."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "My weekend was very quiet. I stayed home on Saturday and rested. In the afternoon, I watched a movie and ate pizza. On Sunday, I visited my parents and had lunch with them. It was a simple but nice weekend.",
+     "q": "What did the person eat on Saturday?",
+     "options": [
+      "Rice",
+      "Sandwich",
+      "Pizza",
+      "Chicken"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "We saw an amazing movie.",
+     "es": "Vimos una película increíble."
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ a fun time with her friends.",
+     "es": "Ella la pasó muy bien con sus amigos.",
+     "options": [
+      "went",
+      "had",
+      "stayed",
+      "bought"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "It was a very quiet weekend.",
+     "options_es": [
+      "Fue un fin de semana aburrido.",
+      "Fue un fin de semana muy ocupado.",
+      "Fue un fin de semana muy tranquilo.",
+      "Fue un fin de semana increíble."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "They went to a nice restaurant.",
+     "es": "Ellos fueron a un restaurante agradable."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "How was your weekend?"
+      }
+     ],
+     "you_es": "Estuvo genial, fui a un concierto.",
+     "accepted": [
+      "It was great, I went to a concert.",
+      "It was great, I went to a concert",
+      "It was great I went to a concert",
+      "It was great! I went to a concert.",
+      "It was great! I went to a concert",
+      "It was great, and I went to a concert."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I had a great time.",
+     "es": "La pasé genial."
+    },
+    {
+     "type": "read",
+     "text": "Last Saturday was crazy. Carlos and I went to the stadium to support our soccer team. The match was intense and our team won. Afterwards, we ate burgers and bought shirts outside the stadium. We had so much fun together.",
+     "q": "Where did Carlos and his friend go?",
+     "options": [
+      "To a concert",
+      "To a hotel",
+      "To a cinema",
+      "To the stadium"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "she bought tickets for the movie",
+     "es": "Ella compró boletas para la película"
+    },
+    {
+     "type": "read",
+     "text": "Carolina did not leave her apartment on Sunday. She stayed in bed until noon. Later, she watched three episodes of her favorite drama and ate takeout food. Her weekend was calm, cheap, and very relaxing before starting work again.",
+     "q": "How was Carolina's weekend?",
+     "options": [
+      "Expensive and stressful",
+      "Crowded and noisy",
+      "Boring and difficult",
+      "Calm and relaxing"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "A1-x-repaso-general-a1-una-conversacion-compl",
+   "stage": 2,
+   "title": "Repaso general A1: una conversación completa",
+   "tip_es": "¡Felicitaciones por llegar al final de A1! Para sostener una conversación completa, conectamos preguntas personales con planes futuros y gustos usando conectores sencillos como 'and', 'but' y 'so'. Usamos 'How are you doing?' para saludar casualmente y 'Sounds good!' para confirmar un plan. Por ejemplo: 'How are you doing? → ¿Cómo vas?', 'Sounds good! → ¡Suena bien!' y 'Let's meet tomorrow → Encontrémonos mañana'. ¡Es hora de unir todo lo aprendido!",
+   "vocab": [
+    {
+     "en": "conversation",
+     "es": "conversación"
+    },
+    {
+     "en": "meeting",
+     "es": "reunión"
+    },
+    {
+     "en": "plan",
+     "es": "plan"
+    },
+    {
+     "en": "idea",
+     "es": "idea"
+    },
+    {
+     "en": "tonight",
+     "es": "esta noche"
+    },
+    {
+     "en": "tomorrow",
+     "es": "mañana"
+    },
+    {
+     "en": "maybe",
+     "es": "tal vez"
+    },
+    {
+     "en": "together",
+     "es": "juntos"
+    },
+    {
+     "en": "free",
+     "es": "libre / gratis"
+    },
+    {
+     "en": "busy",
+     "es": "ocupado"
+    },
+    {
+     "en": "great",
+     "es": "genial"
+    },
+    {
+     "en": "question",
+     "es": "pregunta"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Hi Mateo! How are you doing? I have a great plan for tonight. My brother has tickets for a football match at the new arena, but he is very busy with work. Are you free tonight? We can go together and enjoy the evening. Let me know soon!",
+     "q": "Why can Mateo go to the match?",
+     "options": [
+      "Because the brother hates football",
+      "Because Mateo bought two new tickets",
+      "Because the brother is busy with work",
+      "Because the arena is closed tonight"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Are you free tonight?",
+     "es": "¿Estás libre esta noche?"
+    },
+    {
+     "type": "fill",
+     "en_blank": "That is a great ___ for tomorrow.",
+     "es": "Esa es una gran idea para mañana.",
+     "options": [
+      "together",
+      "maybe",
+      "busy",
+      "idea"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "We can talk tomorrow.",
+     "es": "Podemos hablar mañana."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo respondes positivamente a una propuesta diciendo '¡Suena genial!'?",
+     "options": [
+      "Maybe busy!",
+      "No idea!",
+      "Sounds great!",
+      "Very question!"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Dear Laura, thank you for the invite. Tomorrow I have an important meeting at nine in the morning, so tonight I need to prepare my notes. But maybe we can have lunch together on the weekend? Tell me if you have time. Have a great night!",
+     "q": "What does Laura's friend need to do tonight?",
+     "options": [
+      "Buy tickets for lunch",
+      "Prepare notes for a meeting",
+      "Watch an online concert",
+      "Travel to another city"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "We have a meeting tomorrow.",
+     "es": "Tenemos una reunión mañana."
+    },
+    {
+     "type": "translate",
+     "es": "Tal vez podemos ir juntos.",
+     "accepted": [
+      "Maybe we can go together.",
+      "Maybe we can go together",
+      "Perhaps we can go together.",
+      "Perhaps we can go together"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "I have a question for you tonight",
+     "es": "Tengo una pregunta para ti esta noche"
+    },
+    {
+     "type": "dictation",
+     "en": "I am very busy now.",
+     "es": "Estoy muy ocupado ahora."
+    },
+    {
+     "type": "fill",
+     "en_blank": "I want to have a quick ___ with you.",
+     "es": "Quiero tener una conversación rápida contigo.",
+     "options": [
+      "tonight",
+      "free",
+      "conversation",
+      "together"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Are you free tomorrow afternoon?"
+      }
+     ],
+     "you_es": "Sí, tengo tiempo libre.",
+     "accepted": [
+      "Yes, I have free time.",
+      "Yes, I have free time",
+      "Yes, I am free.",
+      "Yes, I'm free.",
+      "Yes, I am free",
+      "Yes, I'm free",
+      "Yes, I have some free time.",
+      "Yes, I have some free time"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Hello team! Our conversation this afternoon was very productive. Remember that our next project meeting is on Friday. Please send your questions by email before noon. If you are free earlier, we can check the presentation together. Thanks and see you soon!",
+     "q": "When is the next project meeting?",
+     "options": [
+      "Tomorrow morning",
+      "Tonight at noon",
+      "On Friday",
+      "This afternoon"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "That sounds like a great plan.",
+     "es": "Eso suena como un gran plan."
+    },
+    {
+     "type": "listen",
+     "en": "Can we talk together tonight?",
+     "options_es": [
+      "¿Estás libre mañana en la tarde?",
+      "¿Tienes una pregunta sobre el plan?",
+      "¿Podemos hablar juntos esta noche?",
+      "¿Tienes una reunión muy temprano?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Tengo una pregunta sobre el plan.",
+     "accepted": [
+      "I have a question about the plan.",
+      "I have a question about the plan",
+      "I've got a question about the plan.",
+      "I've got a question about the plan",
+      "I have got a question about the plan.",
+      "I have got a question about the plan"
+     ]
     }
    ]
   }

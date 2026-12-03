@@ -19,49 +19,74 @@ window.DyaMapaMake = function (A) {
     { name: 'Londres', sub: 'Pro total', c1: '#E8E3D4', c2: '#6b675c' },
   ];
   const T = {
-    leccion: { i: '📘', n: 'Lección' }, vocab: { i: '🔤', n: 'Vocabulario' }, juego: { i: '🎮', n: 'Juego: Parejas' },
+    leccion: { i: '📘', n: 'Lección' }, repaso: { i: '🔁', n: 'Repaso' }, vocab: { i: '🔤', n: 'Vocabulario' }, juego: { i: '🎮', n: 'Juego: Parejas' },
     gym: { i: '💪', n: 'Gimnasio de pronunciación' }, dinamica: { i: '⚡', n: 'Dinámica' }, conversa: { i: '💬', n: 'Conversación' },
     chisme: { i: '☕', n: 'Chisme del día' }, castillo: { i: '🏰', n: 'Castillo' },
   };
-  // the stops of one world: per unit a lesson, its words and a game or a dynamic; every 3 units a real conversation
-  // and today's chisme; at the end the castle
-  function stops(l) {
-    const s = [];
-    for (let u = 0; u < 9; u++) {
-      s.push({ t: 'leccion', u }, { t: 'vocab', u });
-      s.push({ t: u === 4 ? 'gym' : u % 2 ? 'dinamica' : 'juego', u });
-      if (u % 3 === 2) s.push({ t: 'conversa', u, r: (u - 2) / 3 }, { t: 'chisme', u });
-    }
-    s.push({ t: 'castillo', u: 8 });
-    return s.map((x, i) => Object.assign(x, { l, i, id: l + '-' + i }));
+  // the stops of one world, from its units (content/A1.json …): per unit a lesson, its words and a game or a dynamic;
+  // every 3 units a real conversation and today's chisme; every 5 a review; the pronunciation gym every 10; at the
+  // end the castle. Ids use the unit's id, so adding units to a world later never moves anybody's stars.
+  const UNITS = {};                                     // level -> [unit ids], filled when its content loads
+  async function unitsOf(l) {
+    if (UNITS[l]) return UNITS[l];
+    const C = await getContent(l).catch(() => null);
+    return (UNITS[l] = (C && C.units || []).map((u, i) => String(u.id || l + '-' + i)));
+  }
+  function stops(l, ids) {
+    ids = ids || UNITS[l] || []; const s = [];
+    ids.forEach((id, u) => {
+      s.push({ t: 'leccion', u, k: id }, { t: 'vocab', u, k: id });
+      s.push({ t: u % 10 === 4 ? 'gym' : u % 2 ? 'dinamica' : 'juego', u, k: id });
+      if (u % 3 === 2) s.push({ t: 'conversa', u, k: id, r: (u - 2) / 3 }, { t: 'chisme', u, k: id });
+      if (u % 5 === 4 && u < ids.length - 1) s.push({ t: 'repaso', u, k: id });
+    });
+    s.push({ t: 'castillo', u: Math.max(0, ids.length - 1), k: 'fin' });
+    return s.map((x, i) => Object.assign(x, { l, i, id: l + '-' + x.t + '-' + x.k }));
   }
   const stars = id => (A.S.map && A.S.map[id]) || 0;
   let STOP = null;
 
-  // the first time with the map: what the person already did in the old path counts
-  function migrate() {
-    if (A.S.map) return;
-    A.S.map = {};
-    const L = A.S.level || 0;
-    for (let l = 0; l < L; l++) stops(l).forEach(st => { A.S.map[st.id] = 1; });
-    const done = k => Math.min(3, (A.S.prog && A.S.prog[L + '-' + k]) || 0);
-    const lessons = new Set(); [0, 1, 2].forEach(k => { for (let n = 0; n < done(k); n++) lessons.add(k * 3 + n); });
-    for (const st of stops(L)) { if (st.t === 'castillo' || !lessons.has(st.u)) break; A.S.map[st.id] = 1; }
+  // stars saved by the first map (ids by position, 9 units): moved to the new ids
+  function migrateOld(l, ids) {
+    const m = A.S.map; if (!m) return;
+    const old = Object.keys(m).filter(k => new RegExp('^' + l + '-\\d+$').test(k)); if (!old.length) return;
+    const first = []; for (let u = 0; u < 9; u++) {
+      first.push(['leccion', u], ['vocab', u], [u === 4 ? 'gym' : u % 2 ? 'dinamica' : 'juego', u]);
+      if (u % 3 === 2) first.push(['conversa', u], ['chisme', u]);
+    } first.push(['castillo', -1]);
+    const orig = ids.filter(id => /^A1-|^A2-|^B1-|^B2-|^C1-|^C2-/.test(id) && /-\d+$/.test(id)).slice(0, 9);
+    old.forEach(k => {
+      const f = first[+k.split('-')[1]]; const n = m[k]; delete m[k]; if (!f) return;
+      const id = f[0] === 'castillo' ? l + '-castillo-fin' : orig[f[1]] && l + '-' + f[0] + '-' + orig[f[1]];
+      if (id) m[id] = Math.max(m[id] || 0, n);
+    });
   }
 
-  const unlocked = (st, list) => st.l < (A.S.level || 0) || st.i === 0 || stars(list[st.i - 1].id) > 0;
+  // the first time with the map: what the person already did in the old path counts
+  function migrate(L, ids) {
+    if (!A.S.map) {
+      A.S.map = {};
+      const done = k => Math.min(3, (A.S.prog && A.S.prog[L + '-' + k]) || 0);
+      const lessons = new Set(); [0, 1, 2].forEach(k => { for (let n = 0; n < done(k); n++) lessons.add(k * 3 + n); });
+      for (const st of stops(L, ids)) { if (st.t === 'castillo' || !lessons.has(st.u)) break; A.S.map[st.id] = 1; }
+    }
+    migrateOld(L, ids);
+  }
+
+  const unlocked = (st, list) => st.l < (A.S.level || 0) || st.i === 0 || stars(st.id) > 0 || stars(list[st.i - 1].id) > 0;
 
   async function render() {
-    migrate(); STOP = null;
+    STOP = null;
     const box = $('path'); if (!box) return;
     const L = A.S.level || 0;
     const C = await getContent(L).catch(() => null);
+    const ids = await unitsOf(L); migrate(L, ids);
     let html = '';
     WORLDS.forEach((w, l) => {
-      const list = stops(l), got = list.reduce((a, st) => a + stars(st.id), 0), all = list.length * 3;
+      const list = stops(l, l === L ? ids : UNITS[l] || []), got = list.reduce((a, st) => a + stars(st.id), 0), all = list.length * 3;
       const state = l < L ? 'Superado' : l === L ? 'Aquí vas' : 'Bloqueado';
       if (l !== L) {
-        html += `<button class="mworld ${l > L ? 'locked' : 'past'}" data-w="${l}" style="--w1:${w.c1};--w2:${w.c2}"><span class="mwn">Mundo ${l + 1} · ${LV[l]}</span><b>${w.name}</b><span>${w.sub} · ${state}${l < L ? ' · ⭐ ' + got + '/' + all : ''}</span></button>`;
+        html += `<button class="mworld ${l > L ? 'locked' : 'past'}" data-w="${l}" style="--w1:${w.c1};--w2:${w.c2}"><span class="mwn">Mundo ${l + 1} · ${LV[l]}</span><b>${w.name}</b><span>${w.sub} · ${state}${l < L && list.length > 1 ? ' · ⭐ ' + got + '/' + all : ''}</span></button>`;
         return;
       }
       html += `<div class="mmap" style="--w1:${w.c1};--w2:${w.c2}"><div class="mhead"><span class="mwn">Mundo ${l + 1} · ${LV[l]}</span><h3>${w.name}</h3><span>${w.sub} · ⭐ ${got}/${all}</span></div>`;
@@ -84,12 +109,14 @@ window.DyaMapaMake = function (A) {
       });
       const H = y + 70;
       html += `<div class="mroad" style="height:${H}px"><svg class="mline" viewBox="0 0 100 ${H}" preserveAspectRatio="none"><polyline points="${pts.join(' ')}" /></svg>${road}</div>`
-        + `<button class="btn sm alt mall" id="mapAll">${render.full ? 'Ver solo lo de ahora' : 'Ver todo el mundo'}</button></div>`;
+        + `<button class="btn sm alt mall" id="mapAll">${render.full ? 'Ver solo lo de ahora' : 'Ver todo el mundo'}</button></div><!--hoy-->`;
     });
-    box.innerHTML = html;
+    const day = await daily(L);
+    box.innerHTML = html.includes('<!--hoy-->') ? html.replace('<!--hoy-->', day) : html + day;
+    box.querySelectorAll('.dstop').forEach(b => b.onclick = () => { const st = DAY[+b.dataset.n]; if (st) open(st); });
     const all = $('mapAll'); if (all) all.onclick = () => { render.full = !render.full; render(); };
     box.querySelectorAll('.mgap').forEach(b => b.onclick = () => { render.full = true; render(); });
-    const list = stops(L);
+    const list = stops(L, ids);
     box.querySelectorAll('.mstop').forEach(b => b.onclick = () => {
       const st = list[+b.dataset.i];
       if (b.classList.contains('locked')) { say('Easy, tiger.', A.S.roast ? 'Quieto. Primero lo de antes, que esto no es piñata.' : 'Primero termina la parada anterior.', 'mad'); return; }
@@ -101,6 +128,32 @@ window.DyaMapaMake = function (A) {
       toast('Ya superaste ' + WORLDS[l].name + '. Puedes repasarlo desde Repaso y Juegos.');
     });
     const cur = box.querySelector('.mstop.cur'); if (cur && !render.scrolled) { render.scrolled = true; setTimeout(() => cur.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300); }
+  }
+
+  /* Práctica de hoy: the road ends, practice never does. Every day 6 new stops from everything the person can do
+     (their mistakes and words about to be forgotten, a surprise lesson and words from any world already open,
+     pronunciation, today's chisme, a conversation). Same on every device that day; they change tomorrow. */
+  let DAY = [];
+  const today = () => new Date().toLocaleDateString('en-CA');
+  async function daily(L) {
+    const d = today(); let h = 0; for (const c of d) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    const rnd = () => { h = (h * 1103515245 + 12345) >>> 0; return h / 4294967296; };
+    const lv = () => Math.floor(rnd() * (L + 1));
+    const l1 = lv(), l2 = lv(), n1 = (await unitsOf(l1)).length, n2 = (await unitsOf(l2)).length;
+    DAY = [
+      { t: 'repaso', l: L, u: Math.max(0, (UNITS[L] || []).length - 1), n: 'Repaso inteligente' },
+      { t: 'leccion', l: l1, u: Math.floor(rnd() * Math.max(1, n1)), n: 'Lección sorpresa' },
+      { t: 'vocab', l: l2, u: Math.floor(rnd() * Math.max(1, n2)), n: 'Palabras del día' },
+      { t: 'gym', l: L, u: 0, n: 'Pronunciación' },
+      { t: 'chisme', l: L, u: 0, n: 'Chisme de hoy' },
+      { t: 'conversa', l: L, u: 0, r: Math.floor(rnd() * 12), n: 'Conversación' },
+    ].map((x, i) => Object.assign(x, { i, id: 'd-' + d + '-' + i }));
+    const m = A.S.map || {}; const old = new Date(Date.now() - 8 * 864e5).toLocaleDateString('en-CA');
+    Object.keys(m).forEach(k => { if (k.startsWith('d-') && k.slice(2, 12) < old) delete m[k]; });
+    const got = DAY.reduce((a, st) => a + stars(st.id), 0);
+    return `<div class="mday"><div class="mhead"><span class="mwn">Todos los días · nunca se acaba</span><h3>Práctica de hoy</h3><span>${got ? '⭐ ' + got + '/18' : 'Cambia cada día'}</span></div><div class="dgrid">`
+      + DAY.map((st, i) => { const n = stars(st.id); return `<button class="dstop ${n ? 'done' : ''}" data-n="${i}"><span class="mdisc">${T[st.t].i}</span><b>${st.n}</b><span class="mstars">${n ? '★'.repeat(n) + '☆'.repeat(3 - n) : ''}</span></button>`; }).join('')
+      + '</div></div>';
   }
 
   /* when an activity opened from the map ends: its stars (100% → 3, 70% → 2, any → 1; nothing if failed) */
@@ -118,6 +171,7 @@ window.DyaMapaMake = function (A) {
     if (st.t === 'castillo') return startExam(l);
     if (st.t === 'chisme') return startChisme(l, 3);
     if (st.t === 'gym') return startGym();
+    if (st.t === 'repaso') return repaso(l, st.u);
     if (st.t === 'conversa') {
       const R = await getRoleplays(); const fit = R.filter(r => (r.min || 0) <= l).sort((a, b) => (b.min || 0) - (a.min || 0));
       const c = fit[(st.r + l) % Math.max(1, fit.length)] || R[0]; if (c) { openRole(c); const sc = A.scene(); if (sc) sc.fromMap = true; return; }
@@ -126,7 +180,7 @@ window.DyaMapaMake = function (A) {
     show('s-run'); loadingView('Abriendo la parada…');
     const C = await getContent(l); const u = C && C.units && C.units[st.u];
     if (!u) { $('runBody').innerHTML = '<div class="loading"><h3>No pude abrir esta parada</h3><button class="btn" id="back">Volver</button></div>'; $('back').onclick = home; STOP = null; return; }
-    const k = Math.floor(st.u / 3), ex = u.exercises.filter(validEx);
+    const k = Math.min(2, Math.floor(st.u / 3)), ex = u.exercises.filter(validEx);
     if (st.t === 'leccion') {
       say("Let's go.", u.title, 'smirk');
       return runner([{ type: 'intro', title: u.title, tip: u.tip_es || '', vocab: (u.vocab || []).filter(v => v && v.en) }, ...ex], { done: (r, m) => finish(l, k, r, m - 1, u.title) });
@@ -155,6 +209,20 @@ window.DyaMapaMake = function (A) {
     shuffle(V).slice(0, 2).forEach(v => items.push({ type: 'speak', en: v.en, es: v.es }));
     say('New words!', A.S.roast ? 'Vocabulario. Apréndetelas, que después te las pregunto y no quiero excusas.' : 'Escucha cada palabra y luego te pregunto.', 'smirk');
     runner([{ type: 'intro', title: 'Vocabulario: ' + u.title, tip: 'Toca cada palabra para oírla. Luego te pregunto qué significa y cómo se dice.', vocab: V }, ...items], { done: (r, m) => finish(l, k, r, m - 1, 'Vocabulario: ' + u.title) });
+  }
+
+  // review: the person's mistakes and the words about to be forgotten (Repaso del día); with nothing saved yet, a mix
+  // of what this world taught so far
+  async function repaso(l, uu) {
+    if ((A.S.mistakes || []).length >= 3) return A.startReview();
+    show('s-run'); loadingView('Preparando el repaso…');
+    const C = await getContent(l); const units = (C && C.units || []).slice(0, uu + 1);
+    const pool = units.flatMap(x => x.exercises.filter(validEx).filter(e => e.type !== 'write'));
+    const items = shuffle(pool).slice(0, 12);
+    if (items.length < 4) { STOP = null; return home(); }
+    say('Review!', A.S.roast ? 'Repaso. A ver si de verdad aprendiste o solo pasaste de largo.' : 'Repasemos lo que llevas de este mundo.', 'smirk');
+    runner([{ type: 'intro', title: 'Repaso', tip: 'Una mezcla de lo que has visto en este mundo. Lo que falles queda guardado para el Repaso del día.', vocab: [] }, ...items],
+      { done: (r, m) => finish(l, 0, r, m - 1, 'Repaso') });
   }
 
   /* Parejas: 6 English words and their Spanish, shuffled; join each pair. Stars by mistakes and time. */
@@ -213,10 +281,17 @@ window.DyaMapaMake = function (A) {
 .mstars{position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);color:var(--w1);font-size:13px;letter-spacing:1px;white-space:nowrap}
 .mgap{position:absolute;left:50%;transform:translateX(-50%);z-index:1;border:0;border-radius:999px;padding:6px 14px;background:var(--card);color:var(--soft);font:inherit;font-size:13px;white-space:nowrap}
 .mall{display:block;margin:4px auto 8px}
+.mday{margin:16px 0;border-radius:30px;background:var(--bg2);padding:16px 12px;box-shadow:0 6px 0 var(--edge);--w1:var(--mint);--w2:var(--gold-lo)}
+.mday .mhead h3{color:var(--mint)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;margin-top:14px}
+.dstop{border:0;background:none;color:var(--ink);font:inherit;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;padding:0}
+.dstop .mdisc{width:58px;height:58px}.dstop b{font-size:13px;text-align:center;line-height:1.15}
+.dstop .mstars{position:static;transform:none}
+.dstop.done .mdisc{background:color-mix(in srgb,var(--w1) 70%,#fff)}
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.pgrid>div{display:grid;gap:10px}
 .pcard{border:0;border-radius:18px;padding:14px 10px;font:inherit;font-weight:700;background:var(--card);color:var(--ink);box-shadow:0 4px 0 var(--edge);min-height:56px}
 .pcard.sel{outline:3px solid var(--mint)}.pcard.ok{opacity:.35;background:var(--mint2)}.pcard.no{background:var(--coral2);outline:3px solid var(--danger)}
 `;
   document.head.appendChild(css);
-  return { render, done, stops, open, WORLDS, current: () => STOP };
+  return { render, done, stops, unitsOf, open, WORLDS, current: () => STOP };
 };

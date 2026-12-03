@@ -193,6 +193,433 @@
    ]
   },
   {
+   "id": "C1-x-phrasal-verbs-avanzados-con-varios-signi",
+   "stage": 0,
+   "title": "Phrasal verbs avanzados con varios significados",
+   "tip_es": "En nivel C1 dominas phrasal verbs polisémicos: una sola partícula lo cambia todo según el contexto. Por ejemplo, 'make out' puede ser distinguir con dificultad, entender o besuquearse apasionadamente; 'work out' significa ejercitarse, calcular una cifra o que algo se resuelva favorablemente por sí solo. Fíjate siempre en los complementos directos e indirectos y el registro. 'Take off' puede ser despegar un vuelo, quitarse una prenda o volverse repentinamente exitoso. Ejemplos: 'The plane took off' → El avión despegó; 'Her startup really took off' → Su emprendimiento realmente despegó con éxito; 'Can you make out that sign?' → ¿Puedes distinguir ese letrero?",
+   "vocab": [
+    {
+     "en": "make out",
+     "es": "distinguir con dificultad / comprender / besuquearse"
+    },
+    {
+     "en": "work out",
+     "es": "hacer ejercicio / resolverse bien / calcular"
+    },
+    {
+     "en": "take off",
+     "es": "despegar / volverse exitoso rápidamente / quitarse ropa"
+    },
+    {
+     "en": "put down",
+     "es": "menospreciar / sacrificar un animal / soltar / anotar"
+    },
+    {
+     "en": "bring up",
+     "es": "mencionar un tema / criar a un hijo / vomitar"
+    },
+    {
+     "en": "turn down",
+     "es": "rechazar una oferta / bajar el volumen"
+    },
+    {
+     "en": "pick up",
+     "es": "recoger a alguien / aprender sobre la marcha / repuntar o mejorar"
+    },
+    {
+     "en": "pull off",
+     "es": "lograr algo difícil con éxito / orillarse en un vehículo"
+    },
+    {
+     "en": "fall out",
+     "es": "pelearse y distanciarse / caerse (dientes, pelo)"
+    },
+    {
+     "en": "clear up",
+     "es": "aclarar un malentendido / despejarse el clima / curarse una infección"
+    },
+    {
+     "en": "back up",
+     "es": "respaldar digitalmente / dar reversa / respaldar a alguien"
+    },
+    {
+     "en": "set off",
+     "es": "activar una alarma / partir de viaje / desencadenar una reacción"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I could barely make out the stadium lights through the thick Bogotá fog.",
+     "options_es": [
+      "Apenas pude distinguir las luces del estadio entre la densa niebla bogotana.",
+      "Apenas pude apagar las luces del estadio por la densa niebla bogotana.",
+      "Me besuqueé bajo las luces del estadio con la densa niebla bogotana.",
+      "Casi reparé las luces del estadio en plena niebla bogotana."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿En cuál oración 'take off' significa 'volverse muy exitoso rápidamente'?",
+     "options_es": null,
+     "options": [
+      "The flight to Cartagena is scheduled to take off at midnight.",
+      "He decided to take off three days from work to recharge.",
+      "Please take off your muddy boots before entering the living room.",
+      "Her indie video game began to take off after a famous streamer played it."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't worry about the glitch; things will eventually ___ out if we remain patient.",
+     "es": "No te preocupes por el fallo; las cosas eventualmente se solucionarán si somos pacientes.",
+     "options": [
+      "work",
+      "pull",
+      "make",
+      "set"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "Why did you bring up that awkward topic now?",
+     "es": "¿Por qué sacaste a relucir ese tema incómodo ahora?"
+    },
+    {
+     "type": "speak",
+     "en": "The coach managed to pull off an unexpected victory against the champions.",
+     "es": "El técnico logró sacar adelante una victoria inesperada contra los campeones."
+    },
+    {
+     "type": "dictation",
+     "en": "Sales began to pick up right after the festival.",
+     "es": "Las ventas comenzaron a repuntar justo después del festival."
+    },
+    {
+     "type": "translate",
+     "es": "Ellos se distanciaron después de una discusión absurda sobre dinero.",
+     "accepted": [
+      "They fell out after an absurd argument about money.",
+      "They fell out after a silly argument about money.",
+      "They fell out after a ridiculous argument about money.",
+      "They fell out over an absurd argument about money.",
+      "They fell out over a silly argument about money.",
+      "They fell out over a ridiculous argument about money.",
+      "They fell out after an absurd dispute over money.",
+      "They fell out after a silly dispute about money."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Did Netflix accept your pitch for the animated miniseries?"
+      },
+      {
+       "who": "Sara",
+       "en": "Unfortunately not. They ended up passing on it."
+      }
+     ],
+     "you_es": "Lamento que hayan rechazado tu propuesta después de tanto esfuerzo.",
+     "accepted": [
+      "I'm sorry they turned down your pitch after so much effort.",
+      "I am sorry they turned down your pitch after so much effort.",
+      "I'm sorry they turned down your proposal after so much effort.",
+      "I am sorry they turned down your proposal after so much effort.",
+      "I'm sorry that they turned down your pitch after so much effort.",
+      "I am sorry that they turned down your pitch after so much effort.",
+      "I'm sorry that they turned down your proposal after so much effort.",
+      "I am sorry that they turned down your proposal after so much effort."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Be sure to ___ up all your gameplay clips before formatting the console.",
+     "es": "Asegúrate de respaldar todos tus clips de partidas antes de formatear la consola.",
+     "options": [
+      "turn",
+      "clear",
+      "back",
+      "bring"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "We should set off early to avoid the heavy holiday traffic.",
+     "es": "Deberíamos ponernos en marcha temprano para evitar el pesado tráfico de festivo."
+    },
+    {
+     "type": "dictation",
+     "en": "The weather will clear up before the concert starts.",
+     "es": "El clima se despejará antes de que empiece el concierto."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significado tiene 'put down' en: 'Stop putting down your teammates whenever they make a mistake'?",
+     "options_es": null,
+     "options": [
+      "Escribir una idea en papel",
+      "Sacrificar humanitariamente a un animal enfermo",
+      "Menospreciar o criticar destructivamente a alguien",
+      "Pagar una cuota inicial por adelantado"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "She picked up fluent Portuguese while living in Rio.",
+     "es": "Ella aprendió portugués fluido mientras vivía en Río."
+    },
+    {
+     "type": "speak",
+     "en": "He turned down the job offer because the commute was terrible.",
+     "es": "Rechazó la oferta de trabajo porque el trayecto diario era terrible."
+    },
+    {
+     "type": "read",
+     "text": "When indie music producer Mateo decided to launch his solo project, critics wondered if he could pull off such an ambitious concept album. Early rehearsals were plagued by creative friction; in fact, he almost fell out with his long-time drummer over royalties. To make matters worse, several major labels turned down his demo tape, claiming the experimental fusion of Andean flutes and electronic synth-wave lacked commercial viability. Instead of backing down, Mateo used community platforms to pick up essential marketing tactics and engaged directly with synth enthusiasts online. Miraculously, a viral video set off a massive wave of global streaming pre-orders. Within weeks, his streaming numbers began to take off exponentially across Latin America and Europe. Commentators who had previously put down his vision were forced to clear up their initial skepticism. Ultimately, the meticulous months Mateo invested to work out every structural transition bore fruit, proving that artistic integrity combined with grassroots persistence can triumph even when industry gatekeepers shut their doors.",
+     "q": "What does 'take off' mean in the context of Mateo's streaming figures?",
+     "options": [
+      "To be completely removed from public digital stores.",
+      "To increase rapidly and achieve great success.",
+      "To officially depart on an international concert tour.",
+      "To suddenly decrease after a technical issue."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Tenemos que aclarar este malentendido antes de la reunión de mañana.",
+     "accepted": [
+      "We have to clear up this misunderstanding before tomorrow's meeting.",
+      "We need to clear up this misunderstanding before tomorrow's meeting.",
+      "We must clear up this misunderstanding before tomorrow's meeting.",
+      "We've got to clear up this misunderstanding before tomorrow's meeting.",
+      "We have got to clear up this misunderstanding before tomorrow's meeting."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-x-colocaciones-fuertes-heavy-rain-deeply-s",
+   "stage": 0,
+   "title": "Colocaciones fuertes: heavy rain, deeply sorry",
+   "tip_es": "En nivel C1, sonar natural depende de dominar colocaciones fuertes: combinaciones fijas de palabras que los hablantes nativos usan por convención y no por traducción directa. Decimos 'heavy rain' y jamás 'strong rain'; pedimos perdón con 'deeply sorry' en vez de 'strongly sorry'. Estas duplas (adverbio + adjetivo, adjetivo + sustantivo o verbo + sustantivo) aportan precisión idiomática, elegancia y naturalidad a tu discurso. Ejemplos: highly unlikely → muy improbable; bitterly disappointed → profundamente decepcionado; pose a threat → representar una amenaza.",
+   "vocab": [
+    {
+     "en": "heavy rain",
+     "es": "lluvia torrencial / fuerte"
+    },
+    {
+     "en": "deeply sorry",
+     "es": "profundamente arrepentido / apenado"
+    },
+    {
+     "en": "bitterly disappointed",
+     "es": "profundamente decepcionado"
+    },
+    {
+     "en": "highly unlikely",
+     "es": "altamente improbable"
+    },
+    {
+     "en": "pose a threat",
+     "es": "representar una amenaza"
+    },
+    {
+     "en": "glaring error",
+     "es": "error garrafal / patente"
+    },
+    {
+     "en": "blissfully unaware",
+     "es": "felizmente inconsciente"
+    },
+    {
+     "en": "harsh criticism",
+     "es": "crítica severa / dura"
+    },
+    {
+     "en": "wildly inaccurate",
+     "es": "totalmente inexacto / sumamente erróneo"
+    },
+    {
+     "en": "staunch supporter",
+     "es": "fiel defensor / seguidor acérrimo"
+    },
+    {
+     "en": "vividly remember",
+     "es": "recordar vívidamente"
+    },
+    {
+     "en": "vital role",
+     "es": "papel fundamental"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "We got stuck on the highway due to heavy rain.",
+     "options_es": [
+      "Nos quedamos varados en la autopista debido a la lluvia torrencial.",
+      "Nos detuvimos en la carretera porque había niebla densa.",
+      "Tuvimos un accidente en la autopista por culpa del granizo pesado.",
+      "Cancelamos el viaje por carretera por la lluvia ligera."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál colocación expresa que el artista lamenta profundamente haber cancelado el concierto en Bogotá?",
+     "options": [
+      "The singer was fully sorry for cancelling the concert.",
+      "The singer was strongly sorry for cancelling the concert.",
+      "The singer was deeply sorry for cancelling the concert.",
+      "The singer was richly sorry for cancelling the concert."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The fans were ___ disappointed after the national team missed the penalty.",
+     "es": "Los hinchas quedaron profundamente decepcionados después de que la selección falló el penal.",
+     "options": [
+      "sharply",
+      "heavily",
+      "sourly",
+      "bitterly"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Cybersecurity experts warned that the breach could ___ a threat to online banking.",
+     "es": "Expertos en ciberseguridad advirtieron que la brecha podría representar una amenaza para la banca virtual.",
+     "options": [
+      "lay",
+      "make",
+      "pose",
+      "give"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "he was blissfully unaware of the financial crisis",
+     "es": "Él estaba felizmente inconsciente de la crisis financiera."
+    },
+    {
+     "type": "speak",
+     "en": "It is highly unlikely that the concert will be rescheduled.",
+     "es": "Es altamente improbable que el concierto sea reprogramado."
+    },
+    {
+     "type": "dictation",
+     "en": "The patch fixed a glaring error in the software update.",
+     "es": "El parche corrigió un error garrafal en la actualización del software."
+    },
+    {
+     "type": "translate",
+     "es": "El nuevo delantero enfrentó duras críticas tras su debut.",
+     "accepted": [
+      "The new striker faced harsh criticism after his debut.",
+      "The new striker faced harsh criticism following his debut.",
+      "The new forward faced harsh criticism after his debut.",
+      "The new forward faced harsh criticism following his debut.",
+      "The new striker encountered harsh criticism after his debut.",
+      "The new forward encountered harsh criticism after his debut."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Producer",
+       "en": "The media published that our studio went bankrupt."
+      },
+      {
+       "who": "Executive",
+       "en": "That rumor is absurd. What should our press release say?"
+      }
+     ],
+     "you_es": "Dile que ese reporte es totalmente inexacto.",
+     "accepted": [
+      "That report is wildly inaccurate.",
+      "That report is wildly inaccurate!",
+      "The report is wildly inaccurate.",
+      "The report is wildly inaccurate!",
+      "That news report is wildly inaccurate.",
+      "That news report is wildly inaccurate!"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué colocación describe a un seguidor incondicional del equipo de fútbol?",
+     "options": [
+      "a heavy supporter",
+      "a severe supporter",
+      "a staunch supporter",
+      "a deep supporter"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "I vividly remember our road trip to Santa Marta",
+     "es": "Recuerdo vívidamente nuestro viaje por carretera a Santa Marta."
+    },
+    {
+     "type": "speak",
+     "en": "Mobile technology plays a vital role in everyday commerce.",
+     "es": "La tecnología móvil juega un papel fundamental en el comercio cotidiano."
+    },
+    {
+     "type": "dictation",
+     "en": "The CEO stated that he was deeply sorry for the oversight.",
+     "es": "El director ejecutivo afirmó que estaba profundamente arrepentido por el descuido."
+    },
+    {
+     "type": "speak",
+     "en": "Sudden heavy rain caused major delays across the capital.",
+     "es": "La repentina lluvia torrencial causó grandes retrasos por toda la capital."
+    },
+    {
+     "type": "translate",
+     "es": "Es altamente improbable que los precios de los vuelos bajen en diciembre.",
+     "accepted": [
+      "It is highly unlikely that flight prices will drop in December.",
+      "It's highly unlikely that flight prices will drop in December.",
+      "It is highly unlikely flight prices will drop in December.",
+      "It's highly unlikely flight prices will drop in December.",
+      "It is highly unlikely that flight prices will fall in December.",
+      "It's highly unlikely that flight prices will fall in December.",
+      "It is highly unlikely that flight prices will decrease in December.",
+      "It's highly unlikely that flight prices will decrease in December.",
+      "It is highly unlikely that flight prices will go down in December.",
+      "It's highly unlikely that flight prices will go down in December.",
+      "It is highly unlikely flight prices will go down in December.",
+      "It's highly unlikely flight prices will fall in December."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "The international gaming convention in Medellín concluded yesterday amid intense online debates. The studio heads were bitterly disappointed when severe technical glitches disrupted the grand final of the tournament. Spectators were initially blissfully unaware of the server breakdown, assuming the pause was merely part of the stage production. However, organizers soon issued a formal press release expressing that they were deeply sorry for the inconvenience caused to players who had travelled across continents. The controversy posed a threat to the franchise's upcoming global expansion, as esports journalists leveled harsh criticism against the production team. In response, lead developers clarified that early internet posts attributing the issue to flawed coding were wildly inaccurate, asserting instead that sudden power outages caused by heavy rain in the area triggered the cascade of errors. Despite the setback, staunch supporters praised the rapid communication maintained throughout the crisis.",
+     "q": "Why did organizers release a statement apologizing to the attendees?",
+     "options": [
+      "Because critics proved that the game code contained glaring errors from early testing.",
+      "Because staunch supporters refused to attend the venue due to heavy rain in the city.",
+      "Because severe technical issues interrupted the tournament final, causing major disruptions.",
+      "Because hackers launched a major threat against the bank accounts of participants."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
    "id": "C1-2",
    "stage": 0,
    "title": "Expresiones idiomáticas frecuentes",
@@ -379,6 +806,435 @@
       "No, it was Andrés who spilt the beans.",
       "Nope, Andrés spilled the beans."
      ]
+    }
+   ]
+  },
+  {
+   "id": "C1-x-lenguaje-vago-y-aproximado-sort-of-ish-o",
+   "stage": 0,
+   "title": "Lenguaje vago y aproximado: sort of, -ish, or so",
+   "tip_es": "En nivel C1, el lenguaje vago (vague language) es esencial para sonar natural, cortés o deliberadamente impreciso sin perder sofisticación. Usamos sufijos como '-ish' con horas, números y adjetivos (e.g., 'sevenish' → 'hacia las siete'; 'greenish' → 'verduzco/verdoso'). Frases como 'sort of' o 'kind of' suavizan afirmaciones ('sort of expensive' → 'medio costoso'), mientras que 'or so' se pospone a cantidades para indicar aproximación ('a dozen or so' → 'alrededor de una docena'). También destacan 'give or take' (más o menos) y 'stuff like that' para evitar listas exhaustivas.",
+   "vocab": [
+    {
+     "en": "sort of",
+     "es": "más o menos / algo"
+    },
+    {
+     "en": "kind of",
+     "es": "un poco / como que"
+    },
+    {
+     "en": "-ish",
+     "es": "sufijo aproximado (tipo / hacia las)"
+    },
+    {
+     "en": "or so",
+     "es": "alrededor de / aproximadamente"
+    },
+    {
+     "en": "give or take",
+     "es": "más o menos / con una diferencia de"
+    },
+    {
+     "en": "something like that",
+     "es": "algo por el estilo"
+    },
+    {
+     "en": "and stuff like that",
+     "es": "y cosas por el estilo"
+    },
+    {
+     "en": "roughly",
+     "es": "aproximadamente / a ojo"
+    },
+    {
+     "en": "more or less",
+     "es": "más o menos"
+    },
+    {
+     "en": "in the region of",
+     "es": "en torno a / rondando"
+    },
+    {
+     "en": "a bit of a",
+     "es": "un tanto / algo de"
+    },
+    {
+     "en": "whatnot",
+     "es": "demás vainas / y qué sé yo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "Let's meet up around sevenish outside the stadium.",
+     "options_es": [
+      "Encontrémonos hacia las siete fuera del estadio.",
+      "Esperemos hasta las ocho cerca de la cancha.",
+      "Nos vemos exactamente a las siete dentro del estadio.",
+      "Lleguemos antes de las siete al parqueadero."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué opción expresa que una consola costó aproximadamente cuatrocientos dólares?",
+     "options": [
+      "The console cost exactly four hundred dollars, strictly speaking.",
+      "The console cost nothing around four hundred dollars.",
+      "The console cost roughly four hundred dollars, give or take.",
+      "The console cost four hundred dollars sharp on the dot."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The flight to Medellín took an hour and a half ___ due to strong headwinds.",
+     "es": "El vuelo a Medellín tardó una hora y media aproximadamente debido a los fuertes vientos de frente.",
+     "options": [
+      "or so",
+      "such",
+      "ish",
+      "sort"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "it felt sort of awkward meeting my former boss",
+     "es": "Se sintió un tanto incómodo encontrarme con mi antiguo jefe."
+    },
+    {
+     "type": "speak",
+     "en": "I have got twenty-ish games left in my digital library.",
+     "es": "Me quedan unos veinte juegos en mi biblioteca digital."
+    },
+    {
+     "type": "dictation",
+     "en": "The new smartphone has a yellowish tint on the screen.",
+     "es": "El nuevo teléfono inteligente tiene un tinte amarillento en la pantalla."
+    },
+    {
+     "type": "translate",
+     "es": "El concierto empieza hacia las ocho más o menos.",
+     "accepted": [
+      "The concert starts at eightish or so.",
+      "The concert begins at eightish or so.",
+      "The concert starts around eightish.",
+      "The concert begins around eightish.",
+      "The concert starts at about eightish.",
+      "The concert begins at about eightish.",
+      "The gig starts at eightish or so.",
+      "The gig begins at eightish or so.",
+      "The concert starts at eight or so.",
+      "The concert begins at eight or so."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The startup raised ___ two million dollars in seed funding.",
+     "es": "La empresa emergente recaudó en torno a dos millones de dólares en financiación inicial.",
+     "options": [
+      "whatnot",
+      "aroundish",
+      "in the region of",
+      "kind of"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "He bought laptops, cables, adapters, and whatnot for the streaming studio.",
+     "es": "Compró portátiles, cables, adaptadores y demás vainas para el estudio de transmisión."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál sufijo se añade informalmente a adjetivos, horas o números para restarles exactitud?",
+     "options": [
+      "-ful",
+      "-less",
+      "-ish",
+      "-ment"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "How long will it take to drive to Villa de Leyva on a Friday?"
+      }
+     ],
+     "you_es": "Tardará unas tres horas más o menos, dependiendo del tráfico.",
+     "accepted": [
+      "It will take three hours or so depending on traffic.",
+      "It'll take three hours or so depending on traffic.",
+      "It will take three hours give or take depending on traffic.",
+      "It'll take three hours give or take depending on traffic.",
+      "It will take about three hours or so depending on traffic.",
+      "It'll take about three hours or so depending on traffic.",
+      "It will take roughly three hours depending on traffic.",
+      "It'll take roughly three hours depending on traffic.",
+      "It will take three hours or so, depending on the traffic.",
+      "It'll take three hours or so, depending on the traffic.",
+      "It will take three hours give or take, depending on the traffic.",
+      "It'll take three hours give or take, depending on the traffic."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "The indie band plays alternative rock and stuff like that.",
+     "es": "La banda independiente toca rock alternativo y cosas por el estilo."
+    },
+    {
+     "type": "dictation",
+     "en": "We spent fifty bucks give or take on street food.",
+     "es": "Gastamos cincuenta dólares más o menos en comida callejera."
+    },
+    {
+     "type": "translate",
+     "es": "Fue una situación un tanto extraña con los inversionistas.",
+     "accepted": [
+      "It was a bit of a strange situation with the investors.",
+      "It was sort of a strange situation with the investors.",
+      "It was kind of a strange situation with the investors.",
+      "It was sort of a weird situation with the investors.",
+      "It was kind of a weird situation with the investors.",
+      "It was a bit of an odd situation with the investors.",
+      "It was sort of an odd situation with the investors.",
+      "It was kind of an odd situation with the investors."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "she was wearing a greenish jacket at the festival",
+     "es": "Ella llevaba puesta una chaqueta verdusca en el festival."
+    },
+    {
+     "type": "read",
+     "text": "Modern tech journalism frequently leans on vague approximations when reporting unconfirmed product launches. Rumours surrounding the upcoming flagship console suggest that pricing will sit in the region of six hundred dollars, give or take a few regional adjustments. Insiders describe the aesthetic design as darkish grey with a minimalist vibe, moving away from glossy textures. Keynote invitations sent out last week indicate an event scheduled for mid-September, presumably eightish in the morning Pacific Time. Furthermore, developers attending private previews reported seeing upgraded cooling modules, enhanced controllers, and whatnot running on early devkits. While such lexical imprecision might sound colloquial, engineers deliberately deploy hedges like 'sort of compatible' to manage user expectations before regulatory certification. By qualifying performance benchmarks rather than promising unyielding specs, manufacturers retain enough wiggle room to pivot if component yields falter. As consumer electronics turn increasingly volatile, expressing estimates with phrases like 'roughly a dozen units' or 'fortyish frames per second' shields PR teams against accusations of deceptive marketing before final retail rollout occurs.",
+     "q": "According to the passage, why do hardware engineers and PR teams deliberately use vague language?",
+     "options": [
+      "To intentionally confuse competitors regarding their pricing model.",
+      "Because colloquial slang appeals more directly to younger gamers.",
+      "To retain flexibility and avoid deceptive claims before final release.",
+      "Because accurate technical benchmarks are impossible to measure."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "C1-x-prefijos-y-sufijos-para-ampliar-vocabula",
+   "stage": 0,
+   "title": "Prefijos y sufijos para ampliar vocabulario",
+   "tip_es": "En nivel C1, dominar prefijos y sufijos avanzados transforma tu vocabulario de básico a sofisticado sin memorizar listas infinitas. Prefijos como 'mis-' (error), 'over-' (exceso), 'under-' (insuficiente), 'out-' (superar) o 'counter-' (oposición) matizan verbos y adjetivos: 'outperform' → rendir mejor que otro; 'understated' → sutil o sobrio. Con sufijos como '-proof' (resistente a), '-worthy' (que merece) o '-conscious' (consciente de), creas descriptores precisos e idiomáticos: 'newsworthy' → digno de salir en noticias; 'future-proof' → preparado para el futuro. Te ahorran rodeos y hacen sonar tu discurso natural y directo.",
+   "vocab": [
+    {
+     "en": "to outsmart",
+     "es": "burlar / ser más astuto que"
+    },
+    {
+     "en": "to overrate",
+     "es": "sobrevalorar"
+    },
+    {
+     "en": "to underestimate",
+     "es": "subestimar"
+    },
+    {
+     "en": "misleading",
+     "es": "engañoso / confuso"
+    },
+    {
+     "en": "counterproductive",
+     "es": "contraproducente"
+    },
+    {
+     "en": "foolproof",
+     "es": "a prueba de tontos / infalible"
+    },
+    {
+     "en": "trustworthy",
+     "es": "digno de confianza / confiable"
+    },
+    {
+     "en": "price-conscious",
+     "es": "consciente de los precios / ahorrador"
+    },
+    {
+     "en": "to outshine",
+     "es": "eclipsar / brillar más que"
+    },
+    {
+     "en": "overpriced",
+     "es": "excesivamente caro"
+    },
+    {
+     "en": "understated",
+     "es": "sobrio / sutil / discreto"
+    },
+    {
+     "en": "cringeworthy",
+     "es": "que da pena ajena / bochornoso"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "That marketing campaign proved to be completely counterproductive.",
+     "options_es": [
+      "Esa campaña de mercadeo resultó ser extremadamente costosa.",
+      "Esa campaña de mercadeo no logró ser para nada innovadora.",
+      "Esa campaña de mercadeo fue muy bien recibida por el público.",
+      "Esa campaña de mercadeo resultó ser totalmente contraproducente."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra describe algo diseñado para no fallar bajo ninguna circunstancia?",
+     "options": [
+      "cringeworthy",
+      "counterproductive",
+      "understated",
+      "foolproof"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "The young winger managed to ___ the veteran defender during the match.",
+     "es": "El joven extremo logró ser más astuto que el defensor veterano durante el partido.",
+     "options": [
+      "mislead",
+      "underestimate",
+      "outsmart",
+      "overrate"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "their stylish cafe in Bogota was grossly overpriced",
+     "es": "su elegante cafetería en Bogotá era excesivamente cara"
+    },
+    {
+     "type": "speak",
+     "en": "Her understated elegance managed to outshine everyone at the gala.",
+     "es": "Su elegancia sobria logró eclipsar a todos en la gala."
+    },
+    {
+     "type": "dictation",
+     "en": "The financial influencer gave completely misleading advice.",
+     "es": "El influenciador financiero dio consejos completamente engañosos."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Local consumers have become remarkably ___ due to recent inflation.",
+     "es": "Los consumidores locales se han vuelto notablemente conscientes de los precios debido a la reciente inflación.",
+     "options": [
+      "understated",
+      "price-conscious",
+      "foolproof",
+      "cringeworthy"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "Si una escena en una serie te dio mucha vergüenza ajena, dices que fue:",
+     "options": [
+      "misleading",
+      "trustworthy",
+      "foolproof",
+      "cringeworthy"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Never underestimate the passion of Colombian football fans.",
+     "es": "Nunca subestimes la pasión de los hinchas del fútbol colombiano."
+    },
+    {
+     "type": "translate",
+     "es": "Ella es una socia muy confiable para invertir dinero.",
+     "accepted": [
+      "She is a very trustworthy partner to invest money.",
+      "She is a very trustworthy partner for investing money.",
+      "She's a very trustworthy partner to invest money.",
+      "She's a very trustworthy partner for investing money.",
+      "She is a very trustworthy partner to invest money with.",
+      "She's a very trustworthy partner to invest money with.",
+      "She is a very trustworthy partner with whom to invest money.",
+      "She is a highly trustworthy partner to invest money."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Critics think the new video game is grossly overrated.",
+     "es": "Los críticos piensan que el nuevo videojuego está sumamente sobrevalorado."
+    },
+    {
+     "type": "speak",
+     "en": "Our technical setup needs to be completely foolproof.",
+     "es": "Nuestra configuración técnica debe ser completamente infalible."
+    },
+    {
+     "type": "order",
+     "en": "they always outshine their rivals in international tournaments",
+     "es": "ellos siempre eclipsan a sus rivales en torneos internacionales"
+    },
+    {
+     "type": "translate",
+     "es": "Reducir la calidad del café para ahorrar plata es contraproducente.",
+     "accepted": [
+      "Reducing coffee quality to save money is counterproductive.",
+      "Cutting coffee quality to save money is counterproductive.",
+      "Lowering the quality of coffee to save money is counterproductive.",
+      "Reducing the quality of the coffee to save money is counterproductive.",
+      "Lowering coffee quality to save money is counterproductive.",
+      "Cutting the quality of coffee to save money is counterproductive.",
+      "Decreasing coffee quality to save money is counterproductive."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Did you buy the tickets for the music festival in Medellín?"
+      },
+      {
+       "who": "Camila",
+       "en": "No way, those VIP passes are ridiculously overpriced."
+      }
+     ],
+     "you_es": "Tienes razón, pagar tanta plata por eso sería contraproducente.",
+     "accepted": [
+      "You are right, paying that much money for that would be counterproductive.",
+      "You're right, paying that much money for that would be counterproductive.",
+      "You're right, paying so much money for that would be counterproductive.",
+      "You are right, paying so much money for that would be counterproductive.",
+      "You're right, spending that much money on that would be counterproductive.",
+      "You are right, spending so much money on that would be counterproductive.",
+      "You're right, spending so much money on that would be counterproductive.",
+      "You're right, paying that much for that would be counterproductive."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "The technological landscape in Latin America is witnessing an unprecedented shift. As smartphone adoption surges, developers are no longer merely replicating international applications. Instead, Colombian startups are building customized platforms specifically tailored to local realities. However, many ambitious founders tend to underestimate the logistical bottlenecks inherent in regional infrastructure. Attempting to outsmart legacy banking systems without considering regulatory compliance has proven counterproductive for several fintech ventures. Furthermore, modern consumers have become increasingly price-conscious, demanding transparent, foolproof digital wallets rather than flashy interfaces with misleading subscription terms. Software engineers are thus focusing on understated aesthetics and rock-solid backend reliability. Products that outshine competitors today are not necessarily the ones backed by colossal marketing budgets, but those perceived as dependable and trustworthy. By prioritizing practical utility over cringeworthy influencer hype, regional tech entrepreneurs are successfully demonstrating that sustainable growth relies on solving genuine pain points rather than riding temporary trends.",
+     "q": "According to the passage, why have some fintech ventures struggled?",
+     "options": [
+      "Because bypassing regulations to outsmart legacy systems proved counterproductive.",
+      "Because consumers refused to adopt smartphones across the region.",
+      "Because colossal marketing budgets completely discouraged local engineers.",
+      "Because their digital designs were excessively understated and dull."
+     ],
+     "answer": 0
     }
    ]
   },
@@ -570,6 +1426,483 @@
       "It was a positive outcome and revenue beat expectations.",
       "The outcome was positive and revenues exceeded expectations."
      ]
+    }
+   ]
+  },
+  {
+   "id": "C1-x-negociar-un-salario-o-un-contrato",
+   "stage": 1,
+   "title": "Negociar un salario o un contrato",
+   "tip_es": "Para negociar salario en un nivel C1, evita sonar agresivo o desesperado usando fórmulas diplomáticas y condicionales. En vez de exigir cifras directas, recurre a conceptos como 'remuneration package' (paquete de compensación) o 'wiggle room' (margen de maniobra). Usa verbos modales para proponer rangos y justificar tu valor con base en estándares del mercado: 'I was hoping for something closer to...' → 'Esperaba algo más cercano a...', 'Is there any flexibility regarding...?' → '¿Hay alguna flexibilidad respecto a...?', 'Given my track record, I believe a base salary of...' → 'Dado mi historial, considero que un salario base de...'.",
+   "vocab": [
+    {
+     "en": "remuneration package",
+     "es": "paquete de compensación salarial"
+    },
+    {
+     "en": "wiggle room",
+     "es": "margen de maniobra"
+    },
+    {
+     "en": "signing bonus",
+     "es": "bono de contratación"
+    },
+    {
+     "en": "non-negotiable",
+     "es": "no negociable"
+    },
+    {
+     "en": "fringe benefits",
+     "es": "beneficios extralegales o adicionales"
+    },
+    {
+     "en": "severance package",
+     "es": "paquete de indemnización por despido"
+    },
+    {
+     "en": "equity",
+     "es": "participación accionaria"
+    },
+    {
+     "en": "counteroffer",
+     "es": "contraoferta"
+    },
+    {
+     "en": "non-compete clause",
+     "es": "cláusula de no competencia"
+    },
+    {
+     "en": "performance review",
+     "es": "evaluación de desempeño"
+    },
+    {
+     "en": "to fall short of expectations",
+     "es": "no cumplir con las expectativas"
+    },
+    {
+     "en": "vesting period",
+     "es": "período de consolidación de acciones"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Recruiter",
+       "en": "We can offer you ninety thousand dollars as our base salary for this software lead role."
+      }
+     ],
+     "you_es": "Agradece la oferta pero di que esperabas algo más cercano a cien mil teniendo en cuenta el mercado.",
+     "accepted": [
+      "Thank you for the offer, but I was hoping for something closer to one hundred thousand given the market.",
+      "Thanks for the offer, but I was hoping for something closer to a hundred thousand considering the market.",
+      "I appreciate the offer, but I was hoping for something closer to 100k given current market rates.",
+      "Thank you for the offer, but I was expecting something closer to one hundred thousand given the market.",
+      "I appreciate the offer, but I was hoping for something closer to one hundred thousand considering the market.",
+      "Thanks for the offer, but I was hoping for something closer to 100,000 given the market."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Is there any ___ room on the base salary if I take on more responsibilities?",
+     "es": "¿Hay algún margen de maniobra en el salario base si asumo más responsabilidades?",
+     "options": [
+      "stretch",
+      "sliding",
+      "wiggle",
+      "walking"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "I would like to discuss the equity vesting period before signing the contract.",
+     "es": "Me gustaría discutir el período de consolidación de acciones antes de firmar el contrato."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Hiring Manager",
+       "en": "Unfortunately, our base salary band is completely capped at that level."
+      }
+     ],
+     "you_es": "Pregunta si habría flexibilidad respecto a un bono de contratación o días libres adicionales.",
+     "accepted": [
+      "Would there be any flexibility regarding a signing bonus or additional time off?",
+      "Is there any flexibility regarding a signing bonus or extra paid time off?",
+      "Could we explore some flexibility regarding a signing bonus or extra vacation days?",
+      "Would there be any flexibility around a signing bonus or additional paid time off?",
+      "Is there any flexibility with regard to a signing bonus or extra time off?"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The current remuneration package falls short of my expectations.",
+     "es": "El paquete de compensación actual no cumple con mis expectativas."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál término describe legalmente una restricción para no trabajar con competidores tras renunciar?",
+     "options": [
+      "A performance clause",
+      "An equity share",
+      "A non-compete clause",
+      "A severance agreement"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "We are prepared to present a formal counteroffer by tomorrow morning.",
+     "options_es": [
+      "Queremos exigir una respuesta formal antes de mañana en la mañana.",
+      "Estamos preparados para presentar una contraoferta formal mañana en la mañana.",
+      "Pensamos cancelar la reunión formal prevista para mañana en la mañana.",
+      "Podemos aceptar su oferta inicial únicamente hasta mañana por la mañana."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "HR Director",
+       "en": "We really want you on board, but ninety-five thousand is our absolute ceiling."
+      }
+     ],
+     "you_es": "Plantea una revisión de desempeño a los seis meses para reconsiderar el salario base.",
+     "accepted": [
+      "Could we agree on a six-month performance review to reconsider the base salary?",
+      "Could we schedule a performance review in six months to revisit the base salary?",
+      "Would you consider a performance review after six months to adjust the salary?",
+      "Would you be open to a six-month performance review to revisit the base salary?",
+      "Could we put in place a six-month performance review to reconsider the base salary?"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "that figure is non-negotiable under our corporate policy",
+     "es": "esa cifra no es negociable bajo nuestra política corporativa"
+    },
+    {
+     "type": "speak",
+     "en": "Could we explore alternative fringe benefits to bridge this compensation gap?",
+     "es": "¿Podríamos explorar beneficios extralegales alternativos para cerrar esta brecha de compensación?"
+    },
+    {
+     "type": "translate",
+     "es": "¿Estaría dispuesto a incluir una cláusula de indemnización por despido más favorable?",
+     "accepted": [
+      "Would you be willing to include a more favorable severance clause?",
+      "Would you be open to including a more favorable severance clause?",
+      "Would you be willing to include a more favourable severance clause?",
+      "Would you be open to including a more favourable severance clause?",
+      "Would you consider including a more favorable severance clause?",
+      "Would you consider including a more favourable severance clause?",
+      "Are you willing to include a more favorable severance clause?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "CFO",
+       "en": "What kind of stock options were you anticipating for this executive position in Bogotá?"
+      }
+     ],
+     "you_es": "Di que esperabas un paquete de participación accionaria con un período de consolidación de tres años.",
+     "accepted": [
+      "I was expecting an equity package with a three-year vesting period.",
+      "I anticipated an equity package with a three-year vesting schedule.",
+      "I was hoping for an equity package with a vesting period of three years.",
+      "I was expecting an equity package with a three-year vesting schedule.",
+      "I was hoping for an equity package with a three-year vesting period."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The startup offered great fringe ___ like health insurance and remote work allowances.",
+     "es": "La empresa emergente ofreció excelentes beneficios adicionales como seguro médico y subsidio de trabajo remoto.",
+     "options": [
+      "benefits",
+      "premiums",
+      "dividends",
+      "stipends"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "We need to review the non-compete clause in this employment agreement.",
+     "es": "Necesitamos revisar la cláusula de no competencia en este acuerdo de empleo."
+    },
+    {
+     "type": "speak",
+     "en": "I have received another competitive counteroffer that I must carefully evaluate.",
+     "es": "He recibido otra contraoferta competitiva que debo evaluar cuidadosamente."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "VP of Engineering",
+       "en": "We matched your requested salary. Are you ready to sign the agreement today?"
+      }
+     ],
+     "you_es": "Di que estás encantado con las condiciones y listo para firmar el contrato.",
+     "accepted": [
+      "I am thrilled with the terms and ready to sign the contract.",
+      "I'm thrilled with the terms and ready to sign the contract.",
+      "I am very happy with the terms and ready to sign the agreement.",
+      "I'm very happy with the terms and ready to sign the agreement.",
+      "I am delighted with the terms and fully prepared to sign today.",
+      "I'm delighted with the terms and ready to sign the contract."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-x-dar-malas-noticias-con-tacto",
+   "stage": 1,
+   "title": "Dar malas noticias con tacto",
+   "tip_es": "En el nivel C1, dar malas noticias exige diplomacia, empatía y estructuras profesionales para amortiguar el impacto (cushioning). Usamos frases introductorias que preparan al oyente sin sonar cortantes ni evasivos. Fórmulas clave: 'I regret to inform you that...' (Lamento informarle que...), 'I'm afraid that...' (Me temo que...) y 'Much to our dismay...' (Muy a nuestro pesar...). También recurrimos a pasivas o lenguaje impersonal para no señalar culpables directos: 'A decision had to be made' en vez de 'I fired him'.",
+   "vocab": [
+    {
+     "en": "to cushion the blow",
+     "es": "amortiguar el golpe"
+    },
+    {
+     "en": "I regret to inform you",
+     "es": "lamento informarle"
+    },
+    {
+     "en": "I'm afraid that",
+     "es": "me temo que"
+    },
+    {
+     "en": "with a heavy heart",
+     "es": "con el corazón encogido / con gran pesar"
+    },
+    {
+     "en": "to break the news",
+     "es": "dar la noticia"
+    },
+    {
+     "en": "much to our dismay",
+     "es": "muy a nuestro pesar"
+    },
+    {
+     "en": "to let someone go",
+     "es": "despedir a alguien (eufemismo)"
+    },
+    {
+     "en": "unforeseen circumstances",
+     "es": "circunstancias imprevistas"
+    },
+    {
+     "en": "silver lining",
+     "es": "lado positivo"
+    },
+    {
+     "en": "to take a turn for the worse",
+     "es": "empeorar"
+    },
+    {
+     "en": "to deliver bad news",
+     "es": "dar malas noticias"
+    },
+    {
+     "en": "it goes without saying",
+     "es": "sobra decir / ni hace falta decir"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "I ___ to inform you that the festival in Medellín has been cancelled.",
+     "es": "Lamento informarle que el festival en Medellín ha sido cancelado.",
+     "options": [
+      "apologize",
+      "dismay",
+      "regret",
+      "pardon"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "we must cushion the blow before speaking",
+     "es": "debemos amortiguar el golpe antes de hablar"
+    },
+    {
+     "type": "speak",
+     "en": "I am afraid that your application was unsuccessful this time.",
+     "es": "Me temo que su solicitud no tuvo éxito esta vez."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Santiago",
+       "en": "Did the board approve our budget for the Bogotá tech summit?"
+      }
+     ],
+     "you_es": "Me temo que decidieron recortar los fondos para este trimestre.",
+     "accepted": [
+      "I'm afraid that they decided to cut the funds for this quarter.",
+      "I'm afraid they decided to cut the funds for this quarter.",
+      "I am afraid that they decided to cut the funds for this quarter.",
+      "I am afraid they decided to cut the funds for this quarter.",
+      "I'm afraid that they decided to cut funding for this quarter.",
+      "I'm afraid they decided to cut funding for this quarter.",
+      "I am afraid they decided to cut funding for this quarter.",
+      "I'm afraid that they chose to cut the funds for this quarter.",
+      "I'm afraid they chose to cut the funds for this quarter."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Due to unforeseen circumstances we must reschedule the concert.",
+     "es": "Debido a circunstancias imprevistas debemos reprogramar el concierto."
+    },
+    {
+     "type": "listen",
+     "en": "With a heavy heart, the coach decided to drop the star winger from the national roster.",
+     "options_es": [
+      "Con gran pesar, el entrenador decidió sacar al extremo estrella de la nómina de la selección.",
+      "Con mucha alegría, el entrenador felicitó al delantero en la concentración.",
+      "El extremo decidió renunciar a la selección por problemas de salud.",
+      "Sin ningún reparo, el técnico ascendió al extremo a la nómina de la selección."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valeria",
+       "en": "How should we tell the staff about the layoffs without causing panic?"
+      }
+     ],
+     "you_es": "Tenemos que dar la noticia con mucho tacto y amortiguar el golpe.",
+     "accepted": [
+      "We need to break the news with great tact and cushion the blow.",
+      "We have to break the news with great tact and cushion the blow.",
+      "We must break the news with great tact and cushion the blow.",
+      "We have to break the news with a lot of tact and cushion the blow.",
+      "We need to break the news with a lot of tact and cushion the blow.",
+      "We must break the news tactfully and cushion the blow.",
+      "We have to break the news tactfully and cushion the blow.",
+      "We need to break the news tactfully and cushion the blow."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Muy a nuestro pesar, el servidor falló durante el lanzamiento del videojuego.",
+     "accepted": [
+      "Much to our dismay, the server crashed during the video game launch.",
+      "Much to our dismay, the server crashed during the videogame launch.",
+      "Much to our dismay, the server failed during the video game launch.",
+      "Much to our dismay, the server failed during the videogame launch.",
+      "Much to our dismay, the server crashed during the launch of the video game.",
+      "Much to our dismay, the server failed during the launch of the video game."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Unfortunately, things took a turn for the worse after the market crash.",
+     "es": "Desafortunadamente, las cosas empeoraron tras la caída del mercado."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Did you manage to secure our reservations for the flight to San Andrés?"
+      }
+     ],
+     "you_es": "Lamento informarle que todos los vuelos se agotaron por completo.",
+     "accepted": [
+      "I regret to inform you that all flights are completely sold out.",
+      "I regret to inform you that all the flights are completely sold out.",
+      "I regret to inform you that all flights sold out completely.",
+      "I regret to inform you that all the flights sold out completely.",
+      "I regret to inform you that every flight has completely sold out.",
+      "I regret to inform you that every flight is completely sold out."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Management decided to ___ three contractors due to budget constraints.",
+     "es": "La gerencia decidió despedir a tres contratistas debido a restricciones presupuestarias.",
+     "options": [
+      "let go of",
+      "let off",
+      "let go",
+      "let someone go"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "Every cloud has a silver lining even during difficult times.",
+     "es": "No hay mal que por bien no venga, incluso en tiempos difíciles."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Is there any positive takeaway from our team losing the final?"
+      }
+     ],
+     "you_es": "El único lado positivo es que nuestros jugadores jóvenes ganaron valiosa experiencia.",
+     "accepted": [
+      "The only silver lining is that our young players gained valuable experience.",
+      "The only silver lining is that our young players gained invaluable experience.",
+      "The sole silver lining is that our young players gained valuable experience.",
+      "The sole silver lining is that our younger players gained valuable experience.",
+      "The only silver lining is that our younger players gained valuable experience.",
+      "The silver lining is that our young players gained valuable experience.",
+      "The silver lining is that our young players got valuable experience."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "It goes without saying that this outcome is deeply frustrating for all of us.",
+     "es": "Sobra decir que este resultado es profundamente frustrante para todos nosotros."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Has the band officially announced that the world tour is off?"
+      }
+     ],
+     "you_es": "Sí, tuvieron que dar la noticia anoche en sus redes sociales.",
+     "accepted": [
+      "Yes, they had to break the news last night on their social media.",
+      "Yes, they had to break the news on their social media last night.",
+      "Yes, they had to break the news last night on social media.",
+      "Yes, they had to break the news on social media last night.",
+      "Yeah, they had to break the news last night on their social media.",
+      "Yeah, they had to break the news last night on social networks."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Delivering sensitive news in corporate settings requires a delicate balance between transparency and empathy. When a multinational tech firm recently shuttered its engineering hub in Colombia, leadership opted for direct communication coupled with strategic cushioning. Instead of relying on cold digital memos, department heads hosted small in-person forums. They acknowledged that while unforeseen macroeconomic headwinds compelled the enterprise to let seasoned professionals go, robust transition stipends and counseling would be guaranteed. Crucially, the spokespeople avoided excessive sugarcoating, recognizing that overly cheerful spin insults the intelligence of affected personnel. Analysts observed that framing setbacks objectively while underscoring genuine support preserves professional dignity and mitigates public relations fallout. In high-stakes environments, tactful phrasing does not mean concealing harsh realities; rather, it ensures that unfavorable developments are conveyed with undeniable humanity and professional decorum.",
+     "q": "What approach did the tech firm's leadership take when announcing the closure?",
+     "options": [
+      "They sent automated emails to hide the harsh reality from international investors.",
+      "They attempted to disguise the dismissals entirely by fabricating economic forecasts.",
+      "They refused to offer severance stipends until public protests forced their hand.",
+      "They held small in-person sessions providing clear support while avoiding deceptive sugarcoating."
+     ],
+     "answer": 3
     }
    ]
   },
@@ -792,6 +2125,477 @@
      "type": "dictation",
      "en": "This might be a slight problem.",
      "es": "Esto podría ser un pequeño problema."
+    }
+   ]
+  },
+  {
+   "id": "C1-x-liderar-un-equipo-y-dar-retroalimentacio",
+   "stage": 1,
+   "title": "Liderar un equipo y dar retroalimentación",
+   "tip_es": "En el nivel C1, liderar implica dar retroalimentación constructiva sin sonar autoritario ni pasivo-agresivo. Se usan verbos frasales y colocaciones formales de gestión para empoderar y señalar áreas de mejora con diplomacia. Por ejemplo: 'take ownership' (asumir responsabilidad directa), 'touch base' (ponerse al día brevemente) y 'room for improvement' (margen de mejora). También usamos preguntas reflexivas con modales para guiar en vez de imponer: 'How do you reckon we could tackle this bottleneck?' → '¿Cómo consideras que podríamos abordar este cuello de botella?'.",
+   "vocab": [
+    {
+     "en": "to foster",
+     "es": "fomentar / propiciar"
+    },
+    {
+     "en": "constructive feedback",
+     "es": "retroalimentación constructiva"
+    },
+    {
+     "en": "room for improvement",
+     "es": "margen de mejora"
+    },
+    {
+     "en": "to take ownership",
+     "es": "asumir la responsabilidad / empoderarse"
+    },
+    {
+     "en": "bottleneck",
+     "es": "cuello de botella / traba"
+    },
+    {
+     "en": "to delegate",
+     "es": "delegar"
+    },
+    {
+     "en": "to micromanage",
+     "es": "hacer micromanagement / controlar en exceso"
+    },
+    {
+     "en": "to touch base",
+     "es": "ponerse al día / hablar brevemente"
+    },
+    {
+     "en": "bandwidth",
+     "es": "capacidad de trabajo / disponibilidad mental o de tiempo"
+    },
+    {
+     "en": "deliverable",
+     "es": "entregable"
+    },
+    {
+     "en": "to hold accountable",
+     "es": "hacer responsable a alguien"
+    },
+    {
+     "en": "actionable",
+     "es": "aplicable / práctico / accionable"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "The sprint is almost over, but the mobile app release is blocked by QA."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "We need to clear that blocker today. What do you suggest?"
+      }
+     ],
+     "you_es": "Deberíamos ponernos al día con los desarrolladores antes de mediodía.",
+     "accepted": [
+      "We should touch base with the developers before noon.",
+      "We ought to touch base with the developers before noon.",
+      "We should touch base with the devs before midday.",
+      "We ought to touch base with the devs before midday.",
+      "We should touch base with the developers before midday."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "As a lead, you must avoid the urge to ___ your senior engineers.",
+     "es": "Como líder, debes evitar la tentación de controlar en exceso a tus ingenieros sénior.",
+     "options": [
+      "deliver",
+      "delegate",
+      "micromanage",
+      "foster"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "There is definitely room for improvement in your report.",
+     "es": "Definitivamente hay margen de mejora en tu informe."
+    },
+    {
+     "type": "dictation",
+     "en": "I lack the bandwidth to oversee that project.",
+     "es": "No tengo la capacidad de trabajo para supervisar ese proyecto."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "The campaign metrics look solid, but the client feels left out of key decisions."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "How can we address this without sounding defensive?"
+      }
+     ],
+     "you_es": "Quiero darte retroalimentación constructiva sobre la comunicación.",
+     "accepted": [
+      "I want to give you constructive feedback on communication.",
+      "I want to give you constructive feedback on the communication.",
+      "I would like to give you constructive feedback about communication.",
+      "I'd like to give you constructive feedback about communication.",
+      "I'd like to provide some constructive feedback regarding communication.",
+      "I want to give you constructive feedback about communication."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "we must hold everyone accountable for the final deliverable",
+     "es": "debemos hacer a todos responsables del entregable final"
+    },
+    {
+     "type": "listen",
+     "en": "Our primary goal is to foster innovation across teams.",
+     "options_es": [
+      "Nuestra meta principal es fomentar la innovación en todos los equipos.",
+      "Nuestro plan secundario es cancelar la innovación de los equipos.",
+      "Nuestra tarea urgente es auditar la innovación de los directivos.",
+      "Nuestra meta principal es castigar los errores en cada equipo."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Daniel",
+       "en": "The junior designers seem hesitant to make product decisions on their own."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "That slows us down. What leadership stance should we take?"
+      }
+     ],
+     "you_es": "Necesitamos animarlos a asumir la responsabilidad de sus tareas.",
+     "accepted": [
+      "We need to encourage them to take ownership of their tasks.",
+      "We need to urge them to take ownership of their tasks.",
+      "We must encourage them to take ownership of their tasks.",
+      "We need to encourage them to take ownership of their work.",
+      "We must encourage them to take ownership of their work."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Let us make sure the feedback is actionable and clear.",
+     "es": "Asegurémonos de que la retroalimentación sea aplicable y clara."
+    },
+    {
+     "type": "translate",
+     "es": "No podemos permitir que este cuello de botella retrase el lanzamiento.",
+     "accepted": [
+      "We cannot allow this bottleneck to delay the launch.",
+      "We can't allow this bottleneck to delay the launch.",
+      "We cannot let this bottleneck delay the launch.",
+      "We can't let this bottleneck delay the launch.",
+      "We cannot let this bottleneck hold up the launch.",
+      "We can't let this bottleneck hold up the launch."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "I feel completely overwhelmed by the amount of incoming client requests."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "You shouldn't carry that whole burden alone."
+      }
+     ],
+     "you_es": "Tienes que aprender a delegar más tareas en tu equipo.",
+     "accepted": [
+      "You have to learn to delegate more tasks to your team.",
+      "You need to learn to delegate more tasks to your team.",
+      "You must learn to delegate more tasks to your team.",
+      "You've got to learn to delegate more tasks to your team."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The advice you shared was extremely ___, so we fixed the bug immediately.",
+     "es": "El consejo que compartiste fue sumamente aplicable, así que corregimos el error de inmediato.",
+     "options": [
+      "bandwidth",
+      "foster",
+      "actionable",
+      "bottleneck"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "The final deliverable exceeded all client expectations.",
+     "es": "El entregable final superó todas las expectativas del cliente."
+    },
+    {
+     "type": "speak",
+     "en": "Effective leaders know how to delegate without losing control.",
+     "es": "Los líderes eficaces saben cómo delegar sin perder el control."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "I noticed the front-end team missed two key milestones this week."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "We should intervene constructively before the retrospective."
+      }
+     ],
+     "you_es": "Hablemos brevemente con ellos para entender sus obstáculos.",
+     "accepted": [
+      "Let's touch base with them to understand their obstacles.",
+      "Let us touch base with them to understand their obstacles.",
+      "Let's touch base with them to figure out their blockers.",
+      "Let us touch base with them to figure out their blockers.",
+      "Let's touch base with them to understand their blockers."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Effective leadership in modern organizations has shifted dramatically away from top-down directives toward servant leadership and continuous feedback loops. When team leads fail to offer constructive feedback, minor inefficiencies quickly evolve into severe bottlenecks that stifle innovation. Rather than stepping in to micromanage every single workflow, competent leaders foster psychological safety, allowing team members to take ownership of their respective deliverables. However, autonomy does not mean an absence of standards. Leaders must hold their staff accountable while actively monitoring individual bandwidth to avoid burnout. Providing feedback that is genuinely actionable requires emotional intelligence: one must highlight genuine room for improvement without demoralizing the contributor. In high-performing engineering hubs from Medellín to Silicon Valley, the most respected managers are those who touch base regularly, ask incisive questions, and remove roadblocks rather than dictating solutions.",
+     "q": "According to the passage, what distinguishes a competent leader?",
+     "options": [
+      "They foster psychological safety and encourage autonomy instead of micro-managing.",
+      "They eliminate all forms of accountability to minimize employee burnout.",
+      "They dictate solutions directly without holding regular one-on-one sessions.",
+      "They inspect every single workflow in detail to avoid mistakes."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "C1-x-debates-de-actualidad-tecnologia-y-etica",
+   "stage": 1,
+   "title": "Debates de actualidad: tecnología y ética",
+   "tip_es": "En debates éticos de nivel C1, usamos estructuras hipotéticas avanzadas y lenguaje de deliberación moral para sopesar consecuencias. Es común usar 'where do we draw the line?' (¿dónde ponemos el límite?), inversiones o condicionales mixtos sin 'if' como 'Should algorithms dictate...?' (¿Deberían los algoritmos dictar...?) y 'at what cost?' (¿a qué precio?). Ejemplos: 'Where do we draw the line? → ¿Dónde ponemos el límite?', 'At what cost are we automating jobs? → ¿A qué costo estamos automatizando empleos?', 'Should data privacy be compromised... → En caso de verse comprometida la privacidad de los datos...'.",
+   "vocab": [
+    {
+     "en": "slippery slope",
+     "es": "terreno resbaladizo / pendiente resbaladiza"
+    },
+    {
+     "en": "double-edged sword",
+     "es": "arma de doble filo"
+    },
+    {
+     "en": "moral imperative",
+     "es": "imperativo moral"
+    },
+    {
+     "en": "to warrant",
+     "es": "justificar / ameritar"
+    },
+    {
+     "en": "unintended consequences",
+     "es": "consecuencias no deseadas"
+    },
+    {
+     "en": "infringement",
+     "es": "vulneración / infracción"
+    },
+    {
+     "en": "accountability",
+     "es": "rendición de cuentas / responsabilidad"
+    },
+    {
+     "en": "to supersede",
+     "es": "reemplazar / sobrepasar en validez"
+    },
+    {
+     "en": "scrutiny",
+     "es": "escrutinio / examen riguroso"
+    },
+    {
+     "en": "deepfake",
+     "es": "ultrafalsificación / video o audio manipulado"
+    },
+    {
+     "en": "surveillance",
+     "es": "vigilancia / monitoreo"
+    },
+    {
+     "en": "safeguard",
+     "es": "salvaguarda / mecanismo de protección"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Juliana",
+       "en": "Generative AI is transforming Medellin's tech hubs, but intellectual property issues keep popping up."
+      }
+     ],
+     "you_es": "Es un arma de doble filo para los creadores de contenido locales.",
+     "accepted": [
+      "It is a double-edged sword for local content creators.",
+      "It's a double-edged sword for local content creators.",
+      "That is a double-edged sword for local content creators.",
+      "That's a double-edged sword for local content creators."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Deploying predictive algorithms in criminal justice without rigorous oversight is a slippery ___.",
+     "es": "Implementar algoritmos predictivos en la justicia penal sin una supervisión rigurosa es un terreno resbaladizo.",
+     "options": [
+      "sword",
+      "slope",
+      "edge",
+      "trail"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Massive surveillance raises serious questions about civil liberties.",
+     "es": "La vigilancia masiva plantea serias dudas sobre las libertades civiles."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "Do you reckon tech giants should regulate themselves when it comes to deepfakes?"
+      }
+     ],
+     "you_es": "No, corporate interests rarely align with public accountability.",
+     "accepted": [
+      "No, corporate interests rarely align with public accountability.",
+      "No, corporate interests do not align with public accountability.",
+      "No, business interests rarely align with public accountability."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "ethical concerns should supersede rapid commercial expansion",
+     "es": "las preocupaciones éticas deberían sobrepasar la rápida expansión comercial"
+    },
+    {
+     "type": "listen",
+     "en": "Does convenience warrant the infringement on personal privacy?",
+     "options_es": [
+      "¿Debería la tecnología evitar cualquier error humano imprevisto?",
+      "¿Garantiza la rapidez una disminución de la vigilancia privada?",
+      "¿Amerita la comodidad la vulneración de la privacidad personal?",
+      "¿Tiene la empresa la obligación de reembolsar los costos?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "Every breakthrough brings unforeseen consequences.",
+     "es": "Cada avance trae consecuencias no deseadas."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Facial recognition is being tested in Bogota's stadiums to catch hooligans."
+      }
+     ],
+     "you_es": "Donde ponemos el límite cuando se trata de libertades individuales?",
+     "accepted": [
+      "Where do we draw the line when it comes to individual liberties?",
+      "Where do we draw the line regarding individual liberties?",
+      "Where should we draw the line when it comes to individual liberties?",
+      "Where do we draw the line concerning individual liberties?"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál término describe una medida preventiva para mitigar riesgos éticos tecnológicos?",
+     "options": [
+      "Infringement",
+      "Surveillance",
+      "Safeguard",
+      "Scrutiny"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Protecting digital rights has become an urgent moral imperative.",
+     "es": "Proteger los derechos digitales se ha convertido en un urgente imperativo moral."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Social media platforms claim they cannot stop political deepfakes before elections."
+      }
+     ],
+     "you_es": "Su modelo de negocio simplemente carece de salvaguardas adecuadas.",
+     "accepted": [
+      "Their business model simply lacks adequate safeguards.",
+      "Their business model just lacks adequate safeguards.",
+      "Their business model simply lacks proper safeguards.",
+      "Their model simply lacks adequate safeguards."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Autonomous vehicles operating in dense urban centers require intense ethical ___.",
+     "es": "Los vehículos autónomos que operan en centros urbanos densos requieren un intenso escrutinio ético.",
+     "options": [
+      "slope",
+      "infringement",
+      "imperative",
+      "scrutiny"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "La tecnología de reconocimiento facial amerita un escrutinio legal estricto.",
+     "accepted": [
+      "Facial recognition technology warrants strict legal scrutiny.",
+      "Facial recognition tech warrants strict legal scrutiny.",
+      "Facial recognition technology warrants rigorous legal scrutiny.",
+      "Facial recognition tech warrants rigorous legal scrutiny."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Strict safeguards prevent unauthorized data sharing.",
+     "es": "Salvaguardas estrictas evitan que se compartan datos sin autorización."
+    },
+    {
+     "type": "speak",
+     "en": "Unregulated artificial intelligence poses ethical dilemmas worldwide.",
+     "es": "La inteligencia artificial no regulada plantea dilemas éticos en todo el mundo."
+    },
+    {
+     "type": "read",
+     "text": "The rapid deployment of automated decision systems in public administration has ignited fierce global debates. Proponents emphasize efficiency, cost reduction, and the elimination of bureaucratic gridlock. In cities like Bogota, municipal agencies are piloting automated eligibility screening for social welfare subsidies. However, digital rights advocates warn against treating algorithms as impartial arbiters. When training data reflects historical human discrepancies, automated models risk perpetuating systemic marginalization under the veneer of technical objectivity. Moreover, algorithmic opacity prevents affected citizens from contesting adverse determinations, directly eroding administrative accountability. Without robust legal safeguards and independent audit mechanisms, what begins as an optimization drive can morph into an infringement on constitutional guarantees. Technology must remain subservient to civic rights; efficiency cannot warrant sacrificing transparency. As governments worldwide rush to embrace technological solutions, the true test will not be the processing speed of their code, but their willingness to impose strict boundaries on computational authority when foundational human dignity is on the line.",
+     "q": "According to the passage, what is the primary risk of using algorithms for social welfare eligibility?",
+     "options": [
+      "Completely running out of municipal budget during the trial phases.",
+      "Replacing all human administrative staff within a few calendar months.",
+      "Slowing down welfare applications due to unexpected server shutdowns.",
+      "Reinforcing systemic disparities while hiding behind perceived mathematical objectivity."
+     ],
+     "answer": 3
     }
    ]
   },

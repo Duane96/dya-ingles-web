@@ -197,6 +197,432 @@
    ]
   },
   {
+   "id": "B2-x-futuro-continuo-y-futuro-perfecto",
+   "stage": 0,
+   "title": "Futuro continuo y futuro perfecto",
+   "tip_es": "Usamos el 'Future Continuous' (will be + -ing) para acciones que estarán en progreso en un momento específico del futuro: 'This time tomorrow, I will be flying to San Andrés' → 'A esta hora mañana, estaré volando a San Andrés'. En cambio, el 'Future Perfect' (will have + participio) indica que una acción ya habrá terminado antes de cierto punto: 'By 8 PM, I will have finished my match' → 'Para las 8 PM, habré terminado mi partido'. Fíjate en la clave temporal: 'at this time' suele pedir continuo y 'by' (para tal fecha u hora) pide perfecto.",
+   "vocab": [
+    {
+     "en": "by then",
+     "es": "para entonces"
+    },
+    {
+     "en": "this time next week",
+     "es": "a esta hora la próxima semana"
+    },
+    {
+     "en": "by the time",
+     "es": "para cuando"
+    },
+    {
+     "en": "stream",
+     "es": "transmitir en vivo"
+    },
+    {
+     "en": "score",
+     "es": "marcar un gol o anotar"
+    },
+    {
+     "en": "land",
+     "es": "aterrizar"
+    },
+    {
+     "en": "release",
+     "es": "estrenar o lanzar"
+    },
+    {
+     "en": "wrap up",
+     "es": "concluir o rematar"
+    },
+    {
+     "en": "pay off",
+     "es": "pagar por completo"
+    },
+    {
+     "en": "download",
+     "es": "descargar"
+    },
+    {
+     "en": "settle down",
+     "es": "establecerse o radicarse"
+    },
+    {
+     "en": "in two years' time",
+     "es": "dentro de dos años"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción describe una acción que estará en progreso mañana por la tarde?",
+     "options": [
+      "I will have streamed the new video game tomorrow afternoon.",
+      "I will be streaming the new video game tomorrow afternoon.",
+      "I stream the new video game tomorrow afternoon.",
+      "I am streamed the new video game tomorrow afternoon."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "By the end of this semester, Santiago ___ all his college tuition.",
+     "es": "Para el final de este semestre, Santiago habrá pagado toda su matrícula universitaria.",
+     "options": [
+      "has paid off",
+      "will have paid off",
+      "will be paying off",
+      "will pay off"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "This time next week, we will be flying over the Caribbean.",
+     "options_es": [
+      "A esta hora la próxima semana, estaremos volando sobre el Caribe.",
+      "A esta hora la próxima semana, habremos aterrizado en el Caribe.",
+      "La semana pasada estuvimos volando sobre el Caribe.",
+      "La próxima semana habremos volado sobre el Caribe."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "she will have finished her dinner by eight",
+     "es": "Ella habrá terminado su cena para las ocho."
+    },
+    {
+     "type": "speak",
+     "en": "At eight o'clock tonight I will be watching the football match.",
+     "es": "A las ocho de esta noche estaré viendo el partido de fútbol."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't call me at two because I ___ the final tournament round.",
+     "es": "No me llames a las dos porque estaré jugando la ronda final del torneo.",
+     "options": [
+      "will have played",
+      "have played",
+      "will be playing",
+      "am played"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "By next Friday the singer will have released his album.",
+     "es": "Para el próximo viernes el cantante habrá lanzado su álbum."
+    },
+    {
+     "type": "choose",
+     "q_es": "Selecciona la frase gramaticalmente correcta que use 'Future Perfect'.",
+     "options": [
+      "By midnight, the developers will having uploaded the patch.",
+      "By midnight, the developers will have uploaded the patch.",
+      "By midnight, the developers will have upload the patch.",
+      "By midnight, the developers will had uploaded the patch."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "By this time tomorrow we will have landed in Cartagena.",
+     "es": "Para esta hora mañana habremos aterrizado en Cartagena."
+    },
+    {
+     "type": "order",
+     "en": "they will be celebrating their team's victory all night",
+     "es": "Ellos estarán celebrando la victoria de su equipo toda la noche."
+    },
+    {
+     "type": "dictation",
+     "en": "In two years' time I will have bought an apartment.",
+     "es": "Dentro de dos años me habré comprado un apartamento."
+    },
+    {
+     "type": "translate",
+     "es": "Para las diez de la noche, habré terminado la serie.",
+     "accepted": [
+      "By ten pm I will have finished the series.",
+      "By 10 PM I will have finished the series.",
+      "By 10 pm I'll have finished the series.",
+      "By 10 p.m. I will have finished the series.",
+      "By 10 p.m. I'll have finished the series.",
+      "By ten o'clock I will have finished the series.",
+      "By ten o'clock at night I will have finished the series.",
+      "By ten at night I will have finished the series.",
+      "By ten at night I'll have finished the series."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Will you be working late tomorrow evening?",
+     "es": "¿Estarás trabajando hasta tarde mañana por la noche?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Can we meet at six to talk about the concert tickets?"
+      },
+      {
+       "who": "Tú",
+       "en": "I can't at six."
+      }
+     ],
+     "you_es": "Dile: «A esa hora estaré entrenando con el equipo».",
+     "accepted": [
+      "At that time I will be training with the team.",
+      "At that time I'll be training with the team.",
+      "I will be training with the team at that time.",
+      "I'll be training with the team at that time.",
+      "At that hour I will be training with the team.",
+      "At that hour I'll be training with the team."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Technological advancements are moving at an impressive pace. In five years' time, millions of households will be using solar panels to power everyday appliances, drastically cutting electricity bills. Moreover, industry analysts predict that by 2030, automobile manufacturers will have replaced over half of their traditional gasoline models with electric vehicles. Engineers will be designing smarter grids, and several major cities will have banned old diesel trucks completely. Meanwhile, content creators will be broadcasting high-definition holographic shows directly into living rooms. The digital economy will look radically different, as traditional financial institutions will have adopted automated decentralized ledgers for international payments. Daily life will certainly shift, and consumers will be adapting to these changes much faster than previous generations ever did.",
+     "q": "According to the text, what will automobile manufacturers have done by 2030?",
+     "options": [
+      "They will have banned solar panels from all production lines.",
+      "They will have replaced more than half of their gasoline cars with electric ones.",
+      "They will be testing holographic engines for public transport.",
+      "They will be producing only diesel trucks for international logistics."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "A esta hora el sábado, estaremos comiendo bandeja paisa en Medellín.",
+     "accepted": [
+      "This time on Saturday we will be eating bandeja paisa in Medellin.",
+      "This time on Saturday we will be eating bandeja paisa in Medellín.",
+      "This time on Saturday we'll be eating bandeja paisa in Medellin.",
+      "This time on Saturday we'll be eating bandeja paisa in Medellín.",
+      "At this time on Saturday we will be eating bandeja paisa in Medellin.",
+      "At this time on Saturday we will be eating bandeja paisa in Medellín.",
+      "At this time on Saturday we'll be eating bandeja paisa in Medellin.",
+      "At this time on Saturday we'll be eating bandeja paisa in Medellín.",
+      "This time Saturday we will be eating bandeja paisa in Medellin.",
+      "This time Saturday we'll be eating bandeja paisa in Medellin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-x-vocabulario-de-emociones-con-matiz",
+   "stage": 0,
+   "title": "Vocabulario de emociones con matiz",
+   "tip_es": "En nivel B2 dejamos atrás palabras básicas como 'happy' o 'sad' para describir emociones con precisión y matiz. Por ejemplo, no es lo mismo estar triste que sentir melancolía ('wistful') o estar cansado que sentirse completamente abrumado ('overwhelmed'). Muchos de estos adjetivos van acompañados de preposiciones específicas: 'thrilled with/about' (emocionadísimo con/por), 'relieved to hear' (aliviado de escuchar) o 'resentful of/about' (resentido con/por). Dominar estos matices te permite sonar mucho más elocuente y auténtico en conversaciones profundas.",
+   "vocab": [
+    {
+     "en": "overwhelmed",
+     "es": "abrumado"
+    },
+    {
+     "en": "thrilled",
+     "es": "emocionadísimo"
+    },
+    {
+     "en": "relieved",
+     "es": "aliviado"
+    },
+    {
+     "en": "anxious",
+     "es": "ansioso o inquieto"
+    },
+    {
+     "en": "wistful",
+     "es": "melancólico o nostálgico"
+    },
+    {
+     "en": "resentful",
+     "es": "resentido"
+    },
+    {
+     "en": "astonished",
+     "es": "atónito o asombrado"
+    },
+    {
+     "en": "apprehensive",
+     "es": "temeroso o con recelo"
+    },
+    {
+     "en": "devastated",
+     "es": "devastado"
+    },
+    {
+     "en": "indifferent",
+     "es": "indiferente"
+    },
+    {
+     "en": "ecstatic",
+     "es": "extasiado o eufórico"
+    },
+    {
+     "en": "irritated",
+     "es": "irritado o molesto"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "She felt completely overwhelmed by all the sudden fame on social media.",
+     "options_es": [
+      "Ella se sintió completamente abrumada por toda la fama repentina en redes sociales.",
+      "Ella estaba aliviada de haber ganado fama en redes sociales.",
+      "Ella estaba muy emocionada por los comentarios en redes sociales.",
+      "Ella se sintió indiferente ante los seguidores en redes sociales."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra describe sentirse extremadamente feliz y emocionado por una buena noticia?",
+     "options": [
+      "thrilled",
+      "indifferent",
+      "apprehensive",
+      "resentful"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "We were greatly ___ to hear that your flight landed safely in Bogotá.",
+     "es": "Estuvimos muy aliviados al enterarnos de que tu vuelo aterrizó a salvo en Bogotá.",
+     "options": [
+      "irritated",
+      "wistful",
+      "devastated",
+      "relieved"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "he felt apprehensive about starting his new job",
+     "es": "Él se sentía con recelo respecto a empezar su nuevo trabajo."
+    },
+    {
+     "type": "speak",
+     "en": "I was astonished when our national team won the match.",
+     "es": "Quedé atónito cuando nuestra selección nacional ganó el partido."
+    },
+    {
+     "type": "dictation",
+     "en": "The gamer sounded quite irritated after losing the round.",
+     "es": "El videojugador sonaba bastante irritado después de perder la ronda."
+    },
+    {
+     "type": "translate",
+     "es": "Ella todavía se siente resentida por ese comentario injusto.",
+     "accepted": [
+      "She still feels resentful about that unfair comment.",
+      "She still feels resentful of that unfair comment.",
+      "She is still feeling resentful about that unfair comment.",
+      "She is still feeling resentful of that unfair comment.",
+      "She still feels resentful over that unfair comment."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "Si alguien recuerda viejos tiempos en su pueblo con cierta tristeza y cariño, esa persona está:",
+     "options": [
+      "wistful",
+      "astonished",
+      "ecstatic",
+      "indifferent"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Fans were absolutely ___ when the singer walked onto the stage in Medellín.",
+     "es": "Los fanáticos estaban absolutamente eufóricos cuando el cantante subió al escenario en Medellín.",
+     "options": [
+      "ecstatic",
+      "apprehensive",
+      "resentful",
+      "anxious"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "She seemed indifferent to the negative reviews of her new album.",
+     "es": "Ella parecía indiferente a las malas reseñas de su nuevo álbum."
+    },
+    {
+     "type": "dictation",
+     "en": "He was devastated after his favorite team lost the final.",
+     "es": "Él quedó devastado después de que su equipo favorito perdió la final."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Are you nervous about the job interview tomorrow morning?"
+      }
+     ],
+     "you_es": "Un poco, me siento bastante ansioso por las preguntas técnicas.",
+     "accepted": [
+      "A bit, I feel quite anxious about the technical questions.",
+      "A little, I feel quite anxious about the technical questions.",
+      "A bit, I feel pretty anxious about the technical questions.",
+      "A little, I feel pretty anxious about the technical questions.",
+      "A bit, I'm feeling quite anxious about the technical questions.",
+      "A little, I'm feeling quite anxious about the technical questions.",
+      "A bit, I am feeling quite anxious about the technical questions.",
+      "A little, I am feeling quite anxious about the technical questions."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Looking at old vacation pictures always makes me feel wistful.",
+     "es": "Mirar fotos viejas de vacaciones siempre me hace sentir melancólico."
+    },
+    {
+     "type": "listen",
+     "en": "The startup founders were thrilled to secure their first round of investment.",
+     "options_es": [
+      "Los socios del proyecto estaban irritados con los inversionistas extranjeros.",
+      "Los dueños de la aplicación estaban aliviados de rechazar la oferta de dinero.",
+      "Los creadores de la empresa estaban ansiosos por pagar su primera inversión.",
+      "Los fundadores de la startup estaban emocionadísimos por asegurar su primera ronda de inversión."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Estábamos completamente abrumados con tantos mensajes en el celular.",
+     "accepted": [
+      "We were completely overwhelmed with so many messages on the phone.",
+      "We were completely overwhelmed by so many messages on the cell phone.",
+      "We were completely overwhelmed by so many messages on the phone.",
+      "We were totally overwhelmed by so many messages on our phones.",
+      "We were totally overwhelmed with so many messages on the cell phone.",
+      "We were completely overwhelmed with so many messages on the mobile phone."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "When Camilo received the notification confirming his scholarship to study artificial intelligence in Montreal, his initial reaction was pure disbelief. He felt astonished because thousands of candidates had applied from all over Latin America. After the shock faded, he became ecstatic, celebrating the milestone with his family over a traditional dinner. However, as the departure date approached, his mood turned noticeably wistful. Walking through his neighborhood in Cali, he realized how deeply attached he was to his daily routine, his friends, and the local cuisine. While he felt somewhat apprehensive about facing freezing winters and speaking English and French constantly, he was determined to adapt. He refused to let fear overshadow such an extraordinary achievement.",
+     "q": "Why did Camilo start to feel wistful as his departure date drew near?",
+     "options": [
+      "He became devastated after losing his flight reservation.",
+      "He was angry about having to learn French so quickly.",
+      "He realized how much he loved his hometown life and routines.",
+      "He thought his family was indifferent to his academic success."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
    "id": "B2-2",
    "stage": 0,
    "title": "Wish / if only: deseos y arrepentimientos",
@@ -389,6 +815,423 @@
    ]
   },
   {
+   "id": "B2-x-phrasal-verbs-de-trabajo-y-estudio",
+   "stage": 0,
+   "title": "Phrasal verbs de trabajo y estudio",
+   "tip_es": "En contextos de oficina y estudio, los phrasal verbs son clave para sonar natural y profesional. Indican acciones cotidianas como posponer reuniones, entregar tareas o revisar documentos a fondo sin sonar acartonado. Muchos son separables: puedes poner el objeto en la mitad o al final, salvo si usas pronombres (it/them van siempre en medio: 'look it over', no 'look over it' con pronombre de objeto directo). Fíjate en los matices esenciales: 'put off' → aplazar o posponer ('don't put it off' → no lo pospongas), 'call off' → cancelar por completo ('call off the meeting' → cancelar la reunión), y 'hand in' → entregar un informe o tarea ('hand in the report' → entregar el informe).",
+   "vocab": [
+    {
+     "en": "put off",
+     "es": "posponer / aplazar"
+    },
+    {
+     "en": "call off",
+     "es": "cancelar"
+    },
+    {
+     "en": "hand in",
+     "es": "entregar (tarea o informe)"
+    },
+    {
+     "en": "look over",
+     "es": "revisar por encima / echar un vistazo"
+    },
+    {
+     "en": "figure out",
+     "es": "resolver / descifrar / entender"
+    },
+    {
+     "en": "fall behind",
+     "es": "quedarse atrás / retrasarse"
+    },
+    {
+     "en": "catch up on",
+     "es": "ponerse al día con"
+    },
+    {
+     "en": "burn out",
+     "es": "agotarse por exceso de trabajo / quemarse"
+    },
+    {
+     "en": "carry out",
+     "es": "llevar a cabo / ejecutar"
+    },
+    {
+     "en": "drop out",
+     "es": "abandonar los estudios / salirse"
+    },
+    {
+     "en": "brush up on",
+     "es": "repasar / refrescar conocimientos"
+    },
+    {
+     "en": "go through",
+     "es": "examinar en detalle / revisar a fondo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "We had to put off the presentation until next Tuesday.",
+     "options_es": [
+      "Tuvimos que aplazar la presentación hasta el próximo martes.",
+      "Tuvimos que repetir la presentación el próximo martes.",
+      "Tuvimos que cancelar la presentación del próximo martes.",
+      "Tuvimos que adelantar la presentación para el próximo martes."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál phrasal verb significa 'cancelar' definitivamente un evento laboral?",
+     "options": [
+      "call off",
+      "hand in",
+      "drop out",
+      "put off"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Can you please ___ over my résumé before I send it to the recruiter?",
+     "es": "¿Puedes revisar mi hoja de vida antes de que se la envíe al reclutador?",
+     "options": [
+      "look",
+      "fall",
+      "drop",
+      "hand"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "I need to catch up on my online classes.",
+     "es": "Necesito ponerme al día con mis clases virtuales."
+    },
+    {
+     "type": "order",
+     "en": "they decided to carry out the market research",
+     "es": "Ellos decidieron llevar a cabo el estudio de mercado."
+    },
+    {
+     "type": "speak",
+     "en": "I am trying to figure out this complex algorithm.",
+     "es": "Estoy intentando descifrar este algoritmo complejo."
+    },
+    {
+     "type": "translate",
+     "es": "No pospongas el proyecto hasta el último momento.",
+     "accepted": [
+      "Don't put off the project until the last minute.",
+      "Do not put off the project until the last minute.",
+      "Don't put the project off until the last minute.",
+      "Do not put the project off until the last minute.",
+      "Don't put off the project till the last minute.",
+      "Do not put off the project till the last minute.",
+      "Don't put the project off till the last minute.",
+      "Do not put the project off till the last minute."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "Si un estudiante universitario abandona la carrera antes de graduarse, decimos que va a:",
+     "options": [
+      "carry out",
+      "figure out",
+      "drop out",
+      "brush up on"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "If you don't take breaks, you will easily ___ out from stress.",
+     "es": "Si no tomas descansos, te agotarás fácilmente por el estrés.",
+     "options": [
+      "fall",
+      "burn",
+      "put",
+      "call"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "You will fall behind if you miss too many lectures.",
+     "es": "Te quedarás atrás si faltas a demasiadas clases magistrales."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Carlos, when do we have to hand in the final financial report?"
+      }
+     ],
+     "you_es": "Tenemos que entregarlo mañana antes del mediodía.",
+     "accepted": [
+      "We have to hand it in tomorrow before noon.",
+      "We must hand it in tomorrow before noon.",
+      "We need to hand it in tomorrow before noon.",
+      "We have to hand it in tomorrow by noon.",
+      "We must hand it in tomorrow by noon.",
+      "We need to hand it in tomorrow by noon.",
+      "We've got to hand it in tomorrow before noon.",
+      "We've got to hand it in tomorrow by noon.",
+      "We have got to hand it in tomorrow before noon.",
+      "We have got to hand it in tomorrow by noon."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Let us go through the slides together.",
+     "es": "Revisemos las diapositivas juntos en detalle."
+    },
+    {
+     "type": "speak",
+     "en": "I must brush up on my presentation skills.",
+     "es": "Debo repasar mis habilidades de presentación."
+    },
+    {
+     "type": "order",
+     "en": "she had to call off the morning client call",
+     "es": "Ella tuvo que cancelar la llamada matutina con el cliente."
+    },
+    {
+     "type": "translate",
+     "es": "Voy a revisar minuciosamente el contrato esta noche.",
+     "accepted": [
+      "I am going to go through the contract tonight.",
+      "I'm going to go through the contract tonight.",
+      "I will go through the contract tonight.",
+      "I'll go through the contract tonight.",
+      "I am going to thoroughly go through the contract tonight.",
+      "I'm going to thoroughly go through the contract tonight."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Mateo is a software engineering student in Medellín who recently started a remote internship at a tech firm in Bogotá. Balancing both duties was difficult at first. When exams approached, he began to fall behind with his coding sprints. Realizing that pulling all-nighters would only cause him to burn out, he spoke to his team leader. Together, they agreed to put off a non-urgent software release so Mateo could brush up on fundamental algorithms and prepare for tests. In the end, his team managed to carry out the core deployment on schedule, and Mateo received stellar grades on his midterms without sacrificing his health.",
+     "q": "Why did Mateo and his team leader decide to delay the software release?",
+     "options": [
+      "To allow Mateo to review algorithms and avoid severe exhaustion.",
+      "Because Mateo wanted to drop out of university to work full-time.",
+      "To hire an external company to hand in all the weekly reports.",
+      "Because the client asked them to call off the contract immediately."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B2-x-expresiones-con-make-do-take-get",
+   "stage": 0,
+   "title": "Expresiones con make, do, take, get",
+   "tip_es": "En inglés B2, 'make', 'do', 'take' y 'get' forman colocaciones fijas que no siempre coinciden con el español. Usamos 'make' para crear, producir o generar resultados ('make an effort' → hacer un esfuerzo; 'make a living' → ganarse la vida). 'Do' se usa para acciones, deberes, tareas o rutinas ('do someone a favor' → hacerle un favor a alguien; 'do more harm than good' → hacer más daño que bien). 'Take' suele asociarse con asumir posturas, riesgos o aprovechar situaciones ('take a risk' → asumir un riesgo; 'take for granted' → dar por sentado). Finalmente, 'get' expresa cambio de estado, adquisición o proceso ('get rid of' → deshacerse de algo; 'get the hang of' → agarrarle el tiro / la práctica a algo).",
+   "vocab": [
+    {
+     "en": "make an effort",
+     "es": "hacer un esfuerzo"
+    },
+    {
+     "en": "make a fuss",
+     "es": "hacer un escándalo / armar drama"
+    },
+    {
+     "en": "make a living",
+     "es": "ganarse la vida"
+    },
+    {
+     "en": "do someone a favor",
+     "es": "hacerle un favor a alguien"
+    },
+    {
+     "en": "do more harm than good",
+     "es": "hacer más daño que bien"
+    },
+    {
+     "en": "do your best",
+     "es": "dar lo mejor de uno"
+    },
+    {
+     "en": "take a risk",
+     "es": "asumir un riesgo"
+    },
+    {
+     "en": "take advantage of",
+     "es": "aprovechar / sacar provecho de"
+    },
+    {
+     "en": "take for granted",
+     "es": "dar por sentado"
+    },
+    {
+     "en": "get rid of",
+     "es": "deshacerse de"
+    },
+    {
+     "en": "get on someone's nerves",
+     "es": "sacar de quicio a alguien"
+    },
+    {
+     "en": "get the hang of",
+     "es": "agarrarle el tiro a algo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "You shouldn't take your friends for granted.",
+     "options_es": [
+      "No deberías aprovecharte de tus amigos.",
+      "No deberías asumir riesgos con tus amigos.",
+      "No deberías dar por sentados a tus amigos.",
+      "No deberías hacerles favores a tus amigos."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'deshacerse de ropa vieja' en inglés?",
+     "options": [
+      "make rid of old clothes",
+      "take rid of old clothes",
+      "do rid of old clothes",
+      "get rid of old clothes"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't worry if the video game feels hard, you will soon ___ the hang of it.",
+     "es": "No te preocupes si el videojuego se siente difícil, pronto le agarrarás el tiro.",
+     "options": [
+      "get",
+      "do",
+      "take",
+      "make"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "she needs to make an effort in class",
+     "es": "Ella necesita hacer un esfuerzo en clase."
+    },
+    {
+     "type": "speak",
+     "en": "His terrible playlist is getting on my nerves.",
+     "es": "Su pésima lista de reproducción me está sacando de quicio."
+    },
+    {
+     "type": "dictation",
+     "en": "Can you do me a favor tomorrow morning?",
+     "es": "¿Puedes hacerme un favor mañana por la mañana?"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción expresa 'ganarse la vida creando contenido'?",
+     "options": [
+      "get a living creating content",
+      "do a living creating content",
+      "take a living creating content",
+      "make a living creating content"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Updating that old app right now might ___ more harm than good.",
+     "es": "Actualizar esa aplicación vieja ahora mismo podría hacer más daño que bien.",
+     "options": [
+      "do",
+      "make",
+      "get",
+      "take"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "Tenemos que asumir un riesgo para ganar el partido.",
+     "accepted": [
+      "We have to take a risk to win the match.",
+      "We need to take a risk to win the match.",
+      "We have to take a risk to win the game.",
+      "We need to take a risk to win the game.",
+      "We must take a risk to win the match.",
+      "We must take a risk to win the game.",
+      "We've got to take a risk to win the match.",
+      "We've got to take a risk to win the game."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "We should take advantage of this cheap flight to Medellín.",
+     "es": "Deberíamos aprovechar este vuelo barato a Medellín."
+    },
+    {
+     "type": "dictation",
+     "en": "Please do not make a fuss about the delay.",
+     "es": "Por favor no hagas un escándalo por el retraso."
+    },
+    {
+     "type": "choose",
+     "q_es": "Si quieres decir 'dar lo mejor de ti en el examen', dices:",
+     "options": [
+      "do your best on the exam",
+      "get your best on the exam",
+      "make your best on the exam",
+      "take your best on the exam"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "they always take everything for granted in life",
+     "es": "Ellos siempre dan todo por sentado en la vida."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Are you going to try the new coffee brewing method?"
+      }
+     ],
+     "you_es": "Sí, solo necesito agarrarle el tiro.",
+     "accepted": [
+      "Yes, I just need to get the hang of it.",
+      "Yeah, I just need to get the hang of it.",
+      "Yes, I only need to get the hang of it.",
+      "Yeah, I only need to get the hang of it.",
+      "Yes, I just have to get the hang of it.",
+      "Yeah, I just have to get the hang of it.",
+      "Yes, I only have to get the hang of it.",
+      "Yeah, I only have to get the hang of it."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I need to get rid of these old sneakers.",
+     "es": "Necesito deshacerme de estos tenis viejos."
+    },
+    {
+     "type": "read",
+     "text": "Starting a career as an independent streamer in Bogotá requires more than just decent equipment. Many young creators make an effort to stream every evening, hoping to make a living purely from subscriptions and sponsors. However, blindly copying trending formats can do more harm than good, as audiences quickly detect inauthentic personalities. Successful creators often take a risk by showing regional culture or unique gameplay styles, and they take advantage of unexpected viral moments on short-video platforms. At first, handling technical glitches and managing noisy chats can get on your nerves, but creators gradually get the hang of live production. The key rule shared by veteran streamers is simple: never take loyal supporters for granted, because an online community vanishes quickly when creators stop putting their community first.",
+     "q": "According to the text, what can negatively affect a creator's career?",
+     "options": [
+      "Investing money in high-quality broadcasting gear.",
+      "Streaming regional culture and original content.",
+      "Blindly imitating trends instead of being genuine.",
+      "Taking advantage of short viral clips online."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
    "id": "B2-3",
    "stage": 0,
    "title": "Collocations de trabajo y tecnología",
@@ -577,6 +1420,472 @@
       "I think we should back up our files every day.",
       "Why don't we back up the files every day?"
      ]
+    }
+   ]
+  },
+  {
+   "id": "B2-x-hablar-de-tendencias-y-graficas",
+   "stage": 1,
+   "title": "Hablar de tendencias y gráficas",
+   "tip_es": "Para describir gráficas y tendencias en B2, combinamos verbos de cambio con adverbios de intensidad o sustantivos precisos. En vez de solo usar 'go up' o 'go down', usa verbos más descriptivos: 'skyrocket' (dispararse), 'soar' (subir con fuerza), 'plummet' (desplomarse) o 'level off' (estabilizarse). Para describir el ritmo, añade adverbios como 'sharply' (abruptamente) o 'steadily' (de forma constante). Recuerda: 'Sales rose sharply' → 'Las ventas aumentaron abruptamente'; 'Prices plummeted last month' → 'Los precios se desplomaron el mes pasado'; 'Demand leveled off in June' → 'La demanda se estabilizó en junio'.",
+   "vocab": [
+    {
+     "en": "soar",
+     "es": "subir con fuerza / dispararse"
+    },
+    {
+     "en": "plummet",
+     "es": "desplomarse / caer en picada"
+    },
+    {
+     "en": "sharply",
+     "es": "abruptamente / drásticamente"
+    },
+    {
+     "en": "steadily",
+     "es": "de forma constante / progresivamente"
+    },
+    {
+     "en": "fluctuate",
+     "es": "fluctuar / oscilar"
+    },
+    {
+     "en": "level off",
+     "es": "estabilizarse / nivelarse"
+    },
+    {
+     "en": "peak",
+     "es": "alcanzar el punto máximo / pico"
+    },
+    {
+     "en": "dip",
+     "es": "bajada leve / caer ligeramente"
+    },
+    {
+     "en": "slight",
+     "es": "ligero / leve"
+    },
+    {
+     "en": "downward trend",
+     "es": "tendencia a la baja"
+    },
+    {
+     "en": "upward trend",
+     "es": "tendencia al alza"
+    },
+    {
+     "en": "plateau",
+     "es": "estancamiento / estancarse"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Did you see our coffee export chart from last quarter?"
+      }
+     ],
+     "you_es": "Sí, las ventas aumentaron abruptamente en noviembre.",
+     "accepted": [
+      "Yes, sales rose sharply in November.",
+      "Yes, sales increased sharply in November.",
+      "Yeah, sales rose sharply in November.",
+      "Yeah, sales increased sharply in November.",
+      "Yes, sales went up sharply in November.",
+      "Yeah, sales went up sharply in November."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Ticket prices for the concert ___ before selling out entirely.",
+     "es": "Los precios de las boletas para el concierto subieron con fuerza antes de agotarse por completo.",
+     "options": [
+      "dipped",
+      "soared",
+      "declined",
+      "leveled"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "inflation figures began to level off recently",
+     "es": "Las cifras de inflación comenzaron a estabilizarse recientemente."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valeria",
+       "en": "The mobile gaming downloads dipped in May. Should we worry?"
+      }
+     ],
+     "you_es": "No, fue solo una bajada leve.",
+     "accepted": [
+      "No, it was just a slight dip.",
+      "No, that was just a slight dip.",
+      "No, it was only a slight dip.",
+      "No, that was only a slight dip."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Streaming subscriptions peaked during the championship finals.",
+     "es": "Las suscripciones de streaming alcanzaron su punto máximo durante las finales del campeonato."
+    },
+    {
+     "type": "listen",
+     "en": "Crypto investments have fluctuated wildly over the past year.",
+     "options_es": [
+      "Las inversiones en cripto han fluctuado descontroladamente durante el último año.",
+      "Las inversiones en cripto se estabilizaron durante el último año.",
+      "Las inversiones en cripto aumentaron constantemente el último año.",
+      "Las inversiones en cripto cayeron en picada durante el último año."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "How is the local tourism sector performing this semester?"
+      }
+     ],
+     "you_es": "Muestra una clara tendencia al alza.",
+     "accepted": [
+      "It shows a clear upward trend.",
+      "It is showing a clear upward trend.",
+      "It's showing a clear upward trend."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Smartphone sales plummeted after the negative reviews.",
+     "es": "Las ventas de teléfonos inteligentes se desplomaron tras las reseñas negativas."
+    },
+    {
+     "type": "fill",
+     "en_blank": "User engagement grew ___ each month without any sudden drops.",
+     "es": "La interacción de los usuarios creció de forma constante cada mes sin caídas repentinas.",
+     "options": [
+      "wildly",
+      "barely",
+      "sharply",
+      "steadily"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "El precio del aguacate cayó en picada la semana pasada.",
+     "accepted": [
+      "The price of avocado plummeted last week.",
+      "The price of avocados plummeted last week.",
+      "The avocado price plummeted last week.",
+      "Avocado prices plummeted last week."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Did website visits keep growing after the marketing campaign?"
+      }
+     ],
+     "you_es": "No, alcanzaron una meseta después de dos semanas.",
+     "accepted": [
+      "No, they reached a plateau after two weeks.",
+      "No, they hit a plateau after two weeks.",
+      "No, visits reached a plateau after two weeks.",
+      "No, traffic reached a plateau after two weeks."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "We noticed a downward trend in retail foot traffic.",
+     "es": "Notamos una tendencia a la baja en la afluencia a tiendas minoristas."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Santiago",
+       "en": "Why are our delivery costs so unpredictable lately?"
+      }
+     ],
+     "you_es": "Los precios del combustible fluctúan todos los días.",
+     "accepted": [
+      "Fuel prices fluctuate every day.",
+      "Gas prices fluctuate every day.",
+      "Gasoline prices fluctuate every day.",
+      "Fuel prices fluctuate daily.",
+      "Fuel costs fluctuate every single day."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The chart shows a slight upward trend.",
+     "es": "La gráfica muestra una ligera tendencia al alza."
+    },
+    {
+     "type": "speak",
+     "en": "Airfares plunged sharply during the low season.",
+     "es": "Las tarifas aéreas cayeron drásticamente durante la temporada baja."
+    },
+    {
+     "type": "read",
+     "text": "Over the past five years, Colombia's digital payment ecosystem has undergone significant transformations. In 2020, transaction volumes soared dramatically due to rapid adoption among urban consumers and small merchants. This sharp increase continued until mid-2022, when overall user growth began to level off. Industry analysts observed a slight dip in late 2023 caused by tighter credit policies, but the market avoided any serious downward trend. Instead, transaction frequencies entered a stable plateau, indicating that digital wallets have become a permanent habit rather than a passing fad. Currently, peer-to-peer transfers fluctuate slightly depending on holiday weekends, yet overall market confidence remains remarkably solid across all demographics.",
+     "q": "What happened to user growth in mid-2022 according to the text?",
+     "options": [
+      "It started to stabilize after a period of intense growth.",
+      "It disappeared completely as consumers returned to cash.",
+      "It plummeted rapidly due to strict credit restrictions.",
+      "It reached an all-time low among urban merchants."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B2-x-would-rather-had-better-it-s-time",
+   "stage": 1,
+   "title": "Would rather, had better, it's time",
+   "tip_es": "Usa 'would rather' para preferencias con infinitivo sin to ('I would rather stay' → prefiero quedarme), pero si otra persona hace la acción, usa pasado simple ('I would rather you stayed' → preferiría que te quedaras). 'Had better' ('d better) expresa una advertencia urgente con consecuencias negativas si no se cumple; va seguido de infinitivo sin to ('You had better hurry' → más vale que te apures). Con 'It's time', 'It's high time' o 'It's about time', cuando va seguido de sujeto, el verbo va en pasado simple ('It's time we went home' → ya es hora de que nos fuéramos a casa).",
+   "vocab": [
+    {
+     "en": "would rather",
+     "es": "preferiría"
+    },
+    {
+     "en": "had better",
+     "es": "más vale que / será mejor que"
+    },
+    {
+     "en": "it's about time",
+     "es": "ya va siendo hora de que"
+    },
+    {
+     "en": "rather than",
+     "es": "en lugar de / más que"
+    },
+    {
+     "en": "urgently",
+     "es": "urgentemente"
+    },
+    {
+     "en": "warn",
+     "es": "advertir"
+    },
+    {
+     "en": "consequence",
+     "es": "consecuencia"
+    },
+    {
+     "en": "preference",
+     "es": "preferencia"
+    },
+    {
+     "en": "postpone",
+     "es": "posponer"
+    },
+    {
+     "en": "head out",
+     "es": "salir / marcharse"
+    },
+    {
+     "en": "sort out",
+     "es": "solucionar / resolver"
+    },
+    {
+     "en": "confront",
+     "es": "confrontar / encarar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you want to check out that new rooftop pub tonight?"
+      }
+     ],
+     "you_es": "Preferiría quedarme en casa y jugar videojuegos esta noche.",
+     "accepted": [
+      "I would rather stay home and play video games tonight.",
+      "I would rather stay at home and play video games tonight.",
+      "I'd rather stay home and play video games tonight.",
+      "I'd rather stay at home and play video games tonight."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "You had better ___ an umbrella because it looks like rain.",
+     "es": "Más vale que lleves una sombrilla porque parece que va a llover.",
+     "options": [
+      "to take",
+      "took",
+      "taking",
+      "take"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "It is time we booked our flights to Santa Marta",
+     "es": "Ya es hora de que reservemos nuestros vuelos a Santa Marta"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Should I invite Juan to the concert after what happened?"
+      }
+     ],
+     "you_es": "Preferiría que no lo invitaras.",
+     "accepted": [
+      "I would rather you didn't invite him.",
+      "I would rather you did not invite him.",
+      "I'd rather you didn't invite him.",
+      "I'd rather you did not invite him."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "You had better sort out this problem before the boss finds out.",
+     "es": "Más vale que soluciones este problema antes de que el jefe se entere."
+    },
+    {
+     "type": "dictation",
+     "en": "It is about time you updated your resume.",
+     "es": "Ya va siendo hora de que actualices tu hoja de vida."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "The coach is watching everyone closely in this practice match."
+      }
+     ],
+     "you_es": "Más vale que hagas un buen pase ahora mismo.",
+     "accepted": [
+      "You had better make a good pass right now.",
+      "You'd better make a good pass right now.",
+      "You had better give a good pass right now.",
+      "You'd better give a good pass right now."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "It is time the government ___ strict rules on pollution.",
+     "es": "Es hora de que el gobierno implemente normas estrictas sobre la contaminación.",
+     "options": [
+      "to implement",
+      "implementing",
+      "implemented",
+      "implements"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Más vale que no lleguemos tarde al partido de fútbol.",
+     "accepted": [
+      "We had better not be late for the soccer match.",
+      "We'd better not be late for the soccer match.",
+      "We had better not be late to the soccer match.",
+      "We'd better not be late to the soccer match.",
+      "We had better not arrive late for the soccer match.",
+      "We'd better not arrive late for the soccer match.",
+      "We had better not arrive late to the soccer match.",
+      "We'd better not arrive late to the soccer match.",
+      "We had better not be late for the soccer game.",
+      "We'd better not be late for the soccer game.",
+      "We had better not arrive late for the soccer game.",
+      "We'd better not arrive late to the soccer game.",
+      "We had better not be late for the football match.",
+      "We'd better not be late for the football match."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mariana",
+       "en": "Shall we order some sushi for dinner?"
+      }
+     ],
+     "you_es": "Preferiría comer ajiaco que comida rápida.",
+     "accepted": [
+      "I would rather eat ajiaco than fast food.",
+      "I'd rather eat ajiaco than fast food.",
+      "I would rather have ajiaco than fast food.",
+      "I'd rather have ajiaco than fast food."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "We had better head out before the traffic in Bogotá gets terrible.",
+     "options_es": [
+      "Es hora de quedarnos porque el tráfico en Bogotá está terrible.",
+      "Habíamos salido antes de que el tráfico en Bogotá empeorara.",
+      "Más vale que salgamos antes de que el tráfico en Bogotá se ponga terrible.",
+      "Preferimos salir cuando el tráfico en Bogotá se calme un poco."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "I would rather you told me the truth about the missing cash.",
+     "es": "Preferiría que me dijeras la verdad sobre el dinero que falta."
+    },
+    {
+     "type": "dictation",
+     "en": "We had better not postpone the team meeting again.",
+     "es": "Más vale que no pospongamos la reunión de equipo otra vez."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Our broadband connection is dropping every ten minutes."
+      }
+     ],
+     "you_es": "Ya es hora de que llamemos a la empresa de internet.",
+     "accepted": [
+      "It is time we called the internet company.",
+      "It's time we called the internet company.",
+      "It is about time we called the internet company.",
+      "It's about time we called the internet company.",
+      "It is high time we called the internet company.",
+      "It's high time we called the internet company.",
+      "It is time that we called the internet company.",
+      "It's time that we called the internet company."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "It is about time they showed some respect to the players.",
+     "es": "Ya va siendo hora de que les muestren algo de respeto a los jugadores."
+    },
+    {
+     "type": "read",
+     "text": "Mateo is preparing to upgrade his entire gaming setup before the regional championship begins next month. His desktop computer frequently freezes during multiplayer tournaments, which creates immense frustration. His teammate warned him yesterday: 'You had better replace that graphics card immediately, or our squad will drop out of the qualifiers.' While Mateo would rather save money for a weekend trip to Medellín with his childhood friends, he realizes the critical consequence of delaying this hardware purchase. His coach even stepped into the discussion this morning, firmly stating that it is high time the entire roster took training sessions seriously. Mateo accepted the blunt feedback. He decided he would rather invest his savings into high-performance components right away than suffer an embarrassing defeat on a live broadcast.",
+     "q": "Why does Mateo choose to spend his savings on his computer instead of traveling?",
+     "options": [
+      "Because his friends canceled the weekend trip to Medellín at the last minute.",
+      "Because he prefers traveling alone rather than going with childhood friends.",
+      "Because the coach demanded cash payments for extra training sessions.",
+      "Because he risks losing the tournament qualifiers if his equipment fails."
+     ],
+     "answer": 3
     }
    ]
   },
@@ -802,6 +2111,465 @@
    ]
   },
   {
+   "id": "B2-x-reuniones-por-videollamada",
+   "stage": 1,
+   "title": "Reuniones por videollamada",
+   "tip_es": "En videollamadas laborales o académicas en inglés, usamos frases idiomáticas fijas para gestionar fallas técnicas y la interacción. Si alguien tiene el micrófono apagado, decimos «You're on mute» (tienes el micrófono silenciado). Para proyectar diapositivas, se usa «share my screen» (compartir pantalla). Si la señal falla y la voz se entrecorta, decimos «You're cutting out» o «You're breaking up». Si la imagen se congela, decimos «You're frozen». Además, para ceder la palabra formalmente usamos «hand over to [someone]» o «pass the floor to [someone]».",
+   "vocab": [
+    {
+     "en": "you're on mute",
+     "es": "tienes el micrófono silenciado"
+    },
+    {
+     "en": "share screen",
+     "es": "compartir pantalla"
+    },
+    {
+     "en": "cut out",
+     "es": "entrecortarse el audio"
+    },
+    {
+     "en": "freeze",
+     "es": "congelarse la imagen"
+    },
+    {
+     "en": "lag",
+     "es": "tener retraso o desfase"
+    },
+    {
+     "en": "hand over to",
+     "es": "darle la palabra a"
+    },
+    {
+     "en": "background noise",
+     "es": "ruido de fondo"
+    },
+    {
+     "en": "unmute",
+     "es": "activar el micrófono"
+    },
+    {
+     "en": "echo",
+     "es": "eco"
+    },
+    {
+     "en": "breakout room",
+     "es": "sala pequeña de trabajo"
+    },
+    {
+     "en": "glitch",
+     "es": "fallo técnico leve"
+    },
+    {
+     "en": "drop off",
+     "es": "desconectarse de la llamada"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Carlos, we can see your slides, but we cannot hear anything."
+      }
+     ],
+     "you_es": "Perdón, tenía el micrófono silenciado.",
+     "accepted": [
+      "Sorry, I was on mute.",
+      "Sorry, I was muted.",
+      "My bad, I was on mute.",
+      "Apologies, I was on mute."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "David",
+       "en": "Is everyone ready to check the quarterly marketing results?"
+      }
+     ],
+     "you_es": "Sí, voy a compartir mi pantalla ahora mismo.",
+     "accepted": [
+      "Yes, I'm going to share my screen right now.",
+      "Yes, I will share my screen right now.",
+      "Yes, I'll share my screen right now.",
+      "Yes, I am going to share my screen right now."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "So, the main reason for the delay with the software was that..."
+      }
+     ],
+     "you_es": "Felipe, te estás entrecortando. ¿Puedes repetir?",
+     "accepted": [
+      "Felipe, you're cutting out. Can you repeat that?",
+      "Felipe, you're cutting out. Could you repeat that?",
+      "Felipe, you are cutting out. Can you repeat that?",
+      "Felipe, you are cutting out. Could you repeat that?",
+      "Felipe, you're breaking up. Can you repeat that?",
+      "Felipe, you're breaking up. Could you repeat that?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrea",
+       "en": "I finished my update. Who wants to present next?"
+      }
+     ],
+     "you_es": "Le doy la palabra a Mateo.",
+     "accepted": [
+      "I'll hand over to Mateo.",
+      "I will hand over to Mateo.",
+      "I'll pass it over to Mateo.",
+      "I'm handing over to Mateo.",
+      "I will pass it over to Mateo."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Julián",
+       "en": "There is a terrible screeching sound coming from someone's mic."
+      }
+     ],
+     "you_es": "Creo que hay un eco en tu extremo.",
+     "accepted": [
+      "I think there is an echo on your end.",
+      "I think there's an echo on your end.",
+      "I think you have an echo on your end.",
+      "I think there's an echo from your side."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "please unmute your microphone to answer",
+     "es": "por favor activa tu micrófono para responder"
+    },
+    {
+     "type": "speak",
+     "en": "Could everyone please mute their microphones?",
+     "es": "¿Podrían todos por favor silenciar sus micrófonos?"
+    },
+    {
+     "type": "speak",
+     "en": "Sorry guys, my screen completely froze.",
+     "es": "Perdón muchachos, mi pantalla se congeló por completo."
+    },
+    {
+     "type": "speak",
+     "en": "There is too much background noise here.",
+     "es": "Hay demasiado ruido de fondo aquí."
+    },
+    {
+     "type": "dictation",
+     "en": "You are breaking up a little bit.",
+     "es": "Se te está entrecortando un poquito la voz."
+    },
+    {
+     "type": "dictation",
+     "en": "We had a slight glitch during the presentation.",
+     "es": "Tuvimos un fallo técnico leve durante la presentación."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The host is dividing us into a ___ to discuss the project in pairs.",
+     "es": "El anfitrión nos está dividiendo en una sala pequeña para discutir el proyecto en parejas.",
+     "options": [
+      "breakout room",
+      "waiting lobby",
+      "briefing hall",
+      "storage unit"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Sorry, my internet connection is terrible and I might ___ unexpectedly.",
+     "es": "Perdón, mi conexión a internet está terrible y podría desconectarme inesperadamente.",
+     "options": [
+      "look up",
+      "hold off",
+      "take up",
+      "drop off"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Hay mucho retraso en tu audio.",
+     "accepted": [
+      "There is a lot of lag on your audio.",
+      "There's a lot of lag on your audio.",
+      "There is a lot of lag in your audio.",
+      "There's a lot of lag in your audio.",
+      "There is too much lag on your audio.",
+      "There's too much lag on your audio."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "I think Daniel just dropped off the video call.",
+     "options_es": [
+      "Creo que Daniel acaba de grabar la videollamada.",
+      "Creo que Daniel acaba de iniciar la videollamada.",
+      "Creo que Daniel acaba de silenciar la videollamada.",
+      "Creo que Daniel acaba de desconectarse de la videollamada."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Remote work has completely transformed corporate communication across Colombia, making international collaboration effortless. However, virtual meetings still bring daily hurdles that require specific etiquette. When a colleague forgets they are speaking while muted, a quick heads-up in the chat prevents awkward moments. Audio glitches, such as annoying echoes and heavy background noise, usually disappear once attendees wear proper headsets. If you notice considerable lag or someone's video freezes entirely, asking them to switch off their camera often stabilizes their internet bandwidth immediately. Furthermore, meeting facilitators now frequently use breakout rooms so teams can brainstorm in smaller groups without talking over each other. Knowing how to politely hand over the floor ensures that everyone stays engaged until the call ends smoothly.",
+     "q": "What practical solution is suggested when an attendee experiences video freezing or lag?",
+     "options": [
+      "Turn off their video camera to save bandwidth.",
+      "Restart the router and reschedule the meeting.",
+      "Move into an isolated breakout room immediately.",
+      "Type all their remaining questions in the chat box."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B2-x-hablar-del-dinero-y-la-economia",
+   "stage": 1,
+   "title": "Hablar del dinero y la economía",
+   "tip_es": "Para hablar de finanzas en B2 usamos vocabulario preciso sobre gastos, ahorro e inversión. Es muy común usar 'rip-off' para una estafa o cobro exagerado, 'afford' para lo que el presupuesto permite (casi siempre con 'can' o 'can't') y phrasal verbs como 'cut down on' (reducir gastos) o 'splash out' (darse un lujo costoso). No confundas 'cost of living' (costo de vida) con 'standard of living' (nivel de vida). Por ejemplo: 'I can't afford that concert' → No me alcanza la plata para ese concierto; 'That dinner was a total rip-off' → Esa cena fue un robo total.",
+   "vocab": [
+    {
+     "en": "afford",
+     "es": "permitirse pagar o costear"
+    },
+    {
+     "en": "rip-off",
+     "es": "estafa o cobro exagerado"
+    },
+    {
+     "en": "cut down on",
+     "es": "reducir el consumo o gasto de"
+    },
+    {
+     "en": "splash out",
+     "es": "gastar un platal o darse un lujo"
+    },
+    {
+     "en": "cost of living",
+     "es": "costo de vida"
+    },
+    {
+     "en": "savings account",
+     "es": "cuenta de ahorros"
+    },
+    {
+     "en": "mortgage",
+     "es": "hipoteca"
+    },
+    {
+     "en": "interest rate",
+     "es": "tasa de interés"
+    },
+    {
+     "en": "live beyond one's means",
+     "es": "vivir por encima de las posibilidades de uno"
+    },
+    {
+     "en": "make ends meet",
+     "es": "llegar a fin de mes"
+    },
+    {
+     "en": "tighten one's belt",
+     "es": "apretarse el cinturón"
+    },
+    {
+     "en": "well-off",
+     "es": "acomodado o con plata"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "With inflation so high, we really need to ___ our monthly expenses.",
+     "es": "Con la inflación tan alta, realmente necesitamos reducir nuestros gastos mensuales.",
+     "options": [
+      "cut down on",
+      "live beyond",
+      "rip-off",
+      "splash out"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Are you going to Shakira's VIP concert in Bogotá?"
+      }
+     ],
+     "you_es": "No, las boletas son carísimas y no me alcanza para eso.",
+     "accepted": [
+      "No, the tickets are super expensive and I can't afford that.",
+      "No, the tickets are very expensive and I cannot afford that.",
+      "No, the tickets are too expensive and I can't afford it.",
+      "No, the tickets are extremely expensive and I can't afford that.",
+      "No, the tickets are really expensive and I can't afford it.",
+      "No, the tickets are super expensive and I cannot afford it."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión significa 'gastar mucha plata dándose un gusto caro'?",
+     "options": [
+      "tighten one's belt",
+      "make ends meet",
+      "cut down on",
+      "splash out"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Ten dollars for a bottle of water is a complete rip-off.",
+     "es": "Diez dólares por una botella de agua es un robo total."
+    },
+    {
+     "type": "order",
+     "en": "they struggle to make ends meet every month",
+     "es": "Ellos luchan para llegar a fin de mes cada mes."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Did you apply for the bank loan to buy the apartment?"
+      }
+     ],
+     "you_es": "Sí, pero la tasa de interés es demasiado alta ahora.",
+     "accepted": [
+      "Yes, but the interest rate is too high right now.",
+      "Yes, but the interest rate is way too high now.",
+      "Yes, but the interest rate is too high now.",
+      "Yes, but the interest rate is too high at the moment."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Because of rising rent, most families have to tighten their belts.",
+     "options_es": [
+      "Como subieron los arriendos, muchas familias decidieron mudarse de barrio.",
+      "Debido a los arriendos caros, todas las familias compran casa propia.",
+      "Debido al alza de los arriendos, la mayoría de familias tienen que apretarse el cinturón.",
+      "Por culpa del arriendo alto, las familias no pueden pagar las tarjetas de crédito."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "He put all his extra cash into a high-yield savings account.",
+     "es": "Él puso toda su plata extra en una cuenta de ahorros de alto rendimiento."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Santiago",
+       "en": "Carlos just bought a new sports car and an expensive watch."
+      }
+     ],
+     "you_es": "Él gana bien, pero está viviendo por encima de sus posibilidades.",
+     "accepted": [
+      "He earns well, but he is living beyond his means.",
+      "He makes good money, but he's living beyond his means.",
+      "He earns good money, but he is living beyond his means.",
+      "He makes good money, but he is living beyond his means.",
+      "He earns well, but he's living beyond his means."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "El costo de vida en Medellín ha aumentado mucho últimamente.",
+     "accepted": [
+      "The cost of living in Medellín has increased a lot lately.",
+      "The cost of living in Medellin has increased a lot lately.",
+      "The cost of living in Medellín has gone up a lot lately.",
+      "The cost of living in Medellin has gone up a lot lately.",
+      "The cost of living in Medellín has risen a lot lately.",
+      "The cost of living in Medellin has risen a lot lately.",
+      "The cost of living in Medellín has gone up a lot recently.",
+      "The cost of living in Medellin has gone up a lot recently.",
+      "The cost of living in Medellín has increased a lot recently.",
+      "The cost of living in Medellin has increased a lot recently."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "We decided to splash out on a luxury dinner for our anniversary.",
+     "es": "Decidimos darnos un lujo con una cena elegante por nuestro aniversario."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her family is quite ___, so they never worry about college fees.",
+     "es": "Su familia es bastante acomodada, así que nunca se preocupan por las matrículas universitarias.",
+     "options": [
+      "well-off",
+      "tighten",
+      "rip-off",
+      "afford"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "Are you planning to pay off your mortgage ahead of time?"
+      }
+     ],
+     "you_es": "Ese es mi plan si logro ahorrar lo suficiente este año.",
+     "accepted": [
+      "That is my plan if I manage to save enough this year.",
+      "That's my plan if I manage to save enough this year.",
+      "That's my plan if I can save enough this year.",
+      "That is my plan if I can save enough this year."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Many young professionals cannot afford to buy an apartment.",
+     "es": "Muchos jóvenes profesionales no pueden permitirse comprar un apartamento."
+    },
+    {
+     "type": "read",
+     "text": "Over the past three years, big cities like Bogotá and Medellín have seen noticeable changes in real estate dynamics. The steep increase in interest rates by central banks made taking out a mortgage much harder for regular citizens. Meanwhile, international remote workers moved in, driving up rents in trendy neighborhoods. As a direct result, locals often complain that basic amenities and groceries feel like a rip-off compared to previous standards. While well-off investors continue to acquire properties effortlessly, young middle-class workers are forced to tighten their belts and cut down on leisure activities just to make ends meet. Finding reasonably priced housing has genuinely become an uphill battle for anyone trying to balance sensible personal finances.",
+     "q": "According to the passage, why is it harder for ordinary citizens to purchase a home?",
+     "options": [
+      "Banks decided to close down savings accounts entirely across the country.",
+      "Landlords refuse to sell properties to young middle-class workers.",
+      "High interest rates made getting a mortgage significantly more difficult.",
+      "Remote workers bought every single residential building available in town."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "If we want to buy that house, we must avoid living beyond our means.",
+     "es": "Si queremos comprar esa casa, debemos evitar vivir por encima de nuestras posibilidades."
+    }
+   ]
+  },
+  {
    "id": "B2-5",
    "stage": 1,
    "title": "Negociar y persuadir",
@@ -1015,6 +2783,499 @@
      "type": "dictation",
      "en": "Can you do any better on the price?",
      "es": "¿Me puede mejorar el precio?"
+    }
+   ]
+  },
+  {
+   "id": "B2-x-contar-chismes-y-rumores-they-say-appare",
+   "stage": 1,
+   "title": "Contar chismes y rumores: they say, apparently",
+   "tip_es": "Para contar chismes o información no confirmada sin comprometerte, usamos expresiones como 'they say' (dicen por ahí), 'rumor has it' (corre el rumor), 'apparently' (aparentemente) y 'word on the street is' (se dice en la calle). También es muy común 'supposedly' (supuestamente) o la estructura pasiva 'be rumored to' (se rumora que). Por ejemplo: 'Rumor has it that she quit' → corre el rumor de que renunció; 'They say the concert is sold out' → dicen que el concierto se agotó; 'He is rumored to be dating a singer' → se rumora que él está saliendo con una cantante.",
+   "vocab": [
+    {
+     "en": "rumor has it",
+     "es": "corre el rumor de que"
+    },
+    {
+     "en": "word on the street",
+     "es": "se dice en la calle"
+    },
+    {
+     "en": "spill the tea",
+     "es": "contar el chisme"
+    },
+    {
+     "en": "supposedly",
+     "es": "supuestamente"
+    },
+    {
+     "en": "gossip",
+     "es": "chisme / chismear"
+    },
+    {
+     "en": "hear through the grapevine",
+     "es": "enterarse por un chisme de pasillo"
+    },
+    {
+     "en": "be rumored to",
+     "es": "rumorarse que"
+    },
+    {
+     "en": "apparently",
+     "es": "al parecer / aparentemente"
+    },
+    {
+     "en": "leak",
+     "es": "filtrar información"
+    },
+    {
+     "en": "insider",
+     "es": "alguien con información privilegiada"
+    },
+    {
+     "en": "confirm",
+     "es": "confirmar"
+    },
+    {
+     "en": "deny",
+     "es": "desmentir / negar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Did you see that post about the star striker leaving the team?"
+      }
+     ],
+     "you_es": "Corre el rumor de que se va para Europa el próximo mes.",
+     "accepted": [
+      "Rumor has it that he is going to Europe next month.",
+      "Rumor has it he is going to Europe next month.",
+      "Rumor has it that he's going to Europe next month.",
+      "Rumor has it he's going to Europe next month.",
+      "Rumor has it that he is leaving for Europe next month.",
+      "Rumor has it he is leaving for Europe next month.",
+      "Rumor has it that he's leaving for Europe next month.",
+      "Rumor has it he's leaving for Europe next month."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Word on the ___ is that they broke up after the festival.",
+     "es": "Se dice en la calle que ellos terminaron después del festival.",
+     "options": [
+      "path",
+      "avenue",
+      "corner",
+      "street"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Come on, spill the tea about the new manager.",
+     "es": "Vamos, suelta el chisme sobre el nuevo gerente."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Paula",
+       "en": "Why is everyone looking at Mateo's desk?"
+      }
+     ],
+     "you_es": "Supuestamente renunció esta mañana sin avisar.",
+     "accepted": [
+      "Supposedly he quit this morning without notice.",
+      "Supposedly, he quit this morning without notice.",
+      "Supposedly he resigned this morning without notice.",
+      "Supposedly, he resigned this morning without notice.",
+      "Supposedly that he resigned this morning without notice."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "I heard through the grapevine that the band is reuniting for a tour.",
+     "options_es": [
+      "El mánager me confirmó que la banda lanzará una nueva gira.",
+      "Me enteré por chismes de pasillo que la banda se reúne para una gira.",
+      "Vi en las noticias oficiales que la banda canceló su gira.",
+      "Escuché en la radio que la banda grabó un nuevo álbum."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "they say the festival tickets are totally fake",
+     "es": "Dicen que las boletas del festival son totalmente falsas."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sofía",
+       "en": "Is the festival actually happening in Medellín?"
+      }
+     ],
+     "you_es": "Dicen que van a cambiar el lugar a última hora.",
+     "accepted": [
+      "They say they will change the venue at the last minute.",
+      "They say they are going to change the venue at the last minute.",
+      "They say they'll change the venue at the last minute.",
+      "They say they're going to change the venue at the last minute.",
+      "They say that they are going to change the venue at the last minute.",
+      "They say that they will change the venue at the last minute.",
+      "They say that they're going to change the venue at the last minute.",
+      "They say that they'll change the venue at the last minute."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "An insider leaked the cast list last night.",
+     "es": "Alguien con información privilegiada filtró la lista del elenco anoche."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The actor is ___ to be in talks for the superhero role.",
+     "es": "Se rumora que el actor está en conversaciones para el papel de superhéroe.",
+     "options": [
+      "gossiped",
+      "leaked",
+      "whispering",
+      "rumored"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Rumor has it that the director will deny the story.",
+     "es": "Corre el rumor de que el director desmentirá la historia."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Have you heard anything about the new smartphone launch?"
+      }
+     ],
+     "you_es": "Al parecer va a costar el doble.",
+     "accepted": [
+      "Apparently it is going to cost twice as much.",
+      "Apparently it's going to cost twice as much.",
+      "Apparently it will cost twice as much.",
+      "Apparently it'll cost twice as much.",
+      "Apparently, it is going to cost twice as much.",
+      "Apparently, it's going to cost twice as much.",
+      "Apparently, it will cost twice as much.",
+      "Apparently, it'll cost twice as much.",
+      "Apparently it is going to cost double.",
+      "Apparently it's going to cost double.",
+      "Apparently it will cost double.",
+      "Apparently it'll cost double."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Corre el rumor de que van a abrir un restaurante en Bogotá.",
+     "accepted": [
+      "Rumor has it that they are going to open a restaurant in Bogota.",
+      "Rumor has it they are going to open a restaurant in Bogota.",
+      "Rumor has it that they're going to open a restaurant in Bogota.",
+      "Rumor has it they're going to open a restaurant in Bogota.",
+      "Rumor has it that they are opening a restaurant in Bogota.",
+      "Rumor has it they are opening a restaurant in Bogota.",
+      "Rumor has it that they're opening a restaurant in Bogota.",
+      "Rumor has it they're opening a restaurant in Bogota.",
+      "Rumor has it that they will open a restaurant in Bogota.",
+      "Rumor has it they will open a restaurant in Bogota.",
+      "Rumor has it that they'll open a restaurant in Bogota.",
+      "Rumor has it they'll open a restaurant in Bogota.",
+      "Rumor has it that they are going to open a restaurant in Bogotá.",
+      "Rumor has it they are going to open a restaurant in Bogotá.",
+      "Rumor has it that they're going to open a restaurant in Bogotá.",
+      "Rumor has it they're going to open a restaurant in Bogotá."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Every year before the tech convention, the gossip reaches peak intensity. Word on the street is that the major studio is preparing a handheld console to rival existing market leaders. An insider recently posted confidential renders online, although company executives rushed to deny every single detail in a press conference. They say that the project has been kept secret for three years, and employees signed strict nondisclosure agreements. Still, several developers heard through the grapevine that a playable demo already exists. Whether the leak is authentic or merely clever marketing remains anyone's guess, but gaming forums are buzzing with excitement.",
+     "q": "According to the passage, what did company executives do about the leak?",
+     "options": [
+      "They released official renders to the press.",
+      "They quickly denied all the shared details.",
+      "They fired the insider who shared the pictures.",
+      "They confirmed that a demo is playable."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "Word on the street is that the coach resigned.",
+     "es": "Se dice en la calle que el entrenador renunció."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Juliana",
+       "en": "Did Carlos really buy that expensive sports car?"
+      }
+     ],
+     "you_es": "Dicen que pidió un préstamo gigante para comprarlo.",
+     "accepted": [
+      "They say he took out a huge loan to buy it.",
+      "They say that he took out a huge loan to buy it.",
+      "They say he got a huge loan to buy it.",
+      "They say that he got a huge loan to buy it.",
+      "They say he took out a massive loan to buy it.",
+      "They say that he took out a massive loan to buy it."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I heard through the grapevine that they got engaged in Cartagena.",
+     "es": "Me enteré por chismes de pasillo que se comprometieron en Cartagena."
+    }
+   ]
+  },
+  {
+   "id": "B2-x-discutir-sin-pelear-suavizar-el-desacuer",
+   "stage": 1,
+   "title": "Discutir sin pelear: suavizar el desacuerdo",
+   "tip_es": "En inglés profesional y social, decir 'You are wrong' suena agresivo. Para sonar diplomático (hedging), suavizamos con frases introductorias y verbos modales. Usamos fórmulas como 'I see your point, but...' (entiendo tu punto, pero...) o 'I'm not entirely convinced that...' (no me convence del todo que...). También cambiamos absolutos por matices usando 'tend to' o 'a bit': 'That's impossible' → 'That might be a bit tricky' (Eso podría ser algo complicado). Mini ejemplos: 'I take your point' → 'Te entiendo el punto', 'Fair enough, but' → 'Válido, pero', 'I wouldn't go as far as to say' → 'Yo no llegaría a decir que'.",
+   "vocab": [
+    {
+     "en": "fair enough",
+     "es": "me parece justo / válido"
+    },
+    {
+     "en": "I see your point",
+     "es": "entiendo tu punto"
+    },
+    {
+     "en": "with all due respect",
+     "es": "con el debido respeto"
+    },
+    {
+     "en": "up to a point",
+     "es": "hasta cierto punto"
+    },
+    {
+     "en": "beg to differ",
+     "es": "discrepar / no estar de acuerdo"
+    },
+    {
+     "en": "not entirely convinced",
+     "es": "no del todo convencido"
+    },
+    {
+     "en": "take your point",
+     "es": "tomar en cuenta tu argumento"
+    },
+    {
+     "en": "see eye to eye",
+     "es": "estar de acuerdo / coincidir"
+    },
+    {
+     "en": "differ on this",
+     "es": "diferir en esto"
+    },
+    {
+     "en": "matter of opinion",
+     "es": "cuestión de opinión"
+    },
+    {
+     "en": "be that as it may",
+     "es": "sea como fuere / aun así"
+    },
+    {
+     "en": "misunderstanding",
+     "es": "malentendido"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "The new Colombian striker should start every match this season."
+      }
+     ],
+     "you_es": "Entiendo tu punto, pero él aún necesita adaptarse.",
+     "accepted": [
+      "I see your point, but he still needs to adapt.",
+      "I see your point, but he still needs to adjust.",
+      "I take your point, but he still needs to adapt.",
+      "I take your point, but he still needs to adjust.",
+      "I understand your point, but he still needs to adapt.",
+      "I get your point, but he still needs to adapt."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "With all due respect, I beg to differ on that strategy.",
+     "options_es": [
+      "Acepto tu punto de vista sobre toda la estrategia.",
+      "Con un poco de paciencia, entenderás la estrategia.",
+      "Con el debido respeto, discrepo de esa estrategia.",
+      "Sin duda alguna, apoyo completamente esa estrategia."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "fair enough but we must consider other options",
+     "es": "Válido, pero debemos considerar otras opciones."
+    },
+    {
+     "type": "speak",
+     "en": "I agree with you up to a point.",
+     "es": "Estoy de acuerdo contigo hasta cierto punto."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "This new video game is complete garbage compared to the original."
+      }
+     ],
+     "you_es": "No estoy del todo convencido de eso.",
+     "accepted": [
+      "I am not entirely convinced about that.",
+      "I'm not entirely convinced about that.",
+      "I'm not entirely convinced of that.",
+      "I am not entirely convinced of that.",
+      "I'm not entirely convinced by that.",
+      "I am not entirely convinced by that."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "We rarely see eye to eye on music.",
+     "es": "Casi nunca coincidimos en gustos musicales."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo suavizas un desacuerdo cuando alguien dice que una película es la mejor de la historia?",
+     "options": [
+      "That is completely absurd and incorrect.",
+      "You do not understand cinema at all.",
+      "You must stop saying silly things.",
+      "I wouldn't go as far as to say that."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "I understand your concern, but that is simply a ___ of opinion.",
+     "es": "Entiendo tu preocupación, pero eso es simplemente una cuestión de opinión.",
+     "options": [
+      "respect",
+      "matter",
+      "problem",
+      "thought"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "We should fire the marketing consultant right now."
+      }
+     ],
+     "you_es": "Con el debido respeto, creo que eso es demasiado apresurado.",
+     "accepted": [
+      "With all due respect, I think that is too hasty.",
+      "With all due respect, I think that's too hasty.",
+      "With all due respect, I believe that is too hasty.",
+      "With all due respect, I believe that's too hasty.",
+      "With all due respect, I think that is too rushed.",
+      "With all due respect, I think that's too rushed.",
+      "With all due respect, I believe that is too rushed.",
+      "With all due respect, I believe that's too rushed."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Entiendo lo que dices, pero no lo veo de esa manera.",
+     "accepted": [
+      "I see your point, but I don't see it that way.",
+      "I see your point, but I do not see it that way.",
+      "I see what you mean, but I don't see it that way.",
+      "I see what you mean, but I do not see it that way.",
+      "I take your point, but I don't see it that way.",
+      "I take your point, but I do not see it that way.",
+      "I understand what you're saying, but I don't see it that way.",
+      "I understand what you are saying, but I do not see it that way.",
+      "I understand your point, but I don't see it that way."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Be that as it may, we have to finish the report.",
+     "es": "Sea como fuere, tenemos que terminar el informe."
+    },
+    {
+     "type": "dictation",
+     "en": "I beg to differ regarding the final result.",
+     "es": "Discrepo respecto al resultado final."
+    },
+    {
+     "type": "fill",
+     "en_blank": "My brother and I rarely see eye to ___ when discussing football.",
+     "es": "Mi hermano y yo casi nunca estamos de acuerdo al hablar de fútbol.",
+     "options": [
+      "mind",
+      "head",
+      "face",
+      "eye"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Living in Medellín is so much better than living in Bogotá."
+      }
+     ],
+     "you_es": "Válido, pero ambas ciudades tienen sus ventajas.",
+     "accepted": [
+      "Fair enough, but both cities have their advantages.",
+      "Fair enough, but both cities have their perks.",
+      "Fair enough, but both cities have advantages.",
+      "Fair enough, but each city has its advantages."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I take your point, but let us look at the details.",
+     "es": "Entiendo tu punto, pero miremos los detalles."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Diego",
+       "en": "Artificial intelligence will replace all software engineers by next year."
+      }
+     ],
+     "you_es": "Yo no iría tan lejos como para decir eso.",
+     "accepted": [
+      "I wouldn't go as far as to say that.",
+      "I would not go as far as to say that.",
+      "I wouldn't go so far as to say that.",
+      "I would not go so far as to say that."
+     ]
     }
    ]
   },
@@ -1244,6 +3505,466 @@
    ]
   },
   {
+   "id": "B2-x-relativas-no-especificativas-y-comas",
+   "stage": 1,
+   "title": "Relativas no especificativas y comas",
+   "tip_es": "Las 'non-defining relative clauses' dan información extra que no es esencial para saber de quién o de qué hablamos. En inglés escrito SIEMPRE van entre comas. Ojo con la regla de oro: NUNCA puedes usar 'that' aquí; solo usas 'who' (personas), 'which' (cosas o toda una idea) y 'whose' (posesión). Además, 'which' sirve para comentar sobre una frase entera. Ejemplo: 'My brother, who lives in Medellín, is a chef' → 'Mi hermano, que vive en Medellín, es chef' (solo tengo un hermano, el dato es extra). 'He arrived late, which bothered me' → 'Llegó tarde, lo cual me molestó'.",
+   "vocab": [
+    {
+     "en": "which",
+     "es": "el cual / lo cual / que"
+    },
+    {
+     "en": "who",
+     "es": "quien / que (para personas)"
+    },
+    {
+     "en": "whose",
+     "es": "cuyo / cuya / de quien"
+    },
+    {
+     "en": "whom",
+     "es": "a quien / al cual (formal)"
+    },
+    {
+     "en": "where",
+     "es": "donde / en el cual"
+    },
+    {
+     "en": "comma",
+     "es": "coma (puntuación)"
+    },
+    {
+     "en": "extra detail",
+     "es": "detalle adicional"
+    },
+    {
+     "en": "clause",
+     "es": "cláusula / oración subordinada"
+    },
+    {
+     "en": "hometown",
+     "es": "ciudad natal"
+    },
+    {
+     "en": "headquarters",
+     "es": "sede principal"
+    },
+    {
+     "en": "colleague",
+     "es": "compañero de trabajo"
+    },
+    {
+     "en": "venue",
+     "es": "lugar del evento / recinto"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "My cousin, ___ works at Google, just moved to Austin.",
+     "es": "Mi primo, que trabaja en Google, se acaba de mudar a Austin.",
+     "options": [
+      "whom",
+      "which",
+      "who",
+      "that"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Por qué es incorrecto decir: 'Cartagena, that is on the coast, is very hot'?",
+     "options": [
+      "Porque 'that' solo se usa para personas",
+      "Porque falta un pronombre objeto después de la coma",
+      "Porque 'that' nunca se usa en cláusulas relativas entre comas",
+      "Porque con ciudades siempre se debe usar 'where'"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Paula",
+       "en": "Are you going to Shakira's new tour?"
+      }
+     ],
+     "you_es": "Sí, las boletas, que eran carísimas, se agotaron rápido.",
+     "accepted": [
+      "Yes, the tickets, which were very expensive, sold out quickly.",
+      "Yes, the tickets, which were really expensive, sold out fast.",
+      "Yes, the tickets, which were super expensive, sold out quickly.",
+      "Yes, the tickets, which were extremely expensive, sold out quickly.",
+      "Yes, the tickets, which were very expensive, sold out fast."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Our designer, whose laptop was stolen, cannot finish the project today.",
+     "options_es": [
+      "El diseñador cuyo proyecto se canceló compró un portátil nuevo hoy.",
+      "Cualquier diseñadora que pierda su portátil terminará el proyecto hoy.",
+      "Nuestra diseñadora, a quien le robaron el portátil, no puede terminar el proyecto hoy.",
+      "Nuestra diseñadora vendió su portátil y no quiere terminar el proyecto hoy."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "The stadium, which holds sixty thousand people, was completely packed.",
+     "es": "El estadio, que alberga a sesenta mil personas, estaba completamente lleno."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Did your team win the match yesterday?"
+      }
+     ],
+     "you_es": "Perdimos en el último minuto, lo cual fue muy injusto.",
+     "accepted": [
+      "We lost in the last minute, which was very unfair.",
+      "We lost in the last minute, which was really unfair.",
+      "We lost in the final minute, which was extremely unfair.",
+      "We lost at the last minute, which was very unfair.",
+      "We lost at the last minute, which was really unfair."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The new chef, ___ specialty is seafood, studied in Lima.",
+     "es": "El nuevo chef, cuya especialidad son los mariscos, estudió en Lima.",
+     "options": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "My uncle, who loves cycling, bought a new bike.",
+     "es": "Mi tío, que ama el ciclismo, compró una bicicleta nueva."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "Where did you stay during your trip to the coffee region?"
+      }
+     ],
+     "you_es": "Nos quedamos en Salento, que es un pueblo precioso.",
+     "accepted": [
+      "We stayed in Salento, which is a lovely town.",
+      "We stayed in Salento, which is a beautiful town.",
+      "We stayed in Salento, which is a gorgeous town.",
+      "We stayed in Salento, which is a lovely village.",
+      "We stayed in Salento, which is a beautiful village."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Sofía, que habla cuatro idiomas, consiguió el empleo.",
+     "accepted": [
+      "Sofia, who speaks four languages, got the job.",
+      "Sofía, who speaks four languages, got the job.",
+      "Sofia, who speaks four languages, obtained the job.",
+      "Sofía, who speaks four languages, obtained the job."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "My older brother, who works remotely, travels every month.",
+     "es": "Mi hermano mayor, que trabaja de forma remota, viaja todos los meses."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Why are you upgrading your cell phone?"
+      }
+     ],
+     "you_es": "Mi teléfono actual, que tiene cuatro años, ya está muy lento.",
+     "accepted": [
+      "My current phone, which is four years old, is already very slow.",
+      "My current phone, which is four years old, is really slow now.",
+      "My phone, which is four years old, is extremely slow now.",
+      "My current cell phone, which is four years old, is already very slow.",
+      "My current phone, which is 4 years old, is already very slow."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The final episode, which aired yesterday, surprised everyone.",
+     "es": "El episodio final, que se emitió ayer, sorprendió a todos."
+    },
+    {
+     "type": "speak",
+     "en": "The hotel, where we spent our vacation, had an amazing view.",
+     "es": "El hotel, donde pasamos nuestras vacaciones, tenía una vista increíble."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "How is the marketing agency doing lately?"
+      }
+     ],
+     "you_es": "El director creativo, a quien conociste el lunes, renunció.",
+     "accepted": [
+      "The creative director, whom you met on Monday, resigned.",
+      "The creative director, who you met on Monday, resigned.",
+      "The creative director, whom you met on Monday, quit.",
+      "The creative director, who you met on Monday, quit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-x-ciencia-y-tecnologia-en-la-vida-diaria",
+   "stage": 1,
+   "title": "Ciencia y tecnología en la vida diaria",
+   "tip_es": "En el día a día usamos verbos y expresiones clave para hablar de avances, algoritmos y aparatos. Por ejemplo, usamos 'state-of-the-art' para decir 'de última generación', 'game changer' para algo revolucionario y 'streamline' para optimizar procesos. Ten cuidado con falsos amigos: 'breakthrough' significa 'avance significativo' (no una ruptura física). Ejemplos: This gadget is a game changer → Este aparato lo cambia todo. The new update streamlined the workflow → La nueva actualización optimizó el flujo de trabajo.",
+   "vocab": [
+    {
+     "en": "breakthrough",
+     "es": "avance revolucionario"
+    },
+    {
+     "en": "state-of-the-art",
+     "es": "de última generación"
+    },
+    {
+     "en": "game changer",
+     "es": "algo que marca un antes y un después"
+    },
+    {
+     "en": "streamline",
+     "es": "optimizar o agilizar"
+    },
+    {
+     "en": "obsolete",
+     "es": "obsoleto"
+    },
+    {
+     "en": "user-friendly",
+     "es": "fácil de usar"
+    },
+    {
+     "en": "cutting-edge",
+     "es": "puntero o de vanguardia"
+    },
+    {
+     "en": "smart appliance",
+     "es": "electrodoméstico inteligente"
+    },
+    {
+     "en": "battery life",
+     "es": "duración de la batería"
+    },
+    {
+     "en": "wearable",
+     "es": "dispositivo corporal inteligente"
+    },
+    {
+     "en": "algorithm",
+     "es": "algoritmo"
+    },
+    {
+     "en": "wireless",
+     "es": "inalámbrico"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "My phone dies every four hours now. It's driving me crazy!"
+      }
+     ],
+     "you_es": "Deberías cambiarlo; esa batería ya no rinde nada.",
+     "accepted": [
+      "You should replace it; that battery life is terrible now.",
+      "You should replace it, that battery life is terrible now.",
+      "You should change it; that battery life is terrible now.",
+      "You should change it, that battery life is terrible now.",
+      "You should replace it; that battery doesn't last at all anymore.",
+      "You should change it; that battery doesn't last at all anymore.",
+      "You should upgrade it; that battery life is awful now."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "I finally bought a robot vacuum for my apartment in Medellín."
+      }
+     ],
+     "you_es": "¡Qué chimba! Ese tipo de electrodoméstico inteligente te ahorra un montón de tiempo.",
+     "accepted": [
+      "Awesome! That kind of smart appliance saves you a lot of time.",
+      "Awesome! That type of smart appliance saves you a lot of time.",
+      "Great! That type of smart appliance saves you tons of time.",
+      "Awesome! That smart appliance saves you so much time.",
+      "Cool! That kind of smart appliance saves you a lot of time.",
+      "Awesome! That sort of smart appliance saves you a lot of time."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Do you think artificial intelligence will make our current software obsolete soon?"
+      }
+     ],
+     "you_es": "Totalmente, la tecnología puntera evoluciona demasiado rápido hoy en día.",
+     "accepted": [
+      "Totally, cutting-edge technology evolves way too fast nowadays.",
+      "Totally, cutting-edge tech evolves way too fast nowadays.",
+      "Absolutely, cutting-edge technology evolves way too fast nowadays.",
+      "Absolutely, cutting-edge tech evolves too fast these days.",
+      "Definitely, cutting-edge technology evolves very quickly today.",
+      "Totally, cutting-edge technology evolves too fast nowadays."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "The music streaming algorithm keeps playing classic vallenato tracks for me."
+      }
+     ],
+     "you_es": "El algoritmo aprende de todo lo que escuchas a diario.",
+     "accepted": [
+      "The algorithm learns from everything you listen to daily.",
+      "The algorithm learns from everything you listen to every day.",
+      "The algorithm learns from whatever you listen to every day.",
+      "That algorithm learns from everything you listen to on a daily basis.",
+      "The algorithm learns from whatever you listen to daily."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "How do you like your new fitness watch?"
+      }
+     ],
+     "you_es": "Es un wearable muy fácil de usar, la verdad.",
+     "accepted": [
+      "It's a very user-friendly wearable, honestly.",
+      "It is a very user-friendly wearable, honestly.",
+      "It's a very user-friendly wearable, to be honest.",
+      "It is a very user-friendly wearable, to be honest.",
+      "To be honest, it's a very user-friendly wearable.",
+      "Honestly, it's a very user-friendly wearable."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "This medical breakthrough saved thousands of patients",
+     "es": "Este avance médico salvó a miles de pacientes"
+    },
+    {
+     "type": "speak",
+     "en": "Smart appliances have simplified daily household chores considerably.",
+     "es": "Los electrodomésticos inteligentes han simplificado los quehaceres diarios considerablemente."
+    },
+    {
+     "type": "speak",
+     "en": "This cutting-edge gadget completely transformed our routine.",
+     "es": "Este aparato de vanguardia transformó por completo nuestra rutina."
+    },
+    {
+     "type": "speak",
+     "en": "The extended battery life makes traveling so convenient.",
+     "es": "La mayor duración de la batería hace que viajar sea tan cómodo."
+    },
+    {
+     "type": "dictation",
+     "en": "That automated tool streamlined our daily routine.",
+     "es": "Esa herramienta automatizada optimizó nuestra rutina diaria."
+    },
+    {
+     "type": "dictation",
+     "en": "Wireless earphones are now an essential accessory.",
+     "es": "Los audífonos inalámbricos son ahora un accesorio esencial."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Traditional paper maps became completely ___ once smartphone navigation apps appeared.",
+     "es": "Los mapas de papel tradicionales se volvieron completamente obsoletos una vez aparecieron las aplicaciones de navegación en los teléfonos inteligentes.",
+     "options": [
+      "wearable",
+      "wireless",
+      "obsolete",
+      "streamlined"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The developer worked hard to make the app interface extremely ___ for elderly users.",
+     "es": "El desarrollador trabajó duro para hacer que la interfaz de la aplicación fuera extremadamente fácil de usar para adultos mayores.",
+     "options": [
+      "obsolete",
+      "user-friendly",
+      "algorithm",
+      "breakthrough"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Esta pantalla táctil de última generación hace todo más rápido.",
+     "accepted": [
+      "This state-of-the-art touchscreen makes everything faster.",
+      "This state-of-the-art touch screen makes everything faster.",
+      "This state-of-the-art touchscreen makes everything quicker.",
+      "This state-of-the-art touch screen makes everything quicker.",
+      "This cutting-edge touchscreen makes everything faster.",
+      "This cutting-edge touch screen makes everything faster."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Introducing automated payments was an absolute game changer for our business.",
+     "options_es": [
+      "Dejar los pagos en efectivo arruinó por completo las finanzas de la empresa.",
+      "Cambiar las contraseñas automáticas causó retrasos en las operaciones.",
+      "Implementar pagos automáticos fue algo que lo cambió todo para nuestro negocio.",
+      "El juego en línea atrajo a muchísimos clientes nuevos a nuestro negocio."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Over the past decade, scientific innovations have seamlessly integrated into ordinary households across Colombia. Everyday routines that once required hours of manual labor are now delegated to smart appliances that communicate over local wireless networks. A striking breakthrough is the emergence of voice-activated assistants capable of coordinating schedules, controlling ambient lighting, and even adjusting air conditioning based on ambient temperature sensors. Furthermore, sophisticated algorithms analyze consumer patterns to predict grocery requirements before supplies run out entirely. Wearables monitor heart rhythms and physical exertion during cycling up Alto de Las Palmas, transmitting real-time analytics to personal medical profiles. This ongoing shift toward state-of-the-art domestic automation aims to streamline repetitive tasks, freeing up precious leisure hours. Consequently, gadgets that appeared futuristic fifteen years ago are now standard domestic fixtures, rendering several manual tools obsolete.",
+     "q": "According to the passage, what is the primary goal of domestic automation?",
+     "options": [
+      "To restrict the use of voice assistants in residential areas.",
+      "To force residents to buy expensive fitness tracking gear.",
+      "To substitute all traditional grocery shopping with deliveries.",
+      "To optimize repetitive duties and give people more free time."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "B2-7",
    "stage": 2,
    "title": "Pasiva avanzada y causativa (have something done)",
@@ -1437,6 +4158,443 @@
       "The movie believes to have cost 200 million."
      ],
      "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B2-x-ingles-de-series-expresiones-que-no-esta",
+   "stage": 2,
+   "title": "Inglés de series: expresiones que no están en el libro",
+   "tip_es": "En las series y películas en inglés casi nunca escucharás frases de libro escolar. Los nativos usan 'idioms' y muletillas coloquiales todo el tiempo. Por ejemplo, si alguien te fastidia, no dicen 'you irritate me', sino 'you get under my skin'. Si algo sale perfecto al primer intento, dicen 'nail it'. Para decir que alguien te dejó esperando o canceló a última hora, usan 'flake out'. ¡Ojo con el contexto! Estas expresiones son informales: 'cut corners' → ahorrar costos haciendo trampa o chapuzas; 'call it a day' → terminar la jornada; 'bite the bullet' → hacer de tripas corazón / afrontar algo duro.",
+   "vocab": [
+    {
+     "en": "nail it",
+     "es": "hacerlo a la perfección / dar en el clavo"
+    },
+    {
+     "en": "flake out",
+     "es": "cancelar a última hora / sacar el cuerpo"
+    },
+    {
+     "en": "get under one's skin",
+     "es": "sacar de quicio / obsesionar a alguien"
+    },
+    {
+     "en": "cut corners",
+     "es": "ahorrar costos o esfuerzos haciendo trampa"
+    },
+    {
+     "en": "bite the bullet",
+     "es": "hacer de tripas corazón / afrontar algo duro"
+    },
+    {
+     "en": "call it a day",
+     "es": "dar por terminado el día / parar de trabajar"
+    },
+    {
+     "en": "hit the roof",
+     "es": "ponerse furioso / pegar el grito en el cielo"
+    },
+    {
+     "en": "under the weather",
+     "es": "indispuesto / achicopalado"
+    },
+    {
+     "en": "ring a bell",
+     "es": "sonar familiar / hacerse conocido"
+    },
+    {
+     "en": "jump the gun",
+     "es": "adelantarse a los hechos / apresurarse"
+    },
+    {
+     "en": "spill the beans",
+     "es": "soltar la sopa / revelar el secreto"
+    },
+    {
+     "en": "play it by ear",
+     "es": "improvisar sobre la marcha"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "When Mateo started watching English crime dramas without subtitles, he felt completely lost. Even though he had passed grammar exams with flying colors, the characters never sounded like his old textbooks. In the season finale, a detective accused the mayor of cutting corners during the bridge construction, which explained why the structure collapsed. Later, the main villain claimed someone had spilled the beans about the hideout. Mateo initially believed 'cutting corners' meant literally driving on sidewalks, but context clues revealed it meant doing sloppy work to save money. His bilingual friend explained that native speakers use colorful idioms constantly to sound expressive and dramatic. By paying close attention to dialogue and facial reactions, Mateo slowly decoded the plot. Now, instead of memorizing boring lists, he takes notes directly from his favorite streaming shows, making his listening skills far sharper for real-life conversations.",
+     "q": "What did Mateo learn about the idiom 'cutting corners'?",
+     "options": [
+      "It means doing substandard work to save money or effort",
+      "It refers to driving dangerously around city corners",
+      "It means betraying teammates to the local police",
+      "It describes building bridges with modern materials"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión de serie significa 'cancelar una salida a última hora'?",
+     "options": [
+      "nail it",
+      "flake out",
+      "call it a day",
+      "hit the roof"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "I guess we have to bite the bullet and pay the fine.",
+     "es": "Supongo que tenemos que hacer de tripas corazón y pagar la multa."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't trust that contractor because he always ___ to save money.",
+     "es": "No confíes en ese contratista porque siempre hace chapuzas para ahorrar plata.",
+     "options": [
+      "cuts corners",
+      "hits the roof",
+      "calls it a day",
+      "rings a bell"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "No tenemos un plan fijo, así que vamos a improvisar.",
+     "accepted": [
+      "We do not have a fixed plan so we will play it by ear.",
+      "We don't have a fixed plan so we'll play it by ear.",
+      "We don't have a fixed plan, so we'll play it by ear.",
+      "We have no fixed plan so we will play it by ear.",
+      "We don't have a set plan so we will play it by ear.",
+      "We don't have a set plan, so we'll play it by ear.",
+      "We have no set plan so we'll play it by ear.",
+      "We don't have a fixed plan so we are going to play it by ear.",
+      "We don't have a fixed plan so we're going to play it by ear."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "That actor managed to nail it in the final audition.",
+     "es": "Ese actor logró dar en el clavo en la audición final."
+    },
+    {
+     "type": "listen",
+     "en": "His rude comments really got under my skin during the meeting.",
+     "options_es": [
+      "Sus comentarios amables aliviaron la tensión durante la reunión.",
+      "Nadie entendió sus comentarios sarcásticos durante la reunión.",
+      "Sus comentarios groseros de verdad me sacaron de quicio durante la reunión.",
+      "Sus comentarios me hicieron enfermar de la piel durante la reunión."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Television writers love dynamic idioms because they mirror natural speech patterns. In a popular medical sitcom, the head physician told the interns not to jump the gun before analyzing the laboratory results. She warned them that diagnosing patients too quickly could cost lives. One stressed intern felt under the weather after three consecutive night shifts and wanted to call it a day early, but the chaotic emergency room demanded full attention. Another nurse accidentally spilled the beans about an upcoming surprise inspection, sending the entire ward into panic. Viewers who only rely on formal vocabulary often miss the emotional tension in these intense scenes. Understanding contemporary dialogue transforms passive watching into an authentic immersion practice. When learners embrace phrases like 'biting the bullet' or 'playing it by ear', their spoken English becomes noticeably more fluid, confident, and culturally nuanced.",
+     "q": "Why did the head physician warn the interns against jumping the gun?",
+     "options": [
+      "Because the staff refused to take surprise inspections seriously",
+      "Because the hospital director cancelled the overnight shift",
+      "Because diagnosing too hastily could put patients' lives at risk",
+      "Because laboratory equipment had broken down unexpectedly"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "does that actor's name ring a bell",
+     "es": "¿Te suena familiar el nombre de ese actor?"
+    },
+    {
+     "type": "speak",
+     "en": "Let us call it a day and grab some dinner.",
+     "es": "Demos por terminado el día y vamos a cenar algo."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Are you ready to tell our landlord that we are breaking the lease?"
+      }
+     ],
+     "you_es": "Sí, tenemos que hacer de tripas corazón y decírselo hoy.",
+     "accepted": [
+      "Yes, we have to bite the bullet and tell him today.",
+      "Yes, we need to bite the bullet and tell him today.",
+      "Yeah, we have to bite the bullet and tell him today.",
+      "Yeah, we need to bite the bullet and tell him today.",
+      "Yeah, we must bite the bullet and tell him today.",
+      "Yes, we must bite the bullet and tell him today.",
+      "Yes, we have to bite the bullet and tell her today.",
+      "Yes, we've got to bite the bullet and tell him today.",
+      "Yeah, we've got to bite the bullet and tell him today."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "When Dad discovered the broken gaming console, he totally ___.",
+     "es": "Cuando mi papá descubrió la consola de videojuegos rota, se puso furioso.",
+     "options": [
+      "hit the roof",
+      "played it by ear",
+      "cut corners",
+      "nailed it"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "I feel a bit under the weather today.",
+     "es": "Hoy me siento un poco indispuesto."
+    },
+    {
+     "type": "speak",
+     "en": "Do not flake out on me tonight because we bought tickets.",
+     "es": "No me saques el cuerpo esta noche porque compramos boletas."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa la frase 'Don't jump the gun' en una serie de suspenso?",
+     "options": [
+      "No te apresures antes de tiempo",
+      "No compres boletos costosos",
+      "No dispares tu arma todavía",
+      "No saltes por encima de la cerca"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Last weekend, Sofia hosted a watch party in Medellín for the season premiere of an acclaimed fantasy saga. Her friends ordered empanadas and discussed their fan theories about the treacherous royal family. During the climactic throne scene, an advisor decided to bite the bullet and reveal the betrayal to the queen, prompting the monarch to hit the roof and arrest the council. The plot twist took everyone by surprise because social media influencers had jumped the gun with incorrect leaks all week. Sofia noted how the characters spoke with punchy idioms that conveyed raw panic and loyalty without using lengthy literary speeches. Watching shows with subtitles in English helped her group connect casual phrases with authentic gestures and vocal tones. By midnight, exhausted yet thrilled by the gripping cliffhanger, the friends decided to call it a day and continue their debate online.",
+     "q": "According to the story, what caused the royal advisor to speak up?",
+     "options": [
+      "He was feeling under the weather during the royal festival",
+      "He wanted to prevent his friends from ordering late-night food",
+      "He believed social media leaks had exposed the fortress",
+      "He decided to bite the bullet and confess the betrayal"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B2-x-sustantivos-compuestos-y-formacion-de-pa",
+   "stage": 2,
+   "title": "Sustantivos compuestos y formación de palabras",
+   "tip_es": "En inglés B2, enriqueces tu léxico uniendo palabras o agregando prefijos y sufijos. En los sustantivos compuestos (compound nouns), la primera palabra describe o especifica a la segunda y suele llevar el acento de voz: 'feedback' (retroalimentación) o 'bottleneck' (cuello de botella). Muchos surgen de phrasal verbs, escribiéndose juntos o con guion: 'setback' (contratiempo), 'outcome' (resultado). Además, los prefijos y sufijos transforman significados sutilmente: 'overrate' (sobrevalorar) o 'worthwhile' (que vale la pena). Fíjate cómo cambia el sentido: 'check in' (verbo: registrarse) → 'check-in' (sustantivo: registro).",
+   "vocab": [
+    {
+     "en": "feedback",
+     "es": "retroalimentación"
+    },
+    {
+     "en": "setback",
+     "es": "contratiempo o revés"
+    },
+    {
+     "en": "bottleneck",
+     "es": "cuello de botella o atasco"
+    },
+    {
+     "en": "outcome",
+     "es": "resultado o desenlace"
+    },
+    {
+     "en": "overrated",
+     "es": "sobrevalorado"
+    },
+    {
+     "en": "understated",
+     "es": "sutil o discreto"
+    },
+    {
+     "en": "worthwhile",
+     "es": "que vale la pena"
+    },
+    {
+     "en": "drawback",
+     "es": "desventaja o inconveniente"
+    },
+    {
+     "en": "breakthrough",
+     "es": "avance significativo"
+    },
+    {
+     "en": "outspoken",
+     "es": "franco o sin pelos en la lengua"
+    },
+    {
+     "en": "insightful",
+     "es": "perspicaz o revelador"
+    },
+    {
+     "en": "shortcoming",
+     "es": "defecto o limitación"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "When indie game studios create unexpected hits, the outcome often depends on player feedback during early access. A common bottleneck occurs when servers collapse under sudden demand, turning an exciting launch into a stressful setback. Designers must address technical shortcomings quickly before players label the title as overrated on digital stores. In Medellín, several gaming collectives emphasize that building a loyal community makes the sleepless nights worthwhile. Transparent patch notes show maturity; if developers explain bugs with understated honesty rather than defensive PR talk, gamers respond positively. Outspoken streamers also play a huge role by testing experimental mechanics publicly. Their insightful critiques expose design flaws before official rankings drop. Ultimately, balancing bug fixes with ambitious roadmaps separates fleeting trends from lasting masterpieces in today's competitive entertainment landscape.",
+     "q": "What tends to create a bottleneck during a game launch?",
+     "options": [
+      "Unfavorable reviews from outspoken gaming streamers",
+      "Developers ignoring player feedback altogether",
+      "Overrated marketing campaigns misleading consumers",
+      "Server infrastructure collapsing under high user demand"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Bogotá's independent coffee scene has experienced a noticeable transformation. Specialty coffee shops no longer rely merely on beans; they focus heavily on consumer education and sensory experience. The main setback for new roasters is the supply bottleneck caused by unpredictable mountain logistics during heavy rain seasons. Even so, finding farmers who produce rare micro-lots makes the entire journey worthwhile. Baristas often provide insightful explanations regarding acidity, roasting profiles, and wash processes. Some customers initially believe fancy pour-overs are overrated until they sample coffee without sugar and detect subtle tropical notes. The outcome of this cultural shift is remarkable: local consumers now appreciate exceptional beans that were previously shipped abroad. Despite the economic shortcomings of running a niche venue, passion continues to drive innovation across local neighborhoods.",
+     "q": "Why do some customers change their opinion about fancy pour-overs?",
+     "options": [
+      "Because baristas add tropical sugar syrups to reduce acidity",
+      "Because they taste unexpected flavors without needing sugar",
+      "Because prices drop significantly during rainy harvest months",
+      "Because roasters replace local beans with international ones"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Music producers in Colombia frequently debate whether expensive studio gear guarantees a hit record. While high-end audio interfaces provide clean signals, many chart-topping urban tracks actually began with understated laptop beats produced in tiny apartments. An unexpected setback happens when artists obsess over perfectionism, creating a creative bottleneck that stalls releases for months. Outspoken vocalists argue that capturing raw emotion matters far more than endless technical tweaks. Constructive feedback from trusted peers helps identify real musical shortcomings without dampening creative energy. When a track achieves viral popularity, listeners rarely question which microphone captured the vocals; they simply evaluate whether the overall outcome makes them dance. Investing years into learning sound design is undeniably worthwhile, but relying purely on expensive hardware often leads to overrated productions devoid of genuine soul.",
+     "q": "According to outspoken vocalists, what is more essential than technical tweaks?",
+     "options": [
+      "Capturing genuine emotional expression in the performance",
+      "Relying entirely on computer software algorithms",
+      "Acquiring high-end studio microphones and hardware",
+      "Waiting until professional feedback confirms perfection"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The delivery delay created a massive ___ in the entire supply chain.",
+     "es": "La demora en la entrega creó un cuello de botella enorme en toda la cadena de suministro.",
+     "options": [
+      "outcome",
+      "bottleneck",
+      "feedback",
+      "understated"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her analysis of the startup's finances was incredibly ___ and accurate.",
+     "es": "Su análisis de las finanzas de la empresa emergente fue increíblemente perspicaz y acertado.",
+     "options": [
+      "setback",
+      "insightful",
+      "overrated",
+      "worthwhile"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "We suffered a minor setback, but the final outcome was great.",
+     "es": "Sufrimos un pequeño contratiempo, pero el resultado final fue genial."
+    },
+    {
+     "type": "speak",
+     "en": "His performance was understated rather than loud and dramatic.",
+     "es": "Su actuación fue sutil en lugar de ruidosa y dramática."
+    },
+    {
+     "type": "speak",
+     "en": "Constructive feedback makes every difficult project worthwhile.",
+     "es": "La retroalimentación constructiva hace que cada proyecto difícil valga la pena."
+    },
+    {
+     "type": "dictation",
+     "en": "That trending series is completely overrated.",
+     "es": "Esa serie que es tendencia está completamente sobrevalorada."
+    },
+    {
+     "type": "dictation",
+     "en": "She is an outspoken critic of our current strategy.",
+     "es": "Ella es una crítica franca de nuestra estrategia actual."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál palabra se refiere a una desventaja o limitación de algo?",
+     "options": [
+      "shortcoming",
+      "feedback",
+      "breakthrough",
+      "outcome"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué adjetivo describe algo que justifica el tiempo o esfuerzo invertido?",
+     "options": [
+      "outspoken",
+      "understated",
+      "worthwhile",
+      "bottleneck"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "El resultado dependió de los comentarios de los clientes.",
+     "accepted": [
+      "The outcome depended on customer feedback.",
+      "The outcome depended on the customer feedback.",
+      "The outcome depended on the customers' feedback.",
+      "The outcome depended on the feedback of the customers.",
+      "The outcome depended upon customer feedback.",
+      "The outcome depended upon the customer feedback.",
+      "The result depended on customer feedback.",
+      "The result depended on the customer feedback."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Ese concierto no fue malo, pero estuvo sobrevalorado.",
+     "accepted": [
+      "That concert was not bad, but it was overrated.",
+      "That concert wasn't bad, but it was overrated.",
+      "That concert was not bad, but was overrated.",
+      "That concert wasn't bad, but was overrated.",
+      "That concert was not terrible, but it was overrated.",
+      "That concert wasn't terrible, but it was overrated."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "Every project faces an unexpected logistical setback",
+     "es": "Cada proyecto enfrenta un contratiempo logístico inesperado"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you think moving our headquarters to Cali is a good decision?"
+      }
+     ],
+     "you_es": "Sí, el esfuerzo extra será difícil, pero totalmente provechoso.",
+     "accepted": [
+      "Yes, the extra effort will be tough, but completely worthwhile.",
+      "Yes, the extra effort will be hard, but completely worthwhile.",
+      "Yes, the extra effort will be difficult, but completely worthwhile.",
+      "Yes, the extra effort will be tough, but totally worthwhile.",
+      "Yes, the extra effort will be hard, but totally worthwhile.",
+      "Yes, the extra effort will be difficult, but totally worthwhile.",
+      "Yeah, the extra effort will be tough, but completely worthwhile.",
+      "Yeah, the extra effort will be hard, but completely worthwhile.",
+      "Yeah, the extra effort will be difficult, but completely worthwhile.",
+      "Yeah, the extra effort will be tough, but totally worthwhile.",
+      "Yeah, the extra effort will be hard, but totally worthwhile.",
+      "Yeah, the extra effort will be difficult, but totally worthwhile."
+     ]
     }
    ]
   },
@@ -1637,6 +4795,436 @@
    ]
   },
   {
+   "id": "B2-x-cultura-y-viajes-costumbres-de-otros-pai",
+   "stage": 2,
+   "title": "Cultura y viajes: costumbres de otros países",
+   "tip_es": "En nivel B2, para hablar de costumbres y choques culturales usamos verbos modales de cortesía y expresiones fijas sobre normas sociales. 'Be supposed to' indica lo que la norma o tradición dicta ('You are supposed to tip' → 'Se supone que debes dejar propina'). Para describir hábitos adquiridos usamos 'be/get used to + -ing' ('I am used to bargaining' → 'Estoy acostumbrado a regatear'). También usamos 'it's customary to' ('es costumbre...') o 'faux pas' para tropiezos sociales. Recuerda: 'be used to' habla de adaptación, no del pasado.",
+   "vocab": [
+    {
+     "en": "culture shock",
+     "es": "choque cultural"
+    },
+    {
+     "en": "faux pas",
+     "es": "metedura de pata social / desliz"
+    },
+    {
+     "en": "be supposed to",
+     "es": "suponerse que / deber (por norma)"
+    },
+    {
+     "en": "customary",
+     "es": "habitual / de costumbre"
+    },
+    {
+     "en": "etiquette",
+     "es": "etiqueta / protocolo social"
+    },
+    {
+     "en": "taboo",
+     "es": "tabú / mal visto"
+    },
+    {
+     "en": "haggle",
+     "es": "regatear"
+    },
+    {
+     "en": "blend in",
+     "es": "pasar desapercibido / integrarse"
+    },
+    {
+     "en": "dress code",
+     "es": "código de vestimenta"
+    },
+    {
+     "en": "hospitality",
+     "es": "hospitalidad"
+    },
+    {
+     "en": "stand out",
+     "es": "llamar la atención / resaltar"
+    },
+    {
+     "en": "mind your manners",
+     "es": "cuidar los modales"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "When Colombian travelers visit Japan for the first time, experiencing culture shock is almost inevitable. Public behavior is guided by strict unwritten etiquette that prioritizes harmony and respect. For instance, speaking loudly on modern commuter trains is viewed as an unacceptable faux pas, so commuters routinely keep their phones completely silent. Tipping at restaurants is another tricky area; while visitors might intend it as a generous gesture, servers consider it offensive because exceptional hospitality is already expected as the standard. Slurping noodles loudly, however, is not taboo at all; it actually shows appreciation to the chef. Getting used to these subtle differences takes patience and open-minded observation. Instead of feeling self-conscious about making mistakes, tourists who genuinely try to respect the local customs quickly feel welcomed. Observing and honoring these social norms allows foreigners to blend in smoothly rather than stand out awkwardly in crowded urban hubs.",
+     "q": "Why is leaving a tip at a restaurant considered offensive in Japan?",
+     "options": [
+      "Because exceptional hospitality is already expected as the standard.",
+      "Because diners are supposed to wash their own dishes.",
+      "Because customers are required to haggle for the total bill.",
+      "Because servers only accept digital payments through apps."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "In several Middle Eastern street markets, vendors expect you to ___ before agreeing on a final price.",
+     "es": "En varios mercados callejeros de Medio Oriente, los vendedores esperan que regatees antes de acordar un precio final.",
+     "options": [
+      "stand out",
+      "haggle",
+      "dress code",
+      "taboo"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "You are supposed to take off your shoes before entering someone's home.",
+     "es": "Se supone que debes quitarte los zapatos antes de entrar a la casa de alguien."
+    },
+    {
+     "type": "dictation",
+     "en": "Wearing casual shorts to that historic cathedral is a serious faux pas.",
+     "es": "Llevar pantalonetas informales a esa catedral histórica es una grave metedura de pata social."
+    },
+    {
+     "type": "read",
+     "text": "Living abroad often highlights contrasting views on personal boundaries and everyday punctuality. In Colombia, arriving twenty minutes after the stated invitation time is socially acceptable during festive gatherings, reflecting our warm, flexible hospitality. However, moving to Germany requires adapting quickly to strict schedules where arriving five minutes early is considered standard etiquette. Similarly, physical greetings vary drastically across borders. While a warm hug or an enthusiastic cheek kiss is the default greeting in South American social circles, Nordic cultures emphasize respecting physical personal space. Failing to recognize these regional nuances can cause mutual bewilderment. International exchange students frequently report that surviving this adjustment phase simply requires emotional resilience. Once newcomers learn what is customary in their temporary home, navigating public situations becomes intuitive, transforming initial anxiety into fascinating cultural insights.",
+     "q": "What significant cultural difference between Colombia and Germany is highlighted?",
+     "options": [
+      "The mandatory custom of haggling in grocery stores.",
+      "The complete refusal to welcome international exchange students.",
+      "The strict dress code enforced at informal weekend parties.",
+      "The expectation regarding promptness and arrival times."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué opción describe una conducta prohibida o muy mal vista en una cultura?",
+     "options": [
+      "It blends in naturally.",
+      "It is pure hospitality.",
+      "It haggles frequently.",
+      "It is strictly taboo."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Es costumbre dar una propina generosa en los restaurantes estadounidenses.",
+     "accepted": [
+      "It is customary to leave a generous tip in American restaurants.",
+      "It's customary to leave a generous tip in American restaurants.",
+      "It is customary to give a generous tip in American restaurants.",
+      "It's customary to give a generous tip in American restaurants.",
+      "It is customary to tip generously in American restaurants.",
+      "It's customary to tip generously in American restaurants."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Try to wear darker colors so you can ___ with the local crowd.",
+     "es": "Intenta vestir colores más oscuros para que puedas pasar desapercibido entre la multitud local.",
+     "options": [
+      "haggle",
+      "blend in",
+      "culture shock",
+      "faux pas"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Tourists should mind their manners when visiting sacred temples.",
+     "es": "Los turistas deberían cuidar sus modales cuando visitan templos sagrados."
+    },
+    {
+     "type": "order",
+     "en": "Strict etiquette requires visitors to dress very modestly",
+     "es": "La estricta etiqueta exige que los visitantes vistan muy modestamente"
+    },
+    {
+     "type": "dictation",
+     "en": "Warm hospitality made our backpacking trip truly unforgettable.",
+     "es": "La cálida hospitalidad hizo que nuestro viaje de mochileros fuera verdaderamente inolvidable."
+    },
+    {
+     "type": "listen",
+     "en": "Bright neon clothing will definitely make you stand out as a foreign tourist.",
+     "options_es": [
+      "La ropa formal te permitirá pasar desapercibido entre los residentes locales del vecindario.",
+      "Llevar ropa deportiva en templos antiguos es considerado una seria ofensa religiosa.",
+      "Comprar prendas brillantes en el mercado artesanal requiere regatear con amabilidad.",
+      "La ropa de colores neón brillante definitivamente te hará llamar la atención como turista extranjero."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Dining rituals offer a captivating window into regional values and household traditions. In South Korea, dining etiquette revolves around generational deference. Nobody seated at the dinner table lifts their chopsticks or starts eating until the oldest person present takes the very first bite. Pouring your own drink during communal dinners is considered impolite; instead, tablemates constantly refill each other's glasses as an ongoing symbol of fellowship. Meanwhile, dining across southern Italy turns every single meal into a passionate celebration where declining a second portion may unintentionally offend the proud host. Travelers often experience mild culture shock when adjusting to unfamiliar pacing or mealtime rules abroad. Nevertheless, mastering these subtle local customs enriches global adventures, turning ordinary dinners into memorable shared encounters where mutual cultural appreciation bridges deep geographic divides.",
+     "q": "What rule must diners follow during traditional meals in South Korea?",
+     "options": [
+      "They must wait for the oldest person to begin eating first.",
+      "They are supposed to leave food behind to display wealth.",
+      "They must decline every refill to avoid offending the host.",
+      "They need to haggle over the price before sitting down."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Host",
+       "en": "Welcome to our home in Kyoto! Please leave your outdoor boots on the rack."
+      },
+      {
+       "who": "Traveler",
+       "en": "Of course! I remembered the house rules."
+      }
+     ],
+     "you_es": "Dile: «Se supone que debemos usar estas pantuflas adentro, ¿verdad?».",
+     "accepted": [
+      "We are supposed to wear these slippers inside, right?",
+      "We're supposed to wear these slippers inside, right?",
+      "We are supposed to wear these slippers indoors, right?",
+      "We're supposed to wear these slippers indoors, right?",
+      "Aren't we supposed to wear these slippers inside?",
+      "Aren't we supposed to wear these slippers indoors?",
+      "We are supposed to use these slippers inside, right?",
+      "We're supposed to use these slippers inside, right?"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice cometer un 'desliz social' o 'meter la pata' por ignorar el protocolo?",
+     "options": [
+      "haggle the etiquette",
+      "display excessive hospitality",
+      "commit a faux pas",
+      "break the dress code"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Every country maintains distinct traditions that shape daily etiquette.",
+     "es": "Cada país mantiene tradiciones distintas que moldean la etiqueta diaria."
+    }
+   ]
+  },
+  {
+   "id": "B2-x-escribir-resenas-y-quejas-formales",
+   "stage": 2,
+   "title": "Escribir reseñas y quejas formales",
+   "tip_es": "Para escribir quejas y reseñas formales en inglés B2, evita sonar grosero o agresivo usando un tono cortés pero firme. Se usan frases fijas para estructurar el reclamo: 'I am writing to express my dissatisfaction with...' (Escribo para manifestar mi inconformidad con...), 'The service fell short of my expectations' (El servicio no cumplió mis expectativas) y 'I demand a full refund' (Exijo un reembolso total). Además, destaca aspectos positivos o negativos con adjetivos precisos como 'flawless' (impecable) o 'subpar' (por debajo de lo esperado).",
+   "vocab": [
+    {
+     "en": "dissatisfaction",
+     "es": "inconformidad / disgusto"
+    },
+    {
+     "en": "fall short of",
+     "es": "no estar a la altura de / no cumplir"
+    },
+    {
+     "en": "subpar",
+     "es": "por debajo del estándar / mediocre"
+    },
+    {
+     "en": "refund",
+     "es": "reembolso"
+    },
+    {
+     "en": "compensation",
+     "es": "compensación / indemnización"
+    },
+    {
+     "en": "unacceptable",
+     "es": "inaceptable"
+    },
+    {
+     "en": "appalling",
+     "es": "pésimo / espantoso"
+    },
+    {
+     "en": "flawless",
+     "es": "impecable / sin fallas"
+    },
+    {
+     "en": "promptly",
+     "es": "rápidamente / con prontitud"
+    },
+    {
+     "en": "rectify",
+     "es": "rectificar / solucionar"
+    },
+    {
+     "en": "inconvenience",
+     "es": "molestia / inconveniente"
+    },
+    {
+     "en": "amenities",
+     "es": "comodidades / servicios adicionales"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "I recently spent four nights at a boutique hotel in Cartagena, expecting a premium stay after paying considerable rates. Unfortunately, the overall experience fell well short of expectations. Upon arrival, the air conditioning was out of order, which is completely unacceptable in such hot weather. Although the receptionist promised someone would rectify the problem promptly, nobody showed up until the following evening. To make matters worse, several listed amenities, including the rooftop swimming pool and continental breakfast, were unavailable due to unscheduled maintenance. When I raised these concerns with the general manager, his attitude was entirely dismissive rather than accommodating. While the location remains picturesque, the subpar customer service and lack of transparency ruined our vacation. I strongly recommend exploring other options in the historic center until management addresses these recurring organizational issues.",
+     "q": "Why was the guest primarily dissatisfied with the hotel stay?",
+     "options": [
+      "The manager refused to let them check in on time.",
+      "The price increased unexpectedly after they checked out.",
+      "Crucial amenities were broken or closed, and staff offered poor service.",
+      "The hotel was far away from the historic center and beach."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Escribo para expresar mi inconformidad con el servicio.",
+     "accepted": [
+      "I am writing to express my dissatisfaction with the service.",
+      "I'm writing to express my dissatisfaction with the service.",
+      "I am writing to voice my dissatisfaction with the service.",
+      "I'm writing to voice my dissatisfaction with the service.",
+      "I am writing to express my unhappiness with the service.",
+      "I'm writing to express my unhappiness with the service."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "The quality of the food was completely subpar.",
+     "es": "La calidad de la comida fue totalmente mediocre."
+    },
+    {
+     "type": "fill",
+     "en_blank": "We expect the company to ___ this mistake immediately.",
+     "es": "Esperamos que la empresa rectifique este error de inmediato.",
+     "options": [
+      "compensation",
+      "promptly",
+      "amenities",
+      "rectify"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "I demand a full refund for this terrible experience.",
+     "es": "Exijo un reembolso total por esta pésima experiencia."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra describe un servicio que no tiene ningún defecto ni queja?",
+     "options": [
+      "subpar",
+      "unacceptable",
+      "flawless",
+      "appalling"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "I purchased the latest edition of the Nova gaming headset online last month. The sound design is crisp and the noise cancellation is impressive, but the build quality is extremely disappointing. Within three weeks, the plastic hinge on the left ear cup snapped during routine handling. This defect is appalling for a product marketed as durable esports equipment. When I reached out to technical support seeking a replacement or compensation, the agent claimed physical damage is not covered under the limited warranty. This response is unacceptable because several user forums prove this hinge issue is a widespread manufacturing flaw. Unless the company takes accountability and resolves this promptly, I will initiate a formal complaint with the consumer protection agency. Great audio software cannot rescue fragile hardware.",
+     "q": "What is the customer's main argument regarding the broken headset?",
+     "options": [
+      "The hinge broke due to an inherent manufacturing defect, not misuse.",
+      "The audio software stopped working after three weeks.",
+      "The warranty expired before the package arrived.",
+      "The company charged extra hidden fees for shipping."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "I apologize for the inconvenience caused by our delay.",
+     "es": "Pido disculpas por las molestias causadas por nuestro retraso."
+    },
+    {
+     "type": "order",
+     "en": "the hotel amenities fell short of our expectations",
+     "es": "los servicios del hotel no cumplieron nuestras expectativas"
+    },
+    {
+     "type": "fill",
+     "en_blank": "The customer requested adequate ___ for the canceled flight.",
+     "es": "El cliente solicitó una compensación adecuada por el vuelo cancelado.",
+     "options": [
+      "flawless",
+      "compensation",
+      "subpar",
+      "dissatisfaction"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "Their customer support failed to respond promptly.",
+     "es": "Su soporte al cliente no respondió con prontitud."
+    },
+    {
+     "type": "listen",
+     "en": "The hygiene standards in the dining area were simply appalling.",
+     "options_es": [
+      "El horario de atención en el comedor fue muy conveniente.",
+      "Los precios de la comida fueron sumamente accesibles.",
+      "Los estándares de higiene en el comedor fueron simplemente espantosos.",
+      "El servicio del comedor fue rápido e impecable."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Manager",
+       "en": "I understand your flight was overbooked, sir. How can we resolve this?"
+      }
+     ],
+     "you_es": "Exijo una compensación justa y un reembolso total.",
+     "accepted": [
+      "I demand fair compensation and a full refund.",
+      "I demand a fair compensation and a full refund.",
+      "I require fair compensation and a full refund.",
+      "I require a fair compensation and a full refund.",
+      "I ask for fair compensation and a full refund.",
+      "I ask for a fair compensation and a full refund.",
+      "I expect fair compensation and a full refund.",
+      "I expect a fair compensation and a full refund."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Ateez Bistro in Bogotá has garnered positive reviews on social media, prompting us to celebrate our anniversary there last Friday. The interior decor and live acoustic music were indeed flawless, creating a sophisticated ambiance. However, the culinary execution fell short of basic expectations. Our steaks arrived cold, and the cut of meat was notably subpar considering the steep prices. When we politely alerted our waiter, he showed utter dissatisfaction with our remark and argued that the chef prepared the dish accurately. We waited over forty minutes for replacement plates, leaving us thoroughly frustrated. While the cocktails were creative, this unacceptable lapse in hospitality overshadowed our special evening. Potential diners should be prepared for inconsistent service despite the trendy reputation.",
+     "q": "What aspect of the evening did the reviewer praise?",
+     "options": [
+      "The decor, ambiance, and acoustic music.",
+      "The rapid replacement of their cold dishes.",
+      "The temperature and seasoning of the steaks.",
+      "The waiter's attentive and friendly attitude."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "This unacceptable delay caused serious financial losses.",
+     "es": "Este retraso inaceptable causó graves pérdidas financieras."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice formalmente 'no cumplir con lo esperado'?",
+     "options": [
+      "flawless",
+      "rectify",
+      "inconvenience",
+      "fall short of"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "B2-9",
    "stage": 2,
    "title": "Ensayos de opinión",
@@ -1829,6 +5417,1070 @@
       "It could be argued that..."
      ],
      "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B2-x-contar-historias-con-suspenso",
+   "stage": 2,
+   "title": "Contar historias con suspenso",
+   "tip_es": "Para crear suspenso al contar historias en inglés, usamos conectores de tiempo dramáticos e inversión o tiempos continuos de fondo. La combinación clásica es Past Continuous para ambientar y Past Simple para la acción que interrumpe: 'I was walking home when suddenly...' ('Iba caminando a casa cuando de repente...'). Para añadir tensión cinemática, usa frases fijas como 'Out of the blue' (De la nada) o 'Little did I know' (Poco me imaginaba). Ejemplos: 'Little did she know that someone was watching' → Poco se imaginaba ella que alguien estaba mirando; 'All of a sudden, the lights flickered' → De repente, las luces parpadearon.",
+   "vocab": [
+    {
+     "en": "out of the blue",
+     "es": "de la nada / de repente"
+    },
+    {
+     "en": "all of a sudden",
+     "es": "repentinamente"
+    },
+    {
+     "en": "cliffhanger",
+     "es": "final en suspenso"
+    },
+    {
+     "en": "little did I know",
+     "es": "poco me imaginaba yo"
+    },
+    {
+     "en": "creepy",
+     "es": "escalofriante / espeluznante"
+    },
+    {
+     "en": "spine-chilling",
+     "es": "que pone los pelos de punta"
+    },
+    {
+     "en": "eerie",
+     "es": "inquietante / lúgubre"
+    },
+    {
+     "en": "flicker",
+     "es": "parpadear (luces)"
+    },
+    {
+     "en": "shadowy",
+     "es": "sombrío / misterioso"
+    },
+    {
+     "en": "hold one's breath",
+     "es": "contener la respiración"
+    },
+    {
+     "en": "shiver",
+     "es": "escalofrío / temblar de miedo"
+    },
+    {
+     "en": "dread",
+     "es": "pavor / temor intenso"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase expresa que algo pasó de forma totalmente inesperada y dramática?",
+     "options": [
+      "Even though the screen was bright.",
+      "Whereas the monitor was broken.",
+      "Due to the dark room, it worked.",
+      "Out of the blue, the screen turned pitch black."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "We were waiting in silence, holding our ___ until the footsteps stopped.",
+     "es": "Estábamos esperando en silencio, conteniendo la respiración hasta que los pasos se detuvieron.",
+     "options": [
+      "breath",
+      "shiver",
+      "shadow",
+      "dread"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Little did I know that the door was unlocked.",
+     "es": "Poco me imaginaba que la puerta estaba sin seguro."
+    },
+    {
+     "type": "translate",
+     "es": "De la nada, escuché un ruido inquietante afuera de la cabaña.",
+     "accepted": [
+      "Out of the blue, I heard an eerie noise outside the cabin.",
+      "Out of the blue, I heard an eerie sound outside the cabin.",
+      "All of a sudden, I heard an eerie noise outside the cabin.",
+      "All of a sudden, I heard an eerie sound outside the cabin.",
+      "Suddenly, I heard an eerie noise outside the cabin.",
+      "Suddenly, I heard an eerie sound outside the cabin."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "An eerie silence filled the entire hallway.",
+     "es": "Un silencio inquietante llenó todo el pasillo."
+    },
+    {
+     "type": "read",
+     "text": "It was past midnight when Felipe finally finished editing his gaming video in his Medellín apartment. The streets of El Poblado were unusually quiet, and the only sound came from the low hum of his desktop computer. Suddenly, the monitor began to flicker violently before dying completely. Felipe reached under his desk to check the power cord, convinced that it was merely a loose cable. That was when he heard it: slow, measured footsteps directly behind his swivel chair. His heart began pounding against his ribs, and a spine-chilling cold swept across the back of his neck. Little did he know that his roommate had returned early from Bogotá and had quietly slipped in wearing wool socks to avoid waking anyone up. Felipe held his breath until a familiar voice whispered his name.",
+     "q": "Why did Felipe feel a spine-chilling cold?",
+     "options": [
+      "His roommate started shouting at him aggressively.",
+      "He left the balcony door open during a storm.",
+      "He heard unexpected footsteps right behind him in the dark.",
+      "The computer exploded and ruined his gaming video."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "A sudden ___ ran down my spine when the door creaked open.",
+     "es": "Un escalofrío repentino me corrió por la espalda cuando la puerta crujió al abrirse.",
+     "options": [
+      "cliffhanger",
+      "dread",
+      "shiver",
+      "breath"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "out of the blue the lights started flickering",
+     "es": "de la nada las luces empezaron a parpadear"
+    },
+    {
+     "type": "speak",
+     "en": "All of a sudden, someone knocked softly on the window.",
+     "es": "De repente, alguien golpeó suavemente la ventana."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Dude, why did you pause the Netflix season finale right there?"
+      }
+     ],
+     "you_es": "¡Porque lo dejaron en un final en suspenso increíble y me dio un pavor horrible!",
+     "accepted": [
+      "Because they left it on an incredible cliffhanger and I felt terrible dread!",
+      "Because it ended on an incredible cliffhanger and I felt terrible dread!",
+      "Because they left it on an amazing cliffhanger and I felt awful dread!",
+      "Because it ended on an amazing cliffhanger and I felt awful dread!",
+      "Because they left it on a huge cliffhanger and I felt such dread!",
+      "Because it ended on a huge cliffhanger and I felt terrible dread!"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "I was filled with dread as I approached the shadowy corner.",
+     "es": "Me llené de pavor mientras me acercaba a la esquina sombría."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál palabra describe mejor una atmósfera fantasmal o misteriosa?",
+     "options": [
+      "Eerie",
+      "Outspoken",
+      "Hilarious",
+      "Steady"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Laura was driving along the winding road between Manizales and Pereira late on a foggy Sunday evening. The visibility was dropping quickly, and dense clouds of mist seemed to swallow the headlights of her car. Out of the blue, the engine sputtered and died, leaving her stranded near a dimly lit coffee plantation. An eerie hush settled over the valley, interrupted only by the rustling of banana leaves in the wind. Laura locked all four doors immediately and gripped the steering wheel, trying desperately to restart the ignition. Shadowy silhouettes appeared between the tall trees just fifty meters ahead. With overwhelming dread, she dialed roadside assistance on her phone, praying that the signal would hold. Just as she was about to panic, two local security guards emerged holding flashlights to offer help.",
+     "q": "What caused Laura to feel dread while stranded?",
+     "options": [
+      "Seeing mysterious shadowy silhouettes in the foggy plantation.",
+      "Losing her phone in the back seat of her car.",
+      "Being chased by a reckless driver on the highway.",
+      "Realizing her headlights had completely broken down earlier."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "That movie had such a spine-chilling plot twist at the end.",
+     "es": "Esa película tuvo un giro de trama tan espeluznante al final."
+    },
+    {
+     "type": "listen",
+     "en": "The episode ended on a cliffhanger, leaving the fans holding their breath.",
+     "options_es": [
+      "El capítulo fue aburrido porque los fanáticos sabían el desenlace.",
+      "El episodio terminó en suspenso, dejando a los fans conteniendo la respiración.",
+      "Los actores contuvieron la respiración durante la última escena.",
+      "La serie canceló el final después de una larga polémica."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "During our trip to Villa de Leyva, my friends and I decided to explore an old abandoned mill outside town. The afternoon sun had set, casting long, shadowy forms against the cracked stone walls. We were laughing and taking photos when, all of a sudden, the wooden floorboards groaned beneath us. Everyone froze on the spot, holding our breath in total darkness as the phone battery drained to five percent. Little did we know that the old caretaker still patrolled the property with a loud stray dog. When a deep growl echoed through the corridor, a sudden shiver ran down my spine. The tension was unbearable, perfectly resembling the atmosphere of a creepy horror video game. Luckily, the elderly caretaker recognized that we were merely lost tourists and guided us back to the main square.",
+     "q": "How is the atmosphere inside the mill described?",
+     "options": [
+      "Like a loud and crowded festival in the town center.",
+      "Like the suspenseful environment of a creepy horror game.",
+      "Like a modern technological exhibition in the capital.",
+      "Like a relaxing weekend at a luxury countryside resort."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B2-x-medios-noticias-y-noticias-falsas",
+   "stage": 2,
+   "title": "Medios, noticias y noticias falsas",
+   "tip_es": "En el mundo de las noticias en inglés (B2), usamos vocabulario crítico sobre la veracidad de la información y verbos de reporte avanzados. Para contrastar hechos con mentiras, usamos términos como 'misleading' (engañoso) o 'fact-check' (verificar datos). Además, fíjate en cómo calificamos la cobertura mediática: 'biased' significa que tiene sesgo o favoritismo, mientras que 'unbiased' es neutral. Ejemplos: This headline is pure clickbait → Este titular es puro cebo de clics / amarillista. Journalists must fact-check sources → Los periodistas deben verificar las fuentes. The article presents a biased view → El artículo presenta una visión sesgada.",
+   "vocab": [
+    {
+     "en": "clickbait",
+     "es": "cebo de clics / titular sensacionalista"
+    },
+    {
+     "en": "misleading",
+     "es": "engañoso"
+    },
+    {
+     "en": "fact-check",
+     "es": "verificar datos / corroborar"
+    },
+    {
+     "en": "biased",
+     "es": "sesgado / parcial"
+    },
+    {
+     "en": "unbiased",
+     "es": "imparcial / objetivo"
+    },
+    {
+     "en": "headline",
+     "es": "titular"
+    },
+    {
+     "en": "source",
+     "es": "fuente (de información)"
+    },
+    {
+     "en": "hoax",
+     "es": "bulo / noticia falsa montada"
+    },
+    {
+     "en": "coverage",
+     "es": "cobertura mediática"
+    },
+    {
+     "en": "sensationalism",
+     "es": "amarillismo / sensacionalismo"
+    },
+    {
+     "en": "debunk",
+     "es": "desmentir / desacreditar"
+    },
+    {
+     "en": "echo chamber",
+     "es": "cámara de eco (burbuja de opinión)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Social media platforms have drastically altered how we consume current events, especially in sports and entertainment. A few years ago, traditional newspapers were the primary gatekeepers of truth. Today, breaking updates about football transfers or upcoming superhero movies spread within seconds on apps like X and TikTok. However, this speed comes at a heavy price. Many outlets deliberately publish misleading headlines designed purely as clickbait to boost ad revenue. Users frequently find themselves trapped in an echo chamber, where algorithms feed them identical opinions and unverified claims. A recent study revealed that users rarely click beyond the headline before reposting content. To combat this epidemic of misinformation, several independent organizations now work full-time to fact-check trending posts and debunk elaborate viral hoaxes. As digital citizens, developing media literacy is no longer optional; it is essential to distinguish genuine reporting from cheap sensationalism.",
+     "q": "According to the passage, why do many outlets produce clickbait headlines?",
+     "options": [
+      "To increase their advertising earnings",
+      "To replace traditional printed newspapers",
+      "To help users escape their echo chambers",
+      "To verify rumors about celebrity transfers"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra describe una noticia que busca manipular o inducir a un error?",
+     "options": [
+      "Misleading",
+      "Fact-check",
+      "Coverage",
+      "Unbiased"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Independent journalists tried to ___ the viral rumor about the concert cancellation.",
+     "es": "Los periodistas independientes intentaron desmentir el rumor viral sobre la cancelación del concierto.",
+     "options": [
+      "echo",
+      "debunk",
+      "hoax",
+      "headline"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "You should always verify the source before sharing breaking news.",
+     "es": "Siempre deberías verificar la fuente antes de compartir noticias de última hora."
+    },
+    {
+     "type": "translate",
+     "es": "Ese titular exagerado es solo cebo de clics.",
+     "accepted": [
+      "That exaggerated headline is just clickbait.",
+      "That exaggerated headline is only clickbait.",
+      "That dramatic headline is just clickbait.",
+      "That exaggerated headline is simply clickbait.",
+      "That sensational headline is just clickbait."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The entire story turned out to be an elaborate hoax.",
+     "es": "Toda la historia resultó ser un engaño elaborado."
+    },
+    {
+     "type": "read",
+     "text": "During major international events, such as the World Cup or regional elections in Latin America, television networks face immense scrutiny regarding their journalistic integrity. Viewers frequently complain about biased reporting, arguing that certain anchors openly favor specific teams or political candidates while minimizing negative developments. In response, modern media analysts emphasize the importance of seeking unbiased analysis from diverse outlets. When news organizations prioritize sensationalism over accuracy, public trust plummets. In Colombia, young professionals are increasingly turning to independent digital newsletters rather than prime-time broadcasts. These digital creators provide meticulous coverage, carefully citing every official document and interview transcript. By comparing multiple perspectives, readers can identify hidden agendas and form balanced judgments instead of passively absorbing partisan commentary. Ultimately, a healthy democracy relies heavily on an informed populace capable of demanding factual rigor.",
+     "q": "Why are young people preferring independent newsletters over mainstream broadcasts?",
+     "options": [
+      "Mainstream networks stopped broadcasting political debates",
+      "Newsletters offer cheaper subscription fees than cable",
+      "They only care about local sports updates",
+      "They want detailed reporting that cites transparent sources"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "Social media creates an unhealthy echo chamber",
+     "es": "Las redes sociales crean una cámara de eco poco saludable"
+    },
+    {
+     "type": "speak",
+     "en": "The newspaper offered completely unbiased coverage of the election.",
+     "es": "El periódico ofreció una cobertura completamente imparcial de las elecciones."
+    },
+    {
+     "type": "listen",
+     "en": "Sensationalism in modern journalism distracts people from real problems.",
+     "options_es": [
+      "Las noticias falsas son creadas intencionalmente por agencias de publicidad.",
+      "El análisis profundo ayuda a resolver los problemas de la comunidad.",
+      "Los periodistas independientes investigan los problemas más graves.",
+      "El amarillismo en el periodismo moderno distrae a la gente de los problemas reales."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Always check whether the author consulted a credible ___ before drawing conclusions.",
+     "es": "Siempre revisa si el autor consultó una fuente creíble antes de sacar conclusiones.",
+     "options": [
+      "source",
+      "sensationalism",
+      "clickbait",
+      "hoax"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Did you see that post claiming Shakira bought an entire island in Cartagena?"
+      },
+      {
+       "who": "Camila",
+       "en": "Honestly, it sounds like complete fake news to get views."
+      }
+     ],
+     "you_es": "Sí, deberíamos corroborar esa información antes de publicarla.",
+     "accepted": [
+      "Yes, we should fact-check that information before posting it.",
+      "Yes, we should fact-check that information before publishing it.",
+      "Yeah, we should fact-check that info before sharing it.",
+      "Yeah, we should fact-check that info before posting it.",
+      "Yes, we ought to fact-check that information before posting it.",
+      "Yes, we need to fact-check that information before reposting it.",
+      "Yes, we should corroborate that information before publishing it."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "A reliable reporter will never publish an unverified story.",
+     "es": "Un reportero confiable nunca publicará una historia no verificada."
+    },
+    {
+     "type": "dictation",
+     "en": "Many readers fall for misleading headlines on social media.",
+     "es": "Muchos lectores caen en titulares engañosos en redes sociales."
+    },
+    {
+     "type": "read",
+     "text": "Deepfake technology has introduced a terrifying dimension to media manipulation. Using sophisticated artificial intelligence algorithms, bad actors can now generate realistic video footage of celebrities or world leaders uttering statements they never actually made. A fabricated clip of a famous tech CEO announcing a non-existent cryptocurrency recently triggered chaos in global financial markets. Because our brains naturally trust visual proof, debunking these hyper-realistic hoaxes requires specialized forensic software and sharp investigative instincts. Media literacy experts advise internet users to look for subtle technical flaws, such as irregular blinking or mismatched audio synchronization, whenever a sensational clip emerges online. Furthermore, respectable media platforms are adopting digital watermarks to certify authentic recordings. Without rigorous standards and proactive fact-checking, public discourse risks descending into total skepticism where nobody believes anything anymore.",
+     "q": "What makes deepfake videos particularly dangerous for the general public?",
+     "options": [
+      "They are exclusively used to manipulate international stock exchanges",
+      "Governments have completely banned all verification apps",
+      "People naturally tend to trust photographic and video evidence",
+      "They cannot be detected even with advanced forensic tools"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Los medios tradicionales le dieron una cobertura amplia al partido.",
+     "accepted": [
+      "Traditional media gave broad coverage to the match.",
+      "Traditional media gave extensive coverage to the match.",
+      "The traditional media provided broad coverage of the game.",
+      "Traditional outlets gave extensive coverage to the match.",
+      "The traditional media gave extensive coverage to the match.",
+      "Traditional media gave wide coverage to the match.",
+      "Traditional media provided extensive coverage of the match."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-x-pronunciacion-acento-en-palabras-y-oraci",
+   "stage": 2,
+   "title": "Pronunciación: acento en palabras y oraciones",
+   "tip_es": "En inglés B2, el acento cambia significados. Primero están los 'heterónimos': sustantivos acentuados en la primera sílaba y verbos en la segunda (ej. 'a RECord' = un disco / 'to reCORD' = grabar; 'an INcrease' = un aumento / 'to inCREASE' = aumentar). Segundo, el 'sentence stress': enfatizar una palabra distinta cambia la intención. 'I didn't say he stole it' enfatiza quién habló, mientras que 'I didn't say HE stole it' insinúa que fue otro. Las palabras con carga de contenido (verbos, sustantivos) llevan fuerza; las funcionales se reducen.",
+   "vocab": [
+    {
+     "en": "syllable stress",
+     "es": "acento silábico"
+    },
+    {
+     "en": "sentence stress",
+     "es": "acento oracional"
+    },
+    {
+     "en": "pitch",
+     "es": "tono de voz"
+    },
+    {
+     "en": "intonation",
+     "es": "entonación"
+    },
+    {
+     "en": "emphasis",
+     "es": "énfasis"
+    },
+    {
+     "en": "rhythm",
+     "es": "ritmo"
+    },
+    {
+     "en": "content words",
+     "es": "palabras de contenido"
+    },
+    {
+     "en": "weak forms",
+     "es": "formas débiles o reducidas"
+    },
+    {
+     "en": "clarify",
+     "es": "aclarar"
+    },
+    {
+     "en": "misinterpret",
+     "es": "malinterpretar"
+    },
+    {
+     "en": "convey",
+     "es": "transmitir o expresar"
+    },
+    {
+     "en": "nuance",
+     "es": "matiz"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de estas opciones describe la regla típica para sustantivos y verbos de dos sílabas como 'suspect' o 'record'?",
+     "options": [
+      "El acento nunca altera la categoría gramatical",
+      "Ambos llevan siempre el acento en la última sílaba",
+      "Los verbos siempre se acentúan en la primera sílaba",
+      "Sustantivos llevan el acento al inicio; verbos en la segunda sílaba"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Changing the syllable ___ completely alters the word from a noun to a verb.",
+     "es": "Cambiar el acento silábico altera por completo la palabra de sustantivo a verbo.",
+     "options": [
+      "stress",
+      "nuance",
+      "pitch",
+      "rhythm"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "They plan to record a new album tonight.",
+     "es": "Ellos planean grabar un nuevo álbum esta noche."
+    },
+    {
+     "type": "dictation",
+     "en": "Sentence stress clarifies your true intention.",
+     "es": "El acento oracional aclara tu verdadera intención."
+    },
+    {
+     "type": "translate",
+     "es": "La entonación puede transmitir un matiz totalmente distinto.",
+     "accepted": [
+      "Intonation can convey a totally different nuance.",
+      "Intonation can convey a completely different nuance.",
+      "Intonation can express a totally different nuance.",
+      "Intonation can express a completely different nuance.",
+      "Intonation may convey a totally different nuance.",
+      "Intonation may convey a completely different nuance."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Native speakers reduce auxiliary verbs to their ___ forms in casual speech.",
+     "es": "Los hablantes nativos reducen los verbos auxiliares a sus formas débiles en el habla casual.",
+     "options": [
+      "content",
+      "weak",
+      "pitch",
+      "vocal"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "The suspect refused to answer any questions.",
+     "es": "El sospechoso se negó a responder cualquier pregunta."
+    },
+    {
+     "type": "listen",
+     "en": "We need to address this serious conflict immediately.",
+     "options_es": [
+      "Podríamos ignorar este leve desacuerdo luego.",
+      "Ellos resolvieron el conflicto sin ninguna prisa.",
+      "Debemos provocar un conflicto serio ahora mismo.",
+      "Necesitamos abordar este grave conflicto de inmediato."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "shifting the stress creates a fresh meaning",
+     "es": "cambiar el acento crea un significado nuevo"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Teacher",
+       "en": "Did you say Carlos bought the tickets?"
+      }
+     ],
+     "you_es": "No, dije que Mariana compró las boletas.",
+     "accepted": [
+      "No, I said Mariana bought the tickets.",
+      "No, I said that Mariana bought the tickets.",
+      "No, I mentioned Mariana bought the tickets.",
+      "No, I mentioned that Mariana bought the tickets."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Her pitch rose sharply at the end of the question.",
+     "es": "Su tono de voz subió bruscamente al final de la pregunta."
+    },
+    {
+     "type": "speak",
+     "en": "I did not blame him for that unexpected mistake.",
+     "es": "Yo no lo culpé a él por ese error inesperado."
+    },
+    {
+     "type": "read",
+     "text": "In natural English, rhythm plays a pivotal role in communication. While Spanish is syllable-timed, English is stress-timed. This means that stressed syllables occur at roughly equal intervals, regardless of how many unstressed syllables lie between them. Because of this dynamic, function words such as prepositions, pronouns, and auxiliary verbs are routinely compressed into weak forms. For instance, the preposition 'to' is rarely pronounced with an open vowel unless it appears in isolation or requires special emphasis. If Colombian learners pronounce every single syllable with identical force and duration, their speech sounds mechanical. More importantly, listeners may misinterpret where the key information lies. Shifting prominence onto unexpected words alters the entire pragmatic intent. When you master English rhythm, you not only speak more fluidly, but you also convey nuanced feelings, irony, and subtle contrasts without having to reconstruct full sentences.",
+     "q": "What makes English a stress-timed language compared to Spanish?",
+     "options": [
+      "Stressed syllables occur at roughly regular intervals.",
+      "Every syllable receives identical duration and energy.",
+      "Spanish compresses prepositions more than English does.",
+      "Function words are always pronounced with heavy emphasis."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Si alguien dice 'I never said SHE stole the money' poniendo el mayor énfasis en 'SHE', ¿qué está insinuando?",
+     "options": [
+      "Que la plata nunca estuvo realmente perdida.",
+      "Que nadie robó absolutamente nada de dinero.",
+      "Que otra persona robó el dinero, no ella.",
+      "Que él jamás pronunció ninguna palabra al respecto."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Many two-syllable words in English function as both nouns and verbs, a linguistic phenomenon known as initial-stress derivation. As a general rule, nouns place the primary emphasis on the first syllable, whereas verbs shift it to the second syllable. Consider the word 'progress'. When discussing technological innovation, we admire immense 'PRO-gress'. However, when software developers work on fixing complex bugs, we say their projects 'pro-GRESS' over several sprints. Similar patterns apply to common terms like 'contest', 'import', 'object', and 'present'. Placing stress incorrectly might not completely destroy comprehension, but it forces the listener to pause and mentally recalibrate the sentence. Advanced learners should consciously drill these contrasting pairs, observing how vowel quality often shifts from a crisp sound in the stressed position to a neutral schwa when the syllable loses prominence.",
+     "q": "According to the passage, how does stress differ between noun and verb pairs like 'progress'?",
+     "options": [
+      "Nouns emphasize the first syllable, while verbs emphasize the second.",
+      "Both forms receive identical emphasis on the final syllable.",
+      "Verbs emphasize the first syllable, while nouns emphasize the second.",
+      "Neither form changes vowel quality or pitch when spoken."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Intonation contours provide listeners with crucial clues about the speaker's emotional state, attitude, and communicative purpose. A falling tone at the end of an utterance typically indicates finality, certainty, or the completion of a statement. Conversely, a rising contour frequently signals an open-ended question, uncertainty, or an invitation for the listener to add input. In professional contexts, mastering these musical contours prevents awkward misunderstandings. For example, making a statement with a high rising tone can unintentionally make you sound hesitant or doubtful about your own expertise. In contrast, using a controlled fall-rise intonation signals polite disagreement or constructive reservation without appearing aggressive. By aligning your vocal pitch with your semantic message, you project genuine authority and avoid leaving room for listeners to misinterpret your stance during high-stakes negotiations.",
+     "q": "Why could using an unintentional rising tone at the end of a statement be problematic in professional settings?",
+     "options": [
+      "It forces the other party to remain silent.",
+      "It always makes the speaker appear overly aggressive.",
+      "It might convey hesitation or a lack of confidence.",
+      "It indicates that the conversation has fully ended."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "B2-x-emprender-tu-idea-de-negocio",
+   "stage": 2,
+   "title": "Emprender: tu idea de negocio",
+   "tip_es": "¡Quiubo! Al hablar de emprendimiento en nivel B2, usamos verbos frasales y colocaciones financieras clave. Un error común es usar 'invert' para todo; en startups decimos 'pitch an idea' (presentar una idea) y 'raise capital' (conseguir inversión). Además, para hablar de viabilidad usamos 'break even' (llegar al punto de equilibrio). Ejemplos: We pitched our project to investors → Le presentamos nuestro proyecto a inversionistas. They need to raise capital → Necesitan levantar capital. We hope to break even next year → Esperamos llegar al punto de equilibrio el próximo año.",
+   "vocab": [
+    {
+     "en": "pitch",
+     "es": "presentar una propuesta de negocio"
+    },
+    {
+     "en": "raise capital",
+     "es": "levantar capital o conseguir inversión"
+    },
+    {
+     "en": "angel investor",
+     "es": "inversionista ángel"
+    },
+    {
+     "en": "break even",
+     "es": "llegar al punto de equilibrio"
+    },
+    {
+     "en": "cash flow",
+     "es": "flujo de caja"
+    },
+    {
+     "en": "scale up",
+     "es": "hacer crecer o escalar el negocio"
+    },
+    {
+     "en": "target audience",
+     "es": "público objetivo"
+    },
+    {
+     "en": "venture capital",
+     "es": "capital de riesgo"
+    },
+    {
+     "en": "bootstrapping",
+     "es": "emprender con recursos propios"
+    },
+    {
+     "en": "market share",
+     "es": "cuota de mercado"
+    },
+    {
+     "en": "revenue stream",
+     "es": "fuente de ingresos"
+    },
+    {
+     "en": "unique selling proposition",
+     "es": "propuesta única de valor"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuál término describe financiar una empresa usando únicamente tus propios ahorros?",
+     "options": [
+      "target audience",
+      "venture capital",
+      "bootstrapping",
+      "cash flow"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Starting a tech business in Medellín has become increasingly appealing for young founders. Rather than relying on bank loans, many developers choose bootstrapping during the early stages. They build a minimum viable product, test it with local users, and refine their unique selling proposition before approaching any angel investor. Maintaining a healthy cash flow is usually their biggest hurdle. In the food delivery and fintech sectors, acquiring customers can drain resources rapidly. However, once a startup proves that its business model can break even, finding venture capital to scale up across Latin America becomes significantly easier. Local success stories have motivated thousands of engineers to take the plunge and pitch their ideas to international accelerators.",
+     "q": "According to the passage, what is usually the main difficulty for early-stage founders?",
+     "options": [
+      "Finding local software developers",
+      "Moving their headquarters to the US",
+      "Maintaining a healthy cash flow",
+      "Registering legal patents in Colombia"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "We need to identify our ___ before spending money on digital ads.",
+     "es": "Necesitamos identificar nuestro público objetivo antes de gastar plata en anuncios digitales.",
+     "options": [
+      "market share",
+      "target audience",
+      "angel investor",
+      "revenue stream"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Nosotros planeamos levantar capital el próximo mes.",
+     "accepted": [
+      "We plan to raise capital next month.",
+      "We plan on raising capital next month.",
+      "We are planning to raise capital next month.",
+      "We're planning to raise capital next month.",
+      "We plan to secure capital next month."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Our unique selling proposition sets us apart from local competitors.",
+     "es": "Nuestra propuesta única de valor nos diferencia de los competidores locales."
+    },
+    {
+     "type": "listen",
+     "en": "The startup took three years to break even.",
+     "options_es": [
+      "La empresa emergente quebró después de tres años.",
+      "La empresa emergente cambió de socios a los tres años.",
+      "La empresa emergente tardó tres años en llegar al punto de equilibrio.",
+      "La empresa emergente vendió sus acciones hace tres años."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "They managed to scale up very quickly.",
+     "es": "Ellos lograron hacer crecer el negocio muy rápidamente."
+    },
+    {
+     "type": "dictation",
+     "en": "Cash flow is vital for any small enterprise.",
+     "es": "El flujo de caja es vital para cualquier pequeña empresa."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Subscription plans will be our primary ___ this year.",
+     "es": "Los planes de suscripción serán nuestra principal fuente de ingresos este año.",
+     "options": [
+      "bootstrapping",
+      "target audience",
+      "revenue stream",
+      "angel investor"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "He prepared a five-minute pitch for the angel investor.",
+     "es": "Él preparó una presentación de cinco minutos para el inversionista ángel."
+    },
+    {
+     "type": "read",
+     "text": "When Camilo founded his specialty coffee subscription in Bogotá, competition seemed overwhelming. Large supermarket brands held almost eighty percent of the market share, leaving little room for newcomers. Instead of fighting on price, Camilo defined a sharp unique selling proposition: delivering freshly roasted beans directly from small farms in Huila within forty-eight hours of roasting. By communicating this story clearly, he attracted a loyal target audience among young remote workers. Although the venture operated under strict bootstrapping for six months, the steady revenue stream from monthly subscribers protected their cash flow. Now, several venture capital funds are interested in backing his expansion into Mexico.",
+     "q": "Why was Camilo's coffee business able to compete against established supermarket brands?",
+     "options": [
+      "He sold his coffee at a much cheaper price than supermarkets.",
+      "He defined a distinctive proposition focused on freshness and direct sourcing.",
+      "He received massive funding from foreign venture capital immediately.",
+      "He bought out eighty percent of the local supermarket chains."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Socio",
+       "en": "The accelerator rejected our pitch because our financial projection looks unrealistic."
+      }
+     ],
+     "you_es": "Dile que necesitan demostrar cuándo van a llegar al punto de equilibrio.",
+     "accepted": [
+      "We need to show when we will break even.",
+      "We need to show when we'll break even.",
+      "We need to demonstrate when we will break even.",
+      "We need to demonstrate when we'll break even.",
+      "We have to show when we are going to break even.",
+      "We have to show when we're going to break even.",
+      "We must demonstrate when we will break even.",
+      "We need to prove when we will break even."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "We secured funds from an angel investor.",
+     "es": "Conseguimos fondos de un inversionista ángel."
+    },
+    {
+     "type": "speak",
+     "en": "Securing venture capital will allow us to scale up our operations.",
+     "es": "Conseguir capital de riesgo nos permitirá hacer crecer nuestras operaciones."
+    },
+    {
+     "type": "read",
+     "text": "Many aspiring founders mistakenly believe that a brilliant software idea is enough to guarantee funding. In reality, investors evaluate execution capability far more than abstract concepts. A common blunder during a pitch is focusing entirely on technical architecture while ignoring the target audience and customer acquisition costs. Furthermore, venture capital partners want clear evidence that a startup can gain meaningful market share in a crowded ecosystem. Demonstrating multiple revenue streams and a viable roadmap to break even proves that the founding team understands business fundamentals. Without these metrics, even the most innovative mobile app will struggle to survive beyond its seed round.",
+     "q": "What do investors prioritize when listening to a business presentation?",
+     "options": [
+      "Execution capability and a clear understanding of market metrics.",
+      "Guarantees that the startup will avoid any external funding.",
+      "The personal background of founders outside of business topics.",
+      "Complex technical details rather than financial feasibility."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase expresa que una empresa aumentó su porcentaje de ventas totales en la industria?",
+     "options": [
+      "The company rejected the angel investor.",
+      "The company lost its revenue stream.",
+      "The company expanded its market share.",
+      "The company stopped its bootstrapping."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "B2-x-repaso-general-b2-entrevista-de-trabajo",
+   "stage": 2,
+   "title": "Repaso general B2: entrevista de trabajo completa",
+   "tip_es": "¡Llegaste a la cima de B2, parcero! En una entrevista laboral en inglés no solo respondes preguntas: vendes tu perfil usando el método STAR (Situation, Task, Action, Result). Para sonar profesional y fluido, usa verbos de acción y estructuras avanzadas como el condicional mixto o conectores de propósito. Evita respuestas secas de 'yes/no'. Por ejemplo: 'I pride myself on my adaptability' → 'Me enorgullezco de mi adaptabilidad'; 'I spearheaded that project' → 'Lideré ese proyecto'; 'What sets me apart is my work ethic' → 'Lo que me distingue es mi ética laboral'.",
+   "vocab": [
+    {
+     "en": "spearhead",
+     "es": "liderar o encabezar un proyecto"
+    },
+    {
+     "en": "track record",
+     "es": "historial o trayectoria profesional"
+    },
+    {
+     "en": "fast-paced",
+     "es": "dinámico o de ritmo acelerado"
+    },
+    {
+     "en": "set apart",
+     "es": "distinguir o diferenciar"
+    },
+    {
+     "en": "core competence",
+     "es": "competencia clave o habilidad principal"
+    },
+    {
+     "en": "thrive",
+     "es": "prosperar o desempeñarse muy bien"
+    },
+    {
+     "en": "hands-on",
+     "es": "práctico o directo"
+    },
+    {
+     "en": "liaise",
+     "es": "coordinar o servir de enlace"
+    },
+    {
+     "en": "adaptability",
+     "es": "adaptabilidad"
+    },
+    {
+     "en": "probationary period",
+     "es": "período de prueba"
+    },
+    {
+     "en": "perks",
+     "es": "beneficios laborales adicionales"
+    },
+    {
+     "en": "work ethic",
+     "es": "ética laboral"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Interviewer: Welcome, Carlos. To start off, could you walk me through your background and explain why you applied for this senior developer position? Candidate: Certainly. Over the past five years in Medellín's tech hub, I have spearheaded cross-functional teams building scalable fintech platforms. My proven track record shows that I thrive in fast-paced environments where innovation is crucial. What sets me apart from other candidates is my hands-on approach to problem-solving. For instance, when our payment gateway faced latency issues during Black Friday, I liaised directly with international infrastructure providers to refactor our pipeline within hours. That intervention boosted system reliability by forty percent. Beyond technical competence, my strong work ethic drives me to mentor junior engineers continuously. I am eager to bring this blend of technical leadership and strategic vision to your company, particularly as you expand operations into Latin America.",
+     "q": "What distinguishes Carlos from other applicants according to his answer?",
+     "options": [
+      "His experience managing traditional banks in Bogotá",
+      "His desire to work completely alone on projects",
+      "His hands-on approach to solving critical issues",
+      "His preference for slow and predictable tasks"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase usarías para destacar tu capacidad de florecer en un entorno de trabajo exigente?",
+     "options": [
+      "I avoid fast-paced teams because they are stressful.",
+      "I am looking for an easy track record without goals.",
+      "I thrive under pressure in fast-paced environments.",
+      "I prefer to ignore high standards whenever possible."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "My proven track record demonstrates my strong work ethic.",
+     "es": "Mi trayectoria comprobada demuestra mi sólida ética laboral."
+    },
+    {
+     "type": "fill",
+     "en_blank": "What truly ___ me apart from other applicants is my strategic vision.",
+     "es": "Lo que realmente me distingue de otros aspirantes es mi visión estratégica.",
+     "options": [
+      "sets",
+      "brings",
+      "takes",
+      "leaves"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "Lideré la migración digital del equipo el año pasado.",
+     "accepted": [
+      "I spearheaded the team's digital migration last year.",
+      "I spearheaded the digital migration of the team last year.",
+      "I spearheaded our team's digital migration last year.",
+      "I led the team's digital migration last year.",
+      "I led the digital migration of the team last year."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "I liaised between the designers and the product managers.",
+     "es": "Coordiné entre los diseñadores y los gerentes de producto."
+    },
+    {
+     "type": "order",
+     "en": "I thrive in fast paced creative environments",
+     "es": "Me destaco en entornos creativos y dinámicos"
+    },
+    {
+     "type": "read",
+     "text": "Interviewer: Dealing with tight deadlines is a daily reality here. Can you describe a situation where things did not go as planned? Candidate: In my previous role at a logistics firm in Cali, we had to deploy client routing software right before peak holiday season. Two days prior to launch, our primary database failed stress tests. Instead of pointing fingers, I scheduled an emergency sync to reassess our core competence and prioritize essential features. I took a hands-on stance, writing automated rollback scripts while another developer optimized query performance. We renegotiated non-critical deliverables with stakeholders and deployed the revised version strictly on schedule without data loss. That experience reinforced my conviction that true leadership during unexpected crises requires emotional stability, transparent communication, and decisive action under stress. It also taught our team valuable lessons regarding comprehensive automated testing early in development.",
+     "q": "How did the candidate react when the database failed the stress test?",
+     "options": [
+      "He blamed the client and postponed the launch indefinitely.",
+      "He prioritized critical features and took hands-on action with his team.",
+      "He ignored the bug and launched the software anyway.",
+      "He resigned from the project before the holiday season started."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "I have extensive hands-on experience managing complex supply chains.",
+     "es": "Tengo amplia experiencia práctica gestionando cadenas de suministro complejas."
+    },
+    {
+     "type": "fill",
+     "en_blank": "During the three-month ___ period, employees receive continuous mentoring.",
+     "es": "Durante el período de prueba de tres meses, los empleados reciben asesoría continua.",
+     "options": [
+      "probationary",
+      "perk",
+      "conditional",
+      "temporary"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Recruiter",
+       "en": "Why should we hire you over the other candidates for this managerial position?"
+      }
+     ],
+     "you_es": "Mi adaptabilidad y mi trayectoria comprobada me distinguen de los demás.",
+     "accepted": [
+      "My adaptability and my proven track record set me apart from the rest.",
+      "My adaptability and proven track record set me apart from the rest.",
+      "My adaptability and track record set me apart from the rest.",
+      "My adaptability and my proven track record set me apart from the others.",
+      "My adaptability and proven track record set me apart from the others.",
+      "My adaptability and track record set me apart from the others.",
+      "My adaptability and my proven track record set me apart from everyone else.",
+      "My adaptability and proven track record set me apart from everyone else."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "The corporate perks include flexible hours and comprehensive health coverage.",
+     "options_es": [
+      "Los contratos temporales eliminan el seguro de salud y las vacaciones.",
+      "Las tareas de la empresa exigen viajar constantemente al extranjero.",
+      "Los castigos corporativos incluyen horas extra sin pago y menos descanso.",
+      "Los beneficios corporativos incluyen horarios flexibles y cobertura médica integral."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Interviewer: Towards the end of our conversation, do you have any questions for us regarding the position or company culture? Candidate: Yes, thank you for asking. I would love to know more about the metrics used to evaluate success during the initial probationary period. Furthermore, could you elaborate on how cross-functional departments liaise when developing flagship products? I read recently that your engineering branch has embraced remote setups across several South American capitals. Understanding how leadership sustains morale and seamless collaboration across distinct time zones is essential for me. Finally, what professional development perks are available for staff who want to refine their leadership competence? Interviewer: Those are remarkably thoughtful questions, Carlos. They show that you are looking at the bigger picture and planning for a sustainable, long-term impact within our organization.",
+     "q": "What topic does the candidate inquire about during his final questions?",
+     "options": [
+      "The exact salary of the CEO and internal disputes among executives",
+      "Evaluation criteria during the probationary period and remote team collaboration",
+      "Whether he can skip meetings and work without team communication",
+      "Free food options available in the cafeteria on weekends"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Adaptability is definitely my greatest strength when navigating organizational change.",
+     "es": "La adaptabilidad es definitivamente mi mayor fortaleza al navegar cambios organizacionales."
+    },
+    {
+     "type": "dictation",
+     "en": "Our core competence lies in providing tailored software solutions.",
+     "es": "Nuestra competencia clave radica en brindar soluciones de software personalizadas."
+    },
+    {
+     "type": "translate",
+     "es": "¿Cuáles son los principales beneficios adicionales que ofrece este puesto?",
+     "accepted": [
+      "What are the main perks that this position offers?",
+      "What are the main perks this position offers?",
+      "What are the primary perks that this position offers?",
+      "What are the primary perks this position offers?",
+      "What are the main perks offered by this position?",
+      "What are the primary perks offered by this position?",
+      "What are the main perks that this job offers?",
+      "What are the main perks this job offers?"
+     ]
     }
    ]
   }

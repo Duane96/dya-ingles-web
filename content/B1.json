@@ -194,6 +194,407 @@
    ]
   },
   {
+   "id": "B1-x-present-perfect-continuous-how-long-have",
+   "stage": 0,
+   "title": "Present perfect continuous: how long have you been...",
+   "tip_es": "Usamos el 'present perfect continuous' para hablar de acciones que empezaron en el pasado y aún continúan, o cuyos efectos se notan ahora mismo. Se forma con have/has been + verbo en -ing. La pregunta clave es 'How long have you been...?' (¿Cuánto tiempo llevas haciendo algo?). Por ejemplo: 'How long have you been playing?' → '¿Cuánto tiempo llevas jugando?'; 'I have been waiting all morning' → 'Llevo esperando toda la mañana'; 'She has been learning salsa' → 'Ella ha estado aprendiendo salsa'.",
+   "vocab": [
+    {
+     "en": "train",
+     "es": "entrenar"
+    },
+    {
+     "en": "stream",
+     "es": "transmitir en vivo"
+    },
+    {
+     "en": "practice",
+     "es": "practicar"
+    },
+    {
+     "en": "wait",
+     "es": "esperar"
+    },
+    {
+     "en": "rain",
+     "es": "llover"
+    },
+    {
+     "en": "cook",
+     "es": "cocinar"
+    },
+    {
+     "en": "bother",
+     "es": "molestar"
+    },
+    {
+     "en": "sweat",
+     "es": "sudar"
+    },
+    {
+     "en": "repair",
+     "es": "reparar"
+    },
+    {
+     "en": "exhausted",
+     "es": "agotado"
+    },
+    {
+     "en": "all day",
+     "es": "todo el día"
+    },
+    {
+     "en": "record",
+     "es": "grabar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo preguntas en inglés: '¿Cuánto tiempo llevas jugando este videojuego?'?",
+     "options": [
+      "How long have you been playing this video game?",
+      "How long are you playing this video game?",
+      "How long do you play this video game?",
+      "How long have you played this video game yesterday?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "She has been streaming on Twitch all morning.",
+     "options_es": [
+      "Ella quiere transmitir en Twitch todas las mañanas.",
+      "Ella va a transmitir en Twitch dentro de un momento.",
+      "Ella transmitió en Twitch ayer por la mañana.",
+      "Ella ha estado transmitiendo en Twitch toda la mañana."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "How long ___ you been training with the team?",
+     "es": "¿Cuánto tiempo has estado entrenando con el equipo?",
+     "options": [
+      "did",
+      "are",
+      "has",
+      "have"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Carlos is sweating because he has been ___ football.",
+     "es": "Carlos está sudando porque ha estado jugando fútbol.",
+     "options": [
+      "plays",
+      "playing",
+      "play",
+      "played"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "How long have you been waiting here?",
+     "es": "¿Cuánto tiempo llevas esperando aquí?"
+    },
+    {
+     "type": "order",
+     "en": "we have been cooking lunch all day",
+     "es": "Hemos estado cocinando el almuerzo todo el día."
+    },
+    {
+     "type": "dictation",
+     "en": "I have been recording music all afternoon.",
+     "es": "He estado grabando música toda la tarde."
+    },
+    {
+     "type": "translate",
+     "es": "¿Cuánto tiempo llevas viviendo en Medellín?",
+     "accepted": [
+      "How long have you been living in Medellin?",
+      "How long have you been living in Medellín?",
+      "How long have you lived in Medellin?",
+      "How long have you lived in Medellín?"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "Elige la opción que complete correctamente: 'My sister is exhausted because she ___ studying.'",
+     "options": [
+      "is been",
+      "has been",
+      "was been",
+      "have been"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "He has been repairing his motorcycle this morning.",
+     "es": "Él ha estado reparando su moto esta mañana."
+    },
+    {
+     "type": "dictation",
+     "en": "It has been raining in Bogota all afternoon.",
+     "es": "Ha estado lloviendo en Bogotá toda la tarde."
+    },
+    {
+     "type": "order",
+     "en": "how long has she been practicing guitar",
+     "es": "¿Cuánto tiempo lleva ella practicando guitarra?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "You look super tired, man. What happened?"
+      }
+     ],
+     "you_es": "He estado entrenando en el gimnasio toda la mañana.",
+     "accepted": [
+      "I have been training at the gym all morning.",
+      "I've been training at the gym all morning.",
+      "I have been working out at the gym all morning.",
+      "I've been working out at the gym all morning.",
+      "I have been training in the gym all morning.",
+      "I've been training in the gym all morning."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "How long has your brother been learning French?",
+     "options_es": [
+      "¿Tu hermano sabe hablar francés fluido?",
+      "¿Cuánto tiempo lleva tu hermano aprendiendo francés?",
+      "¿Por qué tu hermano está aprendiendo francés?",
+      "¿Cuándo empezó tu hermano a estudiar francés?"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "They have been talking about the concert all day.",
+     "es": "Ellos han estado hablando del concierto todo el día."
+    },
+    {
+     "type": "read",
+     "text": "David is a popular gamer from Cali who creates digital content. Today, his eyes are very red and he looks exhausted. His followers are asking in the chat why he seems so tired. David explains that he has been streaming a famous battle royale game for ten hours without a break. He has also been testing new graphic cards and updating his computer components. Even though he loves his job, his back hurts and his room is warm. He really needs to take a shower and sleep.",
+     "q": "Why does David look so tired?",
+     "options": [
+      "He has been studying for university exams.",
+      "He has been walking outside under the sun.",
+      "He has been streaming video games for ten hours.",
+      "He has been repairing computers at a local shop."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "B1-x-gerundios-e-infinitivos-enjoy-doing-want",
+   "stage": 0,
+   "title": "Gerundios e infinitivos: enjoy doing, want to do",
+   "tip_es": "En inglés, cuando conectas dos verbos, el segundo puede ir en gerundio (-ing) o en infinitivo con 'to', dependiendo del primer verbo. Verbos como 'enjoy', 'mind', 'avoid' o 'suggest' siempre van seguidos de gerundio: 'I enjoy travelling' → 'Disfruto viajar'. En cambio, verbos como 'want', 'decide', 'hope' o 'need' exigen infinitivo con 'to': 'I want to travel' → 'Quiero viajar'. No te dejes confundir por el español, donde casi siempre usamos infinitivos directos. Recuerda: memorizar qué verbo pide qué terminación es clave para sonar fluido y natural.",
+   "vocab": [
+    {
+     "en": "enjoy",
+     "es": "disfrutar"
+    },
+    {
+     "en": "avoid",
+     "es": "evitar"
+    },
+    {
+     "en": "suggest",
+     "es": "sugerir"
+    },
+    {
+     "en": "mind",
+     "es": "importar o molestar"
+    },
+    {
+     "en": "decide",
+     "es": "decidir"
+    },
+    {
+     "en": "refuse",
+     "es": "negarse o rechazar"
+    },
+    {
+     "en": "hope",
+     "es": "esperar o tener la esperanza"
+    },
+    {
+     "en": "manage",
+     "es": "lograr o alcanzar a"
+    },
+    {
+     "en": "spend time",
+     "es": "pasar tiempo"
+    },
+    {
+     "en": "keep",
+     "es": "seguir o continuar"
+    },
+    {
+     "en": "choose",
+     "es": "elegir"
+    },
+    {
+     "en": "seem",
+     "es": "parecer"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "She enjoys listening to salsa on weekends.",
+     "options_es": [
+      "Ella disfruta escuchar salsa los fines de semana.",
+      "Ella prefiere tocar salsa con sus amigos.",
+      "Ella decidió comprar discos de salsa el fin de semana.",
+      "A ella le gusta bailar salsa en las fiestas."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción completa correctamente la frase: 'We decided ___ to Santa Marta'?",
+     "options": [
+      "going",
+      "to going",
+      "to go",
+      "go"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Do you mind ___ the window, please?",
+     "es": "¿Te molesta cerrar la ventana, por favor?",
+     "options": [
+      "close",
+      "closing",
+      "closed",
+      "to close"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Carlos managed ___ tickets for the final match.",
+     "es": "Carlos logró conseguir boletas para el partido final.",
+     "options": [
+      "to get",
+      "get",
+      "getting",
+      "got"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "I avoid eating fast food at night",
+     "es": "Evito comer comida rápida por la noche"
+    },
+    {
+     "type": "speak",
+     "en": "We hope to visit Medellín in December.",
+     "es": "Esperamos visitar Medellín en diciembre."
+    },
+    {
+     "type": "speak",
+     "en": "They keep talking during the movie.",
+     "es": "Ellos siguen hablando durante la película."
+    },
+    {
+     "type": "speak",
+     "en": "Do you enjoy playing video games?",
+     "es": "¿Disfrutas jugar videojuegos?"
+    },
+    {
+     "type": "dictation",
+     "en": "He refused to sign the contract.",
+     "es": "Él se negó a firmar el contrato."
+    },
+    {
+     "type": "dictation",
+     "en": "I spend time watching soccer highlights.",
+     "es": "Paso tiempo viendo resúmenes de fútbol."
+    },
+    {
+     "type": "translate",
+     "es": "Quiero comprar un celular nuevo.",
+     "accepted": [
+      "I want to buy a new phone.",
+      "I want to buy a new cellphone.",
+      "I want to buy a new mobile phone.",
+      "I want to buy a new cell phone."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Ella sugirió salir a comer esta tarde.",
+     "accepted": [
+      "She suggested going out to eat this afternoon.",
+      "She suggested eating out this afternoon.",
+      "She suggested going to eat this afternoon.",
+      "She suggested going out to have lunch this afternoon."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "They choose to take online courses now",
+     "es": "Ellos eligen tomar cursos virtuales ahora"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "What do you want to do after work?"
+      }
+     ],
+     "you_es": "Espero descansar y ver una serie.",
+     "accepted": [
+      "I hope to rest and watch a series.",
+      "I hope to relax and watch a series.",
+      "I hope to rest and watch a show.",
+      "I hope to relax and watch a show.",
+      "I hope to rest and to watch a series.",
+      "I hope to relax and to watch a series."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué verbo requiere un gerundio (-ing) después?",
+     "options": [
+      "avoid",
+      "manage",
+      "hope",
+      "refuse"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Many people enjoy traveling across Colombia because the landscapes are stunning. When tourists visit the coffee region, they usually choose to stay in traditional farms. Local guides suggest taking long walks through the valleys early in the morning to see colorful birds. However, some visitors avoid walking during heavy midday heat. Most travelers manage to taste the best coffee in the world and want to learn about the entire harvesting process. They also seem to love the friendly hospitality of the local farmers, so they often decide to return every year.",
+     "q": "What do local guides suggest doing in the coffee region?",
+     "options": [
+      "Staying in big city hotels",
+      "Avoiding the morning heat completely",
+      "Taking long walks early in the morning",
+      "Buying coffee machines in town"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
    "id": "B1-2",
    "stage": 0,
    "title": "Primer y segundo condicional",
@@ -385,6 +786,418 @@
    ]
   },
   {
+   "id": "B1-x-dinero-bancos-ahorro-y-compras-en-linea",
+   "stage": 0,
+   "title": "Dinero: bancos, ahorro y compras en línea",
+   "tip_es": "En inglés para hablar de dinero usamos verbos muy puntuales. 'Borrow' es pedir prestado ('Can I borrow ten dollars?' → ¿Me prestas diez dólares?), mientras que 'lend' es prestar ('I can lend you cash' → Te puedo prestar efectivo). Para transacciones bancarias usamos 'transfer' (transferir) y 'withdraw' (retirar del cajero o ATM). Al pagar en línea, fíjate en términos como 'fee' (comisión o tarifa), 'discount code' (código de descuento) y 'refund' (reembolso si devuelves un producto).",
+   "vocab": [
+    {
+     "en": "bank account",
+     "es": "cuenta bancaria"
+    },
+    {
+     "en": "savings",
+     "es": "ahorros"
+    },
+    {
+     "en": "borrow",
+     "es": "pedir prestado"
+    },
+    {
+     "en": "lend",
+     "es": "prestar"
+    },
+    {
+     "en": "withdraw",
+     "es": "retirar dinero"
+    },
+    {
+     "en": "transfer",
+     "es": "transferir dinero"
+    },
+    {
+     "en": "ATM / cash machine",
+     "es": "cajero automático"
+    },
+    {
+     "en": "fee",
+     "es": "comisión o tarifa"
+    },
+    {
+     "en": "discount code",
+     "es": "código de descuento"
+    },
+    {
+     "en": "refund",
+     "es": "reembolso"
+    },
+    {
+     "en": "credit card",
+     "es": "tarjeta de crédito"
+    },
+    {
+     "en": "receipt",
+     "es": "recibo o comprobante"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "I need to check my bank account before buying tickets.",
+     "options_es": [
+      "Necesito revisar mi cuenta bancaria antes de comprar las boletas.",
+      "Voy a cancelar mi tarjeta antes del concierto.",
+      "Debo abrir una cuenta bancaria para vender las boletas.",
+      "Tengo que pedir un préstamo para comprar entradas."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices: «¿Me puedes prestar veinte dólares para el almuerzo?»?",
+     "options": [
+      "Can you borrow me twenty dollars for lunch?",
+      "Can you lend me twenty dollars for lunch?",
+      "Can you withdraw twenty dollars for lunch?",
+      "Can you refund me twenty dollars for lunch?"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "There is an extra ___ for international transfers.",
+     "es": "Hay una comisión adicional para transferencias internacionales.",
+     "options": [
+      "receipt",
+      "discount",
+      "fee",
+      "savings"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Did you remember to enter the ___ code at checkout?",
+     "es": "¿Te acordaste de ingresar el código de descuento al pagar?",
+     "options": [
+      "discount",
+      "borrow",
+      "account",
+      "receipt"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "you can withdraw cash from the nearest ATM",
+     "es": "puedes retirar efectivo del cajero automático más cercano"
+    },
+    {
+     "type": "speak",
+     "en": "I want to put some money into my savings.",
+     "es": "Quiero meter algo de plata a mis ahorros."
+    },
+    {
+     "type": "dictation",
+     "en": "The store sent my refund this morning.",
+     "es": "La tienda envió mi reembolso esta mañana."
+    },
+    {
+     "type": "choose",
+     "q_es": "Si compras unos tenis por internet y vienen rotos, ¿qué pides?",
+     "options": [
+      "A loan",
+      "A fee",
+      "A savings",
+      "A refund"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "she transferred the money to my debit card",
+     "es": "ella transfirió la plata a mi tarjeta de débito"
+    },
+    {
+     "type": "speak",
+     "en": "Always keep your receipt after shopping online.",
+     "es": "Siempre guarda tu recibo después de comprar en línea."
+    },
+    {
+     "type": "dictation",
+     "en": "Can I borrow your credit card for a second?",
+     "es": "¿Puedo pedir prestada tu tarjeta de crédito un segundo?"
+    },
+    {
+     "type": "speak",
+     "en": "Is there an ATM near this coffee shop?",
+     "es": "¿Hay un cajero automático cerca de esta cafetería?"
+    },
+    {
+     "type": "translate",
+     "es": "Voy a transferir el dinero a tu cuenta.",
+     "accepted": [
+      "I am going to transfer the money to your account.",
+      "I'm going to transfer the money to your account.",
+      "I will transfer the money to your account.",
+      "I'll transfer the money to your account.",
+      "I am going to transfer the cash to your account.",
+      "I'm going to transfer the cash to your account."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Hey mate, I forgot my wallet at home and I need lunch."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "No worries, I have cash with me."
+      }
+     ],
+     "you_es": "Dile: «Te puedo prestar algo de dinero hoy».",
+     "accepted": [
+      "I can lend you some money today.",
+      "I can lend you money today.",
+      "I can lend you a bit of money today.",
+      "I'll lend you some money today.",
+      "I will lend you some money today."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Many people in Colombia now use digital platforms to send money quickly. Instead of waiting in long lines at the branch or looking for an ATM to withdraw cash, users can transfer funds using just a mobile phone number. Online shopping has also grown rapidly. Shoppers search for discount codes during big sales like Black Friday to save money. However, cybersecurity experts advise everyone to check bank accounts frequently and never share passwords. If an unauthorized fee appears on your monthly statement, you should contact customer service immediately to request a full refund.",
+     "q": "Why do shoppers look for discount codes during big online sales?",
+     "options": [
+      "To cancel their digital bank accounts.",
+      "To withdraw cash faster at the bank.",
+      "To save money on their purchases.",
+      "To pay an extra fee to the platform."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "Selecciona la opción correcta: «Ella no me quiere prestar su computador portátil».",
+     "options": [
+      "She does not want to fee me her laptop.",
+      "She does not want to withdraw me her laptop.",
+      "She does not want to borrow me her laptop.",
+      "She does not want to lend me her laptop."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B1-x-adjetivos-con-preposicion-good-at-afraid",
+   "stage": 0,
+   "title": "Adjetivos con preposición: good at, afraid of",
+   "tip_es": "En inglés, muchos adjetivos van acompañados de una preposición específica que no siempre coincide con el español. Por ejemplo, decimos 'good at' (bueno para/en) y nunca 'good in'. Con los sentimientos pasa igual: 'afraid of' (temeroso de / tener miedo a) y 'interested in' (interesado en). Ojo a esta regla de oro: si después de la preposición usas un verbo, este SIEMPRE debe terminar en -ing. Ejemplos: 'I am good at gaming' → 'Soy bueno para los videojuegos'; 'She is afraid of flying' → 'Ella le tiene miedo a volar'.",
+   "vocab": [
+    {
+     "en": "good at",
+     "es": "bueno para"
+    },
+    {
+     "en": "bad at",
+     "es": "malo para"
+    },
+    {
+     "en": "afraid of",
+     "es": "tener miedo de / a"
+    },
+    {
+     "en": "scared of",
+     "es": "asustado de"
+    },
+    {
+     "en": "interested in",
+     "es": "interesado en"
+    },
+    {
+     "en": "bored with",
+     "es": "aburrido de"
+    },
+    {
+     "en": "tired of",
+     "es": "cansado de"
+    },
+    {
+     "en": "excited about",
+     "es": "emocionado por"
+    },
+    {
+     "en": "worried about",
+     "es": "preocupado por"
+    },
+    {
+     "en": "famous for",
+     "es": "famoso por"
+    },
+    {
+     "en": "proud of",
+     "es": "orgulloso de"
+    },
+    {
+     "en": "keen on",
+     "es": "aficionado a / entusiasmar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "My brother is really good at playing video games.",
+     "options_es": [
+      "Mi hermano tiene miedo de los videojuegos.",
+      "Mi hermano es malo para los videojuegos.",
+      "Mi hermano es muy bueno jugando videojuegos.",
+      "Mi hermano está aburrido de jugar videojuegos."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices: 'Estoy cansado de escuchar la misma canción'?",
+     "options": [
+      "I am tired with hear the same song.",
+      "I am afraid of listening to the same song.",
+      "I am tired for listen to the same song.",
+      "I am tired of listening to the same song."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She is very proud ___ her little sister.",
+     "es": "Ella está muy orgullosa de su hermana menor.",
+     "options": [
+      "for",
+      "about",
+      "with",
+      "of"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "he is really excited about the concert",
+     "es": "Él está muy emocionado por el concierto."
+    },
+    {
+     "type": "speak",
+     "en": "I am terrible at public speaking.",
+     "es": "Soy pésimo para hablar en público."
+    },
+    {
+     "type": "dictation",
+     "en": "She is afraid of spiders.",
+     "es": "Ella le tiene miedo a las arañas."
+    },
+    {
+     "type": "choose",
+     "q_es": "Completa correctamente: 'Medellín is famous ___ its nice weather.'",
+     "options": [
+      "about",
+      "of",
+      "in",
+      "for"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Are you interested ___ learning digital photography?",
+     "es": "¿Estás interesado en aprender fotografía digital?",
+     "options": [
+      "at",
+      "on",
+      "for",
+      "in"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "We are very proud of our football team.",
+     "es": "Estamos muy orgullosos de nuestro equipo de fútbol."
+    },
+    {
+     "type": "order",
+     "en": "they are bored with this movie",
+     "es": "Ellos están aburridos de esta película."
+    },
+    {
+     "type": "dictation",
+     "en": "He is worried about his exam results.",
+     "es": "Él está preocupado por los resultados de su examen."
+    },
+    {
+     "type": "translate",
+     "es": "Tengo miedo a las alturas.",
+     "accepted": [
+      "I am afraid of heights.",
+      "I'm afraid of heights.",
+      "I am scared of heights.",
+      "I'm scared of heights.",
+      "I am frightened of heights.",
+      "I'm frightened of heights."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you want to play chess with me?"
+      }
+     ],
+     "you_es": "No, soy muy malo para el ajedrez.",
+     "accepted": [
+      "No, I am very bad at chess.",
+      "No, I'm very bad at chess.",
+      "No, I am really bad at chess.",
+      "No, I'm really bad at chess.",
+      "No, I am terrible at chess.",
+      "No, I'm terrible at chess."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "My dad is keen on classical music.",
+     "es": "A mi papá le apasiona la música clásica."
+    },
+    {
+     "type": "translate",
+     "es": "Estamos emocionados por el viaje a Cartagena.",
+     "accepted": [
+      "We are excited about the trip to Cartagena.",
+      "We're excited about the trip to Cartagena.",
+      "We are excited for the trip to Cartagena.",
+      "We're excited for the trip to Cartagena.",
+      "We are excited about travelling to Cartagena.",
+      "We're excited about travelling to Cartagena.",
+      "We are excited about traveling to Cartagena.",
+      "We're excited about traveling to Cartagena."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Laura is a university student from Cali. She loves art and design, but she is bad at math. Last semester, she was worried about failing her statistics class, so her friend Felipe helped her study. Felipe is brilliant at numbers, but he is scared of public presentations. Laura helped him prepare his final speech in exchange. Both of them passed with high grades. Now, Laura's parents are proud of her progress, and she is interested in starting a new design project this summer.",
+     "q": "Why did Felipe help Laura with her studies?",
+     "options": [
+      "Because he is bored with statistics.",
+      "Because he is afraid of math.",
+      "Because he wanted to travel to Cali.",
+      "Because he is brilliant at numbers."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "B1-3",
    "stage": 0,
    "title": "Phrasal verbs del día a día",
@@ -572,6 +1385,465 @@
       "Don't give up. Keep going.",
       "Don't give up! Keep at it."
      ]
+    }
+   ]
+  },
+  {
+   "id": "B1-x-contar-noticias-y-reaccionar",
+   "stage": 1,
+   "title": "Contar noticias y reaccionar",
+   "tip_es": "Para contar noticias y reaccionar en inglés B1 usamos frases fijas que dan fluidez a la conversación. Al compartir novedades usamos expresiones como 'Guess what?' o 'Have you heard?'. Para reaccionar mostramos sorpresa ('No way!'), empatía ('That's awful!', 'What a shame!') o alegría ('That sounds amazing!', 'Good for you!'). Fíjate en la entonación: una mala noticia pide un tono bajo y comprensivo, mientras que una sorpresa sube el tono. Ejemplos: Guess what? → ¿Adivina qué?; That's a shame! → ¡Qué lástima / qué pesar!; No way! → ¡No te lo puedo creer!",
+   "vocab": [
+    {
+     "en": "guess what",
+     "es": "adivina qué"
+    },
+    {
+     "en": "have you heard",
+     "es": "has oído / te enteraste"
+    },
+    {
+     "en": "no way",
+     "es": "no te lo puedo creer / ni de fundas"
+    },
+    {
+     "en": "that sounds amazing",
+     "es": "eso suena increíble"
+    },
+    {
+     "en": "what a shame",
+     "es": "qué lástima / qué pesar"
+    },
+    {
+     "en": "that's awful",
+     "es": "eso es terrible"
+    },
+    {
+     "en": "are you serious",
+     "es": "hablas en serio / en serio"
+    },
+    {
+     "en": "poor thing",
+     "es": "pobrecito / pobrecita / qué pesar"
+    },
+    {
+     "en": "congratulations",
+     "es": "felicitaciones"
+    },
+    {
+     "en": "what happened",
+     "es": "qué pasó"
+    },
+    {
+     "en": "good for you",
+     "es": "bien por ti / me alegro por ti"
+    },
+    {
+     "en": "I bet",
+     "es": "me imagino / apuesto a que sí"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "___ what! Our favorite rock band is coming to Bogotá.",
+     "es": "¡Adivina qué! Nuestra banda de rock favorita viene a Bogotá.",
+     "options": [
+      "Guess",
+      "Look",
+      "Check",
+      "Think"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "I finally passed the English test with top marks!"
+      }
+     ],
+     "you_es": "¡Felicitaciones! ¡Eso suena increíble!",
+     "accepted": [
+      "Congratulations! That sounds amazing!",
+      "Congratulations, that sounds amazing!",
+      "Congrats! That sounds amazing!",
+      "Congrats, that sounds amazing!",
+      "Congratulations! That sounds awesome!",
+      "Congrats! That sounds awesome!"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo respondes con sorpresa total cuando alguien te cuenta una noticia increíble?",
+     "options": [
+      "Please turn off the lights.",
+      "No way! Are you serious?",
+      "I am good at math.",
+      "That is boring and useless."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "Have you heard the latest news about Shakira",
+     "es": "¿Has oído las últimas noticias sobre Shakira?"
+    },
+    {
+     "type": "speak",
+     "en": "That sounds like a wonderful opportunity.",
+     "es": "Eso suena como una oportunidad maravillosa."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "My laptop broke down and I lost all my photos."
+      }
+     ],
+     "you_es": "¡Qué lástima! Lo siento mucho.",
+     "accepted": [
+      "What a shame! I am so sorry.",
+      "What a shame! I'm so sorry.",
+      "That's a shame! I'm so sorry.",
+      "That is a shame! I am so sorry.",
+      "What a pity! I'm so sorry.",
+      "What a shame! I am very sorry.",
+      "What a shame! I'm very sorry."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Poor thing! She must be devastated after the match.",
+     "options_es": [
+      "Pobre muchacha, olvidó comprar las entradas del cine.",
+      "¡Qué alegría! Ganó el campeonato sin problemas.",
+      "¡Pobrecita! Ella debe estar devastada después del partido.",
+      "Ella prefiere jugar tenis por la tarde."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "You got the job offer in Canada? That's incredible, good ___ you!",
+     "es": "¿Recibiste la oferta de trabajo en Canadá? ¡Eso es increíble, bien por ti!",
+     "options": [
+      "by",
+      "for",
+      "with",
+      "to"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "No way, are you serious?",
+     "es": "No te lo puedo creer, ¿hablas en serio?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "Did you see the match last night? Millonarios scored in the last minute!"
+      }
+     ],
+     "you_es": "¡No te lo puedo creer! ¿Hablas en serio?",
+     "accepted": [
+      "No way! Are you serious?",
+      "No way, are you serious?",
+      "No way! Are you being serious?",
+      "No way, are you being serious?",
+      "No way! Are you for real?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Guess what! I bought tickets for the championship final.",
+     "es": "¡Adivina qué! Compré boletas para la final del campeonato."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrea",
+       "en": "Carlos fell off his bicycle on the way home."
+      }
+     ],
+     "you_es": "¡Eso es terrible! ¿Qué pasó?",
+     "accepted": [
+      "That's awful! What happened?",
+      "That is awful! What happened?",
+      "That's terrible! What happened?",
+      "That is terrible! What happened?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Apuesto a que estás muy emocionado.",
+     "accepted": [
+      "I bet you are very excited.",
+      "I bet you're very excited.",
+      "I bet that you are very excited.",
+      "I bet that you're very excited.",
+      "I bet you are really excited.",
+      "I bet you're really excited."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "That sounds amazing, good for you!",
+     "es": "¡Eso suena increíble, bien por ti!"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Lucía",
+       "en": "We stayed awake until three in the morning playing the new video game."
+      }
+     ],
+     "you_es": "¡Me imagino! Debes estar cansada.",
+     "accepted": [
+      "I bet! You must be tired.",
+      "I bet, you must be tired.",
+      "I bet! You have to be tired.",
+      "I bet you must be tired."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "What a shame that you cannot join us tonight.",
+     "es": "Qué lástima que no puedas acompañarnos esta noche."
+    }
+   ]
+  },
+  {
+   "id": "B1-x-pasado-perfecto-lo-que-ya-habia-pasado",
+   "stage": 1,
+   "title": "Pasado perfecto: lo que ya había pasado",
+   "tip_es": "El pasado perfecto se usa para hablar de una acción que ocurrió antes de otro momento en el pasado; es decir, el 'pasado del pasado'. Se forma con had (o la contracción 'd) más el participio del verbo. Por ejemplo: When I arrived, the match had ended → Cuando llegué, el partido había terminado. She hadn't seen the movie → Ella no había visto la película. Had you eaten before leaving? → ¿Habías comido antes de salir? Te ayuda a contar historias sin confundir el orden de los eventos.",
+   "vocab": [
+    {
+     "en": "had left",
+     "es": "se había ido / había salido"
+    },
+    {
+     "en": "had seen",
+     "es": "había visto"
+    },
+    {
+     "en": "had eaten",
+     "es": "había comido"
+    },
+    {
+     "en": "had heard",
+     "es": "había oído / había escuchado"
+    },
+    {
+     "en": "had forgotten",
+     "es": "había olvidado"
+    },
+    {
+     "en": "had lost",
+     "es": "había perdido"
+    },
+    {
+     "en": "had bought",
+     "es": "había comprado"
+    },
+    {
+     "en": "had met",
+     "es": "había conocido"
+    },
+    {
+     "en": "had started",
+     "es": "había empezado"
+    },
+    {
+     "en": "had finished",
+     "es": "había terminado"
+    },
+    {
+     "en": "had downloaded",
+     "es": "había descargado"
+    },
+    {
+     "en": "had deleted",
+     "es": "había borrado"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "When we reached the stadium, the match had ___.",
+     "es": "Cuando llegamos al estadio, el partido había empezado.",
+     "options": [
+      "starting",
+      "started",
+      "starts",
+      "start"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Why didn't you buy the concert tickets?"
+      }
+     ],
+     "you_es": "Porque la página web se había caído.",
+     "accepted": [
+      "Because the website had crashed",
+      "Because the site had crashed",
+      "Because the webpage had crashed",
+      "Because the website'd crashed"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "She had lost her keys before leaving.",
+     "es": "Ella había perdido sus llaves antes de salir."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Luisa",
+       "en": "Did you watch the new season last night?"
+      }
+     ],
+     "you_es": "No, mi hermano ya había borrado el episodio.",
+     "accepted": [
+      "No, my brother had already deleted the episode",
+      "No, my brother'd already deleted the episode",
+      "No, my brother had deleted the episode already",
+      "No, my brother had deleted the episode"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "They had left the party early.",
+     "es": "Ellos se habían ido de la fiesta temprano."
+    },
+    {
+     "type": "listen",
+     "en": "I realized I had forgotten my phone at the hotel.",
+     "options_es": [
+      "Me avisaron que encontraron mi celular en el hotel.",
+      "Me di cuenta de que había olvidado mi celular en el hotel.",
+      "Pensé que había perdido mi celular en el centro.",
+      "Olvidé llamar al hotel desde mi teléfono."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "She hadn't ___ sushi before her trip to Bogotá.",
+     "es": "Ella no había comido sushi antes de su viaje a Bogotá.",
+     "options": [
+      "eaten",
+      "ate",
+      "eat",
+      "eating"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Santiago",
+       "en": "Did you enjoy the videogame?"
+      }
+     ],
+     "you_es": "Sí, pero yo había visto el final en internet.",
+     "accepted": [
+      "Yes, but I had seen the ending online",
+      "Yes, but I had seen the ending on the internet",
+      "Yes, but I'd seen the ending online",
+      "Yes, but I'd seen the ending on the internet",
+      "Yes, but I had seen the end online",
+      "Yes, but I had seen the end on the internet",
+      "Yes, but I'd seen the end on the internet",
+      "Yes, but I'd seen the end online"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "He had bought the flight before checking the dates.",
+     "es": "Él había comprado el vuelo antes de revisar las fechas."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valeria",
+       "en": "Why were you so nervous at the conference?"
+      }
+     ],
+     "you_es": "Porque no me había preparado bien.",
+     "accepted": [
+      "Because I hadn't prepared well",
+      "Because I had not prepared well",
+      "Because I hadn't prepared properly",
+      "Because I had not prepared properly"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Nosotros no habíamos escuchado esa canción.",
+     "accepted": [
+      "We hadn't heard that song",
+      "We had not heard that song",
+      "We hadn't listened to that song",
+      "We had not listened to that song"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I had downloaded the map before the trip.",
+     "es": "Yo había descargado el mapa antes del viaje."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Did you meet Paula at the office?"
+      }
+     ],
+     "you_es": "Sí, pero yo la había conocido en Cali.",
+     "accepted": [
+      "Yes, but I had met her in Cali",
+      "Yes, but I'd met her in Cali"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The movie had finished when we turned on the TV.",
+     "es": "La película había terminado cuando encendimos la televisión."
+    },
+    {
+     "type": "speak",
+     "en": "Had you played this game before?",
+     "es": "¿Habías jugado este juego antes?"
+    },
+    {
+     "type": "read",
+     "text": "Last Friday, Felipe planned a special dinner at an exclusive place in Medellín. He arrived at eight o'clock, dressed up and ready for a good meal. However, the hostess told him there were no tables available. Felipe was completely surprised because he was sure he had secured a table through the website. When he opened his confirmation email, he discovered a big mistake: he had booked the table for the wrong date. Fortunately, his friends were nearby, and they took him to a traditional spot where he hadn't eaten in years.",
+     "q": "Why was there no table ready for Felipe?",
+     "options": [
+      "The restaurant had closed earlier that evening.",
+      "His friends had canceled the reservation.",
+      "He had booked the table for the wrong date.",
+      "He had forgotten to click confirm on the app."
+     ],
+     "answer": 2
     }
    ]
   },
@@ -802,6 +2074,470 @@
    ]
   },
   {
+   "id": "B1-x-quejarse-con-educacion-y-resolver-proble",
+   "stage": 1,
+   "title": "Quejarse con educación y resolver problemas",
+   "tip_es": "Para quejarse con educación en inglés sin sonar grosero, usamos fórmulas suaves antes de plantear el problema. En vez de decir directamente 'this is broken', usamos 'I'm afraid...' (me temo que...), 'There seems to be an issue with...' (parece haber un problema con...) o 'Could you please check...?' (¿podría revisar...?). Para pedir soluciones amablemente, usamos 'Would you mind replacing it?' (¿le importaría cambiarlo?). Ejemplos: 'I'm afraid my order is wrong' → 'Me temo que mi pedido está mal', 'Could I speak to the manager?' → '¿Podría hablar con el gerente?'.",
+   "vocab": [
+    {
+     "en": "issue",
+     "es": "inconveniente o problema"
+    },
+    {
+     "en": "complaint",
+     "es": "queja o reclamo"
+    },
+    {
+     "en": "damaged",
+     "es": "dañado o averiado"
+    },
+    {
+     "en": "replace",
+     "es": "reemplazar o cambiar"
+    },
+    {
+     "en": "manager",
+     "es": "gerente o administrador"
+    },
+    {
+     "en": "apologize",
+     "es": "disculparse o pedir perdón"
+    },
+    {
+     "en": "sort out",
+     "es": "solucionar o resolver"
+    },
+    {
+     "en": "faulty",
+     "es": "defectuoso"
+    },
+    {
+     "en": "bill",
+     "es": "cuenta o factura"
+    },
+    {
+     "en": "delay",
+     "es": "retraso o demora"
+    },
+    {
+     "en": "missing",
+     "es": "faltante"
+    },
+    {
+     "en": "overcharged",
+     "es": "cobrado de más"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Waiter",
+       "en": "Here is your steak and salad, sir. Everything looking good?"
+      }
+     ],
+     "you_es": "Disculpe, pero me temo que esto está frío.",
+     "accepted": [
+      "Excuse me, but I'm afraid this is cold.",
+      "Excuse me, but I am afraid this is cold.",
+      "Excuse me, but I'm afraid that this is cold.",
+      "Excuse me, but I am afraid that this is cold."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "There seems to be an ___ with my internet connection today.",
+     "es": "Parece haber un inconveniente con mi conexión a internet hoy.",
+     "options": [
+      "issue",
+      "replace",
+      "apologize",
+      "delay"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Could I speak to the manager, please?",
+     "es": "¿Podría hablar con el gerente, por favor?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Hotel Clerk",
+       "en": "Welcome back, Mr. Gomez. How is the room?"
+      }
+     ],
+     "you_es": "Me temo que el aire acondicionado no funciona.",
+     "accepted": [
+      "I'm afraid the air conditioning doesn't work.",
+      "I'm afraid the air conditioner isn't working.",
+      "I am afraid the air conditioning does not work.",
+      "I'm afraid the air conditioner doesn't work.",
+      "I am afraid the air conditioner is not working.",
+      "I am afraid the air conditioning is not working.",
+      "I'm afraid the air conditioning isn't working."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "We will sort out this problem immediately.",
+     "es": "Nosotros resolveremos este problema inmediatamente."
+    },
+    {
+     "type": "dictation",
+     "en": "I think you overcharged me on this bill.",
+     "es": "Creo que me cobraron de más en esta cuenta."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Store Clerk",
+       "en": "Hello! Are you returning that video game console?"
+      }
+     ],
+     "you_es": "Sí, el control viene defectuoso.",
+     "accepted": [
+      "Yes, the controller is faulty.",
+      "Yes, the controller came faulty.",
+      "Yes, the controller is defective.",
+      "Yes, the controller came defective."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "We deeply apologize for the delay with your flight.",
+     "options_es": [
+      "Le cobramos una tarifa adicional por cambiar su vuelo.",
+      "Nos alegramos mucho por la llegada de su vuelo.",
+      "Cancelamos su vuelo debido a un problema técnico.",
+      "Nos disculpamos profundamente por el retraso de su vuelo."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Would you mind checking the bill again?",
+     "es": "¿Le importaría revisar la cuenta otra vez?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Customer Support",
+       "en": "Tech support, how can I assist you?"
+      }
+     ],
+     "you_es": "Mi paquete llegó, pero falta un cable.",
+     "accepted": [
+      "My package arrived, but a cable is missing.",
+      "My package arrived but a cable is missing.",
+      "My package arrived, but there is a cable missing.",
+      "My package arrived but there is a cable missing.",
+      "My package arrived, but one cable is missing.",
+      "My package arrived but one cable is missing.",
+      "My parcel arrived, but a cable is missing.",
+      "My parcel arrived but a cable is missing."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "This screen arrived cracked. Could you please ___ it?",
+     "es": "Esta pantalla llegó rota. ¿Podría por favor reemplazarla?",
+     "options": [
+      "replace",
+      "apologize",
+      "delay",
+      "issue"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "Queremos hacer un reclamo formal sobre el servicio.",
+     "accepted": [
+      "We want to make a formal complaint about the service.",
+      "We would like to make a formal complaint about the service.",
+      "We'd like to make a formal complaint about the service.",
+      "We want to file a formal complaint about the service.",
+      "We would like to file a formal complaint about the service.",
+      "We'd like to file a formal complaint about the service."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The headphones were damaged during delivery.",
+     "es": "Los audífonos se dañaron durante la entrega."
+    },
+    {
+     "type": "speak",
+     "en": "I hope we can sort this out quickly.",
+     "es": "Espero que podamos solucionar esto rápidamente."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Front Desk",
+       "en": "Good afternoon, can I help you with anything?"
+      }
+     ],
+     "you_es": "Hay un error en mi cuenta del hotel.",
+     "accepted": [
+      "There is a mistake on my hotel bill.",
+      "There's a mistake on my hotel bill.",
+      "There is an error on my hotel bill.",
+      "There's an error on my hotel bill.",
+      "There is a mistake in my hotel bill.",
+      "There's a mistake in my hotel bill.",
+      "There is an error in my hotel bill.",
+      "There's an error in my hotel bill."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Dear customer support, I am writing to submit a complaint regarding order 4501. I purchased a pair of noise-canceling headphones last Monday, and they arrived yesterday morning. Unfortunately, when I opened the box, the product was severely damaged, and the charging cable was missing entirely. I tried turning the headphones on, but they are clearly faulty. I understand that shipping accidents happen, but I need these headphones for my audio work this weekend. Could you please replace them immediately or sort out this issue by tomorrow afternoon? I look forward to hearing from your team very soon. Sincerely, Carlos Gomez.",
+     "q": "What is the main problem with Carlos's order?",
+     "options": [
+      "The customer service team refused to answer his calls.",
+      "The headphones were delivered to the wrong address.",
+      "Carlos received the wrong brand of headphones by mistake.",
+      "The headphones arrived broken and lack a charging cable."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B1-x-salud-y-estilo-de-vida",
+   "stage": 1,
+   "title": "Salud y estilo de vida",
+   "tip_es": "Para hablar de salud y hábitos en B1, usamos verbos modales de recomendación como 'should' u 'ought to' (deberías), y conectores de propósito como 'in order to' (para / con el fin de). También usamos expresiones y phrasal verbs sobre estilo de vida como 'cut down on' (reducir el consumo de) y 'take up' (empezar un hábito o deporte). Ejemplos: 'You should cut down on sugar' → 'Deberías bajarle al azúcar'; 'I exercise in order to stay fit' → 'Hago ejercicio para mantenerme en forma'; 'She took up cycling' → 'Ella empezó a practicar ciclismo'.",
+   "vocab": [
+    {
+     "en": "diet",
+     "es": "alimentación, dieta"
+    },
+    {
+     "en": "healthy",
+     "es": "saludable"
+    },
+    {
+     "en": "unhealthy",
+     "es": "poco saludable"
+    },
+    {
+     "en": "habit",
+     "es": "hábito"
+    },
+    {
+     "en": "workout",
+     "es": "rutina de ejercicio, entrenamiento"
+    },
+    {
+     "en": "cut down on",
+     "es": "reducir el consumo de, bajarle a"
+    },
+    {
+     "en": "take up",
+     "es": "empezar (un pasatiempo o deporte)"
+    },
+    {
+     "en": "stay fit",
+     "es": "mantenerse en forma"
+    },
+    {
+     "en": "stressful",
+     "es": "estresante"
+    },
+    {
+     "en": "sore throat",
+     "es": "dolor de garganta"
+    },
+    {
+     "en": "headache",
+     "es": "dolor de cabeza"
+    },
+    {
+     "en": "painkiller",
+     "es": "analgésico, pastilla para el dolor"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "I feel so tired every morning, mate."
+      }
+     ],
+     "you_es": "Deberías cambiar tus hábitos de sueño.",
+     "accepted": [
+      "You should change your sleep habits.",
+      "You ought to change your sleep habits.",
+      "You should change your sleeping habits.",
+      "You ought to change your sleeping habits."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "I need to ___ sugar because I drink too much soda.",
+     "es": "Necesito reducir el consumo de azúcar porque tomo demasiada gaseosa.",
+     "options": [
+      "take up",
+      "stay fit",
+      "look after",
+      "cut down on"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Drinking water helps you stay fit.",
+     "es": "Tomar agua te ayuda a mantenerte en forma."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Doctor",
+       "en": "What seems to be the problem today?"
+      }
+     ],
+     "you_es": "He tenido un terrible dolor de cabeza desde ayer.",
+     "accepted": [
+      "I have had a terrible headache since yesterday.",
+      "I've had a terrible headache since yesterday.",
+      "I have had an awful headache since yesterday.",
+      "I've had an awful headache since yesterday."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "You need to take a painkiller now",
+     "es": "Necesitas tomarte un analgésico ahora."
+    },
+    {
+     "type": "listen",
+     "en": "My job is becoming too stressful these days.",
+     "options_es": [
+      "Mi rutina de ejercicio es muy pesada en estos días.",
+      "Mi trabajo se está volviendo demasiado estresante en estos días.",
+      "Mi jefe está muy relajado en estos días.",
+      "Mi empleo nuevo paga muy bien en estos días."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mariana",
+       "en": "Do you want to play soccer this weekend?"
+      }
+     ],
+     "you_es": "No puedo porque tengo dolor de garganta.",
+     "accepted": [
+      "I can't because I have a sore throat.",
+      "I cannot because I have a sore throat.",
+      "I can't because I've got a sore throat.",
+      "I can't since I have a sore throat.",
+      "I cannot since I have a sore throat."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "She wants to take up cycling.",
+     "es": "Ella quiere empezar a practicar ciclismo."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Coach",
+       "en": "How often do you usually exercise?"
+      }
+     ],
+     "you_es": "Hago una rutina de ejercicio tres veces por semana.",
+     "accepted": [
+      "I do a workout three times a week.",
+      "I have a workout three times a week.",
+      "I do a workout routine three times a week.",
+      "I have a workout routine three times a week."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Fast food is very unhealthy for your body.",
+     "es": "La comida rápida es muy poco saludable para tu cuerpo."
+    },
+    {
+     "type": "fill",
+     "en_blank": "A balanced ___ includes fruits and vegetables.",
+     "es": "Una alimentación balanceada incluye frutas y verduras.",
+     "options": [
+      "painkiller",
+      "diet",
+      "headache",
+      "workout"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Caminar todos los días es un hábito saludable.",
+     "accepted": [
+      "Walking every day is a healthy habit.",
+      "Walking daily is a healthy habit.",
+      "Walking everyday is a healthy habit."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "I want to improve my lifestyle this year."
+      }
+     ],
+     "you_es": "Podrías empezar una nueva rutina de ejercicio.",
+     "accepted": [
+      "You could start a new workout routine.",
+      "You could take up a new workout routine.",
+      "You could start a new workout.",
+      "You could take up a new workout.",
+      "You might start a new workout routine."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "He should cut down on coffee.",
+     "es": "Él debería reducir el consumo de café."
+    },
+    {
+     "type": "speak",
+     "en": "I need a painkiller for this headache.",
+     "es": "Necesito un analgésico para este dolor de cabeza."
+    },
+    {
+     "type": "read",
+     "text": "Many people in Colombia love cycling on Sunday mornings along the Ciclovía. It is a fantastic way to stay fit and clear your mind after a stressful week at the office. Doctors always say that having a healthy habit like riding a bike or jogging reduces the risk of heart problems. However, nutrition is equally important. If you exercise every single day but maintain an unhealthy diet full of fried snacks and excess sugar, your body will still suffer. Small changes make a difference.",
+     "q": "According to the text, why is exercise alone not enough?",
+     "options": [
+      "Because offices are too stressful nowadays.",
+      "Because doctors recommend resting on Sundays.",
+      "Because cycling causes severe headaches.",
+      "Because an unhealthy diet still harms the body."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "B1-5",
    "stage": 1,
    "title": "Dar opiniones, estar de acuerdo y discrepar",
@@ -1023,6 +2759,464 @@
    ]
   },
   {
+   "id": "B1-x-question-tags-right-isn-t-it",
+   "stage": 1,
+   "title": "Question tags: right?, isn't it?",
+   "tip_es": "Las 'question tags' son coletillas que ponemos al final de una frase para confirmar algo, como cuando decimos en Colombia '¿cierto?' o '¿verdad?'. La regla de oro es opuesta: si la frase es positiva, la coletilla va negativa; si la frase es negativa, la coletilla va positiva. Además, usamos el mismo verbo auxiliar o modal de la oración (do/does/did, is/are/was/were, can, will, etc.). Ejemplos: 'You are Colombian, aren't you?' (Eres colombiano, ¿cierto?), 'She doesn't like spicy food, does she?' (A ella no le gusta el picante, ¿o sí?), 'He can play soccer, can't he?' (Él sabe jugar fútbol, ¿verdad?).",
+   "vocab": [
+    {
+     "en": "aren't you",
+     "es": "¿cierto? / ¿no es así? (para you)"
+    },
+    {
+     "en": "isn't it",
+     "es": "¿cierto? (para cosas o situaciones)"
+    },
+    {
+     "en": "doesn't he",
+     "es": "¿verdad que él sí? / ¿cierto? (presente)"
+    },
+    {
+     "en": "don't they",
+     "es": "¿no es verdad? (para ellos/ellas)"
+    },
+    {
+     "en": "didn't you",
+     "es": "¿cierto? (en pasado)"
+    },
+    {
+     "en": "will you",
+     "es": "¿lo harás? / ¿de acuerdo?"
+    },
+    {
+     "en": "won't we",
+     "es": "¿no lo haremos? / ¿cierto?"
+    },
+    {
+     "en": "can't she",
+     "es": "¿no puede ella?"
+    },
+    {
+     "en": "right?",
+     "es": "¿verdad? / ¿cierto? (informal)"
+    },
+    {
+     "en": "is there",
+     "es": "¿hay? (después de there isn't)"
+    },
+    {
+     "en": "wasn't it",
+     "es": "¿no fue así? / ¿cierto? (pasado)"
+    },
+    {
+     "en": "could you",
+     "es": "¿podrías?"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "We need to get tickets for the concert today."
+      }
+     ],
+     "you_es": "Tú vives cerca del estadio, ¿cierto?",
+     "accepted": [
+      "You live near the stadium, don't you?",
+      "You live close to the stadium, don't you?",
+      "You live near the stadium, right?",
+      "You live close to the stadium, right?"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "This coffee tastes amazing, ___ it?",
+     "es": "Este café sabe increíble, ¿cierto?",
+     "options": [
+      "doesn't",
+      "wasn't",
+      "isn't",
+      "don't"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "You were at the match yesterday, weren't you?",
+     "es": "Estuviste en el partido ayer, ¿no?"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "I'm setting up the new video game console right now."
+      }
+     ],
+     "you_es": "Ese juego no es muy difícil, ¿o sí?",
+     "accepted": [
+      "That game isn't very difficult, is it?",
+      "That game isn't very hard, is it?",
+      "That game isn't too hard, is it?",
+      "That game is not very difficult, is it?",
+      "That game is not very hard, is it?"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "She plays the guitar well, doesn't she?",
+     "es": "Ella toca bien la guitarra, ¿verdad?"
+    },
+    {
+     "type": "listen",
+     "en": "There aren't any seats left on the bus, are there?",
+     "options_es": [
+      "No quedan puestos en el bus, ¿o sí?",
+      "¿Hay suficientes puestos en el bus?",
+      "Quedan muchos puestos libres en el bus, ¿cierto?",
+      "El bus ya se fue con todos los puestos, ¿verdad?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "I bought this new smartphone yesterday on sale."
+      }
+     ],
+     "you_es": "La cámara es genial, ¿no es así?",
+     "accepted": [
+      "The camera is great, isn't it?",
+      "The camera is awesome, isn't it?",
+      "The camera is really good, isn't it?",
+      "The camera is cool, isn't it?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "They didn't miss the flight, did they?",
+     "es": "Ellos no perdieron el vuelo, ¿o sí?"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál coletilla completa: 'We can take a taxi to the airport, ___?'",
+     "options": [
+      "aren't we?",
+      "can't we?",
+      "don't we?",
+      "won't we?"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Valeria",
+       "en": "Bogota is quite chilly this morning."
+      }
+     ],
+     "you_es": "Olvidaste tu chaqueta, ¿verdad?",
+     "accepted": [
+      "You forgot your jacket, didn't you?",
+      "You forgot your jacket, right?",
+      "You forgot your coat, didn't you?",
+      "You forgot your coat, right?"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "You don't like loud music, do you?",
+     "es": "No te gusta la música alta, ¿o sí?"
+    },
+    {
+     "type": "fill",
+     "en_blank": "The final episode was really exciting, ___ it?",
+     "es": "El episodio final estuvo muy emocionante, ¿cierto?",
+     "options": [
+      "didn't",
+      "doesn't",
+      "isn't",
+      "wasn't"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "You speak a little English, don't you?",
+     "es": "Hablas un poco de inglés, ¿verdad?"
+    },
+    {
+     "type": "translate",
+     "es": "Nosotros no tenemos clases mañana, ¿o sí?",
+     "accepted": [
+      "We don't have classes tomorrow, do we?",
+      "We don't have class tomorrow, do we?",
+      "We do not have classes tomorrow, do we?",
+      "We do not have class tomorrow, do we?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "The national soccer team plays later today."
+      }
+     ],
+     "you_es": "Ellos van a ganar este partido, ¿cierto?",
+     "accepted": [
+      "They are going to win this match, aren't they?",
+      "They're going to win this match, aren't they?",
+      "They are going to win this game, aren't they?",
+      "They're going to win this game, aren't they?",
+      "They are going to win this match, right?",
+      "They're going to win this match, right?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-x-medio-ambiente-y-la-ciudad",
+   "stage": 1,
+   "title": "Medio ambiente y la ciudad",
+   "tip_es": "Para hablar del medio ambiente y la vida urbana en nivel B1, usamos conectores de causa y consecuencia como 'due to' (debido a) y 'as a result' (como resultado), junto con verbos modales de recomendación como 'ought to' o 'should'. 'Pollution' es incontable (no decimos 'pollutions'). Recuerda también 'litter' (basura tirada en la calle) frente a 'waste' (residuos generales). Ejemplos: 'Air quality is bad due to traffic' → La calidad del aire es mala debido al tráfico; 'We should recycle our waste' → Deberíamos reciclar nuestros residuos.",
+   "vocab": [
+    {
+     "en": "pollution",
+     "es": "contaminación"
+    },
+    {
+     "en": "traffic jam",
+     "es": "trancón / embotellamiento"
+    },
+    {
+     "en": "public transport",
+     "es": "transporte público"
+    },
+    {
+     "en": "recycle",
+     "es": "reciclar"
+    },
+    {
+     "en": "waste",
+     "es": "residuos / desperdicios"
+    },
+    {
+     "en": "environment",
+     "es": "medio ambiente"
+    },
+    {
+     "en": "green space",
+     "es": "zona verde"
+    },
+    {
+     "en": "pedestrian",
+     "es": "peatón"
+    },
+    {
+     "en": "bike lane",
+     "es": "ciclorruta"
+    },
+    {
+     "en": "air quality",
+     "es": "calidad del aire"
+    },
+    {
+     "en": "smog",
+     "es": "esmog / niebla contaminante"
+    },
+    {
+     "en": "litter",
+     "es": "basura en la calle"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "The downtown traffic is terrible this morning."
+      }
+     ],
+     "you_es": "Deberíamos usar el transporte público para reducir la contaminación.",
+     "accepted": [
+      "We should use public transport to reduce pollution.",
+      "We ought to use public transport to reduce pollution.",
+      "We should take public transport to reduce pollution.",
+      "We ought to take public transport to reduce pollution.",
+      "We should use public transportation to reduce pollution.",
+      "We should take public transportation to reduce pollution."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The city built a new ___ lane on Seventh Avenue.",
+     "es": "La ciudad construyó una nueva ciclorruta en la carrera Séptima.",
+     "options": [
+      "litter",
+      "smog",
+      "waste",
+      "bike"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Air quality is getting worse in big cities.",
+     "es": "La calidad del aire está empeorando en las grandes ciudades."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "Why are you riding a bicycle to the office now?"
+      }
+     ],
+     "you_es": "Porque quiero cuidar el medio ambiente y evitar el trancón.",
+     "accepted": [
+      "Because I want to protect the environment and avoid the traffic jam.",
+      "Because I want to take care of the environment and avoid the traffic jam.",
+      "Because I want to look after the environment and avoid the traffic jam.",
+      "Because I want to protect the environment and avoid traffic.",
+      "Because I want to take care of the environment and avoid traffic.",
+      "Because I want to look after the environment and avoid traffic."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "pedestrians need safer crossing zones in Bogota",
+     "es": "Los peatones necesitan zonas de cruce más seguras en Bogotá"
+    },
+    {
+     "type": "dictation",
+     "en": "People throw litter on the street.",
+     "es": "La gente tira basura en la calle."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Andrés",
+       "en": "Do you separate plastic bottles at home?"
+      }
+     ],
+     "you_es": "Sí, intento reciclar todos los residuos plásticos.",
+     "accepted": [
+      "Yes, I try to recycle all plastic waste.",
+      "Yes, I try to recycle all the plastic waste.",
+      "Yes, I attempt to recycle all plastic waste.",
+      "Yes, I attempt to recycle all the plastic waste."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Heavy smog covered the entire valley during rush hour.",
+     "options_es": [
+      "El trancón bloqueó la autopista por dos horas enteras.",
+      "Una niebla fría cubrió las montañas esta mañana.",
+      "La basura se acumuló en las calles principales del centro.",
+      "Un denso esmog cubrió todo el valle durante la hora pico."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "We need more green spaces in our city.",
+     "es": "Necesitamos más zonas verdes en nuestra ciudad."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sofía",
+       "en": "The park nearby has too much plastic trash on the grass."
+      }
+     ],
+     "you_es": "La gente no debería tirar basura en las zonas verdes.",
+     "accepted": [
+      "People should not drop litter in green spaces.",
+      "People shouldn't drop litter in green spaces.",
+      "People should not throw litter in green spaces.",
+      "People shouldn't throw litter in green spaces.",
+      "People shouldn't leave litter in green spaces.",
+      "People should not leave litter in green spaces."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Medellin has transformed its urban mobility over the last decade. The city introduced electric buses and expanded metro lines to fight high pollution levels. Local authorities also planted thousands of native trees along major roads to lower city temperatures and improve air quality. Today, citizens take advantage of new bike lanes for daily commutes. However, rush hour still brings massive traffic jams, especially when it rains. Community groups encourage residents to recycle household waste and report illegal littering in parks. Urban planners believe sustainable transport is the ultimate solution for healthier urban living.",
+     "q": "What is one main action Medellin took to improve its air quality?",
+     "options": [
+      "It stopped electric bus services across the valley.",
+      "It completely eliminated traffic jams during rainy days.",
+      "It planted thousands of native trees along major roads.",
+      "It banned all private cars permanently downtown."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "Electric buses produce less pollution.",
+     "es": "Los buses eléctricos producen menos contaminación."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "How do you usually commute to the university?"
+      }
+     ],
+     "you_es": "Normalmente tomo el transporte público porque es más ecológico.",
+     "accepted": [
+      "Normally I take public transport because it is more eco-friendly.",
+      "Normally I take public transport because it's more eco-friendly.",
+      "I usually take public transport because it is more eco-friendly.",
+      "I usually take public transport because it's more eco-friendly.",
+      "Normally I take public transportation because it is more eco-friendly.",
+      "I usually take public transport because it is greener.",
+      "I usually take public transport because it's greener."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Drivers must stop to let each ___ cross the avenue.",
+     "es": "Los conductores deben parar para dejar que cada peatón cruce la avenida.",
+     "options": [
+      "pedestrian",
+      "waste",
+      "litter",
+      "smog"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Urban traffic creates harmful noise and pollution.",
+     "es": "El tráfico urbano crea ruido dañino y contaminación."
+    },
+    {
+     "type": "translate",
+     "es": "El trancón fue terrible debido a las obras viales.",
+     "accepted": [
+      "The traffic jam was terrible due to road works.",
+      "The traffic jam was awful due to road works.",
+      "The traffic jam was terrible due to roadwork.",
+      "The traffic was terrible due to road works.",
+      "The traffic was awful due to road works.",
+      "The traffic was terrible due to roadwork."
+     ]
+    }
+   ]
+  },
+  {
    "id": "B1-6",
    "stage": 1,
    "title": "El trabajo: entrevistas y responsabilidades",
@@ -1239,6 +3433,479 @@
    ]
   },
   {
+   "id": "B1-x-correos-formales-pedir-informacion",
+   "stage": 1,
+   "title": "Correos formales: pedir información",
+   "tip_es": "En correos formales en inglés, para pedir información evitamos preguntas directas como 'How much is it?' y usamos fórmulas indirectas más corteses. Abrimos con el motivo: 'I am writing to enquire about...' (Escribo para averiguar sobre...). Si adjuntamos documentos, usamos: 'Please find attached...' (Adjunto encontrará...). Al cerrar con respeto, usamos la frase fija: 'I look forward to hearing from you' (Quedo a la espera de su respuesta). Recuerda: 'Could you please confirm...?' → ¿Podría confirmar...?",
+   "vocab": [
+    {
+     "en": "enquire",
+     "es": "averiguar / consultar"
+    },
+    {
+     "en": "regarding",
+     "es": "con respecto a / sobre"
+    },
+    {
+     "en": "attached",
+     "es": "adjunto"
+    },
+    {
+     "en": "further details",
+     "es": "más detalles / información adicional"
+    },
+    {
+     "en": "requirements",
+     "es": "requisitos"
+    },
+    {
+     "en": "availability",
+     "es": "disponibilidad"
+    },
+    {
+     "en": "confirm",
+     "es": "confirmar"
+    },
+    {
+     "en": "provide",
+     "es": "proporcionar / brindar"
+    },
+    {
+     "en": "look forward to",
+     "es": "esperar con interés / quedar a la espera de"
+    },
+    {
+     "en": "sincerely",
+     "es": "atentamente / sinceramente"
+    },
+    {
+     "en": "in advance",
+     "es": "de antemano"
+    },
+    {
+     "en": "grateful",
+     "es": "agradecido"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "I am writing to ___ about the graphic design course.",
+     "es": "Escribo para averiguar sobre el curso de diseño gráfico.",
+     "options": [
+      "regarding",
+      "provide",
+      "attached",
+      "enquire"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Secretary",
+       "en": "Good morning. We received your note, but could you send an official email?"
+      }
+     ],
+     "you_es": "Escribo con respecto a la disponibilidad de boletas.",
+     "accepted": [
+      "I am writing regarding the ticket availability.",
+      "I'm writing regarding the ticket availability.",
+      "I am writing regarding ticket availability.",
+      "I'm writing regarding ticket availability.",
+      "I am writing regarding the availability of tickets.",
+      "I'm writing regarding the availability of tickets."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Please find attached the registration form.",
+     "options_es": [
+      "No encontré el archivo del formulario.",
+      "Por favor llene el formulario de registro ahora.",
+      "Adjunto encontrará el formulario de inscripción.",
+      "Envié el formulario a su correo personal."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "could you provide further details about the schedule",
+     "es": "¿Podría proporcionar más detalles sobre el horario?"
+    },
+    {
+     "type": "speak",
+     "en": "I look forward to hearing from you soon.",
+     "es": "Quedo a la espera de su pronta respuesta."
+    },
+    {
+     "type": "dictation",
+     "en": "Thank you in advance for your assistance.",
+     "es": "Gracias de antemano por su ayuda."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Hotel Clerk",
+       "en": "Thank you for contacting our hotel in Cartagena. How can we help?"
+      }
+     ],
+     "you_es": "¿Podría confirmar los requisitos para el check-in?",
+     "accepted": [
+      "Could you confirm the requirements for check-in?",
+      "Could you please confirm the requirements for check-in?",
+      "Could you confirm the check-in requirements?",
+      "Could you please confirm the check-in requirements?",
+      "Could you confirm the requirements for checking in?",
+      "Could you please confirm the requirements for checking in?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Estaría agradecido si pudiera responder hoy.",
+     "accepted": [
+      "I would be grateful if you could reply today.",
+      "I'd be grateful if you could reply today.",
+      "I would be grateful if you could answer today.",
+      "I'd be grateful if you could answer today.",
+      "I would be grateful if you could respond today.",
+      "I'd be grateful if you could respond today."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Please let me know your ___ for a video call.",
+     "es": "Por favor hágame saber su disponibilidad para una videollamada.",
+     "options": [
+      "attached",
+      "availability",
+      "sincerely",
+      "grateful"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "I am writing to enquire about the conference.",
+     "es": "Escribo para consultar sobre la conferencia."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Tour Agent",
+       "en": "We offer several tours to the Coffee Region this season."
+      }
+     ],
+     "you_es": "¿Podría enviarme más detalles por correo?",
+     "accepted": [
+      "Could you send me further details by email?",
+      "Could you please send me further details by email?",
+      "Could you send me more details by email?",
+      "Could you please send me more details by email?",
+      "Could you send me further details via email?",
+      "Could you please send me further details via email?",
+      "Could you send me more details via email?",
+      "Could you please send me more details via email?"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Dear Mr. Gomez, I am writing to enquire about the sound engineering workshop advertised on your website. I would be grateful if you could provide further details regarding the entry requirements and the course fees. In addition, could you please confirm the schedule for weekend classes? Please find attached my student identification card. Thank you in advance for your time and assistance. I look forward to hearing from you. Yours sincerely, Camilo Torres.",
+     "q": "What is the main purpose of Camilo's email?",
+     "options": [
+      "To ask for information about a workshop",
+      "To cancel his student identification card",
+      "To apply for a job as an engineer",
+      "To complain about the course schedule"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "I would appreciate your quick response regarding this matter.",
+     "es": "Agradecería su pronta respuesta con respecto a este asunto."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "University Advisor",
+       "en": "Feel free to ask any question about our international scholarship."
+      }
+     ],
+     "you_es": "¿Cuáles son los requisitos para estudiantes colombianos?",
+     "accepted": [
+      "What are the requirements for Colombian students?",
+      "What are the requirements for students from Colombia?",
+      "Could you tell me the requirements for Colombian students?",
+      "Could you please tell me the requirements for Colombian students?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Thank you in advance for your help.",
+     "es": "Gracias de antemano por su ayuda."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Professor Lee",
+       "en": "I have reviewed your draft, but you forgot to finish the email appropriately."
+      }
+     ],
+     "you_es": "Atentamente, Carlos Pérez.",
+     "accepted": [
+      "Yours sincerely, Carlos Perez.",
+      "Sincerely, Carlos Perez.",
+      "Yours sincerely, Carlos Pérez.",
+      "Sincerely, Carlos Pérez.",
+      "Kind regards, Carlos Perez.",
+      "Kind regards, Carlos Pérez.",
+      "Best regards, Carlos Perez.",
+      "Best regards, Carlos Pérez."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-x-modales-de-posibilidad-might-may-could",
+   "stage": 1,
+   "title": "Modales de posibilidad: might, may, could",
+   "tip_es": "Usamos 'might', 'may' y 'could' para hablar de cosas posibles en el presente o futuro, pero no seguras (equivalen a 'tal vez', 'puede que' o 'podría'). Los tres van seguidos de un verbo en su forma base, sin 'to'. 'May' suena un poco más formal; 'might' y 'could' son supercomunes al hablar. Ojo: para la negación usamos 'might not' o 'may not' ('tal vez no'); ¡no uses 'could not', porque eso significa incapacidad o imposibilidad! Ejemplos: He might win → Puede que él gane; We may travel → Tal vez viajemos; It could be true → Podría ser verdad.",
+   "vocab": [
+    {
+     "en": "might",
+     "es": "puede que / tal vez"
+    },
+    {
+     "en": "may",
+     "es": "quizás / puede que"
+    },
+    {
+     "en": "could",
+     "es": "podría / puede"
+    },
+    {
+     "en": "might not",
+     "es": "puede que no / tal vez no"
+    },
+    {
+     "en": "may not",
+     "es": "quizás no / puede que no"
+    },
+    {
+     "en": "perhaps",
+     "es": "tal vez / quizás"
+    },
+    {
+     "en": "be stuck",
+     "es": "estar atorado o atrapado"
+    },
+    {
+     "en": "cloudy",
+     "es": "nublado"
+    },
+    {
+     "en": "battery",
+     "es": "batería"
+    },
+    {
+     "en": "champion",
+     "es": "campeón"
+    },
+    {
+     "en": "concert ticket",
+     "es": "boleta de concierto"
+    },
+    {
+     "en": "flight",
+     "es": "vuelo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "Take an umbrella because the sky is dark and it ___ rain.",
+     "es": "Lleva una sombrilla porque el cielo está oscuro y podría llover.",
+     "options": [
+      "must",
+      "should to",
+      "could",
+      "can't"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Do you know where Andrea is? She is late."
+      }
+     ],
+     "you_es": "Ella podría estar atrapada en el tráfico.",
+     "accepted": [
+      "She could be stuck in traffic",
+      "She might be stuck in traffic",
+      "She may be stuck in traffic",
+      "She could be stuck in the traffic",
+      "She might be stuck in the traffic"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "we might watch the football match later",
+     "es": "tal vez veamos el partido de fútbol más tarde"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción expresa que 'quizás no' vayamos a la fiesta?",
+     "options": [
+      "We don't go to the party.",
+      "We might to not go to the party.",
+      "We couldn't go to the party.",
+      "We might not go to the party."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Are you going to buy the new PlayStation?"
+      }
+     ],
+     "you_es": "Tal vez me compre un computador portátil.",
+     "accepted": [
+      "I might buy a laptop",
+      "I may buy a laptop",
+      "I could buy a laptop",
+      "I might buy a laptop computer",
+      "I may buy a laptop computer",
+      "I might buy a computer",
+      "I may buy a computer"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "The national team could become champion this year.",
+     "es": "La selección nacional podría coronarse campeona este año."
+    },
+    {
+     "type": "listen",
+     "en": "Your phone battery may run down before midnight.",
+     "options_es": [
+      "Tu celular no tiene batería desde la medianoche.",
+      "La batería de tu celular quizás se agote antes de medianoche.",
+      "Cargaste tu celular antes de la medianoche.",
+      "La batería de tu celular debe durar hasta medianoche."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't delete that file; you ___ need it tomorrow.",
+     "es": "No borres ese archivo; puede que lo necesites mañana.",
+     "options": [
+      "might",
+      "can not",
+      "won't",
+      "must to"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Daniela",
+       "en": "Is Shakira singing in Bogotá next month?"
+      }
+     ],
+     "you_es": "Ella podría anunciar las fechas pronto.",
+     "accepted": [
+      "She could announce the dates soon",
+      "She might announce the dates soon",
+      "She may announce the dates soon"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "We might travel to Santa Marta in December.",
+     "es": "Puede que viajemos a Santa Marta en diciembre."
+    },
+    {
+     "type": "translate",
+     "es": "Ese rumor podría no ser cierto.",
+     "accepted": [
+      "That rumor might not be true",
+      "That rumor may not be true",
+      "That rumour might not be true",
+      "That rumour may not be true"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Felipe",
+       "en": "Why isn't Carlos answering my WhatsApp messages?"
+      }
+     ],
+     "you_es": "Su teléfono podría estar sin batería.",
+     "accepted": [
+      "His phone could be out of battery",
+      "His phone might be out of battery",
+      "His phone may be out of battery",
+      "His phone could be dead",
+      "His phone might be dead",
+      "His phone could have no battery",
+      "His phone might have no battery"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Prices may rise after the holiday season.",
+     "es": "Los precios quizás suban después de la temporada de vacaciones."
+    },
+    {
+     "type": "dictation",
+     "en": "The flight could arrive behind schedule.",
+     "es": "El vuelo podría llegar con retraso."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "The stadium is almost full for the concert."
+      }
+     ],
+     "you_es": "Puede que consigamos una boleta en la entrada.",
+     "accepted": [
+      "We might get a ticket at the entrance",
+      "We may get a ticket at the entrance",
+      "We could get a ticket at the entrance",
+      "We might get a concert ticket at the entrance",
+      "We may get a concert ticket at the entrance",
+      "We could get a concert ticket at the entrance",
+      "We might get a ticket at the door",
+      "We could get a ticket at the door"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "It might not be the best strategy for the game.",
+     "es": "Puede que no sea la mejor estrategia para el juego."
+    }
+   ]
+  },
+  {
    "id": "B1-7",
    "stage": 2,
    "title": "Voz pasiva básica",
@@ -1430,6 +4097,431 @@
       "Google was found in 1998."
      ],
      "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B1-x-so-such-y-expresar-sorpresa",
+   "stage": 2,
+   "title": "So / such y expresar sorpresa",
+   "tip_es": "Usa 'so' antes de adjetivos o adverbios solos para dar énfasis («tan»): 'so cheap' → tan barato, 'so fast' → tan rápido. Si hay un sustantivo después del adjetivo, usa 'such a/an' (singular contable) o 'such' (plural/incontable): 'such a cool phone' → un teléfono tan genial. Para expresar sorpresa o énfasis total ante algo increíble o inesperado, combina estas estructuras con 'that' («tan... que») o usa frases enfáticas como 'I can't believe...' o 'What a surprise!': 'It was so loud that my ears hurt' → Estaba tan ruidoso que me dolían los oídos.",
+   "vocab": [
+    {
+     "en": "such a",
+     "es": "un ... tan"
+    },
+    {
+     "en": "so loud",
+     "es": "tan ruidoso"
+    },
+    {
+     "en": "unbelievable",
+     "es": "increíble"
+    },
+    {
+     "en": "shocking",
+     "es": "impactante"
+    },
+    {
+     "en": "such an honour",
+     "es": "un honor tan grande"
+    },
+    {
+     "en": "so crowded",
+     "es": "tan lleno de gente"
+    },
+    {
+     "en": "what a surprise",
+     "es": "qué sorpresa"
+    },
+    {
+     "en": "I can't believe it",
+     "es": "no lo puedo creer"
+    },
+    {
+     "en": "so spicy",
+     "es": "tan picante"
+    },
+    {
+     "en": "such great news",
+     "es": "una noticia tan buena"
+    },
+    {
+     "en": "unexpected",
+     "es": "inesperado"
+    },
+    {
+     "en": "breathtaking",
+     "es": "impresionante"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "The match was ___ exciting that everyone stood up at the stadium.",
+     "es": "El partido estuvo tan emocionante que todos se pusieron de pie en el estadio.",
+     "options": [
+      "such a",
+      "such",
+      "so",
+      "too much"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "It was ___ unexpected plot twist at the end of the season.",
+     "es": "Fue un giro de trama tan inesperado al final de la temporada.",
+     "options": [
+      "such a",
+      "such an",
+      "very",
+      "so"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción expresa correctamente sorpresa usando 'such' con un sustantivo plural?",
+     "options": [
+      "They are such talented players!",
+      "They are such a talented players!",
+      "They are so talented players!",
+      "They are so a talented players!"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "I can't believe that new videogame is so expensive.",
+     "es": "No puedo creer que ese nuevo videojuego sea tan costoso."
+    },
+    {
+     "type": "speak",
+     "en": "What a surprise to see your family in Medellín!",
+     "es": "¡Qué sorpresa ver a tu familia en Medellín!"
+    },
+    {
+     "type": "speak",
+     "en": "That was such an intense final round.",
+     "es": "Esa fue una ronda final tan intensa."
+    },
+    {
+     "type": "dictation",
+     "en": "The final score was completely unbelievable.",
+     "es": "El marcador final fue completamente increíble."
+    },
+    {
+     "type": "dictation",
+     "en": "She had such a breathtaking view from the hotel window.",
+     "es": "Ella tenía una vista tan impresionante desde la ventana del hotel."
+    },
+    {
+     "type": "order",
+     "en": "this coffee is so sweet and delicious",
+     "es": "Este café está tan dulce y delicioso."
+    },
+    {
+     "type": "listen",
+     "en": "That festival was so crowded that we couldn't walk.",
+     "options_es": [
+      "Ese festival estuvo tan aburrido que nos fuimos temprano.",
+      "Ese festival estaba tan lleno de gente que no podíamos caminar.",
+      "Ese festival fue tan largo que nos quedamos dormidos.",
+      "Ese festival era tan costoso que no pudimos viajar."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "¡Fue una sorpresa tan agradable verte hoy!",
+     "accepted": [
+      "It was such a nice surprise to see you today!",
+      "It was such a pleasant surprise to see you today!",
+      "That was such a nice surprise to see you today!",
+      "That was such a pleasant surprise to see you today!",
+      "It was such a nice surprise seeing you today!",
+      "It was such a pleasant surprise seeing you today!"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Did you try the ají at the new restaurant?"
+      }
+     ],
+     "you_es": "¡Sí! Estaba tan picante que bebí mucha agua.",
+     "accepted": [
+      "Yes! It was so spicy that I drank a lot of water.",
+      "Yes! It was so spicy that I drank lots of water.",
+      "Yes! It was so spicy that I drank plenty of water.",
+      "Yes, it was so spicy that I drank a lot of water.",
+      "Yes, it was so spicy that I drank lots of water.",
+      "Yes, it was so spicy that I drank plenty of water.",
+      "Yeah! It was so spicy that I drank a lot of water.",
+      "Yeah! It was so spicy that I drank lots of water.",
+      "Yeah! It was so spicy that I drank plenty of water.",
+      "Yeah, it was so spicy that I drank a lot of water.",
+      "Yeah, it was so spicy that I drank lots of water.",
+      "Yes! It was so spicy I drank a lot of water.",
+      "Yes, it was so spicy I drank a lot of water."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Last Saturday, Carlos travelled to Santa Marta to attend a huge music festival on the beach. The event was so crowded that finding a spot near the main stage took almost an hour. Suddenly, the organizers announced a surprise guest: Shakira stepped onto the stage to perform two songs. The crowd went completely wild. It was such an unexpected moment that fans immediately took out their phones to capture the scene. Carlos confessed that it was such a breathtaking performance that he lost his voice from shouting. Everyone agreed the tickets were worth every single peso.",
+     "q": "Why were the fans so astonished during the festival?",
+     "options": [
+      "Because Carlos lost his mobile phone in the crowd.",
+      "Because the tickets were extremely expensive.",
+      "Because the concert was cancelled after one hour.",
+      "Because an unexpected guest appeared on stage."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Gaming tournaments in Bogotá are growing rapidly. Last weekend, over three thousand spectators gathered to watch the national esports championship. The final battle was so intense that the entire arena went quiet during the decisive play. A young team from Cali surprised everyone by defeating the reigning champions. The victory was shocking because nobody expected a rookie squad to perform under such high pressure. The captain said winning the trophy was such an honour for his hometown. They received massive applause and left the stage holding their prize with huge smiles.",
+     "q": "What made the tournament result so shocking?",
+     "options": [
+      "The captain refused to accept the trophy.",
+      "A new rookie team defeated the champions.",
+      "The tournament was paused due to technical issues.",
+      "The venue had almost no spectators present."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Paula watched the finale of her favourite mystery series yesterday. The plot had kept viewers guessing for weeks, but the resolution was unbelievable. In the last ten minutes, the detective revealed that the victim had staged everything to escape huge debts abroad. Viewers on social platforms expressed pure astonishment. Paula wrote that it was such a shocking twist that she had to rewatch the whole episode. Her friends agreed that the writers did such a fantastic job connecting subtle clues from the very first episode. It became a trending topic within minutes.",
+     "q": "According to the text, why did Paula rewatch the episode?",
+     "options": [
+      "The twist was so shocking and unexpected.",
+      "Her friends disliked the ending of the series.",
+      "She missed the first ten minutes of the show.",
+      "The video quality was too dark to see clearly."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "Ellos son unos amigos tan leales.",
+     "accepted": [
+      "They are such loyal friends.",
+      "They are such loyal friends!",
+      "They're such loyal friends.",
+      "They're such loyal friends!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-x-redes-sociales-fama-e-influencers",
+   "stage": 2,
+   "title": "Redes sociales, fama e influencers",
+   "tip_es": "En el mundo digital usamos verbos y expresiones específicas para hablar de fama y redes. Para decir que algo se difunde masivamente decimos 'go viral' (volverse viral). Usamos 'share' para compartir y 'post' para publicar. Para expresar el impacto de un creador de contenido usamos 'reach' (alcance) o 'gain followers' (ganar seguidores). Fíjate en estos patrones comunes: 'She went viral on TikTok' → 'Ella se volvió viral en TikTok'; 'He gained a thousand followers' → 'Él ganó mil seguidores'; 'I tagged you in that post' → 'Te etiqueté en esa publicación'.",
+   "vocab": [
+    {
+     "en": "go viral",
+     "es": "volverse viral"
+    },
+    {
+     "en": "post",
+     "es": "publicar / publicación"
+    },
+    {
+     "en": "follower",
+     "es": "seguidor"
+    },
+    {
+     "en": "content creator",
+     "es": "creador de contenido"
+    },
+    {
+     "en": "brand deal",
+     "es": "acuerdo comercial"
+    },
+    {
+     "en": "tag",
+     "es": "etiquetar"
+    },
+    {
+     "en": "hater",
+     "es": "detractor / crítico"
+    },
+    {
+     "en": "trending",
+     "es": "en tendencia"
+    },
+    {
+     "en": "engagement",
+     "es": "interacción del público"
+    },
+    {
+     "en": "vlog",
+     "es": "videoblog"
+    },
+    {
+     "en": "feed",
+     "es": "muro / sección de noticias"
+    },
+    {
+     "en": "influencer",
+     "es": "influenciador / influencer"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'volverse viral' en inglés?",
+     "options": [
+      "fall trending",
+      "turn public",
+      "make famous",
+      "go viral"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her short video about street food in Medellín went ___ overnight.",
+     "es": "Su video corto sobre comida callejera en Medellín se volvió viral de la noche a la mañana.",
+     "options": [
+      "deal",
+      "viral",
+      "engagement",
+      "trending"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "El creador de contenido firmó un nuevo acuerdo comercial.",
+     "accepted": [
+      "The content creator signed a new brand deal.",
+      "The content creator has signed a new brand deal.",
+      "The content creator signed a new commercial deal.",
+      "The content creator signed a new sponsorship deal."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I need to update my profile picture today.",
+     "es": "Necesito actualizar mi foto de perfil hoy."
+    },
+    {
+     "type": "dictation",
+     "en": "She gained ten thousand followers this week.",
+     "es": "Ella ganó diez mil seguidores esta semana."
+    },
+    {
+     "type": "listen",
+     "en": "He ignores every negative comment from haters.",
+     "options_es": [
+      "Él borra sus publicaciones todas las semanas.",
+      "Él responde a todos los seguidores amables.",
+      "Él ignora cada comentario negativo de los detractores.",
+      "Él busca acuerdos comerciales con marcas."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "my friend tagged me in an embarrassing video",
+     "es": "mi amigo me etiquetó en un video vergonzoso"
+    },
+    {
+     "type": "fill",
+     "en_blank": "High ___ means people really like and share your content.",
+     "es": "Una alta interacción significa que a la gente realmente le gusta y comparte tu contenido.",
+     "options": [
+      "follower",
+      "engagement",
+      "hater",
+      "deal"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "This dance challenge is trending all over Colombia.",
+     "es": "Este reto de baile está en tendencia en toda Colombia."
+    },
+    {
+     "type": "dictation",
+     "en": "Don't believe everything you see on someone's feed.",
+     "es": "No creas todo lo que ves en el muro de alguien."
+    },
+    {
+     "type": "read",
+     "text": "Social media platforms have changed how celebrities interact with the public. In the past, famous singers and actors only communicated through television interviews or magazine covers. Today, many successful influencers build direct relationships with their audience by sharing daily vlogs. When an engaging clip is uploaded, it can quickly reach millions of viewers without traditional media support. However, this level of exposure also brings unwanted pressure. Constant criticism from haters can affect mental wellness, forcing popular figures to take breaks from their digital devices to regain balance and protect their privacy.",
+     "q": "According to the text, what is a downside of high online exposure?",
+     "options": [
+      "It harms mental health due to online criticism.",
+      "It prevents creators from sharing daily vlogs.",
+      "It reduces the total number of followers.",
+      "It requires expensive television interviews."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Did you see that funny clip of the cat dancing reggaeton?"
+      }
+     ],
+     "you_es": "Sí, se volvió viral en Instagram esta mañana.",
+     "accepted": [
+      "Yes, it went viral on Instagram this morning.",
+      "Yeah, it went viral on Instagram this morning.",
+      "Yes, it got viral on Instagram this morning.",
+      "Yes it went viral on Instagram this morning."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "A popular influencer posted a review of our coffee shop.",
+     "es": "Un influenciador popular publicó una reseña de nuestra cafetería."
+    },
+    {
+     "type": "read",
+     "text": "Many young adults want to become full-time content creators because it seems exciting and profitable. Successful individuals can earn revenue from brand deals, merchandise, and live broadcasts. For example, gaming channels and travel blogs attract sponsors willing to pay good rates for product placement. Nevertheless, establishing an online career demands discipline, high engagement, and consistent video editing. Those who fail to connect genuinely with their followers rarely maintain their status for long, as digital trends change rapidly and internet users constantly search for fresh and entertaining faces.",
+     "q": "What is necessary to maintain a career as a content creator?",
+     "options": [
+      "Copying famous actors from old movies.",
+      "Avoiding sponsors and commercial partnerships.",
+      "Discipline and high engagement with followers.",
+      "Signing contracts with television stations."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Brands now allocate significant portions of their marketing budgets to internet personalities instead of traditional billboards. When an influencer recommends a skincare item or a local restaurant in Bogotá, their audience often trusts the honest opinion more than a standard commercial. This strategy works best when creators only accept partnerships that fit their personal style. If an online star promotes products they do not actually use, their followers notice immediately. Losing trust leads to dropped view counts and fewer contracts, proving that authenticity remains the most valuable asset in modern digital marketing.",
+     "q": "Why do companies prefer working with internet personalities?",
+     "options": [
+      "Traditional billboards are illegal in big cities.",
+      "Audiences often trust their genuine recommendations.",
+      "Influencers always work without receiving any payment.",
+      "Followers never question sponsored promotions."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "No publiques fotos privadas en tu muro.",
+     "accepted": [
+      "Don't post private photos on your feed.",
+      "Do not post private photos on your feed.",
+      "Don't post private pictures on your feed.",
+      "Do not post private pictures on your feed.",
+      "Don't publish private photos on your feed.",
+      "Do not publish private photos on your feed."
+     ]
     }
    ]
   },
@@ -1629,6 +4721,440 @@
    ]
   },
   {
+   "id": "B1-x-preguntas-indirectas-could-you-tell-me-w",
+   "stage": 2,
+   "title": "Preguntas indirectas: could you tell me where...",
+   "tip_es": "Las preguntas indirectas sirven para sonar más educado y formal. En vez de preguntar directamente 'Where is the station?', usamos una frase introductoria como 'Could you tell me...' o 'Do you know...'. La regla de oro: después de la frase introductoria, el orden vuelve a ser el de una afirmación (sujeto + verbo), sin auxiliares interrogativos como 'do', 'does' o 'did'. Ejemplos: Where does he live? → Do you know where he lives? (¿Sabes dónde vive?); What time is it? → Could you tell me what time it is? (¿Podrías decirme qué hora es?). Si no hay pronombre interrogativo (wh-), usamos 'if' o 'whether': Is the store open? → Do you know if the store is open? (¿Sabes si la tienda está abierta?).",
+   "vocab": [
+    {
+     "en": "could you tell me",
+     "es": "¿podrías decirme?"
+    },
+    {
+     "en": "do you know",
+     "es": "¿sabes?"
+    },
+    {
+     "en": "I wonder",
+     "es": "me pregunto"
+    },
+    {
+     "en": "do you have any idea",
+     "es": "¿tienes idea?"
+    },
+    {
+     "en": "would you mind telling me",
+     "es": "¿te importaría decirme?"
+    },
+    {
+     "en": "how much it costs",
+     "es": "cuánto cuesta eso"
+    },
+    {
+     "en": "what time the show starts",
+     "es": "a qué hora empieza el espectáculo"
+    },
+    {
+     "en": "where the restroom is",
+     "es": "dónde queda el baño"
+    },
+    {
+     "en": "if the store is open",
+     "es": "si la tienda está abierta"
+    },
+    {
+     "en": "entrance fee",
+     "es": "tarifa de entrada"
+    },
+    {
+     "en": "cloakroom",
+     "es": "guardarropa"
+    },
+    {
+     "en": "bus stop",
+     "es": "paradero de bus"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción transforma correctamente 'Where is the stadium?' en una pregunta indirecta?",
+     "options": [
+      "Could you tell me the stadium where is?",
+      "Could you tell me where is the stadium?",
+      "Could you tell me where the stadium is?",
+      "Could you tell me where does the stadium is?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Do you know what time the concert ___?",
+     "es": "¿Sabes a qué hora empieza el concierto?",
+     "options": [
+      "start",
+      "is start",
+      "starts",
+      "does start"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Could you tell me where the station is?",
+     "es": "¿Podrías decirme dónde queda la estación?"
+    },
+    {
+     "type": "order",
+     "en": "Do you know where the bus stop is?",
+     "es": "¿Sabes dónde queda el paradero de bus?"
+    },
+    {
+     "type": "translate",
+     "es": "¿Podrías decirme cuánto cuesta esto?",
+     "accepted": [
+      "Could you tell me how much this costs?",
+      "Could you tell me how much this is?",
+      "Can you tell me how much this costs?",
+      "Could you tell me how much it costs?",
+      "Can you tell me how much it costs?"
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "I wonder if they have vegetarian food.",
+     "es": "Me pregunto si tienen comida vegetariana."
+    },
+    {
+     "type": "speak",
+     "en": "Do you have any idea when the store opens?",
+     "es": "¿Tienes idea de cuándo abre la tienda?"
+    },
+    {
+     "type": "read",
+     "text": "Excuse me, sir! I am a tourist from Bogotá visiting London for the first time. I am completely lost near this museum. Could you tell me where the main entrance is? Also, do you know if the cloakroom is free for visitors? My backpack is quite heavy and I want to leave it there while exploring. Finally, do you have any idea what time the museum closes today? A friend told me there is a special exhibition tonight, but I want to be sure before buying my pass.",
+     "q": "What is one thing the tourist wants to know about the museum?",
+     "options": [
+      "If there are free bus tickets inside.",
+      "Where the main entrance is located.",
+      "Who designed the museum building.",
+      "How to travel back to Bogotá tonight."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "I wonder ___ the coffee shop sells typical Colombian snacks.",
+     "es": "Me pregunto si la cafetería vende pasabocas típicos colombianos.",
+     "options": [
+      "what",
+      "how",
+      "where",
+      "if"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Security Guard",
+       "en": "Good afternoon, can I help you find something?"
+      }
+     ],
+     "you_es": "¿Podrías decirme dónde queda el baño?",
+     "accepted": [
+      "Could you tell me where the restroom is?",
+      "Could you tell me where the bathroom is?",
+      "Could you tell me where the toilet is?",
+      "Could you tell me where the restrooms are?",
+      "Can you tell me where the restroom is?",
+      "Can you tell me where the bathroom is?",
+      "Would you mind telling me where the restroom is?",
+      "Would you mind telling me where the bathroom is?"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Would you mind telling me how this machine works?",
+     "es": "¿Te importaría decirme cómo funciona esta máquina?"
+    },
+    {
+     "type": "dictation",
+     "en": "Do you know where my keys are?",
+     "es": "¿Sabes dónde están mis llaves?"
+    },
+    {
+     "type": "read",
+     "text": "Hello, reception desk? This is room 402. I have a couple of quick questions about the hotel services. First, could you tell me where the breakfast area is located tomorrow morning? Second, do you know if the hotel pool is heated? The weather outside feels chilly and I want to swim later. One last thing: would you mind telling me what time check-out is on Sunday? We need to organize our trip to the airport in advance so we do not miss our flight.",
+     "q": "Why does the guest ask about the check-out time?",
+     "options": [
+      "To get a special breakfast discount.",
+      "To request a free room upgrade immediately.",
+      "To visit the local museum before lunch.",
+      "To plan the journey to the airport properly."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "Convierte la pregunta directa 'What does she want?' a indirecta:",
+     "options": [
+      "Do you know what she wants?",
+      "Do you know what does she want?",
+      "Do you know what she want?",
+      "Do you know what is she want?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "Could you tell me how much the entrance fee is?",
+     "options_es": [
+      "¿Sabes a qué hora abren la puerta?",
+      "¿Podrías mostrarme dónde compran los tiquetes?",
+      "¿Podrías decirme cuánto cuesta la entrada?",
+      "¿Tienes idea de cuánta gente entró?"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "When you attend a massive music festival, asking questions politely can save your day. Instead of shouting 'Where is the main stage?', try asking someone: 'Excuse me, could you tell me where the main stage is?' Security staff appreciate courteous guests. You might also want to know: 'Do you know if credit cards are accepted at the food trucks?' or 'Do you have any idea when the headline singer performs?' Being polite makes workers more willing to help you navigate large crowds and confusing venue maps without stress.",
+     "q": "According to the text, why should festival attendees use indirect questions?",
+     "options": [
+      "Because maps are banned inside the festival grounds.",
+      "Because security staff appreciate polite visitors.",
+      "Because headline singers only speak indirect English.",
+      "Because food trucks reject cash payments."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B1-x-deportes-y-futbol-narrar-un-partido",
+   "stage": 2,
+   "title": "Deportes y fútbol: narrar un partido",
+   "tip_es": "Para narrar partidos de fútbol con emoción en inglés, los comentaristas usan el presente simple para acciones rápidas (\"He passes to Díaz, he shoots!\") y el pasado continuo para lo que estaba pasando (\"They were dominating the match\"). También usamos phrasal verbs y términos futboleros clave: 'kick off' (iniciar el juego / el pitazo inicial) y 'equalize' (empatar). Fíjate en estos ejemplos: \"He takes a shot\" → \"Él patea al arco\", \"The referee blew the whistle\" → \"El árbitro pitó\", \"They scored in extra time\" → \"Marcaron en tiempo suplementario / tiempo de adición\". ¡Aprende estos términos y siente la pasión del juego!",
+   "vocab": [
+    {
+     "en": "pitch",
+     "es": "cancha / terreno de juego"
+    },
+    {
+     "en": "referee",
+     "es": "árbitro"
+    },
+    {
+     "en": "foul",
+     "es": "falta"
+    },
+    {
+     "en": "penalty kick",
+     "es": "tiro penal / cobro desde el punto penal"
+    },
+    {
+     "en": "score a goal",
+     "es": "anotar un gol / marcar un gol"
+    },
+    {
+     "en": "kick off",
+     "es": "comenzar el partido / saque inicial"
+    },
+    {
+     "en": "halftime",
+     "es": "entretiempo / descanso"
+    },
+    {
+     "en": "equalize",
+     "es": "empatar el marcador / igualar"
+    },
+    {
+     "en": "yellow card",
+     "es": "tarjeta amarilla"
+    },
+    {
+     "en": "substitute",
+     "es": "suplente / sustituto"
+    },
+    {
+     "en": "extra time",
+     "es": "tiempo suplementario / prórroga"
+    },
+    {
+     "en": "save",
+     "es": "atajada"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "What an unforgettable clash tonight at the Metropolitano Stadium in Barranquilla! Junior faced Millonarios in an electric atmosphere. In the first half, both teams struggled to control the ball because the pitch was quite slippery after heavy afternoon rain. However, right before halftime, Junior committed a clumsy foul near the penalty box. Millonarios took advantage, and their striker blasted the ball into the top corner. During the second half, Junior made two offensive changes. The substitute winger brought unbelievable speed to the wings, creating multiple chances. Finally, in extra time, the home side equalized with a brilliant header. The crowd celebrated loudly as the referee blew the final whistle.",
+     "q": "How did Junior manage to equalize the match?",
+     "options": [
+      "Thanks to a free kick before halftime",
+      "With a header during extra time",
+      "By scoring directly from the kickoff",
+      "With a penalty kick after a foul"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The ___ stopped the play immediately after the violent tackle.",
+     "es": "El árbitro detuvo la jugada inmediatamente después de la violenta entrada.",
+     "options": [
+      "halftime",
+      "referee",
+      "pitch",
+      "substitute"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "The striker scored a goal in extra time.",
+     "es": "El delantero anotó un gol en tiempo suplementario."
+    },
+    {
+     "type": "translate",
+     "es": "El partido va a comenzar a las ocho.",
+     "accepted": [
+      "The match is going to kick off at eight",
+      "The game is going to kick off at eight",
+      "The match kicks off at eight",
+      "The game kicks off at eight",
+      "The match is going to kick off at eight o'clock",
+      "The game is going to kick off at eight o'clock",
+      "The match kicks off at eight o'clock",
+      "The game kicks off at eight o'clock",
+      "The match is going to start at eight",
+      "The game is going to start at eight",
+      "The match starts at eight",
+      "The game starts at eight"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál opción describe la acción de empatar un marcador en fútbol?",
+     "options": [
+      "To substitute",
+      "To equalize",
+      "To kick off",
+      "To save"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "The goalkeeper made an incredible save.",
+     "es": "El arquero hizo una atajada increíble."
+    },
+    {
+     "type": "order",
+     "en": "He received a yellow card after that foul.",
+     "es": "Él recibió una tarjeta amarilla después de esa falta."
+    },
+    {
+     "type": "read",
+     "text": "The Colombian national team delivered an extraordinary performance in London against Spain. From the opening kick off, the players demonstrated great intensity and discipline. During the first forty-five minutes, Spain dominated possession while Colombia waited patiently to counterattack. Everything changed in the second half when the coach sent two key substitutes onto the pitch. James and Luis Díaz combined brilliantly on the left flank, confusing the opposing defenders completely. Following a rapid cross into the area, Muñoz scored an incredible volley. The opposing goalkeeper attempted an impossible save, but the shot hit the back of the net. The entire stadium exploded with joy after the play.",
+     "q": "What shifted the momentum of the game during the second half?",
+     "options": [
+      "Two key substitutes entering the pitch",
+      "A red card shown by the referee",
+      "A controversial penalty kick given to Spain",
+      "A bad foul committed by the defenders"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The player went down inside the box, so they were awarded a ___.",
+     "es": "El jugador cayó dentro del área, así que les concedieron un penal.",
+     "options": [
+      "halftime",
+      "penalty kick",
+      "save",
+      "substitute"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Both teams went to the locker room at halftime.",
+     "es": "Ambos equipos fueron al camerino en el entretiempo."
+    },
+    {
+     "type": "dictation",
+     "en": "The pitch looks wet because of the rain.",
+     "es": "La cancha se ve húmeda debido a la lluvia."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Did you see that ugly tackle against our defender?"
+      }
+     ],
+     "you_es": "Sí, el árbitro debería mostrarle una tarjeta amarilla.",
+     "accepted": [
+      "Yes, the referee should show him a yellow card.",
+      "Yes the referee should show him a yellow card",
+      "Yes, the referee should show him a yellow card",
+      "Yes the ref should show him a yellow card",
+      "Yes, the ref should show him a yellow card.",
+      "Yes, the referee should give him a yellow card.",
+      "Yes the referee should give him a yellow card",
+      "Yes, the ref should give him a yellow card.",
+      "Yes the ref should give him a yellow card",
+      "Yeah, the referee should show him a yellow card.",
+      "Yeah the referee should show him a yellow card"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Our manager is preparing a defensive substitute right now.",
+     "options_es": [
+      "Nuestro técnico está preparando un cambio defensivo ahora mismo.",
+      "El árbitro está revisando una jugada defensiva ahora mismo.",
+      "Nuestro equipo empató el marcador hace un momento.",
+      "El delantero cometió una falta peligrosa en defensa."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "He committed a clear foul near the penalty area.",
+     "es": "Él cometió una falta clara cerca del área penal."
+    },
+    {
+     "type": "read",
+     "text": "Local derbies in Medellín are always intense. Last weekend, Atlético Nacional and Independiente Medellín battled for crucial league points at the Atanasio Girardot. Nacional looked confident early on, controlling possession smoothly across the green pitch. Their aggressive rhythm forced several fouls, leading to an early yellow card for Medellín's defensive midfielder. Just before halftime, Nacional took the lead with a powerful header. However, Medellín adjusted their tactical strategy during the break. They replaced an exhausted midfielder with an energetic substitute who instantly energized their attack. In the final minutes, Medellín managed to equalize with a brilliant strike, sharing the points in a thrilling draw.",
+     "q": "What happened to Medellín's defensive midfielder early in the match?",
+     "options": [
+      "He scored a goal with a header",
+      "He was sent off for a rough foul",
+      "He received a yellow card",
+      "He saved a penalty kick"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo se dice 'tiempo suplementario' en la narración de un partido?",
+     "options": [
+      "Kick off",
+      "Extra time",
+      "Penalty kick",
+      "Halftime"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
    "id": "B1-9",
    "stage": 2,
    "title": "Oraciones de relativo (who, which, that, where)",
@@ -1819,6 +5345,1073 @@
       "The dog that bit me was huge.",
       "The man who called you is here.",
       "The movie that we watched was boring."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B1-x-phrasal-verbs-de-relaciones-get-along-br",
+   "stage": 2,
+   "title": "Phrasal verbs de relaciones: get along, break up",
+   "tip_es": "Los phrasal verbs combinan un verbo con una partícula (preposición o adverbio) y adquieren un nuevo significado. En relaciones amorosas y de amistad son muy comunes. Por ejemplo, 'get along with' significa 'llevarse bien con alguien' (I get along with my brother → Me llevo bien con mi hermano). Para hablar de rupturas usamos 'break up' (They broke up → Ellos terminaron). Si alguien te decepciona, usas 'let down' (Don't let me down → No me decepciones). Fíjate en las preposiciones: 'go out with' es salir en plan romántico y 'fall out with' es pelear y distanciarse.",
+   "vocab": [
+    {
+     "en": "get along",
+     "es": "llevarse bien"
+    },
+    {
+     "en": "break up",
+     "es": "terminar (una relación)"
+    },
+    {
+     "en": "go out with",
+     "es": "salir con (románticamente)"
+    },
+    {
+     "en": "fall out with",
+     "es": "pelearse con (distanciarse)"
+    },
+    {
+     "en": "make up",
+     "es": "hacer las paces / reconciliarse"
+    },
+    {
+     "en": "let down",
+     "es": "decepcionar"
+    },
+    {
+     "en": "ask out",
+     "es": "invitar a salir"
+    },
+    {
+     "en": "grow apart",
+     "es": "distanciarse (con el tiempo)"
+    },
+    {
+     "en": "cheat on",
+     "es": "ser infiel a / engañar a"
+    },
+    {
+     "en": "get back together",
+     "es": "volver (retomar la relación)"
+    },
+    {
+     "en": "stand up",
+     "es": "dejar plantado a"
+    },
+    {
+     "en": "hang out",
+     "es": "pasar el rato / parchar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "en_blank": "My sister and I ___ along very well.",
+     "es": "Mi hermana y yo nos llevamos muy bien.",
+     "options": [
+      "break",
+      "make",
+      "get",
+      "fall"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices en inglés que una pareja terminó su noviazgo?",
+     "options": [
+      "They hung out.",
+      "They broke up.",
+      "They made up.",
+      "They asked out."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Do you get along with your neighbours?",
+     "es": "¿Te llevas bien con tus vecinos?"
+    },
+    {
+     "type": "dictation",
+     "en": "She wants to get back together with him.",
+     "es": "Ella quiere volver con él."
+    },
+    {
+     "type": "fill",
+     "en_blank": "They had a huge fight, but they finally ___ up yesterday.",
+     "es": "Tuvieron una pelea enorme, pero finalmente se reconciliaron ayer.",
+     "options": [
+      "grew",
+      "broke",
+      "made",
+      "stood"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "He did not show up because he stood me up.",
+     "es": "Él no apareció porque me dejó plantada."
+    },
+    {
+     "type": "order",
+     "en": "He asked her out on a date.",
+     "es": "Él la invitó a salir en una cita."
+    },
+    {
+     "type": "dictation",
+     "en": "Friends should never let each other down.",
+     "es": "Los amigos nunca deberían decepcionarse mutuamente."
+    },
+    {
+     "type": "translate",
+     "es": "Nosotros pasamos el rato en el centro comercial.",
+     "accepted": [
+      "We hang out at the mall.",
+      "We hang out in the mall.",
+      "We hang out at the shopping center.",
+      "We hang out at the shopping centre.",
+      "We hang out in the shopping center.",
+      "We hang out in the shopping centre.",
+      "We're hanging out at the mall.",
+      "We are hanging out at the mall."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Are Carlos and Andrea still dating?"
+      }
+     ],
+     "you_es": "No, ellos terminaron la semana pasada.",
+     "accepted": [
+      "No, they broke up last week.",
+      "No, they broke up last week",
+      "They broke up last week.",
+      "They broke up last week"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "We grew apart after finishing university.",
+     "es": "Nos distanciamos después de terminar la universidad."
+    },
+    {
+     "type": "read",
+     "text": "Laura and Mateo were together for almost four years. Everyone thought they were the perfect couple because they loved video games and shared the same taste in music. However, they began to have silly arguments every weekend. Mateo felt that Laura didn't support his new job, while Laura thought Mateo was too distant. Two months ago, they had a terrible argument and broke up. At first, Mateo tried to fix things, but Laura felt they had simply grown apart. Today, they don't talk anymore, although both claim there are no hard feelings.",
+     "q": "Why did Laura and Mateo break up?",
+     "options": [
+      "Because they argued frequently and grew apart.",
+      "Because they hated playing video games together.",
+      "Because Mateo cheated on Laura with a colleague.",
+      "Because Laura moved to another city."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "I fell out with my best friend over a video game.",
+     "options_es": [
+      "Me peleé con mi mejor amigo por un videojuego.",
+      "Me reconcilié con mi mejor amigo por un juego.",
+      "Jugué con mi mejor amigo un videojuego.",
+      "Invité a salir a mi mejor amigo para jugar."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Felipe met Sofia during a music festival in Bogota. They exchanged numbers and Felipe finally asked her out the following Friday. They went to a cosy cafe and talked for hours about their favourite rock bands. Felipe was nervous, but Sofia was charming and easy to talk to. They discovered they both get along well with each other's friends. After several months of dating, they officially introduced their families. Felipe says he knew Sofia was special because she never let him down when he needed help.",
+     "q": "What happened on their first date?",
+     "options": [
+      "They talked for hours at a cafe.",
+      "They argued about rock music.",
+      "Sofia stood Felipe up at the concert.",
+      "They broke up immediately."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Si tu pareja te engaña con otra persona, ¿cuál phrasal verb describe esa acción?",
+     "options": [
+      "hang out",
+      "cheat on",
+      "make up",
+      "grow apart"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Daniel and Julian were close childhood friends in Medellin. They used to hang out together every afternoon after school, playing street soccer and sharing snacks. However, when Julian started working at a busy tech company, he had very little free time. Daniel invited him to parties, but Julian often cancelled or stood Daniel up at the last minute. Daniel felt really let down by this attitude. They fell out last December after a sharp phone conversation. Fortunately, Julian recently apologized, and both decided to make up and rebuild their valuable friendship.",
+     "q": "What caused the conflict between Daniel and Julian?",
+     "options": [
+      "They both moved to different countries.",
+      "Daniel refused to play soccer with Julian.",
+      "Julian cheated on Daniel's sister.",
+      "Julian often cancelled plans and stood Daniel up."
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B1-x-contar-una-pelicula-o-serie-sin-spoilers",
+   "stage": 2,
+   "title": "Contar una película o serie sin spoilers",
+   "tip_es": "Para recomendar una película o serie sin hacer spoilers, usamos el Present Simple para la trama básica y frases hechas para enganchar. Decimos 'It is set in...' (está ambientada en...) o 'It is about...' (trata sobre...). Para hablar de giros o personajes usamos términos como 'plot twist' (giro de trama) o 'cliffhanger' (final abierto emocionante). Por ejemplo: 'It is set in Bogotá' → 'Está ambientada en Bogotá'; 'It tells the story of a detective' → 'Cuenta la historia de un detective'; 'Don't worry, no spoilers' → 'Tranquilo, sin spoilers'.",
+   "vocab": [
+    {
+     "en": "plot",
+     "es": "trama / argumento"
+    },
+    {
+     "en": "spoiler",
+     "es": "spoiler / detalle revelador"
+    },
+    {
+     "en": "cast",
+     "es": "elenco / reparto"
+    },
+    {
+     "en": "character",
+     "es": "personaje"
+    },
+    {
+     "en": "cliffhanger",
+     "es": "final en suspenso"
+    },
+    {
+     "en": "plot twist",
+     "es": "giro de la trama"
+    },
+    {
+     "en": "soundtrack",
+     "es": "banda sonora"
+    },
+    {
+     "en": "ending",
+     "es": "final / desenlace"
+    },
+    {
+     "en": "set in",
+     "es": "ambientada en"
+    },
+    {
+     "en": "worth watching",
+     "es": "vale la pena ver / verla"
+    },
+    {
+     "en": "main character",
+     "es": "personaje principal"
+    },
+    {
+     "en": "acting",
+     "es": "actuación"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices en inglés que una película o serie 'está ambientada en' un lugar?",
+     "options": [
+      "It is made at",
+      "It is set in",
+      "It is built on",
+      "It is placed by"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The series has a huge plot ___ in episode four.",
+     "es": "La serie tiene un gran giro de trama en el episodio cuatro.",
+     "options": [
+      "cast",
+      "twist",
+      "ticket",
+      "soundtrack"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Vale la pena ver esa película.",
+     "accepted": [
+      "That movie is worth watching.",
+      "That film is worth watching.",
+      "It is worth watching that movie.",
+      "It's worth watching that movie.",
+      "That movie is worth seeing.",
+      "That film is worth seeing."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Don't worry, I won't spoil the ending.",
+     "es": "No te preocupes, no te voy a arruinar el final."
+    },
+    {
+     "type": "dictation",
+     "en": "The main character makes a dangerous discovery.",
+     "es": "El personaje principal hace un descubrimiento peligroso."
+    },
+    {
+     "type": "order",
+     "en": "the cast includes several famous actors",
+     "es": "el elenco incluye a varios actores famosos"
+    },
+    {
+     "type": "read",
+     "text": "I started a new mystery thriller yesterday. It is set in a quiet coastal town in Maine during the late nineties. The story follows a retired police officer who tries to solve a cold case after finding an old diary. What makes the show special is the acting. The main character feels authentic, and the soundtrack creates a tense atmosphere in every scene. The first episode ends on a shocking cliffhanger that makes you want to watch the next one immediately. Without giving away any details, the investigation takes many unexpected directions.",
+     "q": "What leaves the viewer wanting to see the next episode right away?",
+     "options": [
+      "A shocking cliffhanger at the end of episode one.",
+      "The diary discovered by the retired officer.",
+      "The historical setting during the late nineties.",
+      "The authentic coastal scenery in Maine."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "Each chapter leaves you with a cliffhanger.",
+     "options_es": [
+      "El final arruina toda la historia.",
+      "Cada capítulo tiene un actor diferente.",
+      "La serie no tiene un final claro.",
+      "Cada capítulo te deja con un final en suspenso."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "The soundtrack makes every scene more exciting.",
+     "es": "La banda sonora hace que cada escena sea más emocionante."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The entire ___ did an incredible job in that drama.",
+     "es": "Todo el elenco hizo un trabajo increíble en ese drama.",
+     "options": [
+      "plot",
+      "spoiler",
+      "ending",
+      "cast"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "The plot is clever and full of surprises.",
+     "es": "La trama es ingeniosa y está llena de sorpresas."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Should I watch that new sci-fi show tonight?"
+      }
+     ],
+     "you_es": "Sí, vale totalmente la pena verla.",
+     "accepted": [
+      "Yes, it is totally worth watching.",
+      "Yes, it's totally worth watching.",
+      "Yes it is totally worth watching.",
+      "Yes it's totally worth watching.",
+      "Yes, it's completely worth watching.",
+      "Yes, it is completely worth watching.",
+      "Yes it's completely worth watching.",
+      "Yes, it's definitely worth watching.",
+      "Yes, it is definitely worth watching."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Many fans praise this sci-fi series because the plot develops naturally without cheap tricks. The story is set in a distant space station where resources are scarce. Instead of focusing only on action, the writers develop each character carefully. You genuinely care about their difficult choices and personal struggles. Even though the ending divides opinions online, the final sequence makes logical sense within the narrative. The soundtrack also features traditional instruments mixed with modern electronic beats, which gives the show a distinct identity. It is definitely worth watching on a big screen.",
+     "q": "Why do fans praise the series according to the review?",
+     "options": [
+      "Because everyone agreed that the ending was perfect.",
+      "Because the spaceship was cheap to produce.",
+      "Because the plot develops naturally and characters are well written.",
+      "Because it has constant action scenes and explosions."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál término describe un giro inesperado que cambia el rumbo de la narración?",
+     "options": [
+      "acting",
+      "plot twist",
+      "cast",
+      "soundtrack"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "The story is set in a small town in Boyacá.",
+     "es": "La historia está ambientada en un pueblo pequeño de Boyacá."
+    },
+    {
+     "type": "read",
+     "text": "If you enjoy courtroom dramas, this miniseries is an excellent choice. It tells the story of a young defense lawyer who takes on a powerful corporation. The acting from both leads is convincing, portraying the heavy emotional burden of the trial. The plot twist near the middle completely flips our perspective on the victim. Don't worry, I won't reveal anything crucial, but the evidence presented in court keeps you guessing until the verdict. Overall, the production values are high, and the script avoids melodrama while maintaining realistic tension throughout all six episodes.",
+     "q": "What happens near the middle of the miniseries?",
+     "options": [
+      "The defense lawyer gives up on the case completely.",
+      "The corporation wins the legal trial easily.",
+      "A plot twist flips the perspective on the victim.",
+      "The court reveals the final verdict immediately."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "B1-x-conectores-however-although-so-because-o",
+   "stage": 2,
+   "title": "Conectores: however, although, so, because of",
+   "tip_es": "Los conectores unen ideas y le dan fluidez a tu inglés. Usa 'although' (aunque) al inicio o en medio de una frase con sujeto y verbo: 'Although it was cold, we went out' → Aunque hacía frío, salimos. Usa 'however' (sin embargo) para contrastar, seguido casi siempre de coma: 'I wanted to go. However, I stayed home' → Quería ir. Sin embargo, me quedé en casa. Usa 'so' (así que / por eso) para mostrar un resultado: 'I was tired, so I slept' → Estaba cansado, así que dormí. Y ojo: usa 'because of' (debido a / por causa de) seguido de un sustantivo o sintagma nominal, nunca de una oración completa con verbo conjugado: 'Because of the noise' → Debido al ruido.",
+   "vocab": [
+    {
+     "en": "although",
+     "es": "aunque"
+    },
+    {
+     "en": "however",
+     "es": "sin embargo"
+    },
+    {
+     "en": "because of",
+     "es": "debido a / por"
+    },
+    {
+     "en": "so",
+     "es": "así que / por lo tanto"
+    },
+    {
+     "en": "despite",
+     "es": "a pesar de"
+    },
+    {
+     "en": "reason",
+     "es": "motivo / razón"
+    },
+    {
+     "en": "result",
+     "es": "resultado"
+    },
+    {
+     "en": "sudden",
+     "es": "repentino / súbito"
+    },
+    {
+     "en": "loud noise",
+     "es": "ruido fuerte"
+    },
+    {
+     "en": "heavy rain",
+     "es": "lluvia fuerte"
+    },
+    {
+     "en": "unexpected error",
+     "es": "error inesperado"
+    },
+    {
+     "en": "bad weather",
+     "es": "mal clima"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "q_es": "¿Cuál conector va seguido directamente de un sustantivo y no de sujeto + verbo?",
+     "options": [
+      "so",
+      "although",
+      "because of",
+      "however"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The flight was delayed ___ the heavy storm.",
+     "es": "El vuelo se retrasó debido a la fuerte tormenta.",
+     "options": [
+      "although",
+      "however",
+      "so",
+      "because of"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "He studied hard for the test; ___, he didn't pass.",
+     "es": "Él estudió mucho para el examen; sin embargo, no pasó.",
+     "options": [
+      "so",
+      "because of",
+      "although",
+      "however"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "Estaba lloviendo, así que pedimos comida a domicilio.",
+     "accepted": [
+      "It was raining, so we ordered takeout.",
+      "It was raining, so we ordered food delivery.",
+      "It was raining, so we ordered delivery.",
+      "It was raining so we ordered takeout.",
+      "It was raining so we ordered food delivery.",
+      "It was raining so we ordered delivery.",
+      "It was raining, so we ordered food online.",
+      "It was raining so we ordered food online."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Although the console is expensive, my brother bought it.",
+     "es": "Aunque la consola es costosa, mi hermano la compró."
+    },
+    {
+     "type": "speak",
+     "en": "We canceled the match because of the bad weather.",
+     "es": "Cancelamos el partido debido al mal clima."
+    },
+    {
+     "type": "speak",
+     "en": "She loved the song; however, the lyrics are sad.",
+     "es": "A ella le encantó la canción; sin embargo, la letra es triste."
+    },
+    {
+     "type": "dictation",
+     "en": "I was very tired so I fell asleep immediately.",
+     "es": "Estaba muy cansado, así que me dormí de inmediato."
+    },
+    {
+     "type": "dictation",
+     "en": "We missed the bus because of the sudden accident.",
+     "es": "Perdimos el bus debido al accidente repentino."
+    },
+    {
+     "type": "order",
+     "en": "he played well although he felt nervous",
+     "es": "Él jugó bien aunque se sentía nervioso."
+    },
+    {
+     "type": "listen",
+     "en": "The concert was awesome; however, my seat was quite uncomfortable.",
+     "options_es": [
+      "El concierto estuvo genial; sin embargo, mi asiento era bastante incómodo.",
+      "El concierto fue malo porque mi asiento era muy incómodo.",
+      "Aunque el concierto fue genial, no encontré mi asiento.",
+      "El concierto estuvo aburrido, así que me senté un rato."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camilo",
+       "en": "Did you guys travel to Santa Marta last weekend?"
+      }
+     ],
+     "you_es": "Iba a viajar, pero lo cancelamos debido al mal clima.",
+     "accepted": [
+      "I was going to travel, but we canceled it because of the bad weather.",
+      "I was going to travel, but we cancelled it because of the bad weather.",
+      "I was going to travel, but we canceled because of the bad weather.",
+      "I was going to travel, but we cancelled because of the bad weather.",
+      "We were going to travel, but we canceled it because of the bad weather.",
+      "We were going to travel, but we cancelled it because of the bad weather.",
+      "We were going to travel, but we canceled because of the bad weather.",
+      "We were going to travel, but we cancelled because of the bad weather."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Last Friday, Andrés decided to attend a massive music festival in Bogotá. Although the tickets were quite expensive, he wanted to see his favorite rock group live. The event started smoothly, with great performances and delicious street food. However, around nine o'clock, a sudden storm hit the venue. The technical crew tried to protect the stage, but the powerful speakers stopped working because of the water. As a result, the organizers paused the whole show for two hours. Fans were completely soaked, so many people went back home early. Andrés stayed patiently until midnight, and finally, the band returned to play three incredible songs.",
+     "q": "Why did the main sound equipment fail during the festival?",
+     "options": [
+      "Although the organizers had modern speakers.",
+      "Because of water damage from the storm.",
+      "So Andrés could leave the venue early.",
+      "Because the band started two hours late."
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Mobile gaming has become huge in Colombia, especially among university students. Games like Free Fire allow people to connect and compete with friends online. Although many players only use budget smartphones, the graphics run surprisingly well. However, playing for long hours can drain your phone quickly and cause high temperatures. Camila, a streamer from Cali, recently lost an important online tournament because of a sudden Wi-Fi disconnection right in the final round. She was leading the scoreboard, so everyone expected her to win easily. Despite that frustrating moment, she uploaded the video to YouTube, where it gained thousands of views.",
+     "q": "Why did Camila lose the championship match?",
+     "options": [
+      "However, her phone ran out of battery.",
+      "So her competitors cheated on the scoreboard.",
+      "She was disconnected because of a Wi-Fi drop.",
+      "Although she played very poorly in the finals."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Traditional Colombian coffee farms are facing unique modern challenges. Although coffee beans from regions like Quindío are world-famous for their smooth flavor, local producers must deal with climate change. Last year, many crops suffered serious damage because of unexpected temperature shifts and unpredictable dry seasons. Small farmers usually depend on regular rainfall, so these drastic patterns reduce their annual harvest significantly. Many young people prefer moving to big cities rather than working on fields. However, some innovative families are turning their historic farms into boutique hotels, combining traditional agriculture with eco-tourism to survive financially in tough times.",
+     "q": "According to the text, how are some coffee growers adapting to difficulties?",
+     "options": [
+      "So they only sell their harvest to national markets.",
+      "Because of cheaper seeds imported from other countries.",
+      "By converting their land into tourist accommodation.",
+      "Although they decided to abandon the agricultural sector."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ the battery was low, she kept playing the game.",
+     "es": "Aunque la batería estaba baja, ella siguió jugando.",
+     "options": [
+      "Although",
+      "However",
+      "So",
+      "Because of"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B1-x-presentarte-en-una-entrevista",
+   "stage": 2,
+   "title": "Presentarte en una entrevista",
+   "tip_es": "En una entrevista laboral en inglés, presentarte y hablar de tu trayectoria con seguridad es clave. Usa el Present Perfect ('Over the last three years, I have worked...') para hablar de experiencia reciente y logros. Para describir tu perfil, usa expresiones profesionales como 'My background is in...' (Mi experiencia/formación previa es en...) o 'I consider myself reliable' (Me considero responsable/confiable). Para hablar de tus objetivos, usa 'I aim to...' (Tengo como objetivo / aspiro a...).",
+   "vocab": [
+    {
+     "en": "background",
+     "es": "experiencia o trayectoria previa"
+    },
+    {
+     "en": "role",
+     "es": "rol o puesto"
+    },
+    {
+     "en": "achievement",
+     "es": "logro"
+    },
+    {
+     "en": "reliable",
+     "es": "confiable o responsable"
+    },
+    {
+     "en": "adaptable",
+     "es": "adaptable"
+    },
+    {
+     "en": "handle",
+     "es": "manejar o gestionar"
+    },
+    {
+     "en": "contribute",
+     "es": "aportar o contribuir"
+    },
+    {
+     "en": "stand out",
+     "es": "destacarse o sobresalir"
+    },
+    {
+     "en": "career path",
+     "es": "trayectoria profesional"
+    },
+    {
+     "en": "aim",
+     "es": "aspirar o tener como objetivo"
+    },
+    {
+     "en": "challenge",
+     "es": "reto o desafío"
+    },
+    {
+     "en": "fit",
+     "es": "encajar o ser adecuado"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Hello, thank you for inviting me today. My name is Camilo, and my background is in digital marketing. Over the last three years, I have worked with several tech startups in Bogotá, helping them expand their reach across Latin America. In my previous role, my main achievement was increasing user engagement through creative campaigns. I consider myself adaptable and reliable, especially in fast-paced environments. I noticed your company is launching a new gaming platform, and that challenge excites me. I aim to contribute my experience to help your team grow and stand out in international markets. I believe my profile is a great fit for this position.",
+     "q": "What was Camilo's main achievement in his previous role?",
+     "options": [
+      "Increasing user engagement with creative campaigns",
+      "Graduating with honors in digital marketing",
+      "Moving his office from Bogotá to Mexico",
+      "Launching a new gaming platform"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "My background is in customer support.",
+     "es": "Mi experiencia previa es en atención al cliente."
+    },
+    {
+     "type": "fill",
+     "en_blank": "I am confident that I can ___ big challenges under pressure.",
+     "es": "Estoy seguro de que puedo manejar grandes retos bajo presión.",
+     "options": [
+      "fit",
+      "handle",
+      "stand out",
+      "aim"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo dices que te consideras una persona responsable y confiable?",
+     "options": [
+      "I stand out my background.",
+      "I aim to be a challenge.",
+      "I consider myself reliable.",
+      "I consider myself adaptable role."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "Quiero contribuir al crecimiento de la empresa.",
+     "accepted": [
+      "I want to contribute to the company's growth.",
+      "I want to contribute to the company growth.",
+      "I want to contribute to the growth of the company.",
+      "I aim to contribute to the company's growth.",
+      "I aim to contribute to the growth of the company.",
+      "I'd like to contribute to the company's growth.",
+      "I would like to contribute to the company's growth."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "Tell me about your biggest professional achievement.",
+     "es": "Cuéntame sobre tu mayor logro profesional."
+    },
+    {
+     "type": "speak",
+     "en": "I believe I am a great fit for this role.",
+     "es": "Creo que encajo muy bien en este rol."
+    },
+    {
+     "type": "order",
+     "en": "I aim to grow within your company",
+     "es": "Aspiro a crecer dentro de su empresa"
+    },
+    {
+     "type": "read",
+     "text": "When interviewers say 'Tell me about yourself', they do not want your entire life story. They want a clear summary of your career path, your most relevant achievements, and why you want the job. Start with your current situation, briefly mention your past experience, and finish by explaining why this role is the perfect next step for you. Highlight key qualities such as being adaptable or organized. Remember to connect your personal goals with the needs of the employer. This structured approach helps you stand out from other candidates right from the very beginning of the interview.",
+     "q": "What should you talk about at the end of your self-introduction?",
+     "options": [
+      "Your family background and childhood hobbies",
+      "A full list of every company you worked for",
+      "The salary expectations for your previous job",
+      "Why this role is the ideal next step for you"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her unique perspective makes her ___ from other applicants.",
+     "es": "Su perspectiva única la hace destacarse de los otros postulantes.",
+     "options": [
+      "fit",
+      "handle",
+      "stand out",
+      "aim"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Interviewer",
+       "en": "Why do you think you are right for this role?"
+      }
+     ],
+     "you_es": "Creo que soy el candidato ideal para este desafío.",
+     "accepted": [
+      "I believe I am a great fit for this challenge.",
+      "I believe I'm a great fit for this challenge.",
+      "I think I am a great fit for this challenge.",
+      "I think I'm a great fit for this challenge.",
+      "I believe I am a good fit for this challenge.",
+      "I believe I'm a good fit for this challenge.",
+      "I think I am a good fit for this challenge.",
+      "I think I'm a good fit for this challenge.",
+      "I believe I have the right profile for this challenge.",
+      "I think I have the right profile for this challenge."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "How do you handle difficult situations at work?",
+     "es": "¿Cómo manejas situaciones difíciles en el trabajo?"
+    },
+    {
+     "type": "speak",
+     "en": "I am ready for a new professional challenge.",
+     "es": "Estoy listo para un nuevo reto profesional."
+    },
+    {
+     "type": "read",
+     "text": "During my time at an international logistics firm, our department faced unexpected delays due to software updates. As a team coordinator, I had to handle client expectations while keeping my colleagues calm. I organized daily check-in calls and prioritized critical deliveries. This experience taught me how to stay adaptable when plans change quickly. My biggest achievement was maintaining a ninety percent satisfaction score during that quarter. Now, I am looking for a new role where I can bring these problem-solving skills to improve operations and help clients solve daily hurdles efficiently.",
+     "q": "What key skill did the speaker learn during the software crisis?",
+     "options": [
+      "How to stay adaptable under changing plans",
+      "How to design mobile applications",
+      "How to avoid talking directly to clients",
+      "How to negotiate lower supplier contracts"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "This position aligns perfectly with my career path.",
+     "options_es": [
+      "Este salario cubre completamente mis expectativas actuales.",
+      "Esta empresa tiene oficinas cerca de mi casa.",
+      "Mi carrera universitaria terminó exactamente este año.",
+      "Este puesto se alinea perfectamente con mi trayectoria profesional."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál palabra completa mejor la frase: 'We need someone who can ___ flexible hours'?",
+     "options": [
+      "aim",
+      "handle",
+      "stand out",
+      "background"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B1-x-repaso-general-b1-debatir-un-tema-del-di",
+   "stage": 2,
+   "title": "Repaso general B1: debatir un tema del día",
+   "tip_es": "Para debatir temas de actualidad en B1, necesitas matizar tus posturas y contrastar ideas con fluidez. Usa expresiones como 'on the one hand / on the other hand' (por un lado / por otro lado) para sopesar pros y contras. Si quieres defender tu postura con respeto, di 'from my perspective' (desde mi perspectiva) o 'I see what you mean, but...' (entiendo lo que dices, pero...). Para añadir un argumento de peso, usa 'furthermore' o 'besides' (además). Ejemplo: 'From my perspective, remote work is better' → 'Desde mi perspectiva, el trabajo remoto es mejor'; 'I see your argument, but it has flaws' → 'Veo tu argumento, pero tiene fallas'.",
+   "vocab": [
+    {
+     "en": "from my perspective",
+     "es": "desde mi perspectiva"
+    },
+    {
+     "en": "on the one hand",
+     "es": "por un lado"
+    },
+    {
+     "en": "on the other hand",
+     "es": "por otro lado"
+    },
+    {
+     "en": "pros and cons",
+     "es": "pros y contras"
+    },
+    {
+     "en": "controversial",
+     "es": "polémico / controversial"
+    },
+    {
+     "en": "evidence",
+     "es": "pruebas / evidencia"
+    },
+    {
+     "en": "drawback",
+     "es": "desventaja / inconveniente"
+    },
+    {
+     "en": "benefit",
+     "es": "beneficio / ventaja"
+    },
+    {
+     "en": "state",
+     "es": "afirmar / declarar"
+    },
+    {
+     "en": "claim",
+     "es": "asegurar / sostener"
+    },
+    {
+     "en": "in conclusion",
+     "es": "en conclusión"
+    },
+    {
+     "en": "furthermore",
+     "es": "además / es más"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Artificial intelligence tools in modern education have sparked a lively debate among Colombian university professors. On the one hand, these digital assistants help students understand complex coding and language problems much faster. On the other hand, many teachers claim that learners are becoming overly dependent on software instead of developing critical thinking. Another serious drawback is the difficulty of grading genuine effort fairly. However, some researchers state that banning this technology is completely unrealistic nowadays. From their perspective, the best solution is teaching digital ethics in class. Furthermore, universities must design practical exams where students show real skills without screens.",
+     "q": "What is mentioned as a major drawback of AI in education?",
+     "options": [
+      "Colombian professors refuse to teach computer coding and languages.",
+      "Universities cannot afford to buy digital assistants for students.",
+      "Students might rely too much on software instead of thinking critically.",
+      "Exam fees will become too expensive for ordinary families."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "The popularity of remote work in cities like Medellín has completely changed local lifestyles. Many young professionals highlight the benefits, such as spending more quality moments with family and saving hours previously lost during peak transit times. Nevertheless, urban economists point out clear pros and cons. On the one hand, foreign digital workers boost local coffee shops, trendy restaurants, and boutique hotels. On the other hand, a huge drawback is rising rent prices in popular neighbourhoods. From my perspective, local authorities need clear regulations. Furthermore, evidence shows that without balanced planning, long-term residents are forced to move away to distant suburbs.",
+     "q": "According to the passage, what negative effect is linked to digital workers in Medellín?",
+     "options": [
+      "Young professionals have less free time with their families.",
+      "Coffee shops and restaurants are closing down rapidly.",
+      "Public transport is completely empty during peak hours.",
+      "Rent costs are increasing in popular areas."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Video assistant referee technology in professional football continues to divide fans across South America. Enthusiasts state that cameras bring vital evidence to difficult refereeing decisions, eliminating unfair goals and obvious fouls during matches. In contrast, traditional supporters argue that prolonged video reviews ruin the natural emotion and passion of the sport. Another noticeable drawback is the lack of transparency, because stadium spectators rarely hear the official discussion. In conclusion, while the system offers measurable accuracy benefits, football authorities must speed up reviews to preserve excitement. Furthermore, fans demand clearer explanations on giant stadium screens during controversial moments.",
+     "q": "Why do traditional football supporters criticize the video review system?",
+     "options": [
+      "It completely prevents referees from using cameras.",
+      "It eliminates fouls and fair goals from every match.",
+      "It makes tickets to stadium matches much cheaper.",
+      "Long pauses disrupt the natural emotion and rhythm of the game."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "From my perspective, this topic is very controversial.",
+     "es": "Desde mi perspectiva, este tema es muy polémico."
+    },
+    {
+     "type": "speak",
+     "en": "We must carefully analyze the pros and cons.",
+     "es": "Debemos analizar cuidadosamente los pros y contras."
+    },
+    {
+     "type": "speak",
+     "en": "In conclusion, the evidence supports this decision.",
+     "es": "En conclusión, la evidencia respalda esta decisión."
+    },
+    {
+     "type": "dictation",
+     "en": "The main drawback is the total cost.",
+     "es": "El principal inconveniente es el costo total."
+    },
+    {
+     "type": "dictation",
+     "en": "Furthermore, we need more clear evidence.",
+     "es": "Además, necesitamos más evidencia clara."
+    },
+    {
+     "type": "fill",
+     "en_blank": "On the one hand it is cheap, but on the other ___ it breaks easily.",
+     "es": "Por un lado es barato, pero por otro lado se rompe fácilmente.",
+     "options": [
+      "side",
+      "hand",
+      "part",
+      "view"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "They ___ that modern electric cars produce zero direct emissions.",
+     "es": "Ellos afirman que los carros eléctricos modernos producen cero emisiones directas.",
+     "options": [
+      "evidence",
+      "drawback",
+      "perspective",
+      "claim"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué palabra describe una desventaja o aspecto negativo de un plan?",
+     "options": [
+      "Drawback",
+      "Perspective",
+      "Benefit",
+      "Evidence"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "we must examine the pros and cons carefully",
+     "es": "debemos examinar los pros y contras cuidadosamente"
+    },
+    {
+     "type": "translate",
+     "es": "Por un lado me gusta la idea, pero por otro lado es costosa.",
+     "accepted": [
+      "On the one hand I like the idea, but on the other hand it is expensive.",
+      "On the one hand I like the idea, but on the other hand it's expensive.",
+      "On the one hand, I like the idea, but on the other hand, it is expensive.",
+      "On the one hand, I like the idea, but on the other hand, it's expensive.",
+      "On one hand I like the idea, but on the other hand it's expensive.",
+      "On one hand, I like the idea, but on the other hand, it is expensive."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Desde mi perspectiva, no hay suficiente evidencia.",
+     "accepted": [
+      "From my perspective, there is not enough evidence.",
+      "From my perspective, there isn't enough evidence.",
+      "From my perspective there isn't enough evidence.",
+      "From my perspective there is not enough evidence."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "Some fans claim that video games waste too much time."
+      }
+     ],
+     "you_es": "Desde mi perspectiva, los videojuegos también ofrecen muchos beneficios.",
+     "accepted": [
+      "From my perspective, video games also offer many benefits.",
+      "From my perspective, video games offer many benefits too.",
+      "From my perspective video games also offer many benefits.",
+      "From my perspective video games offer many benefits too.",
+      "From my perspective, videogames also offer many benefits.",
+      "From my perspective, videogames offer many benefits too."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "In conclusion, the new regulation brings an important benefit.",
+     "options_es": [
+      "Por el momento, la regulación actual genera muchas quejas.",
+      "En conclusión, el nuevo horario causa un retraso evidente.",
+      "Desde el principio, esa ley fue bastante controversial.",
+      "En conclusión, la nueva regulación trae un beneficio importante."
      ],
      "answer": 3
     }

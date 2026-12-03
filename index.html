@@ -729,8 +729,8 @@ async function startReview(){
  await addAdaptive(items);
  say('Review time.',S.roast?'Repaso inteligente: tus embarradas, las palabras que estás a punto de olvidar y más de lo que tienes flojo.':'Repaso inteligente: tus errores, las palabras que vas a olvidar y tus habilidades más flojas.','smirk');
  // indices shift as items get fixed: map by en at answer time
- items.forEach(it=>{Object.defineProperty(it,'mid',{get(){const j=S.mistakes.findIndex(x=>x.en===it.en);return j<0?null:j}})});
- runner(shuffle(items),{noBank:true,done:(r,n)=>{addXP(15);bumpStreak();checkMedals();save();chips();$('runBar').style.width='100%';$('runBody').innerHTML=`<div class="center"><h2>Repaso terminado</h2><div class="big">${r}/${n}</div><p class="lead">Te quedan ${S.mistakes.length} errores por superar y ${dueWords().length} palabras para hoy.</p><div class="row" style="justify-content:center"><button class="btn" id="again">Repasar más</button><button class="btn alt" id="back">Volver</button></div></div>`;$('again').onclick=startReview;$('back').onclick=home}});
+ items.forEach((it,n)=>{it=items[n]=Object.assign({},it);Object.defineProperty(it,'mid',{configurable:true,get(){const j=S.mistakes.findIndex(x=>x.en===it.en);return j<0?null:j}})});
+ runner(shuffle(items),{noBank:true,done:(r,n)=>{if(window.DyaMapa)DyaMapa.done(n?r/n:0);addXP(15);bumpStreak();checkMedals();save();chips();$('runBar').style.width='100%';$('runBody').innerHTML=`<div class="center"><h2>Repaso terminado</h2><div class="big">${r}/${n}</div><p class="lead">Te quedan ${S.mistakes.length} errores por superar y ${dueWords().length} palabras para hoy.</p><div class="row" style="justify-content:center"><button class="btn" id="again">Repasar más</button><button class="btn alt" id="back">Volver</button></div></div>`;$('again').onclick=startReview;$('back').onclick=home}});
 }
 $('goReview').onclick=startReview;
 
@@ -997,7 +997,7 @@ async function syncNow(){if(!HOST_SYNC||syncing)return;syncing=true;try{const t=
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&HOST_SYNC){clearTimeout(syncT);syncNow()}});
 window.__dyaSyncNow=syncNow;
 /* the map of worlds and stops (mapa.js) */
-if(window.DyaMapaMake)window.DyaMapa=DyaMapaMake({get S(){return S},scene:()=>SCENE,$,LV,esc,say,toast,show,loadingView,runner,finish,validEx,shuffle,startExam,startChisme,startGym,getRoleplays,openRole,getContent,home,speak,addWord,addXP,bumpStreak,checkMedals,save,chips});
+if(window.DyaMapaMake)window.DyaMapa=DyaMapaMake({get S(){return S},scene:()=>SCENE,$,LV,esc,say,toast,show,loadingView,runner,finish,validEx,shuffle,startExam,startChisme,startGym,getRoleplays,openRole,getContent,home,startReview,speak,addWord,addXP,bumpStreak,checkMedals,save,chips});
 /* boot */
 load();setTimeout(()=>{if(window.DyaAvisos)DyaAvisos.firstTime(S)},4000);if(window.DyaChismes)setTimeout(()=>DyaChismes.prefetch(),1500);setMood('smirk');
 if(S.level==null)onb();else home();
