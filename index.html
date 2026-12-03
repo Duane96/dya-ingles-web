@@ -599,6 +599,7 @@ async function evalFree(ex,ans,spoken){
  $('heard').textContent='El profe está revisando…';
  let ok=false,better=acc[0]||'';
  try{const r=await ask(`Un estudiante de inglés (nivel ${LV[S.level||0]}) debía responder en inglés.\nTarea: ${ex.type==='dialog'?'Conversación: '+ex.context.map(c=>c.who+': '+c.en).join(' / ')+'. Lo que debía decir: '+ex.you_es:'Traducir: '+ex.es}\nRespuestas modelo: ${acc.join(' | ')}\nRespuesta del estudiante${spoken?' (transcrita de su voz, ignora puntuación y mayúsculas)':''}: "${ans}"\n¿Es correcta (gramática aceptable y significado adecuado; pequeños errores de transcripción de voz se perdonan)? Devuelve SOLO JSON {"ok":true|false,"better":"la mejor versión natural en inglés de lo que quiso decir"}`,'quick',20000);ok=!!r.ok;if(r.better)better=String(r.better)}catch(e){ok=best>=0.7}
+ if($('heard')&&/revisando/.test($('heard').textContent))$('heard').textContent='';
  verdict(ok,{q:ex.es||ex.you_es,yours:ans,correct:better,en:better,es:ex.es||ex.you_es,mid:ex.mid});
 }
 let TEACH=null;
