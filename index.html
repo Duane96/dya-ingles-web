@@ -483,7 +483,7 @@ function wordMarks(target,heard){const h=new Set(norm(heard).split(' '));return 
 
 /* Claude helpers */
 function persona(){return S.roast?`Eres "Profe Arepa", un tutor de inglés colombiano (paisa), sarcástico, burlón y grosero de cariño. El alumno PIDIÓ explícitamente que lo insultes y regañes con humor crudo colombiano (ej: "¿de qué parte del culo sacaste eso?", "qué jartera", "juepucha", "parce, eso estuvo horrible"). Groserías sí; nada de insultos por raza, religión, orientación, discapacidad ni apariencia física. Siempre termina enseñando algo útil.`:`Eres "Profe Arepa", un tutor de inglés colombiano, simpático, paciente y motivador.`}
-async function ask(prompt,tier='default',timeout=45000){if(!SAMPLE)throw new Error('no');if(window.brainIsLocal&&brainIsLocal())timeout*=5;/* the device's own brain is slower than a cloud one */const ac=new AbortController();const t=setTimeout(()=>ac.abort(),timeout);try{return await SAMPLE.json(prompt,{modelTier:tier,signal:ac.signal,cache:false})}finally{clearTimeout(t)}}
+async function ask(prompt,tier='default',timeout=45000,outer){if(!SAMPLE)throw new Error('no');if(window.brainIsLocal&&brainIsLocal())timeout*=5;/* the device's own brain is slower than a cloud one */const ac=new AbortController();const t=setTimeout(()=>ac.abort(),timeout);if(outer){if(outer.aborted)ac.abort();else outer.addEventListener('abort',()=>ac.abort())}try{return await SAMPLE.json(prompt,{modelTier:tier,signal:ac.signal,cache:false})}finally{clearTimeout(t)}}
 
 /* screens */
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.hidden=s.id!==id);document.body.classList.toggle('focus',id==='s-run'||id==='s-chat');window.scrollTo(0,0)}
@@ -591,7 +591,7 @@ function renderEx(ex){
  RUN.i++;next();
 }
 async function evalFree(ex,ans,spoken){
- const B=$('runBody');if(B.dataset.lock)return;B.dataset.lock=1;$('chk').disabled=true;
+ const B=$('runBody');if(B.dataset.lock||RUN.checking===ex)return;B.dataset.lock=1;RUN.checking=ex;$('chk').disabled=true;if($('typed'))$('typed').readOnly=true;if($('mic'))$('mic').disabled=true;
  if(ex.type==='speak'){const sc=sim(ex.en,ans);$('heard').innerHTML=wordMarks(ex.en,ans);const ok=sc>=0.75;verdict(ok,{q:'Pronunciar: '+ex.en,yours:ans,correct:ex.en,en:ex.en,es:ex.es,mid:ex.mid,extra:`Entendí: "${ans}" (${Math.round(sc*100)}% igual)`},spoken?'pron':'');return}
  const acc=ML.accepted(ex);const bm=ML.bestMatch(ans,acc,ex.keywords);const best=bm.score;
  if(best>=0.8){verdict(true,{q:ex.es||ex.you_es,yours:ans,correct:bm.target,en:bm.target,mid:ex.mid});return}
@@ -601,6 +601,7 @@ async function evalFree(ex,ans,spoken){
  try{const r=await ask(`Un estudiante de inglés (nivel ${LV[S.level||0]}) debía responder en inglés.\nTarea: ${ex.type==='dialog'?'Conversación: '+ex.context.map(c=>c.who+': '+c.en).join(' / ')+'. Lo que debía decir: '+ex.you_es:'Traducir: '+ex.es}\nRespuestas modelo: ${acc.join(' | ')}\nRespuesta del estudiante${spoken?' (transcrita de su voz, ignora puntuación y mayúsculas)':''}: "${ans}"\n¿Es correcta (gramática aceptable y significado adecuado; pequeños errores de transcripción de voz se perdonan)? Devuelve SOLO JSON {"ok":true|false,"better":"la mejor versión natural en inglés de lo que quiso decir"}`,'quick',20000);ok=!!r.ok;if(r.better)better=String(r.better)}catch(e){ok=best>=0.7}
  verdict(ok,{q:ex.es||ex.you_es,yours:ans,correct:better,en:better,es:ex.es||ex.you_es,mid:ex.mid});
 }
+let TEACH=null;
 async function verdict(ok,info,kind){
  const B=$('runBody');
  if(info.wid)srsMark(info.wid,ok);
@@ -616,10 +617,12 @@ async function verdict(ok,info,kind){
  if(!info.en)$('fbSay').hidden=true;
  if(J){const rx=document.createElement('div');rx.className='row rx';rx.innerHTML='<button class="link" data-f="1">Me dio risa</button><button class="link" data-f="0">Meh</button>';fb.querySelector('.fmsg').appendChild(rx);rx.querySelectorAll('button').forEach(b=>b.onclick=()=>{ML.react(J.style,J.text,b.dataset.f==='1');rx.innerHTML='<span class="note">'+(b.dataset.f==='1'?'Anotado: más de este estilo.':'Anotado: menos de este estilo.')+'</span>';save()})}
  if(!ok&&info.teach){const tv=document.createElement('button');tv.className='link';tv.textContent='Mi respuesta también es válida';fb.querySelector('.fmsg').appendChild(tv);tv.onclick=()=>{ML.teachAccept(info.teach,info.yours);RUN.right++;addXP(10);const j=S.mistakes.findIndex(m=>m.en===info.en);if(j>=0)S.mistakes.splice(j,1);tv.replaceWith(Object.assign(document.createElement('span'),{className:'note',textContent:'Listo, aprendí esa respuesta. Te la cuento como buena.'}));save()}}
- $('fbNext').onclick=()=>{if(TTS)TTS.stop().catch(()=>{});delete B.dataset.lock;RUN.i++;setMood('smirk');save();next()};
+ $('fbNext').onclick=()=>{if(TTS)TTS.stop().catch(()=>{});if(TEACH){TEACH.abort();TEACH=null}delete B.dataset.lock;RUN.checking=null;RUN.i++;setMood('smirk');save();next()};
  if(!ok){
   speak(quick,'es','','profe-es');
-  if(SAMPLE&&info.en){try{const r=await ask(`${persona()}\nEl alumno (nivel ${LV[S.level||0]}${S.name?', se llama '+S.name:''}) se equivocó.\nEjercicio: ${info.q}\nSu respuesta: "${info.yours}"\nCorrecto: "${info.correct}"\n${kind==='pron'?'Fue un ejercicio de pronunciación: las palabras que no se reconocieron probablemente las pronunció mal.':''}\nDevuelve SOLO JSON {"roast":"${S.roast?'burla/regaño corto y gracioso en español colombiano, máx 25 palabras, que mencione su error concreto':'frase de ánimo corta en español'}","why":"explicación breve en español (máx 35 palabras) de por qué está mal y un truco para recordarlo"}`,'quick',15000);if(document.body.contains(fb)){if(r.roast){$('roast').textContent=r.roast;if(TTS){TTS.speak(r.roast,{voice:VOICE,language:'es'}).catch(()=>{})}}if(r.why)$('why').textContent=r.why}}catch(e){}}
+  // one explanation at a time: «Seguir» (or the next mistake) cancels the one still being written, so the brain
+  // never piles up questions nobody will read
+  if(SAMPLE&&info.en){if(TEACH)TEACH.abort();const my=TEACH=new AbortController();try{const r=await ask(`${persona()}\nEl alumno (nivel ${LV[S.level||0]}${S.name?', se llama '+S.name:''}) se equivocó.\nEjercicio: ${info.q}\nSu respuesta: "${info.yours}"\nCorrecto: "${info.correct}"\n${kind==='pron'?'Fue un ejercicio de pronunciación: las palabras que no se reconocieron probablemente las pronunció mal.':''}\nDevuelve SOLO JSON {"roast":"${S.roast?'burla/regaño corto y gracioso en español colombiano, máx 25 palabras, que mencione su error concreto':'frase de ánimo corta en español'}","why":"explicación breve en español (máx 35 palabras) de por qué está mal y un truco para recordarlo"}`,'quick',15000,my.signal);if(document.body.contains(fb)){if(r.roast){$('roast').textContent=r.roast;if(TTS){TTS.speak(r.roast,{voice:VOICE,language:'es'}).catch(()=>{})}}if(r.why)$('why').textContent=r.why}}catch(e){}}
  }else if(Math.random()<.5)speak(quick,'es','','profe-es');
 }
 

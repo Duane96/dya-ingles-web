@@ -125,8 +125,10 @@ const BRAIN=(()=>{const W={};let seq=0,st={state:'none'};const subs=[];
   ask(prompt,max,json,signal){return new Promise((res,rej)=>{
    if(nat){const id='b'+(++seq);W[id]={res,rej};if(signal)signal.addEventListener('abort',()=>{if(W[id]){delete W[id];try{DyaNative.brainStop(id)}catch(e){}rej({code:'aborted'})}});
     try{DyaNative.brainAsk(id,String(prompt),max||900,!!json)}catch(e){delete W[id];rej({code:'unavailable'})}}
-   else{const a=api();if(!a||!a.brain_ask)return rej({code:'unavailable'});if(signal)signal.addEventListener('abort',()=>rej({code:'aborted'}));
-    a.brain_ask(String(prompt),max||900,!!json).then(r=>r&&r.ok?res(String(r.text||'')):rej({code:'upstream_error',message:r&&r.msg})).catch(e=>rej({code:'upstream_error',message:String(e)}))}})}};
+   else{const a=api();if(!a||!a.brain_ask)return rej({code:'unavailable'});const qid='q'+(++seq);
+    // the PC answers one question at a time: one the page gave up on is dropped before its turn (brain.py drop)
+    if(signal)signal.addEventListener('abort',()=>{try{a.brain_drop&&a.brain_drop(qid)}catch(e){}rej({code:'aborted'})});
+    a.brain_ask(String(prompt),max||900,!!json,qid).then(r=>r&&r.ok?res(String(r.text||'')):rej({code:'upstream_error',message:r&&r.msg})).catch(e=>rej({code:'upstream_error',message:String(e)}))}})}};
 })();
 window.DyaBrain=BRAIN;
 // a key Google rejected (API key not valid) isn't tried again on every exercise: the profe uses his own brain and
