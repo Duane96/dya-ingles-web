@@ -191,6 +191,448 @@
    ]
   },
   {
+   "id": "C2-x-sinonimos-con-matiz-say-claim-assert-all",
+   "stage": 0,
+   "title": "Sinónimos con matiz: say, claim, assert, allege",
+   "tip_es": "En el nivel C2, los verbos *say*, *claim*, *assert* y *allege* no son intercambiables. *Say* es neutro, simplemente reporta una idea. *Claim* implica afirmar con convicción, a menudo sin evidencia. *Assert* es más formal y sostiene una posición con autoridad. *Allege* se usa en contextos legales o periodísticos, sugiriendo una acusación que aún no está comprobada. Usar el verbo correcto cambia la percepción de certeza y formalidad.",
+   "vocab": [
+    {
+     "en": "say",
+     "es": "decir"
+    },
+    {
+     "en": "claim",
+     "es": "afirmar"
+    },
+    {
+     "en": "assert",
+     "es": "afirmar con autoridad"
+    },
+    {
+     "en": "allege",
+     "es": "acusar"
+    },
+    {
+     "en": "state",
+     "es": "declarar"
+    },
+    {
+     "en": "maintain",
+     "es": "mantener"
+    },
+    {
+     "en": "proclaim",
+     "es": "proclamar"
+    },
+    {
+     "en": "assertion",
+     "es": "afirmación"
+    },
+    {
+     "en": "allegation",
+     "es": "acusación"
+    },
+    {
+     "en": "reaffirm",
+     "es": "reafirmar"
+    },
+    {
+     "en": "declare",
+     "es": "declarar"
+    },
+    {
+     "en": "assertive",
+     "es": "afirmativo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "The company says the new policy will reduce costs.",
+     "options_es": [
+      "La empresa acusa que la nueva política reducirá costos",
+      "La empresa asegura que la nueva política reducirá costos",
+      "La empresa dice que la nueva política reducirá costos",
+      "La empresa afirma que la nueva política reducirá costos"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "She claims she has never seen the evidence.",
+     "options_es": [
+      "Ella asegura que nunca ha visto la evidencia",
+      "Ella acusa que nunca ha visto la evidencia",
+      "Ella afirma que nunca ha visto la evidencia",
+      "Ella dice que nunca ha visto la evidencia"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la opción más formal para expresar una posición con autoridad?",
+     "options": [
+      "claim",
+      "say",
+      "assert",
+      "allege"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué verbo usarías en un informe legal para indicar una acusación no comprobada?",
+     "options": [
+      "say",
+      "claim",
+      "assert",
+      "allege"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "The judge ___ the defendant was guilty.",
+     "es": "El juez afirmó que el acusado era culpable",
+     "options": [
+      "say",
+      "allege",
+      "claim",
+      "assert"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ he will win the championship.",
+     "es": "Él afirma que ganará el campeonato",
+     "options": [
+      "assert",
+      "say",
+      "claim",
+      "allege"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "The team will announce the new player tomorrow",
+     "es": "El equipo anunciará el nuevo jugador mañana"
+    },
+    {
+     "type": "order",
+     "en": "She will claim the prize after the ceremony",
+     "es": "Ella reclamará el premio después de la ceremonia"
+    },
+    {
+     "type": "speak",
+     "en": "The manager says the project will finish on time",
+     "es": "El gerente dice que el proyecto terminará a tiempo"
+    },
+    {
+     "type": "speak",
+     "en": "The politician claims he never took a bribe",
+     "es": "El político afirma que nunca aceptó soborno"
+    },
+    {
+     "type": "speak",
+     "en": "The scientist asserts that the data supports the hypothesis",
+     "es": "El científico afirma que los datos respaldan la hipótesis"
+    },
+    {
+     "type": "speak",
+     "en": "The witness alleges the suspect was at the scene",
+     "es": "El testigo allega que el sospechoso estaba en la escena"
+    },
+    {
+     "type": "dictation",
+     "en": "They say the new app will be free for all users.",
+     "es": "Dicen que la nueva app será gratis para todos los usuarios"
+    },
+    {
+     "type": "dictation",
+     "en": "He claims he saw a UFO last night.",
+     "es": "Afirmó que vio un OVNI anoche"
+    },
+    {
+     "type": "translate",
+     "es": "El equipo afirma que ganará el campeonato.",
+     "accepted": [
+      "The team claims they will win the championship",
+      "The team claims they will win the championship",
+      "The team claims they will win the championship"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "El político allega que no aceptó soborno.",
+     "accepted": [
+      "The politician alleges he did not accept a bribe",
+      "The politician alleges he did not accept a bribe"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Laura",
+       "en": "I heard the new policy will reduce costs."
+      },
+      {
+       "who": "Carlos",
+       "en": "Yes, the company says it will."
+      }
+     ],
+     "you_es": "Sí, el gerente asegura que la reducción será efectiva",
+     "accepted": [
+      "Yes, the manager asserts it will be effective"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Ana",
+       "en": "She claims she never saw the evidence."
+      },
+      {
+       "who": "Luis",
+       "en": "But the report says otherwise."
+      }
+     ],
+     "you_es": "Creo que ella está equivocada, no creo que haya visto la evidencia",
+     "accepted": [
+      "I think she's wrong, I don't think she saw the evidence",
+      "I think she's wrong, I don't think she saw the evidence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-x-ingles-legal-y-de-contratos",
+   "stage": 0,
+   "title": "Inglés legal y de contratos",
+   "tip_es": "El inglés legal y de contratos se basa en un lenguaje preciso y formal. Se emplean términos como \"indemnify\", \"jurisdiction\", y frases con *shall* o *may* que establecen obligaciones y facultades. Los contratos suelen contener cláusulas de *force majeure*, *severability* y *governing law*. En la práctica, se usan expresiones como *\"the parties agree to…\"* y *\"subject to the following conditions…\"* para garantizar claridad y evitar ambigüedades. Los hablantes nativos prefieren estructuras pasivas y condicionales para dar un tono más objetivo y profesional.",
+   "vocab": [
+    {
+     "en": "indemnify",
+     "es": "indemnizar"
+    },
+    {
+     "en": "jurisdiction",
+     "es": "jurisdicción"
+    },
+    {
+     "en": "force majeure",
+     "es": "fuerza mayor"
+    },
+    {
+     "en": "severability",
+     "es": "separabilidad"
+    },
+    {
+     "en": "governing law",
+     "es": "ley aplicable"
+    },
+    {
+     "en": "shall",
+     "es": "deberá"
+    },
+    {
+     "en": "may",
+     "es": "puede"
+    },
+    {
+     "en": "parties",
+     "es": "partes"
+    },
+    {
+     "en": "agree to",
+     "es": "acordar con"
+    },
+    {
+     "en": "subject to",
+     "es": "sujeto a"
+    },
+    {
+     "en": "condition",
+     "es": "condición"
+    },
+    {
+     "en": "obligation",
+     "es": "obligación"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "The parties shall deliver the goods within 30 days.",
+     "options_es": [
+      "Las partes deben entregar los bienes en 30 días",
+      "Las partes entregarán los bienes dentro de 30 días",
+      "Las partes obligan a entregar los bienes en 30 días",
+      "Las partes pueden entregar los bienes en 30 días"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "This contract is governed by the laws of New York.",
+     "options_es": [
+      "Este contrato está bajo la autoridad de las leyes de Nueva York",
+      "Este contrato se rige por las leyes de Nueva York",
+      "Este contrato es controlado por las leyes de Nueva York",
+      "Este contrato está gobernado por las leyes de Nueva York"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la traducción correcta de \"indemnify\"?",
+     "options": [
+      "indicar",
+      "incluir",
+      "intervenir",
+      "indemnizar"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa \"jurisdiction\"?",
+     "options": [
+      "jurisdicción",
+      "juicio",
+      "juzgar",
+      "justicia"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The parties ___ to comply with all applicable regulations.",
+     "es": "Las partes deben cumplir con todas las regulaciones aplicables.",
+     "options": [
+      "shall",
+      "will",
+      "must",
+      "may"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "In case of ___, the contract may be terminated.",
+     "es": "En caso de fuerza mayor, el contrato puede ser rescindido.",
+     "options": [
+      "force general",
+      "force minor",
+      "force normal",
+      "force majeure"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "shall deliver goods within thirty days",
+     "es": "deberá entregar los bienes dentro de treinta días"
+    },
+    {
+     "type": "order",
+     "en": "subject to the following conditions",
+     "es": "sujeto a las siguientes condiciones"
+    },
+    {
+     "type": "speak",
+     "en": "The contract is subject to the laws of New York.",
+     "es": "El contrato está sujeto a las leyes de Nueva York"
+    },
+    {
+     "type": "speak",
+     "en": "The parties agree to keep the information confidential.",
+     "es": "Las partes acuerdan mantener la información confidencial"
+    },
+    {
+     "type": "speak",
+     "en": "The agreement shall be terminated if either party breaches the terms.",
+     "es": "El acuerdo será rescindido si alguna de las partes incumple los términos"
+    },
+    {
+     "type": "speak",
+     "en": "The contract may be amended by mutual consent.",
+     "es": "El contrato puede ser modificado por consentimiento mutuo"
+    },
+    {
+     "type": "dictation",
+     "en": "The parties shall deliver the goods within thirty days.",
+     "es": "Las partes deberán entregar los bienes dentro de treinta días"
+    },
+    {
+     "type": "dictation",
+     "en": "This contract is governed by the laws of New York.",
+     "es": "Este contrato está regido por las leyes de Nueva York"
+    },
+    {
+     "type": "translate",
+     "es": "El contrato se rige por las leyes de Nueva York.",
+     "accepted": [
+      "This contract is governed by the laws of New York",
+      "This contract is governed by New York law",
+      "The contract is governed by the laws of New York"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Cliente",
+       "en": "We need the delivery to be within 30 days."
+      },
+      {
+       "who": "Proveedor",
+       "en": "Understood, we shall comply."
+      }
+     ],
+     "you_es": "Entendemos, cumpliremos con la entrega en 30 días.",
+     "accepted": [
+      "Entendemos, cumpliremos con la entrega en 30 días",
+      "Entendemos, cumpliremos con la entrega en 30 días",
+      "Entendemos, cumpliremos con la entrega en 30 días"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Abogado",
+       "en": "The clause is subject to the following conditions."
+      },
+      {
+       "who": "Cliente",
+       "en": "Please specify them."
+      }
+     ],
+     "you_es": "Claro, las condiciones son: pago anticipado, garantía de calidad y cumplimiento de plazos.",
+     "accepted": [
+      "Claro, las condiciones son: pago anticipado, garantía de calidad y cumplimiento de plazos",
+      "Claro, las condiciones son: pago anticipado, garantía de calidad y cumplimiento de plazos"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "The parties agree to indemnify and hold harmless each other from any claims arising out of the performance of this agreement. This agreement shall be governed by the laws of the State of New York and shall be construed in accordance with its public policy. In the event of a force majeure event, neither party shall be liable for any failure to perform. The parties reserve the right to terminate this agreement with thirty days written notice.",
+     "q": "Which clause protects the parties from liabilities due to unforeseen events?",
+     "options": [
+      "The indemnification clause",
+      "The termination clause",
+      "The governing law clause",
+      "The force majeure clause"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
    "id": "C2-2",
    "stage": 0,
    "title": "Modismos, refranes y slang actual",

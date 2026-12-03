@@ -1,10 +1,12 @@
 /* DyA Inglés service worker: the whole course works offline.
    App shell + content are cached on install; recorded audio is cached the first time it plays. */
-const VERSION='dya-ingles-v8';
+const VERSION='dya-ingles-v9';
 const SHELL=['./','index.html','shim.js','ml.js','roasts.js','sync.js', 'news.js', 'chismes.js', 'mapa.js', 'config.js', 'gaccount.js', 'avisos.js', 'avisos.json', 'voz/voz.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png',
  'fonts/Poppins-Regular.ttf','fonts/Poppins-Medium.ttf','fonts/Poppins-SemiBold.ttf','fonts/Poppins-Bold.ttf',
- 'content/A1.json','content/A2.json','content/B1.json','content/B2.json','content/C1.json','content/C2.json','content/roleplays.json'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
+ 'content/A1.json','content/A2.json','content/B1.json','content/B2.json','content/C1.json','content/C2.json','content/roleplays.json','content/pronunciacion.json'];
+// the word bank and the real sentences (big, and written little by little): cached when they exist
+const MORE=['A1','A2','B1','B2','C1','C2'].flatMap(l=>['content/vocab-'+l+'.json','content/frases-'+l+'.json']);
+self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL).then(()=>Promise.all(MORE.map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION&&k!=='dya-ingles-audio'&&k!=='arepa-meta').map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
  const audio=/\/audio(-dya)?\//.test(u.pathname);

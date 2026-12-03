@@ -2817,6 +2817,470 @@
    ]
   },
   {
+   "id": "C1-x-contar-anecdotas-con-gracia-timing-y-enf",
+   "stage": 1,
+   "title": "Contar anécdotas con gracia: timing y énfasis",
+   "tip_es": "En esta unidad aprenderás a usar el timing y el énfasis para contar anécdotas con gracia. El timing se refiere al momento exacto en que revelas la información clave; un buen timing genera sorpresa o risa. El énfasis se logra con entonación, pausas y palabras resaltadas, lo que dirige la atención del oyente. Practica variando la velocidad, subiendo o bajando la voz y usando pausas estratégicas antes de la parte más divertida. Así lograrás que tus historias suenen naturales y entretenidas, como lo hacen los narradores nativos.",
+   "vocab": [
+    {
+     "en": "to set the scene",
+     "es": "establecer el contexto"
+    },
+    {
+     "en": "to build suspense",
+     "es": "crear suspense"
+    },
+    {
+     "en": "to deliver the punchline",
+     "es": "contar el remate"
+    },
+    {
+     "en": "to pause for effect",
+     "es": "pausar para efecto"
+    },
+    {
+     "en": "to raise one's voice",
+     "es": "elevar la voz"
+    },
+    {
+     "en": "to lower one's tone",
+     "es": "bajar el tono"
+    },
+    {
+     "en": "to exaggerate slightly",
+     "es": "exagerar ligeramente"
+    },
+    {
+     "en": "to keep it concise",
+     "es": "mantenerlo conciso"
+    },
+    {
+     "en": "to weave a story",
+     "es": "tejer una historia"
+    },
+    {
+     "en": "to capture attention",
+     "es": "captar la atención"
+    },
+    {
+     "en": "to wrap up quickly",
+     "es": "concluir rápidamente"
+    },
+    {
+     "en": "to leave them hanging",
+     "es": "dejarlos en suspenso"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Last weekend I tried the new VR arcade in Medellín. At first, I was skeptical, but the moment I put on the headset, I felt like I was actually sprinting through the streets of Barcelona. The graphics were so realistic that I almost bumped into a virtual cyclist. Then, just as I was about to win the race, the system crashed and the screen went black. I laughed so hard that the staff thought I was testing the equipment!",
+     "q": "What caused the narrator to laugh?",
+     "options": [
+      "The system crash",
+      "The staff’s reaction",
+      "Winning the race",
+      "The realistic graphics"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "So, have you ever had a funny tech mishap?"
+      },
+      {
+       "who": "Student",
+       "en": "..."
+      }
+     ],
+     "you_es": "Sí, una vez mi computadora se congeló justo antes de enviar un informe importante y...",
+     "accepted": [
+      "...y terminé enviando un meme por accidente",
+      "...y la pantalla mostró un gato bailando",
+      "...y se apagó y se volvió a encender sola",
+      "...y el teclado empezó a escribir solo"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Did you hear about the celebrity who tried Colombian coffee?"
+      },
+      {
+       "who": "You",
+       "en": "..."
+      }
+     ],
+     "you_es": "¡Sí! Se quedó sin palabras cuando probó el café de la finca de mi familia y...",
+     "accepted": [
+      "...exclamó que era la mejor cosa del mundo",
+      "...se quedó dormido al instante",
+      "...se puso a bailar salsa",
+      "...pidió la receta"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Coach",
+       "en": "Tell me about the last match you watched."
+      },
+      {
+       "who": "You",
+       "en": "..."
+      }
+     ],
+     "you_es": "El partido fue intenso, pero lo más gracioso fue cuando...",
+     "accepted": [
+      "...el árbitro se tropezó con la pelota",
+      "...el delantero se olvidó de sus tacos",
+      "...el comentarista cantó la canción del equipo",
+      "...el balón explotó"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I couldn't believe my luck when the Wi‑Fi finally worked during the live stream!",
+     "es": "¡No podía creer mi suerte cuando el Wi‑Fi finalmente funcionó durante la transmisión en vivo!"
+    },
+    {
+     "type": "speak",
+     "en": "She paused dramatically before revealing the surprise twist.",
+     "es": "Ella pausó dramáticamente antes de revelar el giro inesperado."
+    },
+    {
+     "type": "speak",
+     "en": "He raised his voice to emphasize the absurdity of the situation.",
+     "es": "Él elevó su voz para enfatizar lo absurdo de la situación."
+    },
+    {
+     "type": "speak",
+     "en": "We built suspense by describing the dark alley step by step.",
+     "es": "Construimos suspense describiendo el callejón oscuro paso a paso."
+    },
+    {
+     "type": "speak",
+     "en": "They delivered the punchline with perfect timing.",
+     "es": "Ellos entregaron el remate con un timing perfecto."
+    },
+    {
+     "type": "dictation",
+     "en": "The crowd erupted in laughter as the joke landed.",
+     "es": "La audiencia estalló en risa cuando el chiste cayó."
+    },
+    {
+     "type": "dictation",
+     "en": "She whispered the secret, then burst out laughing.",
+     "es": "Ella susurró el secreto, luego estalló en risa."
+    },
+    {
+     "type": "listen",
+     "en": "He lowered his tone and said, \"I never expected that to happen.\"",
+     "options_es": [
+      "Bajó su tono y dijo: \"Jamás imaginé eso\"",
+      "Bajó su tono y dijo: \"Nunca pensé que eso fuera posible\"",
+      "Bajó su tono y dijo: \"No creí que eso ocurriera\"",
+      "Bajó su tono y dijo: \"Nunca esperé que eso sucediera\""
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "She paused for effect before answering, \"That's exactly what I meant.\"",
+     "options_es": [
+      "Pausó para efecto y dijo: \"Eso es lo que quería expresar\"",
+      "Pausó para efecto antes de responder: \"Eso es exactamente lo que quise decir\"",
+      "Pausó para efecto y respondió: \"Eso es lo que quería decir\"",
+      "Pausó para efecto antes de contestar: \"Eso es justo lo que quería decir\""
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la mejor forma de crear suspense al contar una historia?",
+     "options": [
+      "Hablar muy rápido",
+      "Evitar cualquier pausa",
+      "Usar pausas y detalles graduales",
+      "Describir todo de inmediato"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué efecto tiene elevar la voz al final de una anécdota?",
+     "options": [
+      "Reduce la claridad",
+      "Aumenta la tensión",
+      "Causa confusión",
+      "Enfatiza el punto clave"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ her voice to highlight the absurdity.",
+     "es": "Ella ___ su voz para resaltar lo absurdo.",
+     "options": [
+      "raised",
+      "softened",
+      "stretched",
+      "lowered"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "They ___ a pause before the punchline.",
+     "es": "Ellos ___ una pausa antes del remate.",
+     "options": [
+      "held",
+      "took",
+      "skipped",
+      "made"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "set the scene then build suspense deliver punchline",
+     "es": "establecer el contexto, crear suspense y contar el remate"
+    }
+   ]
+  },
+  {
+   "id": "C1-x-subjuntivo-y-formas-formales-i-suggest-h",
+   "stage": 1,
+   "title": "Subjuntivo y formas formales: I suggest he be",
+   "tip_es": "El subjuntivo en inglés se usa en cláusulas que expresan deseo, recomendación o necesidad, y a menudo sigue a verbos como suggest, recommend, insist o demand. En construcciones formales, el verbo principal se mantiene en infinitivo sin \"to\" (bare infinitive). Por eso decimos \"I suggest he be on time\" y no \"to be\". En oraciones con \"that\", el subjuntivo también aparece sin \"to\": \"It is essential that she arrive early\". Esta forma es más frecuente en contextos formales o escritos.",
+   "vocab": [
+    {
+     "en": "suggest",
+     "es": "sugerir"
+    },
+    {
+     "en": "recommend",
+     "es": "recomendar"
+    },
+    {
+     "en": "insist",
+     "es": "insistir"
+    },
+    {
+     "en": "demand",
+     "es": "exigir"
+    },
+    {
+     "en": "essential",
+     "es": "esencial"
+    },
+    {
+     "en": "necessary",
+     "es": "necesario"
+    },
+    {
+     "en": "formal",
+     "es": "formal"
+    },
+    {
+     "en": "proposal",
+     "es": "propuesta"
+    },
+    {
+     "en": "policy",
+     "es": "política"
+    },
+    {
+     "en": "implementation",
+     "es": "implementación"
+    },
+    {
+     "en": "deadline",
+     "es": "fecha límite"
+    },
+    {
+     "en": "feedback",
+     "es": "retroalimentación"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "I suggest he be more punctual",
+     "es": "Sugiero que sea más puntual"
+    },
+    {
+     "type": "speak",
+     "en": "We recommend that the team work together",
+     "es": "Recomendamos que el equipo trabaje unido"
+    },
+    {
+     "type": "speak",
+     "en": "It is essential that she arrive early",
+     "es": "Es esencial que ella llegue temprano"
+    },
+    {
+     "type": "speak",
+     "en": "The manager demands that everyone submit reports",
+     "es": "El gerente exige que todos entreguen informes"
+    },
+    {
+     "type": "speak",
+     "en": "They propose that the project start next month",
+     "es": "Proponen que el proyecto empiece el próximo mes"
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Good morning, class. Today we’ll practice formal suggestions."
+      },
+      {
+       "who": "Student",
+       "en": "Sounds great!"
+      }
+     ],
+     "you_es": "¿Podrías darnos un ejemplo de subjuntivo?",
+     "accepted": [
+      "Sure, I suggest he be on time.",
+      "Of course, I recommend she be prepared."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "We need a policy that ensures safety."
+      },
+      {
+       "who": "Student",
+       "en": "What should we say?"
+      }
+     ],
+     "you_es": "Propón una frase usando \"essential that\"",
+     "accepted": [
+      "It is essential that all staff wear helmets.",
+      "It is essential that the venue be inspected."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Student",
+       "en": "..."
+      }
+     ],
+     "you_es": "Responde con una frase formal",
+     "accepted": [
+      "I recommend that the company adopt the new software.",
+      "We suggest that the team implement the update."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Sugiero que él sea más creativo",
+     "accepted": [
+      "I suggest he be more creative",
+      "I suggest he be more creative"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Recomiendo que ustedes lleguen a tiempo",
+     "accepted": [
+      "We recommend you arrive on time",
+      "We recommend you arrive on time"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Es imprescindible que ella termine el informe",
+     "accepted": [
+      "It is essential that she finish the report",
+      "It is essential that she finish the report"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "It is ___ that the deadline be met",
+     "es": "Es imprescindible que se cumpla la fecha límite",
+     "options": [
+      "essential",
+      "necessary",
+      "important",
+      "crucial"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The manager ___ that the budget be approved",
+     "es": "El gerente exige que se apruebe el presupuesto",
+     "options": [
+      "insists",
+      "suggests",
+      "demands",
+      "recommends"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta del subjuntivo después de \"suggest\"?",
+     "options": [
+      "He will be",
+      "He to be",
+      "He is being",
+      "He be"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "En una frase formal, ¿qué verbo sigue a \"essential that\"?",
+     "options": [
+      "is",
+      "was",
+      "to be",
+      "be"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "must the report be submitted by Friday",
+     "es": "debe el informe ser entregado antes del viernes",
+     "order": "The report must be submitted by Friday"
+    },
+    {
+     "type": "order",
+     "en": "recommend we start the meeting now",
+     "es": "recomiendan que empecemos la reunión ahora",
+     "order": "We recommend we start the meeting now"
+    },
+    {
+     "type": "listen",
+     "en": "We suggest that the policy be revised",
+     "options_es": [
+      "Sugerimos que la política será revisada",
+      "Sugerimos que la política sea revisada",
+      "Sugerimos que la política se revisó",
+      "Sugerimos que la política revisará"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
    "id": "C1-6",
    "stage": 1,
    "title": "Registro formal vs. informal",
@@ -3035,6 +3499,462 @@
    ]
   },
   {
+   "id": "C1-x-elipsis-y-sustitucion-so-do-i-i-hope-not",
+   "stage": 1,
+   "title": "Elipsis y sustitución: so do I, I hope not",
+   "tip_es": "En inglés, la elipsis y la sustitución permiten evitar repetir palabras ya mencionadas. Con \"so do I\" o \"so does he\" respondemos afirmativamente a una afirmación previa, sustituyendo todo el predicado. Con \"I hope not\" expresamos deseo de que algo no ocurra, usando la forma contraída de \"I hope that not\". Ambas estructuras son útiles en conversaciones fluidas y ayudan a sonar más natural y conciso.",
+   "vocab": [
+    {
+     "en": "so do I",
+     "es": "yo también (lo hago)"
+    },
+    {
+     "en": "so does she",
+     "es": "ella también (lo hace)"
+    },
+    {
+     "en": "so did they",
+     "es": "ellos también (lo hicieron)"
+    },
+    {
+     "en": "I hope not",
+     "es": "espero que no"
+    },
+    {
+     "en": "I hope so",
+     "es": "espero que sí"
+    },
+    {
+     "en": "as well",
+     "es": "también"
+    },
+    {
+     "en": "likewise",
+     "es": "igualmente"
+    },
+    {
+     "en": "neither do I",
+     "es": "yo tampoco"
+    },
+    {
+     "en": "nor do we",
+     "es": "nosotros tampoco"
+    },
+    {
+     "en": "doesn't it?",
+     "es": "¿no es así?"
+    },
+    {
+     "en": "right?",
+     "es": "¿verdad?"
+    },
+    {
+     "en": "exactly",
+     "es": "exactamente"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "I love playing FIFA on weekends."
+      },
+      {
+       "who": "Student",
+       "en": "___"
+      }
+     ],
+     "you_es": "Yo también, lo juego los fines de semana",
+     "accepted": [
+      "So do I",
+      "I do too"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "The new series is amazing, isn’t it?"
+      },
+      {
+       "who": "Student",
+       "en": "___"
+      }
+     ],
+     "you_es": "Exactly, I love it",
+     "accepted": [
+      "So does it",
+      "So do I"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "I haven’t tried that new VR game yet."
+      },
+      {
+       "who": "Student",
+       "en": "___"
+      }
+     ],
+     "you_es": "I hope not",
+     "accepted": [
+      "I hope not"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "So do I",
+     "es": "Yo también"
+    },
+    {
+     "type": "speak",
+     "en": "I hope not",
+     "es": "Espero que no"
+    },
+    {
+     "type": "speak",
+     "en": "So does she",
+     "es": "Ella también"
+    },
+    {
+     "type": "speak",
+     "en": "Neither do I",
+     "es": "Yo tampoco"
+    },
+    {
+     "type": "speak",
+     "en": "So did they",
+     "es": "Ellos también"
+    },
+    {
+     "type": "listen",
+     "en": "I hope not",
+     "options_es": [
+      "Deseo que no",
+      "Quiero que no",
+      "Espero que no",
+      "Espero que sí"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "So do I",
+     "options_es": [
+      "Así es",
+      "Exactamente",
+      "Yo tampoco",
+      "Yo también"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cómo respondes a \"He finished the project\"?",
+     "options": [
+      "So did she",
+      "So did I",
+      "So does he",
+      "So did they"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta para expresar deseo negativo?",
+     "options": [
+      "I hope no",
+      "I hope none",
+      "I hope not",
+      "I hope never"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "She loves jazz, ___ does John",
+     "es": "A ella le encanta el jazz, ___ John",
+     "options": [
+      "as",
+      "so",
+      "too",
+      "like"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "They missed the flight, ___ did we",
+     "es": "Ellos perdieron el vuelo, ___ nosotros",
+     "options": [
+      "as",
+      "too",
+      "so",
+      "like"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "hope I not",
+     "es": "espero que no"
+    },
+    {
+     "type": "order",
+     "en": "do so I",
+     "es": "yo también lo hago"
+    },
+    {
+     "type": "dictation",
+     "en": "So does he",
+     "es": "Él también"
+    },
+    {
+     "type": "dictation",
+     "en": "I hope not",
+     "es": "Espero que no"
+    }
+   ]
+  },
+  {
+   "id": "C1-x-salud-mental-y-bienestar",
+   "stage": 1,
+   "title": "Salud mental y bienestar",
+   "tip_es": "En el nivel C1 se valora la precisión y la variedad de registros. Cuando hablamos de salud mental, es esencial usar un tono informativo y empático, evitando jergas o coloquialismos excesivos. Se recomienda alternar entre voz activa y pasiva para enfatizar causas y efectos, y emplear conectores de contraste como \"although\", \"whereas\" y \"on the other hand\". Además, la práctica de la escucha activa y la reformulación de ideas permite demostrar comprensión profunda y capacidad de argumentación.",
+   "vocab": [
+    {
+     "en": "resilience",
+     "es": "resiliencia"
+    },
+    {
+     "en": "cognitive bias",
+     "es": "sesgo cognitivo"
+    },
+    {
+     "en": "well‑being",
+     "es": "bienestar"
+    },
+    {
+     "en": "stressors",
+     "es": "factores de estrés"
+    },
+    {
+     "en": "mindfulness",
+     "es": "mindfulness"
+    },
+    {
+     "en": "therapeutic intervention",
+     "es": "intervención terapéutica"
+    },
+    {
+     "en": "neuroplasticity",
+     "es": "neuroplasticidad"
+    },
+    {
+     "en": "burnout",
+     "es": "agotamiento"
+    },
+    {
+     "en": "emotional intelligence",
+     "es": "inteligencia emocional"
+    },
+    {
+     "en": "self‑esteem",
+     "es": "autoestima"
+    },
+    {
+     "en": "coping mechanisms",
+     "es": "mecanismos de afrontamiento"
+    },
+    {
+     "en": "mental health literacy",
+     "es": "alfabetización en salud mental"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "I often practice mindfulness to reduce stress.",
+     "es": "Yo suelo practicar mindfulness para reducir el estrés."
+    },
+    {
+     "type": "speak",
+     "en": "The therapist suggested a cognitive behavioral approach.",
+     "es": "El terapeuta sugirió un enfoque cognitivo conductual."
+    },
+    {
+     "type": "speak",
+     "en": "Resilience helps us bounce back from setbacks.",
+     "es": "La resiliencia nos ayuda a recuperarnos de los contratiempos."
+    },
+    {
+     "type": "speak",
+     "en": "Burnout can affect both personal and professional life.",
+     "es": "El agotamiento puede afectar tanto la vida personal como profesional."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profesor",
+       "en": "How do you manage stress?"
+      },
+      {
+       "who": "Estudiante",
+       "en": "I use breathing exercises and journaling."
+      }
+     ],
+     "you_es": "Yo combino respiración profunda con escribir en mi diario para manejar el estrés.",
+     "accepted": [
+      "Yo combino respiración profunda con escribir en mi diario para manejar el estrés.",
+      "Yo utilizo respiración profunda y escribir en mi diario para manejar el estrés.",
+      "Yo combino respiración profunda con llevar un diario para manejar el estrés."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Amigo",
+       "en": "Did you feel any burnout after the exams?"
+      },
+      {
+       "who": "Tú",
+       "en": "Yes, I felt exhausted and unmotivated."
+      }
+     ],
+     "you_es": "Sí, me sentí exhausto y sin motivación.",
+     "accepted": [
+      "Sí, me sentí exhausto y sin motivación.",
+      "Sí, me sentí agotado y sin motivación."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Terapeuta",
+       "en": "What coping mechanisms do you find effective?"
+      },
+      {
+       "who": "Paciente",
+       "en": "I practice yoga and talk with friends."
+      }
+     ],
+     "you_es": "Practico yoga y hablo con amigos.",
+     "accepted": [
+      "Practico yoga y hablo con amigos.",
+      "Yo practico yoga y hablo con amigos."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "El agotamiento puede afectar tanto la vida personal como profesional.",
+     "accepted": [
+      "Burnout can affect both personal and professional life.",
+      "Burnout can impact both personal and professional life.",
+      "Burnout can affect personal and professional life."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es una técnica de afrontamiento que ayuda a reducir el estrés?",
+     "options": [
+      "Dormir",
+      "Correr",
+      "Gritar",
+      "Meditación"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Mindfulness enhances ___ in daily life.",
+     "es": "El mindfulness mejora la conciencia en la vida diaria.",
+     "options": [
+      "cognición",
+      "awareness",
+      "sentimiento",
+      "concentración"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "resilience helps us recover from setbacks",
+     "es": "La resiliencia nos ayuda a recuperarnos de los contratiempos"
+    },
+    {
+     "type": "dictation",
+     "en": "Self‑esteem is crucial for mental health.",
+     "es": "La autoestima es crucial para la salud mental."
+    },
+    {
+     "type": "dictation",
+     "en": "Neuroplasticity allows the brain to adapt.",
+     "es": "La neuroplasticidad permite que el cerebro se adapte."
+    },
+    {
+     "type": "read",
+     "text": "Mental health literacy empowers individuals to recognize symptoms early, seek help, and support others. It involves understanding common disorders, treatment options, and coping strategies. Communities that promote mental health literacy experience reduced stigma and improved overall well‑being. Education programs can include workshops, online resources, and peer support groups to foster a culture of openness and resilience.",
+     "q": "What is a key benefit of mental health literacy?",
+     "options": [
+      "Increases stigma",
+      "Reduces stigma",
+      "Increases costs",
+      "Reduces awareness"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Burnout is not merely feeling tired; it is a chronic state of emotional, mental, and physical exhaustion. It often results from prolonged exposure to high demands and insufficient resources. Symptoms include cynicism, reduced performance, and feeling detached. Prevention strategies involve setting boundaries, seeking social support, and engaging in restorative activities such as hobbies or nature walks.",
+     "q": "Which symptom is NOT typical of burnout?",
+     "options": [
+      "Cynicism",
+      "Increased motivation",
+      "Feeling detached",
+      "Reduced performance"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué término describe la capacidad del cerebro para cambiar?",
+     "options": [
+      "Stressors",
+      "Cognitive bias",
+      "Neuroplasticity",
+      "Resilience"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Therapeutic intervention can include ___ therapy.",
+     "es": "La intervención terapéutica puede incluir terapia cognitivo conductual.",
+     "options": [
+      "Exercise",
+      "CBT",
+      "Meditation",
+      "Yoga"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "self‑esteem is crucial for mental health",
+     "es": "La autoestima es crucial para la salud mental"
+    }
+   ]
+  },
+  {
    "id": "C1-7",
    "stage": 2,
    "title": "Cleft sentences (What I need is...)",
@@ -3225,6 +4145,451 @@
      "task_es": "Escríbele un mensaje a tu jefe (mínimo 80 palabras) explicando qué necesitas para terminar un proyecto. Usa al menos tres cleft sentences (What I need is..., It was... that..., The reason why... is...).",
      "min_words": 80,
      "model": "Hi Daniel, I wanted to give you a quick update on the app project. What I need most right now is two more days for testing. It was during yesterday's review that we found a serious bug in the payment screen, and fixing it properly will take time. The reason why I'm asking for an extension is that I don't want to launch something unstable. What would also help is access to the new test devices. All I want is to deliver a product we can all be proud of. Thanks for understanding, Laura"
+    }
+   ]
+  },
+  {
+   "id": "C1-x-leer-contratos-y-letra-pequena",
+   "stage": 2,
+   "title": "Leer contratos y letra pequeña",
+   "tip_es": "En el nivel C1, leer contratos y la letra pequeña exige un dominio del registro formal y la comprensión de cláusulas complejas. Los textos suelen incluir vocabulario técnico, frases condicionales y estructuras pasivas. Es crucial identificar los términos clave, las excepciones y las obligaciones implícitas. Al leer, se recomienda subrayar las palabras que no se dominen, resumir cada párrafo y, si es posible, traducir las cláusulas más relevantes al español. Así se evita malentendidos y se asegura la interpretación correcta de los acuerdos.",
+   "vocab": [
+    {
+     "en": "indemnify",
+     "es": "indemnizar"
+    },
+    {
+     "en": "arbitration clause",
+     "es": "cláusula de arbitraje"
+    },
+    {
+     "en": "force majeure",
+     "es": "caso fortuito"
+    },
+    {
+     "en": "non-disclosure agreement",
+     "es": "acuerdo de confidencialidad"
+    },
+    {
+     "en": "liquidated damages",
+     "es": "daños y perjuicios liquidados"
+    },
+    {
+     "en": "breach of contract",
+     "es": "incumplimiento del contrato"
+    },
+    {
+     "en": "termination clause",
+     "es": "cláusula de terminación"
+    },
+    {
+     "en": "governing law",
+     "es": "ley aplicable"
+    },
+    {
+     "en": "severability",
+     "es": "separabilidad"
+    },
+    {
+     "en": "waiver",
+     "es": "renuncia"
+    },
+    {
+     "en": "fiduciary duty",
+     "es": "deber fiduciario"
+    },
+    {
+     "en": "exclusivity clause",
+     "es": "cláusula de exclusividad"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "This Agreement, effective as of the 1st of January, 2025, is made between TechNova Solutions (the \"Provider\") and Global Sports Inc. (the \"Client\"). The Provider shall deliver the software platform and provide ongoing support for a period of twelve (12) months. The Client agrees to pay a monthly fee of USD 5,000, payable within fifteen (15) days of invoice. Both parties acknowledge that the Client shall not disclose any confidential information obtained during the term of this Agreement without prior written consent. The parties further agree that any dispute arising under this Agreement shall be resolved through binding arbitration in accordance with the rules of the International Chamber of Commerce. The governing law shall be the laws of the State of California. This Agreement constitutes the entire understanding between the parties and supersedes all prior negotiations.\n",
+     "q": "Which clause governs the resolution of disputes?",
+     "options": [
+      "Non-disclosure agreement",
+      "Arbitration clause",
+      "Termination clause",
+      "Severability clause"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "The parties agree that any breach of this contract will result in liquidated damages equal to 10% of the total contract value.",
+     "options_es": [
+      "El incumplimiento del contrato conlleva una multa del 10% del valor total",
+      "El incumplimiento del contrato conlleva una multa del 15% del valor total",
+      "El incumplimiento del contrato conlleva una multa del 20% del valor total",
+      "El incumplimiento del contrato conlleva una multa del 5% del valor total"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "La cláusula de arbitraje establece que cualquier disputa será resuelta en un proceso vinculante.",
+     "accepted": [
+      "The arbitration clause states that any dispute will be resolved through binding arbitration",
+      "The arbitration clause states that any dispute will be resolved through binding arbitration."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The governing law shall be the laws of the State of California.",
+     "es": "La ley aplicable será la de California."
+    },
+    {
+     "type": "speak",
+     "en": "Please read: The parties acknowledge that the Client shall not disclose any confidential information.",
+     "es": "Los partidos reconocen que el cliente no divulgará ninguna información confidencial."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Both parties agree that any dispute arising under this Agreement shall be resolved through ___ arbitration.",
+     "es": "Ambas partes acuerdan que cualquier disputa que surja bajo este Acuerdo se resolverá mediante arbitraje vinculante.",
+     "options": [
+      "mandatory",
+      "binding",
+      "non-binding",
+      "optional"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Please read: The Provider shall deliver the software platform and provide ongoing support for a period of twelve months.",
+     "es": "El proveedor entregará la plataforma de software y proporcionará soporte continuo durante un período de doce meses."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Cliente",
+       "en": "We need clarification on the indemnification clause."
+      },
+      {
+       "who": "Proveedor",
+       "en": "Sure, the indemnification clause states that the Provider will hold the Client harmless from any claims arising out of the use of the software."
+      }
+     ],
+     "you_es": "¿Podrías explicarme cómo funciona la cláusula de indemnización?",
+     "accepted": [
+      "Claro, la cláusula de indemnización significa que el proveedor protege al cliente de cualquier reclamación que surja del uso del software.",
+      "Sí, la cláusula de indemnización implica que el proveedor protegerá al cliente de cualquier reclamo derivado del uso del software.",
+      "Por supuesto, la cláusula de indemnización indica que el proveedor indemnizará al cliente por cualquier reclamación relacionada con el software.",
+      "Entiendo, la cláusula de indemnización asegura que el proveedor cubre al cliente ante cualquier demanda relacionada con el software."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "The Provider acknowledges that it has no fiduciary duty towards the Client beyond the obligations set forth herein. In the event of a breach, the Client shall be entitled to seek liquidated damages and may also pursue additional remedies as permitted by law. The parties agree that any amendment to this Agreement must be made in writing and signed by both parties. This Agreement may be executed in counterparts, each of which shall be deemed an original.",
+     "q": "Which clause requires amendments to be in writing?",
+     "options": [
+      "Liquidated damages clause",
+      "Fiduciary duty clause",
+      "Amendment clause",
+      "Execution clause"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "The parties agree that the agreement may be executed in counterparts, each of which shall be deemed an original.",
+     "options_es": [
+      "El acuerdo no puede ser firmado en copias",
+      "El acuerdo se firma solo en versión electrónica",
+      "El acuerdo puede ser firmado en copias, cada una de las cuales es un original",
+      "El acuerdo debe ser firmado en un solo documento"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dictation",
+     "en": "The parties agree that any amendment to this Agreement must be made in writing and signed by both parties.",
+     "es": "Las partes acuerdan que cualquier enmienda a este Acuerdo debe hacerse por escrito y firmada por ambas partes."
+    },
+    {
+     "type": "speak",
+     "en": "Please read: The parties agree that any amendment to this Agreement must be made in writing and signed by both parties.",
+     "es": "Las partes acuerdan que cualquier enmienda a este Acuerdo debe hacerse por escrito y firmada por ambas partes."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The parties agree that any amendment to this Agreement must be made in ___ and signed by both parties.",
+     "es": "Las partes acuerdan que cualquier enmienda a este Acuerdo debe hacerse por escrito y firmada por ambas partes.",
+     "options": [
+      "verbal",
+      "handwriting",
+      "digital",
+      "writing"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Please read: The parties agree that the agreement may be executed in counterparts, each of which shall be deemed an original.",
+     "es": "Las partes acuerdan que el acuerdo puede ejecutarse en contrapartes, cada una de las cuales se considerará un original."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Cliente",
+       "en": "I want to understand the termination clause."
+      },
+      {
+       "who": "Proveedor",
+       "en": "The termination clause allows either party to terminate the agreement with thirty days' notice if the other party breaches any material term."
+      }
+     ],
+     "you_es": "¿Cuál es la condición para terminar el contrato?",
+     "accepted": [
+      "El contrato se puede terminar con treinta días de aviso si una de las partes incumple un término material.",
+      "Se puede terminar el contrato con treinta días de aviso si alguna de las partes incumple un término importante.",
+      "El contrato puede terminarse con treinta días de aviso si una de las partes incumple un término sustancial.",
+      "Se puede rescindir el contrato con treinta días de aviso si una de las partes incumple un término relevante."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-x-economia-mercados-y-criptomonedas",
+   "stage": 2,
+   "title": "Economía, mercados y criptomonedas",
+   "tip_es": "En esta unidad exploramos la economía global, los mercados financieros y el fenómeno emergente de las criptomonedas. Se enfatiza el uso de expresiones condicionales complejas, modales de obligación y posibilidad, y la construcción de oraciones pasivas para describir procesos económicos. También se practica la comparación de valores y la interpretación de gráficos, reforzando la comprensión auditiva y la expresión oral en contextos de negociación y análisis financiero. La práctica incluye vocabulario técnico y estructuras que permiten discutir inversiones, riesgos y regulaciones con fluidez.",
+   "vocab": [
+    {
+     "en": "inflation",
+     "es": "inflación"
+    },
+    {
+     "en": "deflation",
+     "es": "deflación"
+    },
+    {
+     "en": "bull market",
+     "es": "mercado alcista"
+    },
+    {
+     "en": "bear market",
+     "es": "mercado bajista"
+    },
+    {
+     "en": "liquidity",
+     "es": "liquidez"
+    },
+    {
+     "en": "volatility",
+     "es": "volatilidad"
+    },
+    {
+     "en": "cryptocurrency",
+     "es": "criptomoneda"
+    },
+    {
+     "en": "blockchain",
+     "es": "cadena de bloques"
+    },
+    {
+     "en": "initial coin offering",
+     "es": "oferta inicial de monedas"
+    },
+    {
+     "en": "market cap",
+     "es": "capitalización de mercado"
+    },
+    {
+     "en": "fiscal policy",
+     "es": "política fiscal"
+    },
+    {
+     "en": "monetary policy",
+     "es": "política monetaria"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The Colombian peso has experienced a notable depreciation in the last quarter, largely due to fluctuations in global oil prices and changes in U.S. monetary policy. Analysts predict that if the Central Bank maintains a tight stance, the peso could stabilize, but a sudden shift could trigger further volatility. Meanwhile, the cryptocurrency market has seen a surge in Bitcoin and Ethereum prices, with some investors turning to alternative tokens as a hedge against traditional market risks.",
+     "q": "Which factor is NOT mentioned as influencing the Colombian peso's value?",
+     "options": [
+      "A shift in market sentiment",
+      "Global oil prices",
+      "Central Bank's fiscal policy",
+      "U.S. monetary policy"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "The cryptocurrency market is highly volatile, but many investors see it as a long-term investment opportunity.",
+     "options_es": [
+      "La criptomoneda es un riesgo",
+      "La criptomoneda es un ahorro",
+      "La criptomoneda es muy volátil",
+      "La criptomoneda es estable"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Explain why inflation can affect the value of a country's currency.",
+     "es": "Explica por qué la inflación puede afectar el valor de la moneda de un país."
+    },
+    {
+     "type": "translate",
+     "es": "La política fiscal puede influir en la inflación.",
+     "accepted": [
+      "Fiscal policy can influence inflation.",
+      "Fiscal policy can affect inflation.",
+      "Fiscal policy may influence inflation."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Analyst",
+       "en": "The market cap of Bitcoin has surpassed $800 billion this year."
+      },
+      {
+       "who": "Investor",
+       "en": "That's impressive, but what about the risks?"
+      }
+     ],
+     "you_es": "¿Cuáles son los riesgos asociados a la volatilidad de las criptomonedas?",
+     "accepted": [
+      "La volatilidad puede causar pérdidas rápidas.",
+      "El riesgo de hackeos y regulaciones cambiantes."
+     ],
+     "order": {
+      "en": "The market cap of Bitcoin has surpassed $800 billion this year.",
+      "es": "La capitalización de mercado de Bitcoin ha superado los 800 mil millones este año."
+     }
+    },
+    {
+     "type": "fill",
+     "en_blank": "The Central Bank's decision to raise interest rates could __ the peso's value.",
+     "es": "La decisión del Banco Central de subir las tasas de interés podría __ el valor del peso.",
+     "options": [
+      "neutralize",
+      "weaken",
+      "ignore",
+      "strengthen"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es una característica de un mercado bajista?",
+     "options": [
+      "Incremento de la volatilidad",
+      "Caída sostenida de precios",
+      "Aumento de la demanda",
+      "Mayor liquidez"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "Bitcoin's price has reached an all-time high.",
+     "es": "El precio de Bitcoin ha alcanzado un máximo histórico."
+    },
+    {
+     "type": "listen",
+     "en": "If the government implements a strict fiscal policy, it could reduce inflation but also slow down economic growth.",
+     "options_es": [
+      "La política fiscal solo afecta el empleo",
+      "La política fiscal acelera el crecimiento",
+      "La política fiscal puede reducir la inflación",
+      "La política fiscal no afecta la inflación"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Describe what a bear market looks like in terms of investor behavior.",
+     "es": "Describe cómo se ve un mercado bajista en términos del comportamiento de los inversionistas."
+    },
+    {
+     "type": "translate",
+     "es": "Los inversores están buscando refugio en activos seguros.",
+     "accepted": [
+      "Investors are looking for safe havens.",
+      "Investors are seeking safe assets.",
+      "Investors are looking for secure assets."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "In recent years, the rise of decentralized finance (DeFi) platforms has challenged traditional banking structures by offering services such as lending, borrowing, and yield farming without intermediaries. These platforms rely on smart contracts and blockchain technology to automate processes, reduce costs, and increase transparency. However, regulatory uncertainty and security vulnerabilities remain significant hurdles for widespread adoption.",
+     "q": "What is a primary benefit of DeFi platforms?",
+     "options": [
+      "Decreased transparency",
+      "Reduced costs",
+      "Increased intermediaries",
+      "Higher regulatory oversight"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dictation",
+     "en": "The bear market has led to a decline in investor confidence.",
+     "es": "El mercado bajista ha llevado a una caída en la confianza de los inversionistas."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The cryptocurrency market's volatility makes it __ for risk-averse investors.",
+     "es": "La volatilidad del mercado de criptomonedas lo hace __ para los inversionistas que evitan riesgos.",
+     "options": [
+      "unpredictable",
+      "attractive",
+      "unreliable",
+      "inappropriate"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "What role does liquidity play in financial markets?",
+     "es": "¿Qué papel juega la liquidez en los mercados financieros?"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes es una criptomoneda de mayor capitalización?",
+     "options": [
+      "Ripple",
+      "Dogecoin",
+      "Ethereum",
+      "Monero"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Trader",
+       "en": "I think the market will rebound after the policy shift."
+      },
+      {
+       "who": "Analyst",
+       "en": "We need to consider the potential impact on inflation."
+      }
+     ],
+     "you_es": "¿Cómo podría afectar la inflación a la decisión de política monetaria?",
+     "accepted": [
+      "Podría llevar a tasas más altas",
+      "Podría llevar a tasas más bajas",
+      "No tiene impacto",
+      "Solo afecta el empleo"
+     ],
+     "order": {
+      "en": "We need to consider the potential impact on inflation.",
+      "es": "Necesitamos considerar el impacto potencial de la inflación."
+     }
     }
    ]
   },
@@ -3423,6 +4788,460 @@
    ]
   },
   {
+   "id": "C1-x-discurso-indirecto-avanzado-y-verbos-de",
+   "stage": 2,
+   "title": "Discurso indirecto avanzado y verbos de reporte",
+   "tip_es": "El discurso indirecto en inglés permite reportar lo que alguien dijo sin citarlo literalmente. Se cambia el tiempo verbal (present → past, past → past perfect), los pronombres y las expresiones de tiempo y lugar. Por ejemplo: \nI am tired → He said he was tired.\nShe will go → She told me she would go.\nThis shift se llama backshifting. Si la información es cierta y permanente, el tiempo no cambia: He said the Earth is round → He said the Earth is round.",
+   "vocab": [
+    {
+     "en": "report",
+     "es": "reportar"
+    },
+    {
+     "en": "backshift",
+     "es": "retroceso temporal"
+    },
+    {
+     "en": "direct speech",
+     "es": "discurso directo"
+    },
+    {
+     "en": "indirect speech",
+     "es": "discurso indirecto"
+    },
+    {
+     "en": "quoting",
+     "es": "citar"
+    },
+    {
+     "en": "tense agreement",
+     "es": "acuerdo de tiempo"
+    },
+    {
+     "en": "reported clause",
+     "es": "cláusula reportada"
+    },
+    {
+     "en": "time expression",
+     "es": "expresión temporal"
+    },
+    {
+     "en": "place expression",
+     "es": "expresión de lugar"
+    },
+    {
+     "en": "modal verb",
+     "es": "verbo modal"
+    },
+    {
+     "en": "interrogative pronoun",
+     "es": "pronombre interrogativo"
+    },
+    {
+     "en": "conjunction",
+     "es": "conjunción"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "She said she would travel to Colombia next month.",
+     "es": "Ella dijo que viajaría a Colombia el próximo mes."
+    },
+    {
+     "type": "speak",
+     "en": "They told me the concert starts at 8 PM.",
+     "es": "Me dijeron que el concierto empieza a las 8 PM."
+    },
+    {
+     "type": "speak",
+     "en": "He said that the game had already finished.",
+     "es": "Dijo que el juego ya había terminado."
+    },
+    {
+     "type": "speak",
+     "en": "I heard that the new album will release tomorrow.",
+     "es": "Escuché que el nuevo álbum se lanzará mañana."
+    },
+    {
+     "type": "speak",
+     "en": "She told us that she had never been to Spain.",
+     "es": "Nos dijo que nunca había estado en España."
+    },
+    {
+     "type": "dictation",
+     "context": [
+      {
+       "who": "Juan",
+       "en": "What did Maria say about the project?"
+      },
+      {
+       "who": "Ana",
+       "en": "She said it would be finished by Friday."
+      }
+     ],
+     "you_es": "¿Qué dijo Maria sobre el proyecto?",
+     "accepted": [
+      "Dijo que terminaría el proyecto el viernes.",
+      "Dijo que el proyecto se terminaría para el viernes."
+     ],
+     "en": "He told me that the movie had been cancelled.",
+     "es": "Él me dijo que la película había sido cancelada."
+    },
+    {
+     "type": "dictation",
+     "en": "They said the new policy would be effective next week.",
+     "es": "Dijeron que la nueva política sería efectiva la próxima semana."
+    },
+    {
+     "type": "translate",
+     "es": "Ella dijo que el viaje empezaría mañana.",
+     "accepted": [
+      "She said the trip would start tomorrow.",
+      "She told me the trip would start tomorrow.",
+      "She reported that the trip would start tomorrow."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Nos contaron que el concierto había sido pospuesto.",
+     "accepted": [
+      "They told us the concert had been postponed.",
+      "They reported that the concert had been postponed."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Me dijo que la conferencia sería en línea.",
+     "accepted": [
+      "He told me the conference would be online.",
+      "He reported that the conference would be online."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "When I asked her about the new software, she said that it would improve productivity. She also mentioned that the training would start next week. Later, she told me that the release date had been moved up by a month. She added that the team would need to adapt quickly.",
+     "q": "What did she say about the release date?",
+     "options": [
+      "It would be cancelled",
+      "It would stay the same",
+      "It would be moved back by a month",
+      "It would be moved up by a month"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "The manager explained that the budget cut would affect all departments. He also said that the company would look for alternative funding. He told me that the decision had been made last month. Finally, he mentioned that the staff would receive additional training.",
+     "q": "What did the manager say about the decision?",
+     "options": [
+      "It was made yesterday",
+      "It had been made last month",
+      "It had not been made yet",
+      "It would be made next month"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "I heard that the new policy would be implemented in January. She told me that it had already been approved. He said that the guidelines would be updated soon. They mentioned that the changes would affect everyone.",
+     "q": "Who said the guidelines would be updated soon?",
+     "options": [
+      "I",
+      "She",
+      "They",
+      "He"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta de reportar la siguiente frase? \"I will go to the market.\"",
+     "options": [
+      "She said that she going to the market.",
+      "She said that she goes to the market.",
+      "She said that she will go to the market.",
+      "She said that she would go to the market."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta de reportar la siguiente frase? \"They have finished the project.\"",
+     "options": [
+      "They told us that they will finish the project.",
+      "They told us that they have finished the project.",
+      "They told us that they had finished the project.",
+      "They told us that they finished the project."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "She told me that the concert ___ postponed.",
+     "es": "Ella me dijo que el concierto había sido pospuesto.",
+     "options": [
+      "was",
+      "has been",
+      "had been",
+      "is"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "He said that the meeting ___ next week.",
+     "es": "Él dijo que la reunión sería la próxima semana.",
+     "options": [
+      "was",
+      "will be",
+      "is",
+      "was going to be"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "She told me that the new policy would be implemented in January",
+     "es": "Ella me dijo que la nueva política sería implementada en enero."
+    }
+   ]
+  },
+  {
+   "id": "C1-x-podcasts-y-entrevistas-entender-lo-rapid",
+   "stage": 2,
+   "title": "Podcasts y entrevistas: entender lo rápido",
+   "tip_es": "En esta unidad aprenderás a captar el ritmo y la entonación de los podcasts y entrevistas, donde los hablantes suelen usar conectores rápidos, contracciones y frases fragmentadas. El objetivo es que puedas seguir el hilo sin perder el sentido, identificando las ideas principales y los matices de opinión. Practicarás escuchar, transcribir y responder a preguntas basadas en el audio, lo que mejorará tu comprensión auditiva y tu capacidad de respuesta oral en tiempo real.",
+   "vocab": [
+    {
+     "en": "to pick up",
+     "es": "captar, comprender rápidamente"
+    },
+    {
+     "en": "to keep up",
+     "es": "mantenerse al día, seguir el ritmo"
+    },
+    {
+     "en": "to drop the beat",
+     "es": "cambiar el tono o el tema abruptamente"
+    },
+    {
+     "en": "to cut to the chase",
+     "es": "ir al grano"
+    },
+    {
+     "en": "to spin a yarn",
+     "es": "contar una historia, narrar"
+    },
+    {
+     "en": "to dig in",
+     "es": "sumergirse en un tema"
+    },
+    {
+     "en": "to play it by ear",
+     "es": "adaptarse improvisando"
+    },
+    {
+     "en": "to let slip",
+     "es": "dejar caer, revelar accidentalmente"
+    },
+    {
+     "en": "to spin off",
+     "es": "derivar, crear algo nuevo"
+    },
+    {
+     "en": "to go off on a tangent",
+     "es": "divagar, desviarse del tema"
+    },
+    {
+     "en": "to sound off",
+     "es": "expresarse con franqueza"
+    },
+    {
+     "en": "to weigh in",
+     "es": "opinar, dar su punto de vista"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "The show’s host keeps up with the latest tech trends, dropping hints about future gadgets.",
+     "options_es": [
+      "El presentador mantiene el ritmo con las últimas tendencias tecnológicas, dejando pistas sobre futuros gadgets.",
+      "El presentador mantiene el ritmo con las últimas tendencias tecnológicas, sin mencionar futuros gadgets.",
+      "El presentador se queda atrás de las últimas tendencias tecnológicas, dejando pistas sobre futuros gadgets.",
+      "El presentador se queda atrás de las últimas tendencias tecnológicas, sin mencionar futuros gadgets."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "El presentador mantiene el ritmo con las últimas tendencias tecnológicas, dejando pistas sobre futuros gadgets.",
+     "accepted": [
+      "The host keeps up with the latest tech trends, dropping hints about future gadgets.",
+      "The host keeps up with the latest tech trends, dropping hints about future gadgets.",
+      "The host keeps up with the latest tech trends, dropping hints about future gadgets.",
+      "The host keeps up with the latest tech trends, dropping hints about future gadgets."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Cuando el entrevistado empezó a profundizar, de repente se fue al grano y reveló el escándalo.",
+     "accepted": [
+      "When the interviewee started to dig in, he suddenly cut to the chase and revealed the scandal.",
+      "When the interviewee started to dig in, he suddenly cut to the chase and revealed the scandal.",
+      "When the interviewee started to dig in, he suddenly cut to the chase and revealed the scandal.",
+      "When the interviewee started to dig in, he suddenly cut to the chase and revealed the scandal."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Ella continuó improvisando, pero su voz era tan suave que no notamos que cambiaba de tema.",
+     "accepted": [
+      "She kept playing it by ear, but her voice was so smooth that we didn’t notice she was switching topics.",
+      "She kept playing it by ear, but her voice was so smooth that we didn’t notice she was switching topics.",
+      "She kept playing it by ear, but her voice was so smooth that we didn’t notice she was switching topics.",
+      "She kept playing it by ear, but her voice was so smooth that we didn’t notice she was switching topics."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I keep up with the latest trends in gaming.",
+     "es": "Yo me mantengo al día con las últimas tendencias en videojuegos."
+    },
+    {
+     "type": "speak",
+     "en": "She cut to the chase and explained her point quickly.",
+     "es": "Ella se fue al grano y explicó su punto rápidamente."
+    },
+    {
+     "type": "speak",
+     "en": "He played it by ear during the interview and surprised everyone.",
+     "es": "Él improvisó durante la entrevista y sorprendió a todos."
+    },
+    {
+     "type": "speak",
+     "en": "They let slip that the project will launch next month.",
+     "es": "Ellos revelaron que el proyecto se lanzará el próximo mes."
+    },
+    {
+     "type": "speak",
+     "en": "We should weigh in on the new policy before the meeting.",
+     "es": "Deberíamos opinar sobre la nueva política antes de la reunión."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "So, what’s your favorite part of podcasts?"
+      },
+      {
+       "who": "Student",
+       "en": "I love when hosts keep up with the latest tech trends."
+      }
+     ],
+     "you_es": "Me encanta cuando los presentadores se mantienen al día con las últimas tendencias tecnológicas.",
+     "accepted": [
+      "Me encanta cuando los presentadores se mantienen al día con las últimas tendencias tecnológicas.",
+      "Me encanta cuando los presentadores se mantienen al día con las últimas tendencias tecnológicas.",
+      "Me encanta cuando los presentadores se mantienen al día con las últimas tendencias tecnológicas.",
+      "Me encanta cuando los presentadores se mantienen al día con las últimas tendencias tecnológicas."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Did you hear how she cut to the chase?"
+      },
+      {
+       "who": "Student",
+       "en": "Yes, she was so direct!"
+      }
+     ],
+     "you_es": "Sí, fue tan directa.",
+     "accepted": [
+      "Sí, fue tan directa.",
+      "Sí, fue tan directa.",
+      "Sí, fue tan directa.",
+      "Sí, fue tan directa."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "In the world of podcasts, listeners often crave quick, engaging content. Hosts who keep up with current trends and cut to the chase tend to retain audiences. They play it by ear, adapting their tone to match the mood of the episode. When a host lets slip a personal anecdote, it adds authenticity and keeps listeners hooked. The key is to weigh in thoughtfully, ensuring every segment feels purposeful.",
+     "q": "Which strategy helps retain listeners?",
+     "options": [
+      "Cutting to the chase",
+      "Letting slip personal anecdotes",
+      "All of the above",
+      "Playing it by ear"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "The interview with the tech CEO was a rollercoaster. He started by digging in on the company's history, then suddenly cut to the chase about their new product. The audience was surprised when he let slip that the launch would happen in Q3. He wrapped up by weighing in on industry trends, leaving everyone with a clear vision.",
+     "q": "What did the CEO reveal about the launch?",
+     "options": [
+      "He revealed it would happen in Q3",
+      "He revealed nothing about the launch",
+      "He revealed it would happen next year",
+      "He revealed it would happen in Q4"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The host ___ to the chase and explained the main point quickly.",
+     "es": "El presentador se fue al grano y explicó el punto principal rápidamente.",
+     "options": [
+      "dropped hints",
+      "played by ear",
+      "kept up",
+      "cut"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ by ear, adjusting her tone to the mood.",
+     "es": "Ella improvisó, ajustando su tono al ambiente.",
+     "options": [
+      "cut to the chase",
+      "played by ear",
+      "dropped hints",
+      "kept up"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ the audience with a personal story.",
+     "es": "Él cautivó a la audiencia con una historia personal.",
+     "options": [
+      "cut to the chase",
+      "kept up",
+      "played by ear",
+      "let slip"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "She cut to the chase and explained her point quickly",
+     "es": "Ella se fue al grano y explicó su punto rápidamente"
+    },
+    {
+     "type": "order",
+     "en": "The host keeps up with the latest tech trends",
+     "es": "El presentador mantiene el ritmo con las últimas tendencias tecnológicas"
+    }
+   ]
+  },
+  {
    "id": "C1-9",
    "stage": 2,
    "title": "Leer y resumir artículos de opinión",
@@ -3615,6 +5434,1060 @@
      "task_es": "Escribe un resumen neutral (mínimo 100 palabras) del artículo sobre prohibir los celulares en los colegios: tesis, argumentos, contraargumentos y conclusión. Usa verbos como argues, claims, acknowledges, concedes y concludes.",
      "min_words": 100,
      "model": "In this opinion piece, the author argues that schools should completely ban smartphones during the school day. The writer acknowledges that phones can be useful, for example for looking up information or contacting parents in an emergency. However, the author claims that constant notifications damage students' concentration and make classroom discussion difficult. The article also responds to two counterarguments. First, it rejects the idea that a ban is unrealistic, comparing it to speed limits that some drivers ignore. Second, the author concedes that self-control matters but contends that it develops gradually. The piece concludes that a ban should be seen as protection rather than punishment."
+    }
+   ]
+  },
+  {
+   "id": "C1-x-escribir-propuestas-e-informes",
+   "stage": 2,
+   "title": "Escribir propuestas e informes",
+   "tip_es": "En el nivel C1, la escritura de propuestas e informes exige precisión y coherencia. Se utilizan conectores de nivel avanzado como *consequently, moreover, in light of, notwithstanding, to conclude*. Además, la voz pasiva y la voz condicional de tercer nivel (*had been… would have…*) son esenciales para mostrar formalidad y especulación. La estructura típica incluye: introducción con objetivo, desarrollo con argumentos y datos, y cierre con recomendaciones y conclusiones. El tono debe ser objetivo, evitando coloquialismos y manteniendo la imparcialidad.",
+   "vocab": [
+    {
+     "en": "to advocate",
+     "es": "abogar por"
+    },
+    {
+     "en": "to delineate",
+     "es": "delinear"
+    },
+    {
+     "en": "to substantiate",
+     "es": "fundamentar"
+    },
+    {
+     "en": "to corroborate",
+     "es": "corroborar"
+    },
+    {
+     "en": "to preempt",
+     "es": "prevenir"
+    },
+    {
+     "en": "to obviate",
+     "es": "eliminar"
+    },
+    {
+     "en": "to circumscribe",
+     "es": "circunscribir"
+    },
+    {
+     "en": "to promulgate",
+     "es": "promulgar"
+    },
+    {
+     "en": "to mitigate",
+     "es": "mitigar"
+    },
+    {
+     "en": "to amplify",
+     "es": "amplificar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "The proposal will be submitted by the end of next month.",
+     "options_es": [
+      "El proyecto será entregado al final del próximo mes.",
+      "La propuesta será aprobada al final del próximo día.",
+      "La propuesta será presentada al final del próximo año.",
+      "El informe será enviado al final del próximo trimestre."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "We recommend a phased implementation to mitigate risks.",
+     "options_es": [
+      "Recomendamos una implementación completa para mitigar riesgos.",
+      "Recomendamos una implementación completa para maximizar riesgos.",
+      "Recomendamos una implementación rápida para mitigar riesgos.",
+      "Recomendamos una implementación en fases para mitigar riesgos."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "The findings were corroborated by independent studies.",
+     "options_es": [
+      "Los hallazgos fueron corroborados por la misma investigación.",
+      "Los hallazgos fueron corroborados por la prensa.",
+      "Los hallazgos fueron corroborados por la opinión pública.",
+      "Los hallazgos fueron corroborados por estudios independientes."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "El informe debe incluir una sección de conclusiones.",
+     "accepted": [
+      "The report must include a conclusions section.",
+      "The report must have a conclusions section.",
+      "The report must contain a conclusions section.",
+      "The report must provide a conclusions section."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Se recomienda una evaluación trimestral del proyecto.",
+     "accepted": [
+      "It is recommended to conduct a quarterly evaluation of the project.",
+      "A quarterly evaluation of the project is recommended.",
+      "The project should be evaluated quarterly.",
+      "Quarterly evaluation of the project is recommended."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The proposal will be submitted by the end of next month.",
+     "es": "La propuesta será entregada al final del próximo mes."
+    },
+    {
+     "type": "dictation",
+     "en": "We recommend a phased implementation to mitigate risks.",
+     "es": "Recomendamos una implementación en fases para mitigar riesgos."
+    },
+    {
+     "type": "speak",
+     "en": "I would like to propose a new marketing strategy.",
+     "es": "Me gustaría proponer una nueva estrategia de marketing."
+    },
+    {
+     "type": "speak",
+     "en": "Could you elaborate on the risk mitigation plan?",
+     "es": "¿Podrías elaborar el plan de mitigación de riesgos?"
+    },
+    {
+     "type": "speak",
+     "en": "We need to outline the project milestones clearly.",
+     "es": "Necesitamos delinear claramente los hitos del proyecto."
+    },
+    {
+     "type": "speak",
+     "en": "Please provide the cost-benefit analysis in the report.",
+     "es": "Por favor, incluye el análisis de costo-beneficio en el informe."
+    },
+    {
+     "type": "speak",
+     "en": "The findings were substantiated by the latest data.",
+     "es": "Los hallazgos fueron fundamentados por los últimos datos."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Juan",
+       "en": "I think we should adopt a phased approach."
+      },
+      {
+       "who": "María",
+       "en": "I agree, but we need to outline the milestones first."
+      }
+     ],
+     "you_es": "De acuerdo, primero delinearemos los hitos y luego implementaremos la fase.",
+     "accepted": [
+      "De acuerdo, primero delinearemos los hitos y luego implementaremos la fase.",
+      "Sí, primero delinearemos los hitos y luego la fase."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Carlos",
+       "en": "Can you corroborate the figures from the last audit?"
+      },
+      {
+       "who": "Ana",
+       "en": "Sure, I'll cross-check them right away."
+      }
+     ],
+     "you_es": "Claro, los corroboraré de inmediato.",
+     "accepted": [
+      "Claro, los corroboraré de inmediato.",
+      "Por supuesto, los corroboraré de inmediato."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "In preparing the annual report, it is essential to delineate the objectives clearly, substantiate all claims with reliable data, and provide actionable recommendations. The report should begin with an executive summary, followed by a detailed analysis of financial performance, market trends, and risk assessment. A phased implementation strategy is advised to mitigate potential risks and ensure smooth execution. Finally, a concise conclusion should summarize the key findings and outline next steps for stakeholders.",
+     "q": "Which section should come first in the report?",
+     "options": [
+      "Conclusion",
+      "Executive summary",
+      "Detailed analysis",
+      "Phased implementation strategy"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "The proposal for the new product launch emphasizes the need for a robust marketing strategy. It outlines three key initiatives: digital advertising, influencer partnerships, and a targeted email campaign. Each initiative includes projected costs, expected reach, and potential ROI. The document concludes with a recommendation to allocate resources incrementally, allowing for adjustments based on early performance metrics.",
+     "q": "What is recommended regarding resource allocation?",
+     "options": [
+      "Allocate resources only after launch",
+      "Allocate resources incrementally",
+      "Allocate resources randomly",
+      "Allocate all resources upfront"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma correcta de expresar una recomendación formal?",
+     "options": [
+      "I recommend we consider a phased approach?",
+      "I recommend we consider a phased approach.",
+      "I recommend we consider a phased approach",
+      "I recommend we consider a phased approach!"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "The report will be ___ by the end of next month.",
+     "es": "El informe será entregado al final del próximo mes.",
+     "options": [
+      "submitted to",
+      "submitted from",
+      "submitted by",
+      "submitted"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "C1-x-humor-britanico-y-americano",
+   "stage": 2,
+   "title": "Humor británico y americano",
+   "tip_es": "En el nivel C1, el humor británico y americano se basa a menudo en la ironía, el sarcasmo y la exageración. Los británicos tienden a usar la ironía sutil y el juego de palabras, mientras que los estadounidenses prefieren el humor directo y la exageración literal. En ambos casos, la comprensión depende de reconocer el contexto y la intención del hablante. Por ejemplo: \"I’m fine\" (en EE. UU. = estoy bien; en Reino Unido = estoy bien, pero con tono irónico).",
+   "vocab": [
+    {
+     "en": "punchline",
+     "es": "punchline (la frase final que causa la risa)"
+    },
+    {
+     "en": "deadpan",
+     "es": "deadpan (expresión seria sin mostrar emoción)"
+    },
+    {
+     "en": "sarcasm",
+     "es": "sarcasmo (burlarse con ironía)"
+    },
+    {
+     "en": "slapstick",
+     "es": "slapstick (humor físico exagerado)"
+    },
+    {
+     "en": "quip",
+     "es": "cuña (broma ingeniosa)"
+    },
+    {
+     "en": "puns",
+     "es": "juegos de palabras (doble sentido)"
+    },
+    {
+     "en": "gags",
+     "es": "bromas (cortes cortos de humor)"
+    },
+    {
+     "en": "prank",
+     "es": "broma (engaño divertido)"
+    },
+    {
+     "en": "self-deprecation",
+     "es": "autodeprecación (reírse de uno mismo)"
+    },
+    {
+     "en": "mockery",
+     "es": "mockery (burlarse de algo)"
+    },
+    {
+     "en": "wry",
+     "es": "wry (humor irónico y sutil)"
+    },
+    {
+     "en": "banter",
+     "es": "banter (conversación ligera y divertida)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "Tell me about a funny moment you experienced while traveling.",
+     "es": "Cuéntame un momento divertido que viviste mientras viajabas."
+    },
+    {
+     "type": "speak",
+     "en": "Describe a popular TV show that uses sarcasm in its humor.",
+     "es": "Describe un programa de TV popular que usa el sarcasmo en su humor."
+    },
+    {
+     "type": "speak",
+     "en": "Explain why British humor often relies on understatement.",
+     "es": "Explica por qué el humor británico a menudo se basa en la subestimación."
+    },
+    {
+     "type": "speak",
+     "en": "Give an example of a classic American slapstick movie.",
+     "es": "Da un ejemplo de una película clásica de slapstick americano."
+    },
+    {
+     "type": "speak",
+     "en": "Share a joke you heard that uses a pun.",
+     "es": "Comparte un chiste que hayas escuchado que use un juego de palabras."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profesor",
+       "en": "Can you give me an example of British sarcasm?"
+      },
+      {
+       "who": "Alumno",
+       "en": "Sure, the phrase \"That's just great\" can mean \"I hate it\"."
+      }
+     ],
+     "you_es": "Sí, la frase \"That's just great\" puede significar \"Lo odio\".",
+     "accepted": [
+      "Sí, la frase \"That's just great\" puede significar \"Lo odio\".",
+      "Claro, la frase \"That's just great\" puede significar \"Lo odio\".",
+      "Sí, la frase \"That's just great\" puede significar \"Lo odio\"."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profesor",
+       "en": "What about an American example of exaggeration?"
+      },
+      {
+       "who": "Alumno",
+       "en": "He said he could lift a car with one hand."
+      }
+     ],
+     "you_es": "Él dijo que podía levantar un coche con una mano.",
+     "accepted": [
+      "Él dijo que podía levantar un coche con una mano.",
+      "Dijo que podía levantar un coche con una mano.",
+      "Él afirmó que podía levantar un coche con una mano."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "El humor británico a menudo es sutil y depende de la ironía.",
+     "accepted": [
+      "The British humor is often subtle and relies on irony.",
+      "British humour is often subtle and depends on irony.",
+      "British humour is often subtle and depends on irony."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Los estadounidenses prefieren el humor directo y la exageración literal.",
+     "accepted": [
+      "American humor prefers direct humor and literal exaggeration.",
+      "Americans prefer direct humor and literal exaggeration.",
+      "American humor prefers direct humor and literal exaggeration."
+     ]
+    },
+    {
+     "type": "dictation",
+     "en": "The joke was so subtle that nobody noticed.",
+     "es": "El chiste era tan sutil que nadie lo notó."
+    },
+    {
+     "type": "dictation",
+     "en": "He laughed at the absurdity of the situation.",
+     "es": "Se rió de la absurdidad de la situación."
+    },
+    {
+     "type": "fill",
+     "en_blank": "She made a _______ comment about the weather.",
+     "es": "Ella hizo un comentario _______ sobre el clima.",
+     "options": [
+      "wry",
+      "sarcastic",
+      "funny",
+      "serious"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The movie is a classic example of _______ comedy.",
+     "es": "La película es un ejemplo clásico de comedia _______.",
+     "options": [
+      "dramatic",
+      "comedy",
+      "slapstick",
+      "romantic"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "He told a joke about a penguin that fell in love",
+     "es": "Él contó un chiste sobre un pingüino que se enamoró."
+    },
+    {
+     "type": "order",
+     "en": "The comedian used a pun to make the audience laugh",
+     "es": "El comediante usó un juego de palabras para hacer reír a la audiencia."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué término describe la exageración física típica de los comediantes estadounidenses?",
+     "options": [
+      "banter",
+      "slapstick",
+      "puns",
+      "deadpan"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "British humor is often understated and relies on irony. The jokes are usually subtle, making the audience think before they laugh. American humor, on the other hand, is more direct and sometimes relies on exaggeration. While the British may use a dry wit, the Americans prefer a more overt style. Both cultures use humor to comment on society, but their techniques differ.",
+     "q": "Which style of humor is described as \"understated and relies on irony\"?",
+     "options": [
+      "American",
+      "British",
+      "None",
+      "Both"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "A classic British sitcom often uses a witty banter between characters to create humor. In contrast, an American sitcom might feature a slapstick scene where a character slips on a banana peel. Both approaches aim to entertain, but the delivery is distinct.",
+     "q": "What is a common element in British sitcoms?",
+     "options": [
+      "Exaggeration",
+      "Banters",
+      "Slapstick",
+      "None"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "C1-x-pronunciacion-conectar-palabras-como-nat",
+   "stage": 2,
+   "title": "Pronunciación: conectar palabras como nativo",
+   "tip_es": "La unidad se centra en la **conexión de palabras** (linking) que los hablantes nativos usan para que el habla fluya sin pausas incómodas. Se practica el *linking* de consonantes y vocales, el *weakening* de palabras, y la *connected speech* de frases comunes. Los estudiantes escucharán ejemplos reales, repetirán, y aplicarán la técnica en diálogos y textos de lectura. La práctica oral es esencial: al menos 5 ejercicios de pronunciación y 3 diálogos donde el alumno debe responder con la voz.",
+   "vocab": [
+    {
+     "en": "linking",
+     "es": "conexión de palabras"
+    },
+    {
+     "en": "weakening",
+     "es": "debilitamiento"
+    },
+    {
+     "en": "connected speech",
+     "es": "habla conectada"
+    },
+    {
+     "en": "consonant cluster",
+     "es": "conjunto consonántico"
+    },
+    {
+     "en": "vowel reduction",
+     "es": "reducción vocálica"
+    },
+    {
+     "en": "glide",
+     "es": "glide"
+    },
+    {
+     "en": "intrusive schwa",
+     "es": "schwa intrusivo"
+    },
+    {
+     "en": "liaison",
+     "es": "liaison"
+    },
+    {
+     "en": "elision",
+     "es": "elisión"
+    },
+    {
+     "en": "stress shift",
+     "es": "cambio de acento"
+    },
+    {
+     "en": "intonation contour",
+     "es": "contorno de entonación"
+    },
+    {
+     "en": "prosody",
+     "es": "prosodia"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "She sells sea shells by the sea shore.",
+     "es": "Ella vende conchas marinas junto a la orilla del mar."
+    },
+    {
+     "type": "speak",
+     "en": "I would like to go to the cinema tonight.",
+     "es": "Me gustaría ir al cine esta noche."
+    },
+    {
+     "type": "speak",
+     "en": "They are going to finish the project by Friday.",
+     "es": "Van a terminar el proyecto para el viernes."
+    },
+    {
+     "type": "speak",
+     "en": "Can you please pass me the salt?",
+     "es": "¿Puedes pasarme la sal, por favor?"
+    },
+    {
+     "type": "speak",
+     "en": "I have been working on this report all day.",
+     "es": "He estado trabajando en este informe todo el día."
+    },
+    {
+     "type": "dictation",
+     "en": "The weather today is going to be sunny.",
+     "es": "El clima de hoy va a ser soleado."
+    },
+    {
+     "type": "dictation",
+     "en": "We need to finish this task before the deadline.",
+     "es": "Necesitamos terminar esta tarea antes de la fecha límite."
+    },
+    {
+     "type": "translate",
+     "es": "¿Puedes decirme cómo llegar al aeropuerto?",
+     "accepted": [
+      "Can you tell me how to get to the airport?",
+      "Could you tell me how to get to the airport?",
+      "Can you let me know how to get to the airport?",
+      "Would you mind telling me how to get to the airport?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profesor",
+       "en": "Good morning! How are you today?"
+      },
+      {
+       "who": "Estudiante",
+       "en": "I'm fine, thanks. And you?"
+      }
+     ],
+     "you_es": "Estoy bien, gracias. ¿Y tú?",
+     "accepted": [
+      "I'm fine, thanks. And you?",
+      "I'm good, thanks. How about you?",
+      "I'm doing well, thanks. And you?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Amigo",
+       "en": "Did you watch the new episode of the series?"
+      },
+      {
+       "who": "Estudiante",
+       "en": "No, I haven't. Is it good?"
+      }
+     ],
+     "you_es": "No, no lo vi. ¿Es buena?",
+     "accepted": [
+      "No, I haven't. Is it good?",
+      "No, I haven't. Is it good?",
+      "No, I haven't. Is it good?"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "In recent years, the rise of streaming platforms has transformed how we consume media. Instead of waiting for a scheduled broadcast, we can watch our favorite shows on demand. This shift has not only changed viewing habits but also impacted the production and distribution of content worldwide.",
+     "q": "What is one effect of streaming platforms mentioned in the text?",
+     "options": [
+      "They allow on-demand viewing",
+      "They reduce the number of shows available",
+      "They have no impact on distribution",
+      "They increase the cost of production"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "The new smartphone model boasts a 6.7-inch OLED display, a triple-camera setup, and a battery that lasts up to 48 hours on a single charge. Users can enjoy high-resolution gaming and streaming without worrying about battery drain. Additionally, the device supports fast charging at 65 watts, which means you can get a full charge in just 30 minutes.",
+     "q": "What is the battery life of the new smartphone?",
+     "options": [
+      "96 hours",
+      "24 hours",
+      "48 hours",
+      "72 hours"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "Colombian football fans celebrated the national team's victory with fireworks and street parties. The match, played in Bogotá, attracted thousands of spectators and was broadcast live on national television. The players' performance was praised by analysts, who highlighted their teamwork and tactical discipline.",
+     "q": "Where was the match played?",
+     "options": [
+      "Cali",
+      "Barranquilla",
+      "Bogotá",
+      "Medellín"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I ___ going to the concert tonight.",
+     "es": "Yo voy a ir al concierto esta noche.",
+     "options": [
+      "have",
+      "am",
+      "be",
+      "will"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ finished her homework before dinner.",
+     "es": "Ella ya terminó su tarea antes de la cena.",
+     "options": [
+      "having",
+      "have",
+      "had",
+      "has"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "can you please tell me where the nearest bus stop is",
+     "es": "¿Puedes decirme dónde está la parada de autobús más cercana?"
+    }
+   ]
+  },
+  {
+   "id": "C1-x-hablar-en-publico-sin-leer",
+   "stage": 2,
+   "title": "Hablar en público sin leer",
+   "tip_es": "En el nivel C1, hablar en público sin leer implica usar conectores lógicos, variaciones de entonación y un vocabulario especializado. Los conectores como \"firstly\", \"moreover\", \"finally\" marcan la estructura del discurso. La entonación debe alternar entre preguntas retóricas y declaraciones contundentes para mantener la atención. Además, se recomienda usar frases de transición que no dependan de la escritura, por ejemplo: \"Let me illustrate\", \"On the other hand\", \"In contrast\", \"To sum up\". Practicar el ritmo y la pausa ayuda a que el mensaje suene natural y fluido, sin necesidad de leer el guion.\n\nEjemplo 1: \"First, let me outline the main points.\" → Primero, déjame esbozar los puntos principales.\nEjemplo 2: \"Finally, I’d like to thank everyone for their time.\" → Finalmente, me gustaría agradecer a todos por su tiempo.",
+   "vocab": [
+    {
+     "en": "oratory",
+     "es": "retórica"
+    },
+    {
+     "en": "rhetoric",
+     "es": "retórica"
+    },
+    {
+     "en": "transition",
+     "es": "conector"
+    },
+    {
+     "en": "pause",
+     "es": "pausa"
+    },
+    {
+     "en": "intonation",
+     "es": "entonación"
+    },
+    {
+     "en": "gesture",
+     "es": "gesto"
+    },
+    {
+     "en": "eyeblink",
+     "es": "parpadeo"
+    },
+    {
+     "en": "body language",
+     "es": "lenguaje corporal"
+    },
+    {
+     "en": "audience engagement",
+     "es": "participación del público"
+    },
+    {
+     "en": "visual aid",
+     "es": "material visual"
+    },
+    {
+     "en": "feedback loop",
+     "es": "bucle de retroalimentación"
+    },
+    {
+     "en": "confidence level",
+     "es": "nivel de confianza"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "Good morning, everyone. I’m excited to share my project with you.",
+     "es": "Buenos días a todos. Estoy emocionado de compartir mi proyecto con ustedes."
+    },
+    {
+     "type": "speak",
+     "en": "First, let me outline the main objectives of this initiative.",
+     "es": "Primero, permítanme esbozar los objetivos principales de esta iniciativa."
+    },
+    {
+     "type": "speak",
+     "en": "Finally, I’d like to thank everyone for their time and attention.",
+     "es": "Finalmente, me gustaría agradecer a todos por su tiempo y atención."
+    },
+    {
+     "type": "speak",
+     "en": "In contrast, the previous model failed to meet our expectations.",
+     "es": "En contraste, el modelo anterior no cumplió con nuestras expectativas."
+    },
+    {
+     "type": "speak",
+     "en": "Let me illustrate this point with an example.",
+     "es": "Permítanme ilustrar este punto con un ejemplo."
+    },
+    {
+     "type": "dictation",
+     "context": [
+      {
+       "who": "Presentador",
+       "en": "What’s your take on the recent market trends?"
+      },
+      {
+       "who": "Asistente",
+       "en": "They’re quite promising."
+      }
+     ],
+     "you_es": "¿Cuál es tu opinión sobre las tendencias recientes del mercado?",
+     "accepted": [
+      "I think they’re promising.",
+      "I believe they’re promising.",
+      "They seem promising to me."
+     ],
+     "en": "The key to success lies in collaboration and continuous improvement.",
+     "es": "La clave del éxito radica en la colaboración y la mejora continua."
+    },
+    {
+     "type": "dictation",
+     "en": "Remember to pause strategically to let your audience absorb the information.",
+     "es": "Recuerda hacer pausas estratégicas para que tu audiencia absorba la información."
+    },
+    {
+     "type": "read",
+     "text": "In public speaking, the ability to convey ideas without relying on a script is crucial. Speakers who master this skill can adapt to audience reactions, maintain engagement, and deliver their message with confidence. By using rhetorical devices, varied intonation, and purposeful gestures, presenters can create a dynamic and memorable experience. Practice is essential: rehearsing in front of a mirror or recording yourself helps identify areas for improvement. Ultimately, the goal is to connect authentically with listeners, ensuring that the content resonates and inspires action.",
+     "q": "What is the main benefit of speaking without a script?",
+     "options": [
+      "It eliminates the risk of forgetting words",
+      "It allows for better audience engagement",
+      "It reduces the need for preparation",
+      "It ensures perfect pronunciation"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "Technology has revolutionized how we communicate. From smartphones to virtual reality, each innovation offers new ways to express ideas. Yet, the core principles of effective speaking remain unchanged: clarity, relevance, and emotional resonance. When presenting a tech product, emphasize its unique value, demonstrate its impact, and invite the audience to envision its future. This approach not only informs but also excites and motivates listeners to act.",
+     "q": "Which element is essential when presenting a tech product?",
+     "options": [
+      "Its price",
+      "Its color scheme",
+      "Its marketing slogan",
+      "Its unique value"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes frases es un conector lógico?",
+     "options": [
+      "In the end",
+      "First, let me explain",
+      "I think so",
+      "Wow, that’s great"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué frase indica una pausa estratégica?",
+     "options": [
+      "Hold on a second",
+      "Let’s move on",
+      "Keep going",
+      "Let’s finish"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "The audience’s reaction was ___ to my presentation.",
+     "es": "La reacción del público fue ___ a mi presentación.",
+     "options": [
+      "negative",
+      "mixed",
+      "positive",
+      "neutral"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "I would like to ___ you all for your time.",
+     "es": "Me gustaría ___ a todos por su tiempo.",
+     "options": [
+      "to thank",
+      "thanks",
+      "thank",
+      "thanking"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "first I will introduce the topic then I will present the data",
+     "es": "Primero presentaré el tema, luego los datos."
+    },
+    {
+     "type": "order",
+     "en": "finally I will ask for questions and close the session",
+     "es": "Finalmente, preguntaré y cerraré la sesión."
+    },
+    {
+     "type": "listen",
+     "en": "I’m thrilled to share the results of our latest survey.",
+     "options_es": [
+      "Estoy feliz de compartir los resultados de nuestra última encuesta",
+      "Me alegra compartir los resultados de nuestra última encuesta",
+      "Estoy emocionado de compartir los resultados de nuestra última encuesta",
+      "Me siento contento de compartir los resultados de nuestra última encuesta"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "¿Qué significa \"Let me illustrate\"?",
+     "accepted": [
+      "Permíteme ilustrar",
+      "Déjame ilustrar",
+      "Voy a ilustrar",
+      "Voy a demostrar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-x-repaso-general-c1-presentar-un-proyecto",
+   "stage": 2,
+   "title": "Repaso general C1: presentar un proyecto",
+   "tip_es": "En esta unidad aprenderás a estructurar y presentar un proyecto de forma clara y persuasiva. La clave es organizar tu discurso en tres partes: introducción, desarrollo y conclusión. En la introducción debes captar la atención con una pregunta o dato impactante, luego presentar el objetivo y la relevancia. En el desarrollo expón los objetivos específicos, la metodología y los resultados esperados, usando conectores como \"firstly\", \"moreover\" y \"finally\". En la conclusión resume los puntos clave, destaca la importancia y termina con una llamada a la acción. Practica la entonación y el ritmo para mantener al público interesado.",
+   "vocab": [
+    {
+     "en": "pitch",
+     "es": "presentación breve y persuasiva"
+    },
+    {
+     "en": "stakeholder",
+     "es": "parte interesada"
+    },
+    {
+     "en": "deliverable",
+     "es": "entregable"
+    },
+    {
+     "en": "timeline",
+     "es": "cronograma"
+    },
+    {
+     "en": "budget",
+     "es": "presupuesto"
+    },
+    {
+     "en": "ROI",
+     "es": "retorno de la inversión"
+    },
+    {
+     "en": "prototype",
+     "es": "prototipo"
+    },
+    {
+     "en": "scalability",
+     "es": "escalabilidad"
+    },
+    {
+     "en": "benchmark",
+     "es": "referencia comparativa"
+    },
+    {
+     "en": "milestone",
+     "es": "hito"
+    },
+    {
+     "en": "stake",
+     "es": "interés"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "In today’s fast-paced business world, a well-structured project pitch can make the difference between success and failure. A compelling pitch should start with a hook—an intriguing statistic or question that grabs the audience’s attention. Next, clearly state the problem you’re addressing and why it matters. Then outline your solution, highlighting its unique features and benefits. Finally, present a concise plan of action, including milestones, resources needed, and expected outcomes. Remember to keep the tone confident and the language concise, as your audience will appreciate clarity and professionalism.",
+     "q": "What is the first element a presenter should include in a project pitch?",
+     "options": [
+      "A hook",
+      "The timeline",
+      "The team members",
+      "The budget"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "¿Qué hace que un pitch sea efectivo?",
+     "accepted": [
+      "A clear structure and compelling hook"
+     ],
+     "commentary": "La respuesta correcta es la primera opción; las demás son incorrectas."
+    },
+    {
+     "type": "listen",
+     "en": "Your project will be judged on its feasibility, impact, and potential for growth.",
+     "options_es": [
+      "El impacto y el costo",
+      "La viabilidad, el impacto y el potencial de crecimiento",
+      "La viabilidad, el presupuesto y la duración",
+      "La viabilidad y el presupuesto"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Imagine you’re presenting a new app that helps people track their carbon footprint. How would you open your pitch?",
+     "es": "Imagina que estás presentando una nueva aplicación que ayuda a las personas a rastrear su huella de carbono. ¿Cómo abrirías tu presentación?"
+    },
+    {
+     "type": "dictation",
+     "en": "We aim to reduce carbon emissions by 30% in the next five years.",
+     "es": "Nuestro objetivo es reducir las emisiones de carbono en un 30% en los próximos cinco años."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The project’s __ will be measured by a detailed KPI dashboard.",
+     "es": "El __ del proyecto será medido por un panel de KPI detallado.",
+     "options": [
+      "timeline",
+      "deliverables",
+      "metrics",
+      "budget"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes frases describe mejor la fase de desarrollo de un pitch?",
+     "options": [
+      "Summarizing the entire project",
+      "Presenting the budget only",
+      "Listing all team members",
+      "Explaining the solution and benefits"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "In the final stage of your presentation, it’s essential to leave a lasting impression. A powerful closing statement can reinforce your message and inspire action. Use phrases like \"Join us in shaping the future\" or \"Let’s innovate together\" to create a sense of urgency and collaboration. End with a clear call to action, such as asking for a meeting, a pilot test, or an investment. This final touch ensures your audience knows exactly what you want from them and why it matters.",
+     "q": "What should a presenter do at the end of a pitch?",
+     "options": [
+      "End with a clear call to action",
+      "Provide a detailed budget",
+      "Show a prototype",
+      "List all team members"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Conclude your pitch by inviting the audience to take the next step.",
+     "es": "Concluye tu presentación invitando a la audiencia a dar el siguiente paso."
+    },
+    {
+     "type": "listen",
+     "en": "Your proposal should address the problem, propose a solution, and outline the expected outcomes.",
+     "options_es": [
+      "El problema, la solución y los resultados esperados",
+      "La solución y el equipo",
+      "El presupuesto y el equipo",
+      "El problema y el presupuesto"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es una técnica efectiva para captar la atención al inicio de un pitch?",
+     "options": [
+      "Presentar datos estadísticos impactantes",
+      "Usar un tono formal",
+      "Hablar de forma muy lenta",
+      "Mostrar diapositivas sin texto"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "We will launch the beta version next month.",
+     "es": "Lanzaremos la versión beta el próximo mes."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The project’s __ will be reviewed quarterly to ensure alignment with goals.",
+     "es": "El __ del proyecto será revisado trimestralmente para asegurar el alineamiento con los objetivos.",
+     "options": [
+      "team",
+      "timeline",
+      "milestones",
+      "budget"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "translate",
+     "es": "El proyecto tendrá un presupuesto de 200,000 dólares.",
+     "accepted": [
+      "The project will have a budget of 200,000 dollars",
+      "The project’s budget is 200,000 dollars"
+     ],
+     "commentary": "Las opciones que indican \"cost\" o usan abreviatura \"200k\" cambian el sentido y no son equivalentes."
+    },
+    {
+     "type": "speak",
+     "en": "Ask the audience if they would be interested in a pilot test of your solution.",
+     "es": "Pregunta a la audiencia si estarían interesados en una prueba piloto de tu solución."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué elemento no suele incluirse en la conclusión de un pitch?",
+     "options": [
+      "Un resumen de los puntos clave",
+      "Una breve biografía del presentador",
+      "Detalles sobre la logística de implementación",
+      "Una llamada a la acción"
+     ],
+     "answer": 1
     }
    ]
   }

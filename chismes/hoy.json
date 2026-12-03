@@ -1,7 +1,1239 @@
 {
- "generated": "2026-12-03T07:05-05:00",
- "model": "gemini-flash-latest",
+ "generated": "2026-12-03T12:32-05:00",
+ "model": "groq",
  "items": [
+  {
+   "id": "masterchef-celebrity-7-chefs-que-siguen-en-la-carrera",
+   "topic": "Farándula",
+   "title_es": "MasterChef Celebrity: 7 chefs que siguen en la carrera",
+   "intro_es": "¡Parce, este MasterChef se puso más caliente que el café de la esquina!",
+   "when": "03 Dec 2026",
+   "source": "Colombia.com",
+   "basico": {
+    "text": "Okay, so... MasterChef Celebrity just cut 5 chefs. Seven are still in the game. They’re fighting for the title. Fans are buzzing. It’s a hot kitchen showdown.",
+    "es": "Bueno, pues... MasterChef Celebrity acaba de eliminar a 5 chefs. Siete siguen en la competición. Están luchando por el título. Los fans están alborotados. Es una pelea caliente en la cocina.",
+    "keywords": [
+     {
+      "en": "MasterChef Celebrity",
+      "es": "MasterChef Celebrity"
+     },
+     {
+      "en": "eliminated",
+      "es": "eliminado"
+     },
+     {
+      "en": "chefs",
+      "es": "chefs"
+     },
+     {
+      "en": "title",
+      "es": "título"
+     },
+     {
+      "en": "fans",
+      "es": "fans"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántos chefs siguen en la competencia?",
+      "options": [
+       "Five",
+       "Seven",
+       "Ten",
+       "Three"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué evento se está llevando a cabo?",
+      "options": [
+       "Cooking show",
+       "Dance competition",
+       "Music festival",
+       "Sports tournament"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... MasterChef Celebrity just cut 5 chefs, leaving seven still in the race. The remaining contestants are battling it out for the coveted title, and the audience is on the edge of their seats. The drama is real, and the stakes are high. Fans are tweeting, commenting, and debating who will come out on top. It’s a sizzling kitchen showdown that you don’t want to miss.",
+    "es": "Bueno, pues... MasterChef Celebrity acaba de eliminar a 5 chefs, dejando siete aún en la carrera. Los concursantes restantes están luchando por el codiciado título, y el público está al borde de sus asientos. El drama es real y las apuestas son altas. Los fans están tweetando, comentando y debatiendo quién saldrá victorioso. Es una pelea caliente en la cocina que no quieres perderte.",
+    "keywords": [
+     {
+      "en": "MasterChef Celebrity",
+      "es": "MasterChef Celebrity"
+     },
+     {
+      "en": "eliminated",
+      "es": "eliminado"
+     },
+     {
+      "en": "contestants",
+      "es": "concursantes"
+     },
+     {
+      "en": "title",
+      "es": "título"
+     },
+     {
+      "en": "drama",
+      "es": "drama"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántos chefs fueron eliminados?",
+      "options": [
+       "Three",
+       "Five",
+       "Seven",
+       "Nine"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué están haciendo los concursantes restantes?",
+      "options": [
+       "Competing for a title",
+       "Playing a game",
+       "Performing music",
+       "Running a race"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... MasterChef Celebrity just did a brutal purge, cutting five chefs from the lineup and leaving only seven to fight for the crown. The remaining contestants are now locked in a high-stakes culinary battle, each dish a potential ticket to glory. The audience is buzzing, with hashtags flying faster than a soufflé in a hot oven. Critics are calling it a masterstroke of drama, while fans are debating who will rise to the occasion. This isn’t just a cooking show; it’s a cultural phenomenon that’s turning the kitchen into a battlefield of flavors and egos.",
+    "es": "Bueno, pues... MasterChef Celebrity acaba de hacer una purga brutal, eliminando a cinco chefs y dejando solo siete para luchar por la corona. Los concursantes restantes están ahora inmersos en una batalla culinaria de alto riesgo, cada plato un boleto potencial a la gloria. La audiencia está alborotada, con hashtags volando más rápido que un soufflé en un horno caliente. Los críticos lo llaman una maniobra magistral de drama, mientras los fans debaten quién se elevará ante la ocasión. Esto no es solo un programa de cocina; es un fenómeno cultural que está convirtiendo la cocina en un campo de batalla de sabores y egos.",
+    "keywords": [
+     {
+      "en": "MasterChef Celebrity",
+      "es": "MasterChef Celebrity"
+     },
+     {
+      "en": "purge",
+      "es": "purga"
+     },
+     {
+      "en": "contestants",
+      "es": "concursantes"
+     },
+     {
+      "en": "crown",
+      "es": "corona"
+     },
+     {
+      "en": "drama",
+      "es": "drama"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántos chefs permanecen en la competición?",
+      "options": [
+       "Five",
+       "Seven",
+       "Nine",
+       "Eleven"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué tipo de evento es el MasterChef Celebrity?",
+      "options": [
+       "A cooking show",
+       "A dance competition",
+       "A music festival",
+       "A sports tournament"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "cierres-y-desv-os-por-concierto-de-karol-g-en-el-camp-n",
+   "topic": "Colombia",
+   "title_es": "Cierres y desvíos por concierto de Karol G en El Campín",
+   "intro_es": "¡Parce, la ciudad se puso a bailar y a cerrar calles!",
+   "when": "03 Dec 2026",
+   "source": "Bogota.gov.co",
+   "basico": {
+    "text": "Okay, so... Karol G is in town. The city closed streets for her concert at El Campín. People had to detour. It was a big deal. The mayor said it was for safety. Some people were upset, but most just danced. The news spread fast.",
+    "es": "Bueno, entonces... Karol G está en la ciudad. La ciudad cerró calles por su concierto en El Campín. La gente tuvo que desviar. Fue un gran tema. El alcalde dijo que fue por seguridad. Algunas personas se enojaron, pero la mayoría solo bailó. La noticia se difundió rápido.",
+    "keywords": [
+     {
+      "en": "Karol G",
+      "es": "Karol G"
+     },
+     {
+      "en": "El Campín",
+      "es": "El Campín"
+     },
+     {
+      "en": "streets closed",
+      "es": "calles cerradas"
+     },
+     {
+      "en": "concert",
+      "es": "concierto"
+     },
+     {
+      "en": "safety",
+      "es": "seguridad"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hizo la ciudad por el concierto de Karol G?",
+      "options": [
+       "Closed streets",
+       "Opened new parks",
+       "Built a new stadium",
+       "Made a new law"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde fue el concierto?",
+      "options": [
+       "Bogotá",
+       "Medellín",
+       "Cali",
+       "El Campín"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Hey, listen up! Karol G is coming to Bogotá, and the city decided to shut down streets for her concert at the iconic Estadio El Campín. The mayor announced the closures to keep everyone safe. Some folks were annoyed, but most were just excited to see the superstar. The news spread like wildfire on social media, and people were talking about it all day. It’s a big deal in the city’s nightlife scene, and everyone’s buzzing about the event.",
+    "es": "¡Oye, escucha! Karol G viene a Bogotá, y la ciudad decidió cerrar calles por su concierto en el icónico Estadio El Campín. El alcalde anunció los cierres para mantener a todos seguros. Algunas personas se enojaron, pero la mayoría estaba emocionada de ver a la superestrella. La noticia se difundió como pólvora en las redes sociales, y la gente hablaba de ello todo el día. Es un gran tema en la escena nocturna de la ciudad, y todos están hablando del evento.",
+    "keywords": [
+     {
+      "en": "Karol G",
+      "es": "Karol G"
+     },
+     {
+      "en": "El Campín",
+      "es": "El Campín"
+     },
+     {
+      "en": "street closures",
+      "es": "cerramientos de calles"
+     },
+     {
+      "en": "safety",
+      "es": "seguridad"
+     },
+     {
+      "en": "social media",
+      "es": "redes sociales"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Por qué se cerraron las calles?",
+      "options": [
+       "Para la seguridad",
+       "Para una fiesta",
+       "Para un desfile",
+       "Para un desfile de moda"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde se celebró el concierto?",
+      "options": [
+       "Estadio El Campín",
+       "Parque Simón Bolívar",
+       "Centro de Convenciones",
+       "Catedral Primada"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so here’s the scoop: Karol G is in Bogotá, and the city’s been pulling the plug on streets for her concert at the legendary Estadio El Campín. The mayor rolled out the red carpet—well, the red carpet is a red line on the road—claiming it’s all about safety. Some citizens were fuming, but the majority were just ready to get their groove on. The buzz exploded across social media, with hashtags flying faster than a salsa beat. This isn’t just a concert; it’s a cultural event that’s reshaping Bogotá’s nightlife. The city’s got a lot on its plate, but for now, it’s all about the music and the people who can’t wait to dance the night away.",
+    "es": "Bueno, aquí está el chisme: Karol G está en Bogotá, y la ciudad ha estado cerrando calles por su concierto en el legendario Estadio El Campín. El alcalde puso la cinta roja—bueno, la cinta roja es una línea roja en la carretera—y dijo que todo es por seguridad. Algunos ciudadanos estaban enfadados, pero la mayoría estaba lista para moverse. El rumor explotó en las redes sociales, con hashtags volando más rápido que un ritmo de salsa. Esto no es solo un concierto; es un evento cultural que está cambiando la vida nocturna de Bogotá. La ciudad tiene mucho en la mesa, pero por ahora, todo se trata de la música y de las personas que no pueden esperar para bailar toda la noche.",
+    "keywords": [
+     {
+      "en": "Karol G",
+      "es": "Karol G"
+     },
+     {
+      "en": "El Campín",
+      "es": "El Campín"
+     },
+     {
+      "en": "street closures",
+      "es": "cerramientos de calles"
+     },
+     {
+      "en": "safety",
+      "es": "seguridad"
+     },
+     {
+      "en": "social media buzz",
+      "es": "rumor en redes sociales"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuál fue la razón oficial para cerrar las calles?",
+      "options": [
+       "Seguridad",
+       "Economía",
+       "Política",
+       "Arte"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué evento está cambiando la vida nocturna de Bogotá?",
+      "options": [
+       "Concierto de Karol G",
+       "Festival de comida",
+       "Conferencia de negocios",
+       "Exposición de arte"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "pink-y-carey-hart-se-divorzan",
+   "topic": "Farándula",
+   "title_es": "Pink y Carey Hart se divorzan",
+   "intro_es": "¡Parce, la reina Pink y su esposo Carey se separaron! Eso sí, no es un drama de telenovela, es la vida real, ¡y la gente lo está hablando a todo pulmón!",
+   "when": "02 Dec 2026",
+   "source": "LaineyGossip",
+   "basico": {
+    "text": "Pink and Carey Hart are getting divorced after all. They decided to end their marriage. Fans are shocked and talking about it. The divorce is official. It happened on December 2, 2026.",
+    "es": "Pink y Carey Hart se están divorciando después de todo. Decidieron terminar su matrimonio. Los fans están sorprendidos y hablando de ello. El divorcio es oficial. Ocurrió el 2 de diciembre de 2026.",
+    "keywords": [
+     {
+      "en": "divorced",
+      "es": "divorciado"
+     },
+     {
+      "en": "marriage",
+      "es": "matrimonio"
+     },
+     {
+      "en": "fans",
+      "es": "fans"
+     },
+     {
+      "en": "shocked",
+      "es": "sorprendidos"
+     },
+     {
+      "en": "official",
+      "es": "oficial"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué sucedió con Pink y Carey Hart?",
+      "options": [
+       "They got married",
+       "They are still together",
+       "They are divorcing",
+       "They are moving in together"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cuándo ocurrió el divorcio?",
+      "options": [
+       "January 2026",
+       "December 2, 2026",
+       "March 2025",
+       "June 2026"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Pink and Carey Hart are getting divorced after all. The couple, who were married for years, decided to end their marriage. Fans are shocked and talking about it on social media. The divorce was announced on December 2, 2026, and it is official. People are wondering what this means for their future and whether they will stay friends.",
+    "es": "Pink y Carey Hart se están divorciando después de todo. La pareja, que estuvo casada durante años, decidió terminar su matrimonio. Los fans están sorprendidos y hablando de ello en las redes sociales. El divorcio se anunció el 2 de diciembre de 2026 y es oficial. La gente se pregunta qué significa esto para su futuro y si seguirán siendo amigos.",
+    "keywords": [
+     {
+      "en": "divorced",
+      "es": "divorciado"
+     },
+     {
+      "en": "marriage",
+      "es": "matrimonio"
+     },
+     {
+      "en": "fans",
+      "es": "fans"
+     },
+     {
+      "en": "social media",
+      "es": "redes sociales"
+     },
+     {
+      "en": "future",
+      "es": "futuro"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuál es la reacción de los fans?",
+      "options": [
+       "They are happy",
+       "They are shocked",
+       "They ignore it",
+       "They are confused"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Dónde se anunció el divorcio?",
+      "options": [
+       "In a newspaper",
+       "On social media",
+       "In a TV show",
+       "At a concert"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Pink and Carey Hart are getting divorced after all. The long-standing couple, who have been married for years, made the difficult decision to end their marriage. Fans worldwide are stunned, with many taking to social media to express their shock and speculation. The divorce was officially announced on December 2, 2026, confirming that their union has officially dissolved. The news has sparked conversations about their future plans and whether they will remain friends or stay in each other’s lives in some capacity.",
+    "es": "Pink y Carey Hart se están divorciando después de todo. La pareja de larga data, que estuvo casada durante años, tomó la difícil decisión de terminar su matrimonio. Los fans de todo el mundo están atónitos, con muchos tomando las redes sociales para expresar su sorpresa y especulación. El divorcio se anunció oficialmente el 2 de diciembre de 2026, confirmando que su unión se ha disuelto oficialmente. La noticia ha generado conversaciones sobre sus planes futuros y si permanecerán amigos o seguirán en la vida del otro de alguna manera.",
+    "keywords": [
+     {
+      "en": "divorced",
+      "es": "divorciado"
+     },
+     {
+      "en": "long-standing",
+      "es": "de larga data"
+     },
+     {
+      "en": "fans worldwide",
+      "es": "fans de todo el mundo"
+     },
+     {
+      "en": "social media",
+      "es": "redes sociales"
+     },
+     {
+      "en": "officially announced",
+      "es": "anunciado oficialmente"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué decisión tomó la pareja?",
+      "options": [
+       "They got married",
+       "They are divorcing",
+       "They are moving in together",
+       "They are starting a band"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué se está discutiendo ahora?",
+      "options": [
+       "Their future plans",
+       "Their new album",
+       "Their vacation",
+       "Their new dog"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "colombia-vs-jap-n-el-duelo-que-est-rompiendo-redes",
+   "topic": "Fútbol y deportes",
+   "title_es": "Colombia vs Japón: ¡El duelo que está rompiendo redes!",
+   "intro_es": "¡Parce, la Selección se está preparando para un choque que ni el fútbol de la zona 1!",
+   "when": "03 Dec 2026",
+   "source": "Noticias Caracol",
+   "basico": {
+    "text": "Okay, so... Colombia will play Japan in the U-17 World Cup. The match is on December 4th. It is live on TV. Fans are excited. The game will decide who goes to the next round.",
+    "es": "Bueno, la Selección jugará contra Japón en la Copa Mundial Sub-17. El partido es el 4 de diciembre. Se transmitirá en vivo por TV. Los fanáticos están emocionados. El juego decidirá quién avanza al siguiente ronda.",
+    "keywords": [
+     {
+      "en": "U-17",
+      "es": "Sub-17"
+     },
+     {
+      "en": "World Cup",
+      "es": "Copa Mundial"
+     },
+     {
+      "en": "live",
+      "es": "en vivo"
+     },
+     {
+      "en": "TV",
+      "es": "TV"
+     },
+     {
+      "en": "fans",
+      "es": "fans"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuándo se jugará el partido?",
+      "options": [
+       "4 de diciembre",
+       "3 de diciembre",
+       "5 de diciembre",
+       "6 de diciembre"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde se verá el partido?",
+      "options": [
+       "En la radio",
+       "En la TV",
+       "En un estadio privado",
+       "En un parque"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Hey, listen up! Colombia is set to face Japan in the U-17 World Cup on December 4th, and the game is live on TV. The whole country is buzzing because this match will decide if Colombia moves on to the next round. Fans are lining up for tickets, and the media is already hyping it up. If Colombia wins, they'll keep their hopes alive; if they lose, it's game over for the young squad.",
+    "es": "¡Oigan, atentos! Colombia se enfrentará a Japón en la Copa Mundial Sub-17 el 4 de diciembre, y el partido se transmitirá en vivo por TV. Todo el país está alborotado porque este encuentro decidirá si Colombia avanza a la siguiente ronda. Los fanáticos están esperando boletos y los medios ya lo están promocionando. Si Colombia gana, mantendrán sus esperanzas; si pierden, es fin de la campaña para el equipo joven.",
+    "keywords": [
+     {
+      "en": "U-17",
+      "es": "Sub-17"
+     },
+     {
+      "en": "World Cup",
+      "es": "Copa Mundial"
+     },
+     {
+      "en": "live",
+      "es": "en vivo"
+     },
+     {
+      "en": "TV",
+      "es": "TV"
+     },
+     {
+      "en": "fans",
+      "es": "fans"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué decidirá el partido?",
+      "options": [
+       "El presupuesto del club",
+       "La clasificación a la siguiente ronda",
+       "El precio del boleto",
+       "El color del uniforme"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Quiénes están muy emocionados?",
+      "options": [
+       "Los árbitros",
+       "Los fanáticos",
+       "Los entrenadores de Japón",
+       "Los jugadores de la selección de España"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Alright, here’s the scoop: Colombia’s under-17 squad is gearing up to clash with Japan in the World Cup on December 4th, with the game airing live on TV. This isn’t just another friendly; it’s a do-or-die match that will determine whether Colombia advances to the next stage. The buzz is electric—fans are queuing for tickets, pundits are dissecting tactics, and the media is hyping every minute. A win would keep Colombia’s dreams alive, while a loss would mean the end of their tournament run. So, buckle up, because this showdown is set to ignite the footballing world.",
+    "es": "Bueno, aquí va la información: el equipo sub-17 de Colombia se está preparando para enfrentarse a Japón en la Copa Mundial el 4 de diciembre, con el partido transmitido en vivo por TV. No es un simple amistoso; es un juego de supervivencia que decidirá si Colombia avanza a la siguiente fase. El ambiente está eléctrico: los fanáticos están haciendo fila por boletos, los comentaristas analizan tácticas y los medios están promocionando cada minuto. Una victoria mantendría vivas las esperanzas de Colombia, mientras que una derrota significaría el fin de su campaña. Así que prepárate, porque este enfrentamiento está listo para encender el mundo del fútbol.",
+    "keywords": [
+     {
+      "en": "U-17",
+      "es": "Sub-17"
+     },
+     {
+      "en": "World Cup",
+      "es": "Copa Mundial"
+     },
+     {
+      "en": "live",
+      "es": "en vivo"
+     },
+     {
+      "en": "TV",
+      "es": "TV"
+     },
+     {
+      "en": "tournament run",
+      "es": "carrera del torneo"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuál es el resultado de este partido?",
+      "options": [
+       "Determina la clasificación a la siguiente ronda",
+       "Decide el ganador del torneo",
+       "Establece la cantidad de goles por equipo",
+       "Define el presupuesto del club"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué tipo de cobertura tendrá el partido?",
+      "options": [
+       "En radio",
+       "En televisión en vivo",
+       "En un podcast",
+       "En un periódico"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "luis-miguel-lanza-nuevo-sencillo-el-3-de-diciembre",
+   "topic": "Música",
+   "title_es": "Luis Miguel lanza nuevo sencillo el 3 de diciembre",
+   "intro_es": "¡Parce, la vieja de la música está de vuelta y no se lo puedes perder!",
+   "when": "02 Dec 2026",
+   "source": "Caracol Radio",
+   "basico": {
+    "text": "Okay, so... Luis Miguel is coming back. He will release a new song on December 3rd. He said he is ready to return to music in 2027. Fans are excited. He has not released a song in nine years.",
+    "es": "Bueno, pues... Luis Miguel vuelve. Lanzará un nuevo sencillo el 3 de diciembre. Dijo que está listo para regresar a la música en 2027. Los fans están emocionados. No ha sacado una canción en nueve años.",
+    "keywords": [
+     {
+      "en": "Luis Miguel",
+      "es": "Luis Miguel"
+     },
+     {
+      "en": "new song",
+      "es": "nuevo sencillo"
+     },
+     {
+      "en": "December 3rd",
+      "es": "3 de diciembre"
+     },
+     {
+      "en": "2027",
+      "es": "2027"
+     },
+     {
+      "en": "nine years",
+      "es": "nueve años"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuándo lanzará Luis Miguel su nuevo sencillo?",
+      "options": [
+       "December 1st",
+       "December 2nd",
+       "December 3rd",
+       "December 4th"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cuántos años han pasado desde su último lanzamiento?",
+      "options": [
+       "5",
+       "7",
+       "9",
+       "11"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... Luis Miguel is back in the music scene. He announced that he will drop a brand‑new single on December 3rd. After a nine‑year hiatus, he’s ready to hit the charts again. He also hinted that he plans to return to music in 2027. Fans are buzzing on social media, and the buzz is real. The old king of boleros is getting a fresh start, and people can’t wait to hear the new track.",
+    "es": "Bueno, pues... Luis Miguel vuelve a la escena musical. Anunció que lanzará un nuevo sencillo el 3 de diciembre. Tras una pausa de nueve años, está listo para volver a las listas. También insinuó que planea regresar a la música en 2027. Los fans están alborotados en redes sociales, y el rumor es real. El viejo rey de los boleros está dando un nuevo comienzo, y la gente no puede esperar a escuchar la nueva canción.",
+    "keywords": [
+     {
+      "en": "back in the music scene",
+      "es": "vuelve a la escena musical"
+     },
+     {
+      "en": "brand‑new single",
+      "es": "sencillo nuevo"
+     },
+     {
+      "en": "nine‑year hiatus",
+      "es": "pausa de nueve años"
+     },
+     {
+      "en": "return to music",
+      "es": "regreso a la música"
+     },
+     {
+      "en": "fans are buzzing",
+      "es": "los fans están alborotados"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué anuncio hizo Luis Miguel sobre su regreso?",
+      "options": [
+       "Will release a new album",
+       "Will release a new single",
+       "Will retire from music",
+       "Will tour worldwide"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿En qué año planea volver a la música?",
+      "options": [
+       "2025",
+       "2026",
+       "2027",
+       "2028"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... Luis Miguel is making a splash back into the music arena. He’s set to drop a brand‑new single on December 3rd, marking his return after a nine‑year hiatus. The veteran crooner hinted that he’s gearing up for a full-fledged comeback in 2027, signaling a possible new album or tour. Social media is ablaze with speculation, and fans are already lining up to hear the fresh track. The old king of boleros is poised to reclaim his throne, and the buzz is louder than ever.",
+    "es": "Bueno, pues... Luis Miguel está haciendo un gran retorno al escenario musical. Está listo para lanzar un nuevo sencillo el 3 de diciembre, marcando su regreso tras una pausa de nueve años. El veterano cantante insinuó que se está preparando para un regreso completo en 2027, lo que sugiere un posible álbum o gira. Las redes sociales están en llamas con especulaciones, y los fans ya están alineados para escuchar la nueva canción. El viejo rey de los boleros está listo para reclamar su trono, y el rumor es más fuerte que nunca.",
+    "keywords": [
+     {
+      "en": "making a splash",
+      "es": "haciéndose notar"
+     },
+     {
+      "en": "brand‑new single",
+      "es": "sencillo nuevo"
+     },
+     {
+      "en": "nine‑year hiatus",
+      "es": "pausa de nueve años"
+     },
+     {
+      "en": "full‑fledged comeback",
+      "es": "regreso completo"
+     },
+     {
+      "en": "buzz is louder than ever",
+      "es": "el rumor es más fuerte que nunca"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuál es la fecha de lanzamiento del nuevo sencillo?",
+      "options": [
+       "December 1",
+       "December 2",
+       "December 3",
+       "December 4"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué planea Luis Miguel para 2027?",
+      "options": [
+       "Retirarse",
+       "Ir a la universidad",
+       "Comenzar un nuevo álbum",
+       "Cambiar de género musical"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "tr-iler-de-the-murder-of-jonben-t-ramsey",
+   "topic": "Series y cine",
+   "title_es": "Tráiler de 'The Murder of JonBenét Ramsey'",
+   "intro_es": "¡Parce, el rumor de la muerte de la niña está más caliente que el café de la esquina!",
+   "when": "Thu, 03 Dec 2026",
+   "source": "Netflix",
+   "basico": {
+    "text": "Okay, so... I heard Netflix dropped the trailer for 'The Murder of JonBenét Ramsey'. It's a true crime series about a famous case. The trailer shows a creepy house and some detectives. People are talking about it on social media. Some say it's too scary, others want to watch it.",
+    "es": "Bueno, escuché que Netflix lanzó el tráiler de 'The Murder of JonBenét Ramsey'. Es una serie de crímenes reales sobre un caso famoso. El tráiler muestra una casa espeluznante y algunos detectives. La gente habla de ello en redes sociales. Algunos dicen que es demasiado aterrador, otros quieren verla.",
+    "keywords": [
+     {
+      "en": "Netflix",
+      "es": "Netflix"
+     },
+     {
+      "en": "trailer",
+      "es": "tráiler"
+     },
+     {
+      "en": "true crime",
+      "es": "crimen real"
+     },
+     {
+      "en": "detectives",
+      "es": "detectives"
+     },
+     {
+      "en": "social media",
+      "es": "redes sociales"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué plataforma lanzó el tráiler?",
+      "options": [
+       "Netflix",
+       "HBO Max",
+       "Disney+",
+       "Prime Video"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿De qué trata la serie?",
+      "options": [
+       "Una comedia",
+       "Un drama de familia",
+       "Un crímen real",
+       "Una película de acción"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Okay, so... I just saw the new Netflix trailer for 'The Murder of JonBenét Ramsey'. This true‑crime drama dives into the mysterious 1996 case of the little girl who vanished in Colorado. The teaser shows a dimly lit house, a police investigation, and hints at hidden secrets. Fans are buzzing on Twitter and Reddit, debating whether the show will respect the victims or sensationalize the tragedy. Some say it’s a must‑watch for crime buffs, while others warn it might be too graphic.",
+    "es": "Bueno, acabo de ver el nuevo tráiler de Netflix para 'The Murder of JonBenét Ramsey'. Este drama de crímenes reales profundiza en el misterioso caso de 1996 de la niña que desapareció en Colorado. El adelanto muestra una casa con poca luz, una investigación policial y pistas de secretos ocultos. Los fans están alborotados en Twitter y Reddit, debatiendo si el programa respetará a las víctimas o sensacionalizará la tragedia. Algunos dicen que es imprescindible para los aficionados al crimen, mientras que otros advierten que podría ser demasiado gráfico.",
+    "keywords": [
+     {
+      "en": "Netflix",
+      "es": "Netflix"
+     },
+     {
+      "en": "true‑crime drama",
+      "es": "drama de crímenes reales"
+     },
+     {
+      "en": "1996 case",
+      "es": "caso 1996"
+     },
+     {
+      "en": "Colorado",
+      "es": "Colorado"
+     },
+     {
+      "en": "Twitter and Reddit",
+      "es": "Twitter y Reddit"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué año se menciona en la trama?",
+      "options": [
+       "1996",
+       "2001",
+       "2010",
+       "2015"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde ocurrió el caso?",
+      "options": [
+       "California",
+       "Texas",
+       "Colorado",
+       "Florida"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, so... I’ve just caught the latest Netflix trailer for 'The Murder of JonBenét Ramsey', and it’s already sparking a frenzy. The series promises to peel back the layers of the 1996 Colorado mystery, spotlighting the intense police work and the media circus that followed. The teaser cuts between haunting footage of the family home and close‑up shots of investigators, hinting at new evidence that could finally crack the case. Critics are already calling it a bold move, while some viewers fear it might exploit a tragic story for ratings. The buzz on Twitter, Reddit, and even TikTok is off the charts, with users debating the ethics of dramatizing real‑life crime. It’s a hot topic that’s got everyone talking, from crime buffs to casual binge‑watchers.",
+    "es": "Bueno, acabo de ver el último tráiler de Netflix para 'The Murder of JonBenét Ramsey', y ya está generando un frenesí. La serie promete desentrañar las capas del misterio de 1996 en Colorado, destacando el intenso trabajo policial y el circo mediático que siguió. El adelanto muestra entrecortado la casa familiar y primeros planos de los investigadores, insinuando nuevas pruebas que podrían romper el caso. Los críticos ya lo califican como un movimiento audaz, mientras que algunos espectadores temen que explote una historia trágica por las ratings. El alboroto en Twitter, Reddit e incluso TikTok está fuera de control, con usuarios debatiendo la ética de dramatizar crímenes reales. Es un tema candente que tiene a todos hablando, desde fanáticos del crimen hasta espectadores casuales.",
+    "keywords": [
+     {
+      "en": "Netflix",
+      "es": "Netflix"
+     },
+     {
+      "en": "1996 Colorado mystery",
+      "es": "misterio de 1996 en Colorado"
+     },
+     {
+      "en": "police work",
+      "es": "trabajo policial"
+     },
+     {
+      "en": "media circus",
+      "es": "circo mediático"
+     },
+     {
+      "en": "ethical debate",
+      "es": "debate ético"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué plataforma está presentando la serie?",
+      "options": [
+       "Netflix",
+       "HBO Max",
+       "Disney+",
+       "Prime Video"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué tema central aborda la serie?",
+      "options": [
+       "La vida de JonBenét",
+       "La investigación policial",
+       "La familia Ramsey",
+       "La moda de la época"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "p-nico-en-silicon-valley-ia-dispara-alerta-m-xima-de-ciberse",
+   "topic": "Tecnología",
+   "title_es": "Pánico en Silicon Valley: IA dispara alerta máxima de ciberseguridad",
+   "intro_es": "¡Parce, la IA se puso la capa de superhéroe y ahora el mundo está en alerta!",
+   "when": "02 Dec 2026",
+   "source": "La Nación",
+   "basico": {
+    "text": "Okay, so... A new AI tech caused a big scare in Silicon Valley. The system can hack into many computers. People are worried about safety. The tech was found on a private server. The news spread fast. Experts say we need better rules.",
+    "es": "Bueno, entonces... Una nueva tecnología de IA causó un gran susto en Silicon Valley. El sistema puede hackear muchas computadoras. La gente está preocupada por la seguridad. La tecnología se encontró en un servidor privado. La noticia se difundió rápido. Los expertos dicen que necesitamos reglas mejores.",
+    "keywords": [
+     {
+      "en": "AI",
+      "es": "IA"
+     },
+     {
+      "en": "hack",
+      "es": "hackear"
+     },
+     {
+      "en": "Silicon Valley",
+      "es": "Silicon Valley"
+     },
+     {
+      "en": "safety",
+      "es": "seguridad"
+     },
+     {
+      "en": "rules",
+      "es": "reglas"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hizo la nueva IA?",
+      "options": [
+       "Hackear computadoras",
+       "Construir robots",
+       "Escribir poesía",
+       "Cocinar comida"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde se encontró la IA?",
+      "options": [
+       "En un servidor privado",
+       "En un parque",
+       "En una casa",
+       "En una escuela"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Alright, listen up! A brand-new AI system popped up in Silicon Valley and triggered a full-blown security panic. This AI can infiltrate thousands of computers with a single command, and it was discovered on a private server that nobody knew about. The tech community is freaking out, and regulators are scrambling to draft new rules to stop this kind of breach. Experts say we’re in uncharted territory, and the stakes are higher than ever. The story is spreading like wildfire, and everyone’s watching closely.",
+    "es": "¡Escucha bien! Un nuevo sistema de IA apareció en Silicon Valley y provocó un pánico de seguridad total. Esta IA puede infiltrarse en miles de computadoras con un solo comando, y se descubrió en un servidor privado que nadie conocía. La comunidad tecnológica está enloqueciendo y los reguladores están apurándose a redactar nuevas reglas para detener este tipo de brecha. Los expertos dicen que estamos en territorio inexplorado y las apuestas son más altas que nunca. La historia se está propagando como un incendio, y todos están observando de cerca.",
+    "keywords": [
+     {
+      "en": "infiltrate",
+      "es": "infiltrarse"
+     },
+     {
+      "en": "private server",
+      "es": "servidor privado"
+     },
+     {
+      "en": "regulators",
+      "es": "reguladores"
+     },
+     {
+      "en": "unchartered territory",
+      "es": "territorio inexplorado"
+     },
+     {
+      "en": "wildfire",
+      "es": "incendio"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hizo la IA?",
+      "options": [
+       "Infiltró computadoras",
+       "Cocinó comida",
+       "Escribió un libro",
+       "Construyó una casa"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde se encontró la IA?",
+      "options": [
+       "En un servidor privado",
+       "En una tienda",
+       "En un parque",
+       "En una biblioteca"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Hey, buckle up! The latest AI breakthrough has sent shockwaves through Silicon Valley, sparking a full‑scale cybersecurity alarm. This rogue system, unearthed on a clandestine private server, boasts the uncanny ability to infiltrate thousands of machines with a single, elegant line of code. The tech elite are in a frenzy, with regulators scrambling to draft stringent safeguards before the next wave hits. Analysts warn that we’re treading on uncharted digital terrain, where the stakes are sky‑high and the fallout could be catastrophic. The buzz is spreading like wildfire, and every stakeholder is on high alert, ready to pivot or panic. The world’s watching, and the clock’s ticking.",
+    "es": "¡Ajusta el cinturón! El último avance en IA ha enviado ondas de choque por Silicon Valley, desencadenando una alarma de ciberseguridad a gran escala. Este sistema rebelde, descubierto en un servidor privado clandestino, posee la habilidad de infiltrarse en miles de máquinas con una sola línea de código elegante. Los expertos en tecnología están en frenesi, mientras los reguladores se apresuran a redactar salvaguardas estrictas antes de que llegue la siguiente ola. Los analistas advierten que estamos pisando un terreno digital inexplorado, donde las apuestas son altísimas y las consecuencias podrían ser catastróficas. El rumor se propaga como un incendio, y cada parte interesada está en alerta máxima, lista para pivotar o entrar en pánico. El mundo observa, y el reloj está corriendo.",
+    "keywords": [
+     {
+      "en": "rogue system",
+      "es": "sistema rebelde"
+     },
+     {
+      "en": "clandestine",
+      "es": "clandestino"
+     },
+     {
+      "en": "infiltrate",
+      "es": "infiltrarse"
+     },
+     {
+      "en": "stringent safeguards",
+      "es": "medidas estrictas"
+     },
+     {
+      "en": "digital terrain",
+      "es": "terreno digital"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué capacidad tiene la IA?",
+      "options": [
+       "Infiltrar máquinas",
+       "Cocinar",
+       "Escribir código",
+       "Construir edificios"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué están haciendo los reguladores?",
+      "options": [
+       "Redactar salvaguardas",
+       "Organizar fiestas",
+       "Comprar acciones",
+       "Vender tecnología"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
+  {
+   "id": "hombre-de-gurugram-bate-r-cord-mundial-con-golf",
+   "topic": "Noticias del mundo",
+   "title_es": "Hombre de Gurugram bate récord mundial con golf",
+   "intro_es": "¡Ay, parce! Este man se puso las pilas y jugó golf como nunca, ¡te vas a reír!",
+   "when": "03 Dec 2026",
+   "source": "News18",
+   "basico": {
+    "text": "Okay, so a man in Gurugram juggles a golf ball between two clubs. He does it for almost 8 km. People watch and share the video. He breaks a world record. The video goes viral online.",
+    "es": "Bueno, un hombre en Gurugram hace malabares con una pelota de golf entre dos palos. Lo hace por casi 8 km. La gente ve y comparte el video. Él rompe un récord mundial. El video se vuelve viral en internet.",
+    "keywords": [
+     {
+      "en": "juggles",
+      "es": "malabares"
+     },
+     {
+      "en": "golf ball",
+      "es": "pelota de golf"
+     },
+     {
+      "en": "world record",
+      "es": "récord mundial"
+     },
+     {
+      "en": "viral",
+      "es": "viral"
+     },
+     {
+      "en": "Gurugram",
+      "es": "Gurugram"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hizo el hombre de Gurugram?",
+      "options": [
+       "He ran a marathon",
+       "He juggled a golf ball",
+       "He cooked a giant pizza",
+       "He sang on TV"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuántos kilómetros recorrió?",
+      "options": [
+       "5 km",
+       "10 km",
+       "8 km",
+       "12 km"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "intermedio": {
+    "text": "Alright, here's the scoop: a guy from Gurugram decided to juggle a golf ball between two clubs for nearly eight kilometers. The stunt was filmed, posted online, and instantly blew up on social media. Viewers were amazed, and the Guinness World Records team later confirmed he set a new world record for the longest distance juggling a golf ball. The whole thing became a massive viral hit, with thousands of shares and comments praising his stamina and weird talent.",
+    "es": "Bueno, aquí va el chisme: un tipo de Gurugram decidió hacer malabares con una pelota de golf entre dos palos por casi ocho kilómetros. Grabaron el truco, lo subieron a internet y explotó en redes sociales. La gente quedó asombrada, y el equipo de Guinness World Records confirmó que estableció un nuevo récord mundial por la mayor distancia haciendo malabares con una pelota de golf. Todo se volvió viral, con miles de compartidos y comentarios elogiando su resistencia y talento raro.",
+    "keywords": [
+     {
+      "en": "stunt",
+      "es": "truco"
+     },
+     {
+      "en": "Guinness World Records",
+      "es": "Guinness World Records"
+     },
+     {
+      "en": "social media",
+      "es": "redes sociales"
+     },
+     {
+      "en": "stamina",
+      "es": "resistencia"
+     },
+     {
+      "en": "viral hit",
+      "es": "éxito viral"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué organización verificó el récord?",
+      "options": [
+       "NASA",
+       "Guinness World Records",
+       "UNESCO",
+       "FIFA"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuál fue la reacción del público?",
+      "options": [
+       "Indiferencia",
+       "Asombro",
+       "Enojo",
+       "Miedo"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "avanzado": {
+    "text": "Okay, spill the tea: a Gurugram resident pulled off a bonkers stunt, juggling a single golf ball between two clubs for almost eight kilometres. The footage, captured on a smartphone, hit the internet like a bolt of lightning, sparking a frenzy of memes and share counts soaring into the millions. Guinness World Records stepped in, vetted the evidence, and crowned him the holder of the longest distance ever juggled with a golf ball. Critics called it a blend of sheer stamina and pure absurdity, but the net couldn't get enough, turning his eccentric feat into a cultural moment that even sparked debates about what qualifies as a 'sport' in the digital age.",
+    "es": "Bueno, suéltate el chisme: un residente de Gurugram realizó un truco alocado, haciendo malabares con una pelota de golf entre dos palos durante casi ocho kilómetros. El video, grabado con un móvil, llegó a internet como un rayo, desatando una ola de memes y compartidos que se dispararon a millones. Guinness World Records intervino, verificó la prueba y lo nombró poseedor del récord de mayor distancia jamás jugada con una pelota de golf. Los críticos lo llamaron una mezcla de pura resistencia y absoluta absurdidad, pero la red no se cansó, convirtiendo su hazaña excéntrica en un momento cultural que incluso generó debates sobre qué califica como \"deporte\" en la era digital.",
+    "keywords": [
+     {
+      "en": "bonkers",
+      "es": "loco"
+     },
+     {
+      "en": "frenzy",
+      "es": "frenesí"
+     },
+     {
+      "en": "memes",
+      "es": "memes"
+     },
+     {
+      "en": "cultural moment",
+      "es": "momento cultural"
+     },
+     {
+      "en": "digital age",
+      "es": "era digital"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cuántos kilómetros recorrió el hombre?",
+      "options": [
+       "5 km",
+       "6 km",
+       "7 km",
+       "casi 8 km"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué debate surgió tras el video?",
+      "options": [
+       "Política internacional",
+       "Qué es un deporte",
+       "Cambio climático",
+       "Tecnología 5G"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "checked": true,
+   "day": "2026-12-03"
+  },
   {
    "id": "milagro-de-grado-jessi-uribe-y-sandra-barrios-juntos-otra-v",
    "topic": "Farándula",
@@ -4310,1238 +5542,6 @@
        "Throw the book at.",
        "Lapse in judgment.",
        "Flipped the script."
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "a-navegar-en-champi-n-r-cord-mundial-en-kayak-hecho-de-hong",
-   "topic": "Noticias del mundo",
-   "title_es": "¡A navegar en champiñón! Récord mundial en kayak hecho de hongos",
-   "intro_es": "Si a usted le da culillo subirse a un bote de madera, imagínese atravesar mar abierto montado en una masa de hongos secos y cera de abejas. ¡Una locura!",
-   "when": "1 dic 2026",
-   "source": "Guinness World Records / Periodismo.com",
-   "basico": {
-    "text": "An artist named Sam Shoemaker made history in California. He built a kayak using mushroom material instead of plastic. Then, he sailed forty-two kilometers across the ocean. The journey took twelve hours of hard work. During the trip, a young whale swam next to his strange boat. Guinness officially confirmed his world record.",
-    "es": "Un artista llamado Sam Shoemaker hizo historia en California. Construyó un kayak usando material de hongos en lugar de plástico. Luego, navegó cuarenta y dos kilómetros a través del océano. El viaje tomó doce horas de trabajo duro. Durante la travesía, una ballena joven nadó junto a su extraño bote. Guinness confirmó oficialmente su récord mundial.",
-    "keywords": [
-     {
-      "en": "artist",
-      "es": "artista"
-     },
-     {
-      "en": "built",
-      "es": "construyó"
-     },
-     {
-      "en": "ocean",
-      "es": "océano o mar"
-     },
-     {
-      "en": "journey",
-      "es": "viaje o travesía"
-     },
-     {
-      "en": "whale",
-      "es": "ballena"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿De qué material curioso estaba hecho el kayak de Sam?",
-      "options": [
-       "Cardboard and glue.",
-       "Recycled tires.",
-       "Mushroom material.",
-       "Compressed paper."
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Cuánto tiempo remó Sam para completar el trayecto marítimo?",
-      "options": [
-       "Twelve hours.",
-       "Five hours.",
-       "Twenty-four hours.",
-       "Two full days."
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "A daring explorer just proved that fungi can conquer the sea. Sam Shoemaker achieved an official Guinness World Record after paddling more than forty-two kilometers across the Catalina Channel in California. What makes this feat viral is his craft: a twelve-foot vessel cultivated from mushroom mycelium and sealed with beeswax. Shoemaker spent seven weeks growing the organic structure and several months drying it out. The grueling open-sea voyage lasted twelve hours, battling severe waves, muscle fatigue, and fear that the boat would split in half. To top it off, a whale accompanied him for hours.",
-    "es": "Un audaz explorador acaba de demostrar que los hongos pueden conquistar el mar. Sam Shoemaker logró un récord Guinness oficial tras remar más de cuarenta y dos kilómetros a través del canal de Catalina en California. Lo que hace viral esta hazaña es su embarcación: un navío de 3,6 metros cultivado a partir de micelio de hongo y sellado con cera de abejas. Shoemaker tardó siete semanas en cultivar la estructura orgánica y varios meses en secarla. El agotador viaje en mar abierto duró doce horas, enfrentando olas bravas, fatiga muscular y el pánico de que el bote se partiera en dos. Por si fuera poco, una ballena lo acompañó durante horas.",
-    "keywords": [
-     {
-      "en": "feat",
-      "es": "hazaña o proeza"
-     },
-     {
-      "en": "mycelium",
-      "es": "micelio (red de hongos)"
-     },
-     {
-      "en": "grueling",
-      "es": "agotador o extenuante"
-     },
-     {
-      "en": "split in half",
-      "es": "partirse por la mitad"
-     },
-     {
-      "en": "to top it off",
-      "es": "para rematar o por si fuera poco"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Con qué recubrimiento natural selló Shoemaker la superficie del bote?",
-      "options": [
-       "Synthetic fiberglass.",
-       "Beeswax and shellac.",
-       "Industrial paint.",
-       "Silicone rubber."
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué animal salvaje escoltó a Sam durante parte del recorrido?",
-      "options": [
-       "A pod of dolphins.",
-       "A hammerhead shark.",
-       "A giant sea turtle.",
-       "A whale."
-      ],
-      "answer": 3
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Defying maritime norms, California artist and mycologist Sam Shoemaker clinched a Guinness World Record by navigating over 42 kilometers across the treacherous Catalina Channel in an unconventional, fully biodegradable craft. Rather than relying on traditional fiberglass or carbon fiber, Shoemaker cultivated his 48-kilogram kayak utilizing live fungus mycelium nurtured over biodegradable hemp substrates, subsequently reinforcing the vessel with layers of natural shellac and beeswax. Throughout the grueling twelve-hour solo trek, swells and sea currents nearly pushed the experimental bio-vessel to its breaking point. Battling bouts of nausea and acute exhaustion, Shoemaker even feared his mushroom boat would disintegrate beneath him, before a juvenile fin whale unexpectedly flanked his miraculous journey to shore.",
-    "es": "Desafiando los estándares marítimos, el artista y micólogo californiano Sam Shoemaker selló un récord Guinness al navegar más de 42 kilómetros por el traicionero canal de Catalina en una embarcación insólita y completamente biodegradable. En vez de recurrir a la fibra de vidrio o de carbono tradicional, Shoemaker cultivó su kayak de 48 kilos a base de micelio de hongo vivo crecido sobre sustratos de cáñamo biodegradable, reforzando luego la nave con capas de goma laca natural y cera de abejas. A lo largo de la extenuante travesía en solitario de doce horas, el fuerte oleaje casi llevó este prototipo al punto de colapso. En medio de náuseas y agotamiento extremo, Shoemaker temió que el bote se desintegrara bajo sus pies, antes de que una joven ballena de aleta escoltara inesperadamente su milagrosa llegada a la orilla.",
-    "keywords": [
-     {
-      "en": "clinched",
-      "es": "aseguró o conquistó un logro"
-     },
-     {
-      "en": "treacherous",
-      "es": "traicionero o peligroso"
-     },
-     {
-      "en": "breaking point",
-      "es": "punto de ruptura o colapso"
-     },
-     {
-      "en": "bouts of",
-      "es": "ataques o episodios de"
-     },
-     {
-      "en": "flanked",
-      "es": "flanqueó o escoltó por el costado"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué inquietud recurrente atormentó al navegante durante la travesía en mar abierto?",
-      "options": [
-       "Running completely out of fresh water.",
-       "His bio-boat disintegrating beneath him.",
-       "Losing his navigation GPS in the water.",
-       "Getting arrested upon reaching the coastline."
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Cuál es el significado del término 'clinched' en el texto?",
-      "options": [
-       "Canceled an event at the last minute.",
-       "Suffered severe structural damage.",
-       "Secured or achieved a notable accomplishment.",
-       "Designed a preliminary sketch."
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "a-da-victoria-merlano-explot-contra-el-agropecuario-y-ventil",
-   "topic": "Farándula",
-   "title_es": "Aída Victoria Merlano explotó contra 'El Agropecuario' y ventiló audios y chats",
-   "intro_es": "¡Ay, mi gente, cojan palco porque cuando una influencer amanece 'harta', no queda títere con cabeza ni chat sin filtrar!",
-   "when": "02 dic 2026",
-   "source": "Revista Semana / Pulzo",
-   "basico": {
-    "text": "Okay, so... I've got some tea for you! Aída Victoria Merlano is very angry today. She shared private chats, audios, and videos on Instagram. She has a big legal problem with her ex, Juan David Tejada, known as El Agropecuario. They are fighting for the custody of their young son, Emiliano. She said: 'I woke up tired of this!' and showed everything.",
-    "es": "Bueno, entonces... ¡te traigo un chisme! Aída Victoria Merlano está muy enojada hoy. Ella compartió chats privados, audios y videos en Instagram. Tiene un gran problema legal con su ex, Juan David Tejada, conocido como El Agropecuario. Están peleando por la custodia de su pequeño hijo, Emiliano. Ella dijo: '¡Amanecí harta!' y mostró todo.",
-    "keywords": [
-     {
-      "en": "angry",
-      "es": "enojada"
-     },
-     {
-      "en": "shared",
-      "es": "compartió"
-     },
-     {
-      "en": "custody",
-      "es": "custodia"
-     },
-     {
-      "en": "woke up",
-      "es": "despertó / amaneció"
-     },
-     {
-      "en": "fighting",
-      "es": "peleando"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué compartió Aída Victoria Merlano en sus redes sociales?",
-      "options": [
-       "A cookbook and workout routines",
-       "Chats, audios, and videos",
-       "A vacation video in Paris",
-       "A new makeup collection"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Cómo se llama el hijo por el que están disputando?",
-      "options": [
-       "Emiliano",
-       "Mateo",
-       "Thiago",
-       "Juan David Jr."
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... sit down because the drama between influencers never stops! Aída Victoria Merlano decided to air all her dirty laundry in public. She posted explosive WhatsApp screenshots and phone call recordings targeting her ex-partner, Juan David Tejada, famously known as 'El Agropecuario'. They are currently locked in a bitter custody battle over their toddler, Emiliano. Tejada previously claimed he wasn't allowed to see the kid, but Aída fired back with proof, declaring she woke up completely fed up. She even involved recordings featuring local authorities to clear her name. Social media is on fire picking sides!",
-    "es": "Bueno, siéntate porque el drama entre influencers nunca para. Aída Victoria Merlano decidió sacar todos los trapitos al sol. Publicó capturas explosivas de WhatsApp y grabaciones de llamadas contra su expareja, Juan David Tejada, conocido como 'El Agropecuario'. Actualmente están enfrascados en una amarga batalla por la custodia de su hijo pequeño, Emiliano. Tejada había afirmado antes que no lo dejaban ver al niño, pero Aída contraatacó con pruebas, declarando que amaneció completamente harta. Incluso involucró grabaciones con autoridades locales para limpiar su nombre. ¡Las redes están que arden tomando bandos!",
-    "keywords": [
-     {
-      "en": "dirty laundry",
-      "es": "trapitos al sol / asuntos privados"
-     },
-     {
-      "en": "bitter battle",
-      "es": "amarga batalla"
-     },
-     {
-      "en": "custody",
-      "es": "patria potestad / custodia"
-     },
-     {
-      "en": "fed up",
-      "es": "harta / cansada"
-     },
-     {
-      "en": "fired back",
-      "es": "contraatacó / respondió"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuál es el apodo en redes del ex de Aída Victoria?",
-      "options": [
-       "El Ganadero",
-       "El Cafetero",
-       "El Agropecuario",
-       "El Finquero"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Por qué decidió Aída Victoria filtrar esas conversaciones?",
-      "options": [
-       "She was bored and wanted more followers",
-       "She was fed up and wanted to deny claims that she hid their son",
-       "She wanted to promote a brand new podcast episode",
-       "Her lawyer told her to publish them by mistake"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... pour yourself an iced coffee because the Colombian influencer circus is hitting fever pitch! Aída Victoria Merlano threw caution to the wind and went scorched-earth against her baby daddy, Juan David Tejada, alias 'El Agropecuario'. The two have been at each other's throats over parental rights and the legal custody of their little boy, Emiliano. Tejada had previously taken to the airwaves claiming he was being stonewalled from visiting his son, but Merlano bluntly retorted with a caption that read 'Amanecí harta'. She unleashed a damning barrage of receipts: unedited voice memos, caustic text exchanges, and even recorded conversations involving a family commissioner. Aside from shooting down allegations of parental alienation, she shed light on financial disputes that had been festering beneath the surface. As expected, the virtual court of public opinion is having an absolute field day dissecting every petty detail.",
-    "es": "Bueno, sírvete un café helado porque el circo de influencers colombianos está que arde. Aída Victoria Merlano mandó todo al carajo y aplicó tierra quemada contra el padre de su hijo, Juan David Tejada, alias 'El Agropecuario'. Los dos han estado agarrados del cuello por la patria potestad y custodia legal de su pequeño, Emiliano. Tejada había salido previamente en medios afirmando que le bloqueaban ver a su hijo, pero Merlano respondió tajante con un 'Amanecí harta'. Soltó una ráfaga demoledora de evidencias: notas de voz sin editar, cruces de mensajes cáusticos e incluso llamadas grabadas con una comisaría de familia. Además de desmentir acusaciones de alienación parental, sacó a relucir pleitos de plata que venían pudriéndose bajo la mesa. Como era de esperar, el tribunal de las redes se está dando un banquete descomunal diseccionando cada detalle.",
-    "keywords": [
-     {
-      "en": "at each other's throats",
-      "es": "agarrados del cuello / en guerra total"
-     },
-     {
-      "en": "scorched-earth",
-      "es": "tierra quemada / destruir todo sin piedad"
-     },
-     {
-      "en": "stonewalled",
-      "es": "bloqueado / con trabas para avanzar"
-     },
-     {
-      "en": "receipts",
-      "es": "pruebas contundentes / capturas"
-     },
-     {
-      "en": "field day",
-      "es": "un festín / un festín de críticas y diversión"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "Según el texto en inglés, ¿qué significa la frase idiomática 'at each other's throats'?",
-      "options": [
-       "Working together peacefully",
-       "Singing together in harmony",
-       "Aggressively fighting or arguing",
-       "Ignoring each other completely"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Qué tipo de evidencias incluyó Aída en sus publicaciones para desmentir a su ex?",
-      "options": [
-       "Bank receipts from international wire transfers only",
-       "Voice memos, text messages, and a call with a family commissioner",
-       "Signed legal contracts from a television network",
-       "An official court verdict dismissing all charges"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "felipe-saruma-se-confes-sobre-su-divorcio-de-andrea-valdiri",
-   "topic": "Farándula",
-   "title_es": "Felipe Saruma se confesó sobre su divorcio de Andrea Valdiri: 'Las amo con todas mis fuerzas'",
-   "intro_es": "¡Mi gente, preparen los pañuelos porque Saruma abrió el baúl de los recuerdos y nos demostró que superar un amor duele, pero alejarse de los pelados duele el triple!",
-   "when": "01 dic 2026",
-   "source": "Colombia.com / Revista Semana",
-   "basico": {
-    "text": "Okay, so... I've got some emotional tea for you! Influencer Felipe Saruma spoke about his past marriage with Andrea Valdiri. He said the divorce was very hard. But the most painful part was leaving her daughters, Isabella and Adhara. He said: 'I love them with all my strength.' He took some distance, but he still respects his ex-wife very much.",
-    "es": "Bueno, entonces... ¡te traigo un chisme conmovedor! El influencer Felipe Saruma habló sobre su pasado matrimonio con Andrea Valdiri. Dijo que el divorcio fue muy duro. Pero la parte más dolorosa fue alejarse de las hijas de ella, Isabella y Adhara. Dijo: 'Las amo con todas mis fuerzas'. Tomó distancia, pero aún respeta mucho a su exesposa.",
-    "keywords": [
-     {
-      "en": "emotional",
-      "es": "emocional / conmovedor"
-     },
-     {
-      "en": "painful",
-      "es": "doloroso"
-     },
-     {
-      "en": "distance",
-      "es": "distancia"
-     },
-     {
-      "en": "daughters",
-      "es": "hijas"
-     },
-     {
-      "en": "strength",
-      "es": "fuerzas / fortaleza"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué fue lo más difícil para Felipe Saruma tras la separación?",
-      "options": [
-       "Distancing himself from Valdiri's daughters",
-       "Losing his production company",
-       "Moving to another country alone",
-       "Dealing with haters on YouTube"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿Cómo se llaman las hijas de Andrea Valdiri mencionadas en la nota?",
-      "options": [
-       "Camila and Sofia",
-       "Isabella and Adhara",
-       "Sara and Mariana",
-       "Paula and Elena"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... grab a tissue because this one really hits right in the feelings! Creative producer and influencer Felipe Saruma finally poured his heart out regarding his split from dancer Andrea Valdiri. During a candid interview on a podcast, Saruma confessed that getting divorced at such a young age shook his entire world. However, the deepest heartbreak was not ending the romance, but cutting ties with Valdiri's little daughters, Isabella and Adhara, whom he treated like his own. Saruma made it crystal clear that he harbors zero resentment toward Andrea and still loves the girls with all his heart, though keeping a healthy distance was necessary to heal.",
-    "es": "Bueno, toma un pañuelo porque esto da directo en el corazón. El productor creativo e influencer Felipe Saruma finalmente abrió su corazón sobre su ruptura con la bailarina Andrea Valdiri. En una sincera entrevista en un pódcast, Saruma confesó que divorciarse tan joven le sacudió el mundo entero. Sin embargo, la pena más honda no fue terminar el romance, sino cortar el vínculo con las pequeñas hijas de Valdiri, Isabella y Adhara, a quienes trató como suyas. Saruma dejó clarísimo que no le guarda rencor a Andrea y todavía ama a las niñas con todo el corazón, aunque poner una distancia sana era necesario para sanar.",
-    "keywords": [
-     {
-      "en": "poured his heart out",
-      "es": "abrió su corazón con sinceridad"
-     },
-     {
-      "en": "split",
-      "es": "separación / ruptura"
-     },
-     {
-      "en": "candid",
-      "es": "sincera / franca"
-     },
-     {
-      "en": "heartbreak",
-      "es": "desamor / dolor de corazón"
-     },
-     {
-      "en": "crystal clear",
-      "es": "totalmente claro / transparente"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuál es la actitud de Saruma hacia su exesposa Andrea Valdiri hoy en día?",
-      "options": [
-       "He is suing her in court",
-       "He harbors no resentment toward her",
-       "He refuses to mention her name ever again",
-       "He wants to marry her again immediately"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Por qué decidió Saruma tomar distancia de las niñas?",
-      "options": [
-       "A court order prohibited him from visiting them",
-       "He moved to Europe permanently",
-       "He needed a healthy boundary to heal emotionally",
-       "He had an argument with their school teachers"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... cue the bittersweet violins because Felipe Saruma just delivered a masterclass in handling a breakup with pure class! The digital mastermind opened up on the 'De tú a tú' podcast about closing the chapter on his high-profile marriage to Barranquilla dancer Andrea Valdiri. Saruma openly admitted that the dissolution of their union triggered a profound emotional slump, but the collateral damage was what truly gutted him: taking a step back from Isabella and Adhara. Saruma had embraced fatherhood with immense devotion during their years together, forming an unbreakable attachment with the girls. Nevertheless, he acknowledged that walking away cold turkey was the only mature, albeit agonizing, path forward to avoid confusing them. Refusing to sling mud or cash in on cheap tabloid gossip, he reaffirmed his unyielding affection for the children, stating he loves them unconditionally while wishing his ex-partner nothing but success.",
-    "es": "Bueno, pongan los violines agridulces porque Felipe Saruma acaba de dar una cátedra de cómo llevar una ruptura con pura clase. El cerebro digital se confesó en el pódcast 'De tú a tú' sobre el cierre definitivo de su sonado matrimonio con la bailarina barranquillera Andrea Valdiri. Saruma reconoció con franqueza que la disolución de su unión le provocó un profundo bajón emocional, pero el daño colateral fue lo que verdaderamente lo destrozó: dar un paso al costado con Isabella y Adhara. Saruma había abrazado la paternidad con inmensa devoción durante sus años juntos, forjando un vínculo entrañable con las pequeñas. No obstante, admitió que alejarse de raíz era el único camino maduro, aunque desgarrador, para no confundirlas. Negándose a tirar barro o lucrarse con chismes baratos de pasillo, reafirmó su amor inquebrantable por las niñas, asegurando que las ama sin condiciones mientras le desea lo mejor a su expareja.",
-    "keywords": [
-     {
-      "en": "gutted him",
-      "es": "lo destrozó / lo dejó por el suelo"
-     },
-     {
-      "en": "collateral damage",
-      "es": "daño colateral"
-     },
-     {
-      "en": "cold turkey",
-      "es": "de golpe / de raíz"
-     },
-     {
-      "en": "sling mud",
-      "es": "echar pestes / tirar barro / difamar"
-     },
-     {
-      "en": "unyielding",
-      "es": "inquebrantable / firme"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿En qué programa o espacio digital hizo Saruma estas declaraciones?",
-      "options": [
-       "On a morning TV show called Día a Día",
-       "On the podcast 'De tú a tú'",
-       "During a live stream on Twitch",
-       "On an Instagram live with his followers"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "En el texto avanzado, ¿a qué se refiere la expresión 'gutted him'?",
-      "options": [
-       "It made him feel deeply devastated and heartbroken",
-       "It made him physically sick to his stomach",
-       "It helped him gain millions of new subscribers",
-       "It convinced him to sign a brand new movie deal"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "titulitis-brava-esc-ndalo-en-el-congreso-por-t-tulos-y-estu",
-   "topic": "Colombia",
-   "title_es": "¡Titulitis brava! Escándalo en el Congreso por títulos y estudios chimbos",
-   "intro_es": "¡Ay mijitos, cojan asiento porque en el Congreso a más de uno le dio por inventarse cartones y ahora la Universidad Nacional salió a cantarles la tabla!",
-   "when": "1 de diciembre de 2026",
-   "source": "El Tiempo / El País América",
-   "basico": {
-    "text": "Listen to this drama. Colombian politicians are in big trouble. People discovered false university degrees in Congress. The National University said senator Isabel Zuleta never graduated from her master's program. She took classes, but she has no diploma. People on social media are angry and making funny memes.",
-    "es": "Escuchen este drama. Los políticos colombianos están en grandes problemas. La gente descubrió títulos universitarios falsos en el Congreso. La Universidad Nacional dijo que la senadora Isabel Zuleta nunca se graduó de su maestría. Ella tomó clases, pero no tiene diploma. La gente en redes sociales está furiosa y haciendo memes divertidos.",
-    "keywords": [
-     {
-      "en": "drama",
-      "es": "drama / escándalo"
-     },
-     {
-      "en": "trouble",
-      "es": "problemas"
-     },
-     {
-      "en": "degrees",
-      "es": "títulos universitarios"
-     },
-     {
-      "en": "graduated",
-      "es": "se graduó"
-     },
-     {
-      "en": "diploma",
-      "es": "diploma / cartón"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué reveló la Universidad Nacional sobre la senadora Isabel Zuleta?",
-      "options": [
-       "She stole university money",
-       "She never attended any class",
-       "She took classes but did not obtain the degree",
-       "She is the new university president"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Cómo reaccionó la gente en redes sociales ante la polémica?",
-      "options": [
-       "People celebrated with fireworks",
-       "People were angry and created memes",
-       "Nobody cared about the news",
-       "Citizens donated money to Congress"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so take a seat because this political gossip is burning hot! The Colombian Congress is facing a major scandal regarding academic credentials. A lawyer filed an official request, and the National University certified that senator Isabel Zuleta completed some courses but never actually obtained her master's degree in history. Zuleta quickly defended herself, claiming she never lied and simply chose not to collect the paper because she didn't need it. However, after recent accusations involving other representatives with alleged fake qualifications, citizens and educational experts are fiercely debating where the line between an innocent resume boast and outright fraud really lies.",
-    "es": "Bueno, ¡siéntense porque este chisme político está que quema! El Congreso colombiano enfrenta un gran escándalo por títulos académicos. Un abogado interpuso un derecho de petición y la Universidad Nacional certificó que la senadora Isabel Zuleta completó algunas materias pero en realidad nunca obtuvo su título de maestría en historia. Zuleta se defendió rápido afirmando que nunca mintió y que simplemente decidió no reclamar el cartón porque no lo necesitaba. Sin embargo, tras acusaciones recientes que involucran a otros representantes con supuestas calificaciones falsas, ciudadanos y expertos en educación debaten con fuerza dónde está la línea entre presumir en la hoja de vida y un fraude total.",
-    "keywords": [
-     {
-      "en": "credentials",
-      "es": "credenciales / títulos"
-     },
-     {
-      "en": "official request",
-      "es": "derecho de petición"
-     },
-     {
-      "en": "defended herself",
-      "es": "se defendió"
-     },
-     {
-      "en": "resume",
-      "es": "hoja de vida"
-     },
-     {
-      "en": "outright fraud",
-      "es": "fraude total y descarado"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuál fue el argumento de Isabel Zuleta para justificar la falta de su título?",
-      "options": [
-       "She lost her physical certificate in a fire",
-       "The university refused to grade her final thesis",
-       "She decided not to get the diploma because she didn't need it",
-       "She claimed she never enrolled in that program"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Por qué el caso generó un debate nacional sobre las hojas de vida en el Estado?",
-      "options": [
-       "Because other politicians were also accused of falsifying academic degrees",
-       "Because master's degrees are now illegal for congressmen",
-       "Because universities closed down all postgraduate programs",
-       "Because congress members demanded higher salaries"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Hold onto your hats, folks, because Congress has opened a nasty can of worms over resume padding! The National University dropped a bombshell after certifying that high-profile senator Isabel Zuleta never graduated from her master's program in history, despite having wrapped up coursework. The disclosure, spurred by a formal petition from attorney Santiago Suárez, ignited a fiery online debate. Zuleta fired back on social media, brushing off the diploma as an unnecessary piece of paper. Yet the public isn't buying it so easily, especially against the backdrop of earlier investigations into lawmakers like Luz Verónica Estrada for allegedly fabricating credentials. Academics warn that this epidemic of questionable resumes is eroding the fundamental principle of good faith across public institutions.",
-    "es": "¡Agárrense de la silla, mi gente, porque en el Congreso se destapó una tremenda caja de sorpresas por inflar hojas de vida! La Universidad Nacional soltó un bombazo tras certificar que la conocida senadora Isabel Zuleta nunca se graduó de su maestría en historia, a pesar de haber terminado las materias. La revelación, impulsada por un derecho de petición del abogado Santiago Suárez, encendió un feroz debate en redes. Zuleta contraatacó en redes sociales, restándole importancia al diploma como si fuera un pedazo de papel innecesario. Sin embargo, la opinión pública no se traga el cuento tan fácil, sobre todo con el antecedente de investigaciones a legisladoras como Luz Verónica Estrada por presuntamente falsificar títulos. Académicos advierten que esta epidemia de hojas de vida dudosas está erosionando el principio fundamental de la buena fe en las instituciones públicas.",
-    "keywords": [
-     {
-      "en": "resume padding",
-      "es": "inflar o maquillar la hoja de vida"
-     },
-     {
-      "en": "can of worms",
-      "es": "caja de problemas / lío enredado"
-     },
-     {
-      "en": "dropped a bombshell",
-      "es": "soltó una bomba / dio una sorpresa mayúscula"
-     },
-     {
-      "en": "fired back",
-      "es": "contraatacó / respondió con furia"
-     },
-     {
-      "en": "eroding",
-      "es": "erosionando / desgastando"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué frase idiomática describe el acto de exagerar o inflar la hoja de vida?",
-      "options": [
-       "Good faith principle",
-       "Dropping a bombshell",
-       "Resume padding",
-       "Holding onto hats"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Qué impacto temen los expertos que tenga este escándalo en el sector público?",
-      "options": [
-       "A sudden increase in university tuition fees",
-       "The total abolition of the National Congress",
-       "A strike across all public transportation systems",
-       "The breakdown of trust and the principle of good faith"
-      ],
-      "answer": 3
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "adi-s-al-suplicio-de-la-calle-13-gal-n-deja-permanente-el-r",
-   "topic": "Colombia",
-   "title_es": "¡Adiós al suplicio de la Calle 13! Galán deja permanente el reversible de La Esperanza",
-   "intro_es": "¡Milagro en Bogotá, mis amores! Porque entrar por la 13 ya no tomará una eternidad: la Alcaldía decidió dejar fijo el reversible para que no nos dé un infarto en el trancón.",
-   "when": "2 de diciembre de 2026",
-   "source": "El Espectador",
-   "basico": {
-    "text": "Good news for drivers in Bogotá! Traffic here is always crazy, but the mayor announced an important change. The reversible lane on La Esperanza Avenue will now be permanent from Monday to Friday. Traveling into Bogotá used to take 54 minutes, but now it takes only 25 minutes. Drivers are very happy.",
-    "es": "¡Buenas noticias para los conductores en Bogotá! El tráfico aquí siempre es una locura, pero el alcalde anunció un cambio importante. El carril reversible de la avenida La Esperanza ahora será permanente de lunes a viernes. Entrar a Bogotá solía tomar 54 minutos, pero ahora toma solo 25 minutos. Los conductores están muy felices.",
-    "keywords": [
-     {
-      "en": "drivers",
-      "es": "conductores"
-     },
-     {
-      "en": "traffic",
-      "es": "tráfico / trancón"
-     },
-     {
-      "en": "reversible lane",
-      "es": "carril reversible"
-     },
-     {
-      "en": "permanent",
-      "es": "permanente"
-     },
-     {
-      "en": "announced",
-      "es": "anunció"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuánto tiempo toma ahora entrar a Bogotá por la Calle 13 con la medida?",
-      "options": [
-       "54 minutes",
-       "25 minutes",
-       "90 minutes",
-       "10 minutes"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué días funcionará de manera permanente el reversible de La Esperanza?",
-      "options": [
-       "Only on Sundays",
-       "From Monday to Friday",
-       "Only during holidays",
-       "Exclusively on Saturdays"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Listen to this commuter relief! If you drive in western Bogotá, you know that entering via Calle 13 is usually a complete nightmare. However, on Wednesday, the District Mobility Secretariat confirmed that the reversible lane on Avenida La Esperanza is officially staying permanently from Monday to Friday. Technical evaluations showed travel times plummeted from 54 minutes down to just 25 minutes during peak hours. Meanwhile, the reversible lane on Carrera Séptima in the north won't be everyday; it will only run on busy travel Saturdays. Commuters are cheering, hoping this decembrina season doesn't bring endless gridlock.",
-    "es": "¡Oigan este alivio para los viajeros! Si conduces por el occidente de Bogotá, sabes que entrar por la Calle 13 es usualmente una completa pesadilla. Sin embargo, este miércoles la Secretaría Distrital de Movilidad confirmó que el reversible de la Avenida La Esperanza se queda oficialmente de forma permanente de lunes a viernes. Evaluaciones técnicas mostraron que los tiempos de viaje se desplomaron de 54 minutos a solo 25 minutos en horas pico. Mientras tanto, el reversible de la Carrera Séptima en el norte no será diario; solo funcionará los sábados de alta salida de viajeros. Quienes viajan a diario están celebrando, esperando que esta temporada decembrina no traiga trancones interminables.",
-    "keywords": [
-     {
-      "en": "commuter",
-      "es": "viajero diario / usuario de transporte"
-     },
-     {
-      "en": "nightmare",
-      "es": "pesadilla"
-     },
-     {
-      "en": "plummeted",
-      "es": "se desplomaron / cayeron drásticamente"
-     },
-     {
-      "en": "peak hours",
-      "es": "horas pico"
-     },
-     {
-      "en": "gridlock",
-      "es": "embotellamiento total / trancón mayúsculo"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué pasará con el reversible de la Carrera Séptima en el norte?",
-      "options": [
-       "It will operate only on busy getaway Saturdays",
-       "It will be open 24 hours every day",
-       "It was completely cancelled forever",
-       "It will only allow electric buses"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿Por qué decidió el Distrito mantener el reversible de La Esperanza?",
-      "options": [
-       "Because TransMilenio ran out of buses",
-       "Because local residents went on strike",
-       "Because the street will be converted into a park",
-       "Because travel times were reduced by more than 50%"
-      ],
-      "answer": 3
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Bogotanos, pinch yourselves because city hall just dropped a rare piece of cheerful transit news! Mayor Carlos Fernando Galán's mobility team announced that the reversible traffic lane along Avenida La Esperanza is now permanent on weekdays. Entering the capital through Calle 13 has notoriously felt like Dante's ninth circle of hell, but pilot figures revealed travel times were cut by more than half, dropping from nearly an hour to 25 minutes. Mobility Secretary María Fernanda Ortiz stressed that data-driven choices dictate these policies, which explains why the Carrera Séptima reversible in the north is being reserved strictly for heavy-traffic getaway Saturdays. With December festivities knocking on the door, motorists are breathing a momentary sigh of relief amidst the eternal sea of roadworks.",
-    "es": "¡Bogotanos, pellízquense porque la alcaldía acaba de soltar una rara buena noticia de tránsito! El equipo de movilidad del alcalde Carlos Fernando Galán anunció que el carril reversible por la Avenida La Esperanza ahora es permanente entre semana. Entrar a la capital por la Calle 13 siempre se sintió infamemente como el noveno círculo del infierno de Dante, pero los datos del piloto revelaron que los tiempos de viaje se redujeron a más de la mitad, pasando de casi una hora a 25 minutos. La secretaria de Movilidad, María Fernanda Ortiz, enfatizó que las decisiones basadas en datos dictan estas políticas, lo que explica por qué el reversible de la Séptima en el norte se reservará estrictamente para sábados de alta congestión. Con las festividades decembrinas tocando la puerta, los automovilistas dan un respiro de alivio en medio del eterno mar de obras viales.",
-    "keywords": [
-     {
-      "en": "transit",
-      "es": "tránsito / transporte"
-     },
-     {
-      "en": "notoriously",
-      "es": "notoriamente / infamemente"
-     },
-     {
-      "en": "data-driven",
-      "es": "basado en datos"
-     },
-     {
-      "en": "getaway Saturdays",
-      "es": "sábados de salida de viajeros"
-     },
-     {
-      "en": "sigh of relief",
-      "es": "suspiro de alivio"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué sustenta técnicamente la decisión de la secretaria María Fernanda Ortiz?",
-      "options": [
-       "Data-driven evaluations and technical metrics",
-       "Demands from local taxi driver unions",
-       "Complaints from foreign tourists",
-       "A sudden mandate from the national government"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿Qué expresión idiomática se usa en el texto para expresar tranquilidad momentánea?",
-      "options": [
-       "Knocking on the door",
-       "Breathing a sigh of relief",
-       "Sea of roadworks",
-       "Pinch yourselves"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "pillado-en-app-de-citas-carey-hart-desata-la-furia-de-pink",
-   "topic": "Farándula",
-   "title_es": "¡Pillado en app de citas! Carey Hart desata la furia de Pink",
-   "intro_es": "¡Mijiticos, al que le van a dar con la chancla voladora es a Carey Hart, porque a la pobre Pink no le tembló el pulso para botar el anillo al caño!",
-   "when": "1 dic 2026",
-   "source": "TMZ",
-   "basico": {
-    "text": "Okay, so... I have big tea for you! Singer Pink was spotted walking in New York without her wedding ring. Why? Because screenshots of her husband, Carey Hart, on the celebrity dating app Raya leaked online! People are shocked because they were married for many years. Pink smiled at cameras, but she clearly left that rock at home.",
-    "es": "¡Bueno, pues... te tengo un chisme buenísimo! La cantante Pink fue vista caminando en Nueva York sin su anillo de bodas. ¿Por qué? ¡Porque se filtraron en internet capturas de pantalla de su esposo, Carey Hart, en la app de citas de famosos Raya! La gente está sorprendida porque llevaban muchos años casados. Pink sonrió ante las cámaras, pero claramente dejó esa roca en la casa.",
-    "keywords": [
-     {
-      "en": "wedding ring",
-      "es": "anillo de bodas"
-     },
-     {
-      "en": "spotted",
-      "es": "vista / pillada"
-     },
-     {
-      "en": "dating app",
-      "es": "aplicación de citas"
-     },
-     {
-      "en": "leaked",
-      "es": "se filtró / filtraron"
-     },
-     {
-      "en": "husband",
-      "es": "esposo"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué objeto le faltaba a Pink cuando los paparazzis la vieron en Nueva York?",
-      "options": [
-       "Her leather jacket",
-       "Her diamond earrings",
-       "Her wedding ring",
-       "Her sunglasses"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Por qué empezó todo el escándalo con Carey Hart?",
-      "options": [
-       "He bought a new mansion",
-       "His profile on a dating app was leaked",
-       "He crashed his motorcycle",
-       "He lost a big tournament"
-      ],
-      "answer": 1
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... get ready for this messy Hollywood drama! Pop icon Pink was seen strutting through New York City flashing peace signs, but observers immediately noticed one huge detail: her wedding ring was nowhere to be found. This public statement came right after rumors blew up online about her longtime husband, Carey Hart. Alleged profile pictures of the former motocross star surfaced on Raya, the exclusive private dating app for celebrities. While representatives haven't commented yet, ditching her diamond band in front of the paparazzi sends a crystal-clear message to everyone. It looks like trouble in paradise is officially reaching a boiling point!",
-    "es": "¡Bueno, pues... alístate para este drama tan enredado de Hollywood! El ícono del pop Pink fue vista desfilando por Nueva York haciendo el símbolo de paz, pero los observadores notaron de inmediato un enorme detalle: su anillo de bodas no aparecía por ningún lado. Esta declaración pública ocurrió justo después de que estallaran rumores en internet sobre su esposo de años, Carey Hart. Supuestas fotos de perfil de la exestrella de motocross aparecieron en Raya, la app privada y exclusiva de citas para famosos. Aunque los representantes aún no han comentado, quitarse el anillo de diamantes frente a los paparazzis manda un mensaje clarísimo. ¡Parece que los problemas en el paraíso llegaron a su punto de ebullición!",
-    "keywords": [
-     {
-      "en": "strutting",
-      "es": "caminando con estilo / desfilando"
-     },
-     {
-      "en": "blew up",
-      "es": "estallaron / se viralizaron"
-     },
-     {
-      "en": "surfaced",
-      "es": "salieron a la luz / aparecieron"
-     },
-     {
-      "en": "ditching",
-      "es": "deshaciéndose de / botando"
-     },
-     {
-      "en": "trouble in paradise",
-      "es": "problemas en el paraíso"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿En qué plataforma digital descubrieron la supuesta cuenta de Carey Hart?",
-      "options": [
-       "On Instagram",
-       "On Tinder",
-       "On TikTok",
-       "On Raya"
-      ],
-      "answer": 3
-     },
-     {
-      "q_es": "¿Cómo reaccionó la cantante Pink públicamente frente a los fotógrafos?",
-      "options": [
-       "She cried and ran into a car",
-       "She attacked the paparazzi",
-       "She flashed peace signs without her wedding ring",
-       "She answered questions on a microphone"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... talk about a colossal marital fallout! Pop superstar Pink stepped out publicly in Manhattan completely bare-fingered, having deliberately discarded her wedding band just hours after scandalous allegations hit the gossip mill. Screenshots claiming to expose an active profile of her motocross husband, Carey Hart, on the hyper-exclusive celebrity dating app Raya began circulating rapidly across social media platforms. Instead of issuing a generic PR statement or hiding behind tinted windows, Pink flaunted a radiant smile and flashed peace signs to paparazzi, making sure cameras captured the glaring absence of her marital ring. For a couple that has weathered breakups, reconciliations, and intense relationship milestones over nearly two decades, navigating this fresh wave of public scrutiny could either trigger a full-blown divorce filing or redefine their famously unconventional dynamic.",
-    "es": "¡Bueno, pues... qué semejante fractura matrimonial! La superestrella del pop Pink salió públicamente en Manhattan con los dedos completamente libres, habiéndose despojado deliberadamente de su anillo de bodas apenas horas después de que estallaran escandalosas acusaciones en los medios de chismes. Capturas de pantalla que afirmaban exponer un perfil activo de su esposo motociclista, Carey Hart, en la exclusiva app de citas de famosos Raya empezaron a circular velozmente en redes. En lugar de emitir un aburrido comunicado de prensa o esconderse tras vidrios polarizados, Pink lució una sonrisa radiante y lanzó señas de paz a los fotógrafos, asegurándose de que captaran la evidente ausencia de su anillo. Para una pareja que ha superado rupturas y reconciliaciones durante casi dos décadas, lidiar con este escrutinio podría desencadenar el divorcio definitivo.",
-    "keywords": [
-     {
-      "en": "bare-fingered",
-      "es": "sin anillos en los dedos"
-     },
-     {
-      "en": "gossip mill",
-      "es": "los medios de chismes / la máquina de rumores"
-     },
-     {
-      "en": "flaunted",
-      "es": "presumió / ostentó"
-     },
-     {
-      "en": "glaring absence",
-      "es": "ausencia evidente / notoria"
-     },
-     {
-      "en": "weathered",
-      "es": "capeado / superado tormentas"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "Según el texto avanzado, ¿qué actitud tomó Pink ante el asedio de la prensa?",
-      "options": [
-       "She confronted the photographers furiously",
-       "She wore large gloves to hide both hands",
-       "She refused to leave her Manhattan penthouse",
-       "She smiled brightly and made sure the missing ring was photographed"
-      ],
-      "answer": 3
-     },
-     {
-      "q_es": "¿Qué sugiere el texto sobre el historial sentimental de Pink y Carey Hart?",
-      "options": [
-       "They have endured multiple separations and reunions over almost twenty years",
-       "They had never faced any marital difficulty until now",
-       "They were secretly divorced three years ago",
-       "They just met a couple of months ago on Raya"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "acuerdo-millonario-halle-bailey-y-ddg-pactan-manutenci-n",
-   "topic": "Farándula",
-   "title_es": "¡Acuerdo millonario! Halle Bailey y DDG pactan manutención",
-   "intro_es": "¡Ay compadres, criar muchacho sale carísimo, pero a DDG le va a doler el bolsillo cada fin de mes con esa semejante millonada!",
-   "when": "2 dic 2026",
-   "source": "TMZ",
-   "basico": {
-    "text": "Okay, so... I have major news about a young star! Actress and singer Halle Bailey and her ex-boyfriend, rapper DDG, officially resolved their custody battle. The judge decided that DDG must pay eleven thousand dollars every month in child support for their baby boy, Halo. They also agreed on legal custody terms so both can share parenting responsibilities peacefully.",
-    "es": "¡Bueno, pues... te tengo una tremenda noticia sobre una joven estrella! La actriz y cantante Halle Bailey y su exnovio, el rapero DDG, resolvieron oficialmente su pleito por la custodia. El juez determinó que DDG debe pagar once mil dólares cada mes como cuota de manutención para su hijo Halo. También acordaron términos legales de custodia para compartir responsabilidades de crianza en paz.",
-    "keywords": [
-     {
-      "en": "custody battle",
-      "es": "batalla de custodia"
-     },
-     {
-      "en": "child support",
-      "es": "manutención infantil"
-     },
-     {
-      "en": "resolved",
-      "es": "resolvieron / solucionaron"
-     },
-     {
-      "en": "judge",
-      "es": "juez"
-     },
-     {
-      "en": "parenting",
-      "es": "crianza de los hijos"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Cuánto dinero mensual deberá transferir el rapero DDG para manutención infantil?",
-      "options": [
-       "$5,000",
-       "$25,000",
-       "$11,000",
-       "$1,000"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Cómo se llama el hijo que tienen juntos Halle Bailey y DDG?",
-      "options": [
-       "Halo",
-       "Preston",
-       "Stormi",
-       "Kai"
-      ],
-      "answer": 0
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... here is the scoop on a bitter court clash that just came to an end! Disney's Little Mermaid star Halle Bailey and rapper DDG have finally settled their intense child custody dispute. Legal documents filed today reveal that DDG agreed to pay Halle eleven thousand dollars each month in child support for their infant son, Halo. The former couple, who split after several months of tense social media exchanges, also reached a formal pact regarding shared legal decisions for their baby. While settling avoids a humiliating public trial, coughing up that amount every single month is definitely going to sting his bank account!",
-    "es": "¡Bueno, pues... aquí va la primicia de un pleito judicial que por fin terminó! La estrella de La Sirenita de Disney, Halle Bailey, y el rapero DDG finalmente resolvieron su intensa disputa por la custodia. Los documentos legales radicados hoy revelan que DDG aceptó pagarle a Halle once mil dólares mensuales en manutención infantil para su pequeño hijo Halo. La expareja, que terminó luego de varios meses de roces tensos en redes sociales, también llegó a un pacto formal respecto a decisiones compartidas sobre el bebé. Si bien llegar a un acuerdo evita un juicio público humillante, ¡desembolsar esa suma cada mes seguro le va a doler en la cuenta de banco!",
-    "keywords": [
-     {
-      "en": "settled",
-      "es": "llegaron a un acuerdo / resolvieron"
-     },
-     {
-      "en": "custody dispute",
-      "es": "disputa por la custodia"
-     },
-     {
-      "en": "infant son",
-      "es": "hijo bebé"
-     },
-     {
-      "en": "coughing up",
-      "es": "desembolsando / soltando plata a regañadientes"
-     },
-     {
-      "en": "sting",
-      "es": "doler / arder"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué evitaron ambas partes al pactar este acuerdo extrajudicial?",
-      "options": [
-       "A costly real estate sale",
-       "A humiliating public trial",
-       "A cancellation of Halle's concert tour",
-       "A music collaboration contract"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Por qué película de Disney es ampliamente conocida Halle Bailey?",
-      "options": [
-       "Aladdin",
-       "Cinderella",
-       "Mulan",
-       "The Little Mermaid"
-      ],
-      "answer": 3
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... pour yourself some coffee because this high-profile settlement is turning heads everywhere! Grammy-nominated singer and actress Halle Bailey has formally concluded her contentious custody standoff with her ex-partner, rapper DDG. According to freshly unsealed court filings, DDG has been ordered to shell out a staggering eleven thousand dollars per month in child support for their eleven-month-old son, Halo. The legal consensus wraps up months of simmering friction that frequently spilled onto social media livestreams following their high-profile breakup. Beyond the substantial financial obligation, both entertainers hashed out a structured custody schedule alongside joint legal authority concerning health, education, and welfare decisions. By putting their signatures on the dotted line, both parents managed to dodge a grueling courtroom spectacle, choosing instead to close this bitter legal chapter and focus on co-parenting civilly.",
-    "es": "¡Bueno, pues... sírvete un cafecito porque este acuerdo de alto perfil tiene a todo el mundo boquiabierto! La cantante nominada al Grammy y actriz Halle Bailey concluyó formalmente su conflictivo enfrentamiento de custodia con su expareja, el rapero DDG. Según documentos judiciales recién revelados, DDG recibió la orden de desembolsar la tremenda suma de once mil dólares al mes en manutención infantil para su hijo de once meses, Halo. El consenso legal pone fin a meses de tensiones acumuladas que a menudo se desbordaban en transmisiones en vivo de redes sociales tras su sonada separación. Más allá de la sustancial obligación monetaria, ambos artistas cuadraron un cronograma de custodia estructurado junto a autoridad legal compartida sobre decisiones de salud, educación y bienestar. Al estampar sus firmas, ambos evitaron un agotador espectáculo en los tribunales para enfocarse en una crianza compartida y civilizada.",
-    "keywords": [
-     {
-      "en": "contentious standoff",
-      "es": "enfrentamiento conflictivo / pugna tensa"
-     },
-     {
-      "en": "shell out",
-      "es": "desembolsar / pagar"
-     },
-     {
-      "en": "simmering friction",
-      "es": "fricción acumulada / tensión latente"
-     },
-     {
-      "en": "hashed out",
-      "es": "definieron / acordaron tras negociar"
-     },
-     {
-      "en": "dodge",
-      "es": "esquivar / evitar"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Qué temas abarca la patria potestad o autoridad legal conjunta acordada por la pareja?",
-      "options": [
-       "Music royalties and album sales exclusively",
-       "Social media appearances and brand endorsements",
-       "Health, education, and welfare decisions for the child",
-       "Real estate investments in California"
-      ],
-      "answer": 2
-     },
-     {
-      "q_es": "¿Dónde solían ventilar sus tensiones antes de firmar este acuerdo legal?",
-      "options": [
-       "In reality show episodes",
-       "On podcast interviews with shock jocks",
-       "In leaked voice notes on television",
-       "On social media livestreams"
-      ],
-      "answer": 3
-     }
-    ]
-   },
-   "checked": true,
-   "day": "2026-12-02"
-  },
-  {
-   "id": "linda-salvadora-caicedo-clava-golazo-ag-nico-ante-australia",
-   "topic": "Fútbol y deportes",
-   "title_es": "¡Linda salvadora! Caicedo clava golazo agónico ante Australia y rescata a Colombia",
-   "intro_es": "¡Ay mi gente, Linda Caicedo no se cansa de salvarnos la patria mientras el resto del equipo todavía estaba bostezando por el cambio de horario!",
-   "when": "2 de diciembre de 2026",
-   "source": "Win Sports / Gol Caracol",
-   "basico": {
-    "text": "Okay, so... I've got some tea for you! The Colombian women's team played a big match in Australia. The local team scored first and was winning. But wait! In minute 90, Linda Caicedo took the ball. She dribbled past two defenders and scored an amazing goal. Boom! The game ended in a 1-1 tie. Linda saved the day again!",
-    "es": "¡Bueno, bueno... les tengo un chisme! La Selección Colombia femenina jugó un gran partido en Australia. El equipo local anotó primero y estaba ganando. ¡Pero esperen! En el minuto 90, Linda Caicedo tomó el balón. Dejó atrás a dos defensoras y marcó un gol increíble. ¡Pum! El partido terminó empatado 1-1. ¡Linda salvó el día otra vez!",
-    "keywords": [
-     {
-      "en": "match",
-      "es": "partido"
-     },
-     {
-      "en": "scored",
-      "es": "anotó"
-     },
-     {
-      "en": "defenders",
-      "es": "defensoras"
-     },
-     {
-      "en": "tie",
-      "es": "empate"
-     },
-     {
-      "en": "saved the day",
-      "es": "salvó el día"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿En qué minuto anotó el gol Linda Caicedo?",
-      "options": [
-       "Minute 45",
-       "Minute 90",
-       "Minute 15",
-       "Minute 60"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Cómo terminó el partido amistoso?",
-      "options": [
-       "Colombia won 2-1",
-       "Australia won 3-0",
-       "A 1-1 tie",
-       "A 0-0 tie"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "intermedio": {
-    "text": "Okay, so... I've got some fresh tea for you! Colombia's women's national team closed out their 2026 international schedule with a thriller in Geelong against Australia. The Matildas went ahead around the 65th minute thanks to a clean finish from Amy Sayer. Colombian fans were already complaining and getting ready for another loss, but Linda Caicedo had other plans. In the 90th minute, the Real Madrid star picked up the ball outside the box, humiliated two Aussie defenders, and blasted a rocket right into the net. Just like that, she rescued a 1-1 draw and reminded everyone why she is our absolute national treasure.",
-    "es": "¡Bueno, bueno... les traigo chisme fresco! La Selección Colombia femenina cerró su calendario de 2026 con un partidazo en Geelong contra Australia. Las 'Matildas' se adelantaron hacia el minuto 65 gracias a una definición de Amy Sayer. Los hinchas colombianos ya se estaban quejando y resignando a otra derrota, pero Linda Caicedo tenía otros planes. En el minuto 90, la estrella del Real Madrid agarró el balón fuera del área, dejó en el camino a dos defensoras australianas y clavó un zapatazo en la red. Así de la nada rescató el empate 1-1 y le recordó al mundo entero por qué es nuestro tesoro nacional.",
-    "keywords": [
-     {
-      "en": "closed out",
-      "es": "cerró"
-     },
-     {
-      "en": "complaining",
-      "es": "quejándose"
-     },
-     {
-      "en": "outside the box",
-      "es": "fuera del área"
-     },
-     {
-      "en": "blasted a rocket",
-      "es": "clavó un zapatazo"
-     },
-     {
-      "en": "rescued a draw",
-      "es": "rescató un empate"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿Quién había puesto en ventaja a la selección de Australia?",
-      "options": [
-       "Amy Sayer",
-       "Mary Fowler",
-       "Luisa Agudelo",
-       "Caitlin Foord"
-      ],
-      "answer": 0
-     },
-     {
-      "q_es": "¿En qué club juega Linda Caicedo según la historia?",
-      "options": [
-       "Chelsea",
-       "Barcelona",
-       "Real Madrid",
-       "Bayern Munich"
-      ],
-      "answer": 2
-     }
-    ]
-   },
-   "avanzado": {
-    "text": "Okay, so... I've got some juicy gossip for all my football lovers! Ángelo Marsiglia's squad was seemingly on the brink of another frustrating defeat down under. Australia broke the deadlock in the second half through Amy Sayer, leaving Colombian fans pulling their hair out at dawn. But cometh the hour, cometh the woman! Right on the cusp of stoppage time, Real Madrid sensation Linda Caicedo took matters into her own hands. With jaw-dropping footwork, she danced past two bewildered Aussie defenders and unleashed a thunderous strike from distance, silencing the GMHBA Stadium. That jaw-dropping 1-1 equalizer spared Colombia's blushes and capped off their 2026 campaign in the most dramatic fashion possible.",
-    "es": "¡Bueno, bueno... les traigo un chisme jugoso para todos los futboleros! El equipo de Ángelo Marsiglia estaba al borde de otra derrota frustrante al otro lado del mundo. Australia abrió el marcador en el segundo tiempo por intermedio de Amy Sayer, dejando a los hinchas colombianos jalándose los pelos en plena madrugada. Pero en el momento decisivo, ¡apareció la que sabemos! Justo en el minuto 90, la joya del Real Madrid, Linda Caicedo, se puso el equipo al hombro. Con una gambeta alucinante, dejó plantadas a dos defensoras australianas y sacó un misil teledirigido de media distancia, silenciando el GMHBA Stadium. Ese tremendo golazo selló el 1-1, salvó los muebles y cerró la campaña 2026 de la forma más dramática posible.",
-    "keywords": [
-     {
-      "en": "on the brink of",
-      "es": "al borde de"
-     },
-     {
-      "en": "broke the deadlock",
-      "es": "abrió el marcador"
-     },
-     {
-      "en": "pulling their hair out",
-      "es": "jalándose los pelos"
-     },
-     {
-      "en": "unleashed a thunderous strike",
-      "es": "sacó un potente zapatazo"
-     },
-     {
-      "en": "spared Colombia's blushes",
-      "es": "salvó los muebles / evitó la vergüenza"
-     }
-    ],
-    "questions": [
-     {
-      "q_es": "¿En qué estadio se disputó el encuentro amistoso?",
-      "options": [
-       "Allianz Arena",
-       "GMHBA Stadium",
-       "El Campín",
-       "Stade de France"
-      ],
-      "answer": 1
-     },
-     {
-      "q_es": "¿Qué significado tiene la expresión idiomática 'spared Colombia's blushes' en este contexto?",
-      "options": [
-       "Evitó que el equipo pasara una vergüenza deportiva",
-       "Causó que el árbitro expulsara a una jugadora",
-       "Hizo que Colombia perdiera el partido por goleada",
-       "Provocó que el técnico presentara su renuncia"
       ],
       "answer": 0
      }

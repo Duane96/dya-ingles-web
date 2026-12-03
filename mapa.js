@@ -8,7 +8,7 @@
 // index.html keeps its code inside a block, so it hands the map what it needs: window.DyaMapa = DyaMapaMake({...})
 window.DyaMapaMake = function (A) {
   'use strict';
-  const { $, LV, esc, say, toast, show, loadingView, runner, finish, validEx, shuffle, startExam, startChisme, startGym,
+  const { $, LV, esc, say, toast, show, loadingView, runner, finish, validEx, shuffle, startExam, startChisme, startGym, startPron,
     getRoleplays, openRole, getContent, home, speak, addWord, addXP, bumpStreak, checkMedals, save, chips } = A;
   const WORLDS = [
     { name: 'Bogotá', sub: 'Desde cero', c1: '#E4C47E', c2: '#8a6b2a' },
@@ -22,20 +22,35 @@ window.DyaMapaMake = function (A) {
     leccion: { i: '📘', n: 'Lección' }, repaso: { i: '🔁', n: 'Repaso' }, vocab: { i: '🔤', n: 'Vocabulario' }, juego: { i: '🎮', n: 'Juego: Parejas' },
     gym: { i: '💪', n: 'Gimnasio de pronunciación' }, dinamica: { i: '⚡', n: 'Dinámica' }, conversa: { i: '💬', n: 'Conversación' },
     chisme: { i: '☕', n: 'Chisme del día' }, castillo: { i: '🏰', n: 'Castillo' },
+    practica: { i: '🎯', n: 'Práctica' }, escucha: { i: '🎧', n: 'Escucha' }, lectura: { i: '📖', n: 'Lectura' },
+    habla: { i: '🎤', n: 'Habla libre' }, dominio: { i: '🏆', n: 'Dominio' }, frases: { i: '🗣️', n: 'Frases reales' },
+    palabras: { i: '🔤', n: 'Palabras del día' },
   };
   // the stops of one world, from its units (content/A1.json …): per unit a lesson, its words and a game or a dynamic;
   // every 3 units a real conversation and today's chisme; every 5 a review; the pronunciation gym every 10; at the
   // end the castle. Ids use the unit's id, so adding units to a world later never moves anybody's stars.
-  const UNITS = {};                                     // level -> [unit ids], filled when its content loads
+  const UNITS = {}, FEAT = {};                          // level -> [unit ids] / {id: what the unit has}, filled when its content loads
   async function unitsOf(l) {
     if (UNITS[l]) return UNITS[l];
-    const C = await getContent(l).catch(() => null);
-    return (UNITS[l] = (C && C.units || []).map((u, i) => String(u.id || l + '-' + i)));
+    const C = await getContent(l).catch(() => null), us = (C && C.units) || [];
+    FEAT[l] = {}; us.forEach((u, i) => { FEAT[l][String(u.id || l + '-' + i)] = u; });
+    return (UNITS[l] = us.map((u, i) => String(u.id || l + '-' + i)));
+  }
+  // the «curso full» stops of a unit (2 more practice rounds, listening, reading, free talk), when its content has them
+  function extra(l, id, u) {
+    const x = FEAT[l] && FEAT[l][id]; if (!x) return [];
+    const s = [];
+    if (x.practice && x.practice[0] && x.practice[0].length) s.push({ t: 'practica', u, k: id });
+    if (x.listening) s.push({ t: 'escucha', u, k: id });
+    if (x.reading) s.push({ t: 'lectura', u, k: id });
+    if (x.talk && x.talk.length) s.push({ t: 'habla', u, k: id });
+    if (x.practice && x.practice[1] && x.practice[1].length) s.push({ t: 'dominio', u, k: id });
+    return s;
   }
   function stops(l, ids) {
     ids = ids || UNITS[l] || []; const s = [];
     ids.forEach((id, u) => {
-      s.push({ t: 'leccion', u, k: id }, { t: 'vocab', u, k: id });
+      s.push({ t: 'leccion', u, k: id }, { t: 'vocab', u, k: id }, ...extra(l, id, u));
       s.push({ t: u % 10 === 4 ? 'gym' : u % 2 ? 'dinamica' : 'juego', u, k: id });
       if (u % 3 === 2) s.push({ t: 'conversa', u, k: id, r: (u - 2) / 3 }, { t: 'chisme', u, k: id });
       if (u % 5 === 4 && u < ids.length - 1) s.push({ t: 'repaso', u, k: id });
@@ -92,7 +107,9 @@ window.DyaMapaMake = function (A) {
       html += `<div class="mmap" style="--w1:${w.c1};--w2:${w.c2}"><div class="mhead"><span class="mwn">Mundo ${l + 1} · ${LV[l]}</span><h3>${w.name}</h3><span>${w.sub} · ⭐ ${got}/${all}</span></div>`;
       // the road shows the stops near where you are and the castle; «Ver todo el mundo» shows all of them
       const X = [50, 70, 78, 64, 40, 24, 20, 34], STEP = 104;
-      let cur = list.findIndex((st, i) => unlocked(st, list) && !stars(st.id)); if (cur < 0) cur = list.length - 1;
+      let last = -1; list.forEach((st, i) => { if (stars(st.id)) last = i; });
+      let cur = list.findIndex((st, i) => i > last && unlocked(st, list) && !stars(st.id));
+      if (cur < 0) cur = list.findIndex((st, i) => unlocked(st, list) && !stars(st.id)); if (cur < 0) cur = list.length - 1;
       const vis = list.filter((st, i) => render.full || (i >= cur - 2 && i <= cur + 6) || i === list.length - 1);
       let pts = [], y = 50, road = '';
       vis.forEach((st, k) => {
@@ -101,7 +118,7 @@ window.DyaMapaMake = function (A) {
         const x = st.t === 'castillo' ? 50 : X[i % X.length]; pts.push(x + ',' + y);
         const open = unlocked(st, list), n = stars(st.id), isCur = i === cur && open;
         const unit = C && C.units && C.units[st.u];
-        const sub = st.t === 'leccion' || st.t === 'vocab' ? (unit ? unit.title : '') : st.t === 'castillo' ? 'Examen ' + LV[l] + (l < 5 ? ' → ' + LV[l + 1] : ' final') : '';
+        const sub = /^(leccion|vocab|practica|escucha|lectura|habla|dominio)$/.test(st.t) ? (unit ? unit.title : '') : st.t === 'castillo' ? 'Examen ' + LV[l] + (l < 5 ? ' → ' + LV[l + 1] : ' final') : '';
         road += `<button class="mstop ${st.t} ${x < 50 ? 'r' : 'l'} ${open ? '' : 'locked'} ${isCur ? 'cur' : ''} ${n ? 'done' : ''}" data-i="${i}" style="left:${x}%;top:${y}px" aria-label="${esc(T[st.t].n + (sub ? ': ' + sub : ''))}">`
           + `<span class="mdisc">${open ? T[st.t].i : '🔒'}</span><span class="mlbl"><b>${T[st.t].n}</b>${sub ? '<i>' + esc(sub) + '</i>' : ''}${isCur ? '<em>¡Aquí vas!</em>' : ''}</span>`
           + `<span class="mstars">${n ? '★'.repeat(n) + '☆'.repeat(3 - n) : ''}</span></button>`;
@@ -143,7 +160,8 @@ window.DyaMapaMake = function (A) {
     DAY = [
       { t: 'repaso', l: L, u: Math.max(0, (UNITS[L] || []).length - 1), n: 'Repaso inteligente' },
       { t: 'leccion', l: l1, u: Math.floor(rnd() * Math.max(1, n1)), n: 'Lección sorpresa' },
-      { t: 'vocab', l: l2, u: Math.floor(rnd() * Math.max(1, n2)), n: 'Palabras del día' },
+      (await bank(L, 1)).length ? { t: 'palabras', l: L, u: 0, n: 'Palabras nuevas' } : { t: 'vocab', l: l2, u: Math.floor(rnd() * Math.max(1, n2)), n: 'Palabras del día' },
+      { t: 'frases', l: L, u: 0, n: 'Frases reales', seed: h },
       { t: 'gym', l: L, u: 0, n: 'Pronunciación' },
       { t: 'chisme', l: L, u: 0, n: 'Chisme de hoy' },
       { t: 'conversa', l: L, u: 0, r: Math.floor(rnd() * 12), n: 'Conversación' },
@@ -151,7 +169,7 @@ window.DyaMapaMake = function (A) {
     const m = A.S.map || {}; const old = new Date(Date.now() - 8 * 864e5).toLocaleDateString('en-CA');
     Object.keys(m).forEach(k => { if (k.startsWith('d-') && k.slice(2, 12) < old) delete m[k]; });
     const got = DAY.reduce((a, st) => a + stars(st.id), 0);
-    return `<div class="mday"><div class="mhead"><span class="mwn">Todos los días · nunca se acaba</span><h3>Práctica de hoy</h3><span>${got ? '⭐ ' + got + '/18' : 'Cambia cada día'}</span></div><div class="dgrid">`
+    return `<div class="mday"><div class="mhead"><span class="mwn">Todos los días · nunca se acaba</span><h3>Práctica de hoy</h3><span>${got ? '⭐ ' + got + '/' + DAY.length * 3 : 'Cambia cada día'}</span></div><div class="dgrid">`
       + DAY.map((st, i) => { const n = stars(st.id); return `<button class="dstop ${n ? 'done' : ''}" data-n="${i}"><span class="mdisc">${T[st.t].i}</span><b>${st.n}</b><span class="mstars">${n ? '★'.repeat(n) + '☆'.repeat(3 - n) : ''}</span></button>`; }).join('')
       + '</div></div>';
   }
@@ -166,11 +184,53 @@ window.DyaMapaMake = function (A) {
     if (n && !was) setTimeout(() => toast('⭐'.repeat(n) + '  ¡Siguiente parada abierta!'), 900);
   }
 
+  /* the word bank (content/vocab-<level>.json): the words of this level and the ones before that the person hasn't
+     learned yet, in order; «Palabras nuevas» teaches 12 a day and the daily review brings them back before they're forgotten */
+  const BANK = {};
+  async function bankOf(l) {
+    if (BANK[l]) return BANK[l];
+    try { const r = await fetch('content/vocab-' + LV[l] + '.json'); BANK[l] = r.ok ? ((await r.json()).words || []).filter(w => w && w.en && w.es) : []; } catch (e) { BANK[l] = []; }
+    return BANK[l];
+  }
+  async function bank(L, n) {
+    const out = [], known = A.S.words || {};
+    for (let l = 0; l <= L && out.length < n; l++) for (const w of await bankOf(l)) { if (!known[w.en]) { out.push(w); if (out.length >= n) break; } }
+    return out;
+  }
+  async function palabras(L) {
+    const V = await bank(L, 12); if (V.length < 4) { STOP = null; return home(); }
+    const u = { title: 'Palabras nuevas', vocab: V };
+    vocab(L, 0, u, V.filter(v => v.ex_en).slice(0, 4).map(v => ({ type: 'speak', en: v.ex_en, es: v.ex_es || v.es })));
+  }
+
+  /* Frases reales: sentences people really wrote (Tatoeba, CC BY 2.0 FR) of the person's level, different every day:
+     say them, write what you hear, put them in order and translate them. Thousands per level, so it never repeats soon. */
+  const FR = {};
+  async function frases(L, seed) {
+    show('s-run'); loadingView('Buscando frases…');
+    if (!FR[L]) { try { const r = await fetch('content/frases-' + LV[L] + '.json'); FR[L] = r.ok ? ((await r.json()).items || []) : []; } catch (e) { FR[L] = []; } }
+    let h = seed >>> 0; const rnd = () => { h = (h * 1103515245 + 12345) >>> 0; return h / 4294967296; };
+    const all = FR[L].filter(x => x && x.en && x.es); if (all.length < 10) { STOP = null; return home(); }
+    const pick = []; while (pick.length < 12) { const x = all[Math.floor(rnd() * all.length)]; if (!pick.includes(x)) pick.push(x); }
+    const items = pick.map((x, i) => {
+      const w = x.en.split(/\s+/);
+      if (i % 4 === 0) return { type: 'speak', en: x.en, es: x.es };
+      if (i % 4 === 1) return { type: 'dictation', en: x.en, es: x.es };
+      if (i % 4 === 2 && w.length >= 3 && w.length <= 10 && !/,/.test(x.en)) return { type: 'order', en: x.en.replace(/[.!?]+$/, ''), es: x.es };
+      return { type: 'translate', es: x.es, accepted: [x.en, ...(x.alt || [])] };
+    });
+    say('Real English!', A.S.roast ? 'Frases de gente de verdad, no de libro. A ver si las entiende.' : 'Frases reales que escribe la gente. Dilas, escríbelas y tradúcelas.', 'smirk');
+    runner([{ type: 'intro', title: 'Frases reales', tip: 'Frases que escribió gente de verdad (de Tatoeba.org). Cambian cada día: dilas en voz alta, escribe lo que oyes, ordénalas y tradúcelas.', vocab: [] }, ...items],
+      { done: (n, m) => finish(L, 0, n, m - 1, 'Frases reales') });
+  }
+
   async function open(st) {
     STOP = st; const l = st.l;
+    if (st.t === 'palabras') return palabras(l);
+    if (st.t === 'frases') return frases(l, st.seed || 1);
     if (st.t === 'castillo') return startExam(l);
     if (st.t === 'chisme') return startChisme(l, 3);
-    if (st.t === 'gym') return startGym();
+    if (st.t === 'gym') return startPron ? startPron() : startGym();
     if (st.t === 'repaso') return repaso(l, st.u);
     if (st.t === 'conversa') {
       const R = await getRoleplays(); const fit = R.filter(r => (r.min || 0) <= l).sort((a, b) => (b.min || 0) - (a.min || 0));
@@ -186,6 +246,30 @@ window.DyaMapaMake = function (A) {
       return runner([{ type: 'intro', title: u.title, tip: u.tip_es || '', vocab: (u.vocab || []).filter(v => v && v.en) }, ...ex], { done: (r, m) => finish(l, k, r, m - 1, u.title) });
     }
     if (st.t === 'vocab') return vocab(l, k, u);
+    const goal = u.can_do_es ? 'Meta: ' + u.can_do_es + '. ' : '';
+    if (st.t === 'practica' || st.t === 'dominio') {
+      const r = st.t === 'practica' ? 0 : 1, items = ((u.practice || [])[r] || []).filter(validEx);
+      if (r === 1 && u.write && validEx(u.write)) items.push(u.write);
+      say(r ? 'Boss level.' : 'Practice!', r ? (A.S.roast ? 'Dominio. Aquí se ve si aprendiste o solo pasaste mirando.' : 'Dominio: lo más difícil de este tema.') : (A.S.roast ? 'Más práctica. Nadie aprende con una sola pasada, ni tú.' : 'Más práctica del tema, un poco más difícil.'), 'smirk');
+      return runner([{ type: 'intro', title: (r ? 'Dominio: ' : 'Práctica: ') + u.title, tip: goal + (r ? 'Lo más difícil del tema, mezclado con lo de antes. Casi todo se responde hablando.' : 'Frases nuevas y más largas del mismo tema. Responde hablando siempre que puedas.'), vocab: [] }, ...items],
+        { done: (n, m) => finish(l, k, n, m - 1, (r ? 'Dominio: ' : 'Práctica: ') + u.title) });
+    }
+    if (st.t === 'escucha') {
+      const L = u.listening, qs = (L.questions || []).map(q => ({ type: 'choose', q_es: q.q_es, options: q.options, answer: q.answer })).filter(validEx);
+      say('Listen up!', A.S.roast ? 'Escucha bien, que no lo voy a repetir… bueno, sí, pero me da rabia.' : 'Escucha la conversación y luego te pregunto.', 'smirk');
+      return runner([{ type: 'listening', title_es: L.title_es, lines: L.lines }, ...qs], { done: (n, m) => finish(l, k, n, m - 1, 'Escucha: ' + u.title) });
+    }
+    if (st.t === 'lectura') {
+      const R = u.reading, qs = (R.questions || []).map(q => ({ type: 'read', text: R.text, q: q.q, options: q.options, answer: q.answer })).filter(validEx);
+      say('Read this.', A.S.roast ? 'Lectura cortica. No se va a morir por leer un poquito.' : 'Lee con calma y responde.', 'smirk');
+      return runner([{ type: 'intro', title: R.title, tip: 'Lee el texto (toca «Escuchar» si quieres oírlo) y responde las preguntas.', vocab: [] }, ...qs], { done: (n, m) => finish(l, k, n, m - 1, 'Lectura: ' + u.title) });
+    }
+    if (st.t === 'habla') {
+      const need = [15, 25, 45, 60, 80, 90][l] || 30;
+      const items = (u.talk || []).map(t => Object.assign({ type: 'talk', min_words: need }, t));
+      say('Your turn!', A.S.roast ? 'Habla libre. Suéltese, que el inglés no muerde. Yo sí.' : 'Responde hablando. Sin miedo a equivocarte.', 'smirk');
+      return runner([{ type: 'intro', title: 'Habla libre: ' + u.title, tip: goal + 'Responde cada pregunta hablando todo lo que puedas. Usa las palabras clave; al final te muestro una respuesta modelo.', vocab: [] }, ...items], { done: (n, m) => finish(l, k, n, m - 1, 'Habla libre: ' + u.title) });
+    }
     if (st.t === 'juego') return parejas(l, C, st.u);
     if (st.t === 'dinamica') {
       // from this unit and the ones before: put words in order, write what you hear, translate
@@ -198,7 +282,7 @@ window.DyaMapaMake = function (A) {
   }
 
   // the unit's words: hear them, then «¿qué significa?» and «¿cómo se dice?», and say two out loud
-  function vocab(l, k, u) {
+  function vocab(l, k, u, more) {
     const V = (u.vocab || []).filter(v => v && v.en && v.es); if (V.length < 4) { STOP = null; return home(); }
     const opts = (right, key) => { const o = shuffle([right, ...shuffle(V.filter(v => v[key] !== right)).slice(0, 3).map(v => v[key])]); return { o, a: o.indexOf(right) }; };
     const items = [];
@@ -207,6 +291,7 @@ window.DyaMapaMake = function (A) {
       else { const { o, a } = opts(v.en, 'en'); items.push({ type: 'choose', q_es: '¿Cómo se dice «' + v.es + '» en inglés?', options: o, answer: a }); }
     });
     shuffle(V).slice(0, 2).forEach(v => items.push({ type: 'speak', en: v.en, es: v.es }));
+    if (more) items.push(...more);
     say('New words!', A.S.roast ? 'Vocabulario. Apréndetelas, que después te las pregunto y no quiero excusas.' : 'Escucha cada palabra y luego te pregunto.', 'smirk');
     runner([{ type: 'intro', title: 'Vocabulario: ' + u.title, tip: 'Toca cada palabra para oírla. Luego te pregunto qué significa y cómo se dice.', vocab: V }, ...items], { done: (r, m) => finish(l, k, r, m - 1, 'Vocabulario: ' + u.title) });
   }
