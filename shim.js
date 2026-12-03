@@ -129,7 +129,10 @@ const BRAIN=(()=>{const W={};let seq=0,st={state:'none'};const subs=[];
     a.brain_ask(String(prompt),max||900,!!json).then(r=>r&&r.ok?res(String(r.text||'')):rej({code:'upstream_error',message:r&&r.msg})).catch(e=>rej({code:'upstream_error',message:String(e)}))}})}};
 })();
 window.DyaBrain=BRAIN;
-const useLocal=()=>{const c=window.AREPA_CFG||{};return !!(BRAIN&&BRAIN.state().state==='ready'&&!(c.key&&c.provider&&c.provider!=='local'))};
+// a key Google rejected (API key not valid) isn't tried again on every exercise: the profe uses his own brain and
+// Ajustes says so, until another key is saved
+const keyBad=c=>!!(c&&c.key&&c.badKey===c.key);window.aiKeyBad=()=>keyBad(window.AREPA_CFG);
+const useLocal=()=>{const c=window.AREPA_CFG||{};return !!(BRAIN&&BRAIN.state().state==='ready'&&!(c.key&&c.provider&&c.provider!=='local'&&!keyBad(c)))};
 window.brainIsLocal=useLocal;
 /* Gemini: Google retires model names over time, so the default is its «latest flash» alias; if a name stops
    existing (404), the app asks Google which models this key can use and keeps the best flash one. */
@@ -143,20 +146,22 @@ async function gemini(c,prompt,signal){
  const go=model=>fetch(GEM+'models/'+encodeURIComponent(model)+':generateContent',{method:'POST',signal,headers:{'content-type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',temperature:0.9}})});
  let model=c.model||c.gemAuto||'gemini-flash-latest';let r=await go(model);
  if(r.status===404||r.status===400&&/model/i.test(await r.clone().text())){const best=gemBest(await gemModels(key).catch(()=>[]));if(best&&best!==model){model=best;r=await go(model);if(r.ok){c.gemAuto=model;window.saveCfg&&window.saveCfg()}}}
- if(!r.ok){const t=await r.text();let m=t;try{m=JSON.parse(t).error.message}catch(e){}throw {code:r.status===429?'rate_limited':'upstream_error',status:r.status,message:m}}
+ if(!r.ok){const t=await r.text();let m=t;try{m=JSON.parse(t).error.message}catch(e){}
+  if((r.status===400||r.status===401||r.status===403)&&/API key not valid|API_KEY_INVALID|API key expired|PERMISSION_DENIED/i.test(t)){c.badKey=c.key;window.saveCfg&&window.saveCfg()}
+  throw {code:r.status===429?'rate_limited':'upstream_error',status:r.status,message:m}}
  const j=await r.json();return (j.candidates&&j.candidates[0]&&j.candidates[0].content&&(j.candidates[0].content.parts||[]).map(p=>p.text||'').join(''))||''}
 window.__gemBest=gemBest;
 async function callAI(prompt,opts){const c=window.AREPA_CFG;
  if(useLocal()){const signal=opts&&opts.signal;return BRAIN.ask(prompt+'\n\nResponde SOLO con el JSON pedido, sin texto antes ni después.',(opts&&opts.modelTier)==='quick'?350:1000,true,signal)}
- if(!c.key)throw {code:'not_granted'};const signal=opts&&opts.signal;const tier=(opts&&opts.modelTier)||'default';
- if(c.provider==='gemini')return gemini(c,prompt,signal);
+ if(!c.key||keyBad(c))throw {code:'not_granted'};const signal=opts&&opts.signal;const tier=(opts&&opts.modelTier)||'default';
+ if(c.provider==='gemini'){try{return await gemini(c,prompt,signal)}catch(e){if(keyBad(c)&&useLocal())return callAI(prompt,opts);throw e}}
  const model=c.model||(tier==='quick'?'claude-haiku-5-5':'claude-sonnet-5-5');
  const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',signal,headers:{'content-type':'application/json','x-api-key':c.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model,max_tokens:4000,messages:[{role:'user',content:prompt+'\n\nResponde SOLO con el JSON, sin texto adicional.'}]})});
  if(!r.ok)throw {code:r.status===429?'rate_limited':'upstream_error',message:await r.text()};const j=await r.json();return (j.content||[]).map(b=>b.text||'').join('')}
 const sample=async(input,opts)=>({text:await callAI(typeof input==='string'?input:input.map(m=>m.content).join('\n'),opts),truncated:false});
 sample.json=async(input,opts)=>extractJSON(await callAI(typeof input==='string'?input:input.map(m=>m.content).join('\n'),opts));
-window.aiReady=()=>useLocal()||!!(window.AREPA_CFG.key&&window.AREPA_CFG.provider&&window.AREPA_CFG.provider!=='local');
-window.testAI=async()=>{const r=await sample.json('Devuelve SOLO JSON {"ok":true,"saludo":"una frase corta en inglés"}',{modelTier:'quick'});return r};
+window.aiReady=()=>useLocal()||!!(window.AREPA_CFG.key&&window.AREPA_CFG.provider&&window.AREPA_CFG.provider!=='local'&&!keyBad(window.AREPA_CFG));
+window.testAI=async()=>{const c=window.AREPA_CFG;if(c.provider==='gemini'&&c.key){delete c.badKey;return extractJSON(await gemini(c,'Devuelve SOLO JSON {"ok":true,"saludo":"una frase corta en inglés"}'))}const r=await sample.json('Devuelve SOLO JSON {"ok":true,"saludo":"una frase corta en inglés"}',{modelTier:'quick'});return r};
 
 const M={tts,dictation:dic,sample};
 window.claude={use:n=>Promise.resolve(n==='sample'?(window.aiReady()?sample:null):(M[n]||null))};
