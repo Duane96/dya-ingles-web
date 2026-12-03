@@ -161,11 +161,11 @@ window.DyaMapaMake = function (A) {
       { t: 'repaso', l: L, u: Math.max(0, (UNITS[L] || []).length - 1), n: 'Repaso inteligente' },
       { t: 'leccion', l: l1, u: Math.floor(rnd() * Math.max(1, n1)), n: 'Lección sorpresa' },
       (await bank(L, 1)).length ? { t: 'palabras', l: L, u: 0, n: 'Palabras nuevas' } : { t: 'vocab', l: l2, u: Math.floor(rnd() * Math.max(1, n2)), n: 'Palabras del día' },
-      { t: 'frases', l: L, u: 0, n: 'Frases reales', seed: h },
+      (await frasesOf(L)).length >= 10 ? { t: 'frases', l: L, u: 0, n: 'Frases reales', seed: h } : null,
       { t: 'gym', l: L, u: 0, n: 'Pronunciación' },
       { t: 'chisme', l: L, u: 0, n: 'Chisme de hoy' },
       { t: 'conversa', l: L, u: 0, r: Math.floor(rnd() * 12), n: 'Conversación' },
-    ].map((x, i) => Object.assign(x, { i, id: 'd-' + d + '-' + i }));
+    ].filter(Boolean).map((x, i) => Object.assign(x, { i, id: 'd-' + d + '-' + i }));
     const m = A.S.map || {}; const old = new Date(Date.now() - 8 * 864e5).toLocaleDateString('en-CA');
     Object.keys(m).forEach(k => { if (k.startsWith('d-') && k.slice(2, 12) < old) delete m[k]; });
     const got = DAY.reduce((a, st) => a + stars(st.id), 0);
@@ -206,9 +206,13 @@ window.DyaMapaMake = function (A) {
   /* Frases reales: sentences people really wrote (Tatoeba, CC BY 2.0 FR) of the person's level, different every day:
      say them, write what you hear, put them in order and translate them. Thousands per level, so it never repeats soon. */
   const FR = {};
+  async function frasesOf(L) {
+    if (!FR[L]) { try { const r = await fetch('content/frases-' + LV[L] + '.json'); FR[L] = r.ok ? ((await r.json()).items || []) : []; } catch (e) { FR[L] = []; } }
+    return FR[L];
+  }
   async function frases(L, seed) {
     show('s-run'); loadingView('Buscando frases…');
-    if (!FR[L]) { try { const r = await fetch('content/frases-' + LV[L] + '.json'); FR[L] = r.ok ? ((await r.json()).items || []) : []; } catch (e) { FR[L] = []; } }
+    await frasesOf(L);
     let h = seed >>> 0; const rnd = () => { h = (h * 1103515245 + 12345) >>> 0; return h / 4294967296; };
     const all = FR[L].filter(x => x && x.en && x.es); if (all.length < 10) { STOP = null; return home(); }
     const pick = []; while (pick.length < 12) { const x = all[Math.floor(rnd() * all.length)]; if (!pick.includes(x)) pick.push(x); }
