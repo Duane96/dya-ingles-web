@@ -822,6 +822,430 @@
    ]
   },
   {
+   "id": "C2-x-phrasal-verbs-y-modismos-de-la-calle",
+   "stage": 0,
+   "title": "Phrasal verbs y modismos de la calle",
+   "tip_es": "En nivel C2, dominar los phrasal verbs y modismos urbanos implica entender el registro informal auténtico y sus dobles sentidos. Muchos combinan partículas múltiples o metáforas callejeras que cambian drásticamente según el contexto. Por ejemplo: 'to bail on someone' significa abrirse o dejar plantado a alguien ('He bailed on us' → Nos abrió el parche). 'To suss out' es pillar o descifrar intenciones ('I sussed him out' → Le pillé la jugada). 'To cough up' traduce soltar la plata a regañadientes ('Cough up the cash' → Desembuche el billete). Úsalos con total fluidez.",
+   "vocab": [
+    {
+     "en": "to bail on",
+     "es": "abrirse de, dejar plantado a"
+    },
+    {
+     "en": "to suss out",
+     "es": "descifrar, pillar las intenciones de"
+    },
+    {
+     "en": "to cough up",
+     "es": "desembuchar, soltar la plata"
+    },
+    {
+     "en": "to sleep on",
+     "es": "subestimar, pasar por alto"
+    },
+    {
+     "en": "to zone out",
+     "es": "desconectarse, quedarse ido"
+    },
+    {
+     "en": "to flake out",
+     "es": "echarse para atrás a última hora"
+    },
+    {
+     "en": "to beef with",
+     "es": "tener bronca o pelea con"
+    },
+    {
+     "en": "to rabbit on",
+     "es": "hablar paja sin parar"
+    },
+    {
+     "en": "to touch and go",
+     "es": "estar en la cuerda floja, incierto"
+    },
+    {
+     "en": "to call someone out",
+     "es": "cantarle la tabla a alguien"
+    },
+    {
+     "en": "to knuckle down",
+     "es": "ponerse las pilas en serio"
+    },
+    {
+     "en": "to luck out",
+     "es": "tener un chimbo de suerte, coronar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "She totally bailed on our plan to visit Medellín.",
+     "options_es": [
+      "Ella se entusiasmó mucho con el plan de visitar Medellín.",
+      "Ella pagó todo el viaje para visitar Medellín.",
+      "Ella nos dejó completamente plantados con el plan de visitar Medellín.",
+      "Ella propuso una ruta alternativa para visitar Medellín."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué phrasal verb significa 'ponerse las pilas y trabajar duro'?",
+     "options": [
+      "to zone out",
+      "to rabbit on",
+      "to knuckle down",
+      "to beef with"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "Don't ___ on this new indie game; it's an absolute masterpiece.",
+     "es": "No subestimen este nuevo juego indie; es una obra maestra absoluta.",
+     "options": [
+      "cough",
+      "sleep",
+      "bail",
+      "flake"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "he finally coughed up the money he owed",
+     "es": "Por fin soltó la plata que debía."
+    },
+    {
+     "type": "speak",
+     "en": "I tried to talk to him, but he completely zoned out.",
+     "es": "Intenté hablar con él, pero se quedó totalmente ido."
+    },
+    {
+     "type": "speak",
+     "en": "We really lucked out with those cheap concert tickets.",
+     "es": "Tuvimos una suerte increíble con esas boletas baratas para el concierto."
+    },
+    {
+     "type": "dictation",
+     "en": "He called her out on her lies.",
+     "es": "Él la llamó la atención por sus mentiras."
+    },
+    {
+     "type": "translate",
+     "es": "Ella se echó para atrás a última hora otra vez.",
+     "accepted": [
+      "She flaked out again.",
+      "She flaked out at the last minute again.",
+      "She flaked again at the last minute.",
+      "She flaked out once again."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Mateo",
+       "en": "Are you still angry at Carlos for the podcast argument?"
+      }
+     ],
+     "you_es": "No tengo ninguna bronca con él, todo bien.",
+     "accepted": [
+      "I have no beef with him, it's all good.",
+      "I don't have any beef with him, it's all good.",
+      "I got no beef with him, all good.",
+      "I have no beef with him at all."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Stop rabbiting on and get straight to the point.",
+     "es": "Deja de hablar tanta paja y ve directo al grano."
+    },
+    {
+     "type": "speak",
+     "en": "The final match was touch and go until the extra time.",
+     "es": "La final estuvo en la cuerda floja hasta el tiempo extra."
+    },
+    {
+     "type": "dictation",
+     "en": "It took us hours to suss out the issue.",
+     "es": "Nos tomó horas descifrar el problema."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The startup's survival was touch and ___ before securing venture capital.",
+     "es": "La supervivencia de la empresa emergente estuvo en la cuerda floja antes de asegurar capital de riesgo.",
+     "options": [
+      "come",
+      "go",
+      "fall",
+      "run"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Tenemos que ponernos las pilas si queremos lanzar la app a tiempo.",
+     "accepted": [
+      "We need to knuckle down if we want to launch the app on time.",
+      "We have to knuckle down if we want to launch the app on time.",
+      "We must knuckle down if we want to launch the app on time.",
+      "We need to knuckle down to launch the app on time."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Sara",
+       "en": "Why are you looking at the backend code so intently?"
+      }
+     ],
+     "you_es": "Estoy intentando descifrar qué causó esta caída del servidor.",
+     "accepted": [
+      "I am trying to suss out what caused this server crash.",
+      "I'm trying to suss out what caused this server crash.",
+      "I'm trying to suss out what caused the server crash.",
+      "I am trying to suss out what broke the server."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "Urban idioms and colloquial phrasal verbs permeate modern everyday discourse, reflecting shifts in culture, humor, and social tensions. Navigating street-smart English requires more than memorizing literal definitions; one must decipher subtext and subtle social posturing. Consider the phrase 'to call someone out.' While a superficial reading might suggest summoning an individual outdoors, in contemporary vernacular it signifies holding someone publicly accountable for deceit, arrogance, or ethical breaches. Similarly, saying a business venture was 'touch and go' evokes the fragility of early-stage enterprise, where failure constantly looms until financial solvency is achieved. Street expressions like 'beef with' migrated straight from urban hip-hop rivalries into standard conversational banter among tech founders and creative professionals alike. When people say they need to 'knuckle down,' the gritty physical imagery reinforces an earnest commitment to relentless productivity. Neglecting these idiomatic layers leaves advanced learners trapped in an overly formal, stilted register. True fluency in street idioms allows speakers to seamlessly bridge boardrooms and social scenes without missing a beat or misreading collective vibes in dynamic global communities.",
+     "q": "According to the passage, what does using 'to call someone out' specifically signify in modern vernacular?",
+     "options": [
+      "Refusing to settle financial debts on time.",
+      "Publicly confronting someone over dishonesty or misbehavior.",
+      "Inviting someone to step outside for a casual chat.",
+      "Backing away from a prior social commitment."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "C2-x-eufemismos-y-lenguaje-diplomatico",
+   "stage": 0,
+   "title": "Eufemismos y lenguaje diplomático",
+   "tip_es": "Los eufemismos son palabras o expresiones que suavizan una realidad incómoda o polémica, mientras que el lenguaje diplomático busca mantener la cortesía y evitar confrontaciones directas. En inglés C2 se emplean con precisión tonal y estructural: se usan verbos modales, sustantivos abstractos y construcciones pasivas para despersonalizar la acción. Por ejemplo, \"to resign\" en vez de \"to quit\", \"departed\" en vez de \"dead\" o \"to address the issue\" en vez de \"to criticize\". Practicar su uso ayuda a sonar más profesional y sensible.",
+   "vocab": [
+    {
+     "en": "to resign",
+     "es": "renunciar"
+    },
+    {
+     "en": "to step down",
+     "es": "renunciar (formal)"
+    },
+    {
+     "en": "departed",
+     "es": "fallecido"
+    },
+    {
+     "en": "to pass away",
+     "es": "fallecer"
+    },
+    {
+     "en": "to address the issue",
+     "es": "abordar el tema"
+    },
+    {
+     "en": "to raise concerns",
+     "es": "manifestar inquietudes"
+    },
+    {
+     "en": "to express regret",
+     "es": "expresar pesar"
+    },
+    {
+     "en": "to seek clarification",
+     "es": "solicitar aclaración"
+    },
+    {
+     "en": "to be mindful of",
+     "es": "tener en cuenta"
+    },
+    {
+     "en": "to mitigate the impact",
+     "es": "mitigar el impacto"
+    },
+    {
+     "en": "to facilitate a dialogue",
+     "es": "facilitar un diálogo"
+    },
+    {
+     "en": "to acknowledge shortcomings",
+     "es": "reconocer deficiencias"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "listen",
+     "en": "We regret to inform you that the project will be postponed.",
+     "options_es": [
+      "Informamos que el proyecto está terminado",
+      "Lamentamos informarle que el proyecto será pospuesto",
+      "Lamentamos informarle que el proyecto será cancelado",
+      "Nos alegramos de decir que el proyecto continuará"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "Our team will step down from the negotiation table tomorrow.",
+     "options_es": [
+      "Nuestro equipo firmará el acuerdo mañana",
+      "Nuestro equipo se retirará de la mesa de negociaciones mañana",
+      "Nuestro equipo iniciará la negociación mañana",
+      "Nuestro equipo cancelará la reunión mañana"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es un eufemismo para \"despedir a un empleado\"?",
+     "options": [
+      "to let go",
+      "to terminate",
+      "to sack",
+      "to fire"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión diplomática usarías para criticar una política sin sonar agresivo?",
+     "options": [
+      "Your policy is the worst",
+      "Your policy is terrible",
+      "We have concerns about the policy",
+      "We love your policy"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "We would like to ___ the current situation.",
+     "es": "Nos gustaría ___ la situación actual.",
+     "options": [
+      "deny",
+      "accept",
+      "address",
+      "ignore"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ the meeting due to personal reasons.",
+     "es": "Él ___ la reunión por razones personales.",
+     "options": [
+      "postponed",
+      "resigned",
+      "attended",
+      "cancelled"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "We appreciate your feedback and will consider it",
+     "es": "Agradecemos sus comentarios y los consideraremos"
+    },
+    {
+     "type": "order",
+     "en": "Our aim is to foster mutual understanding",
+     "es": "Nuestro objetivo es fomentar el entendimiento mutuo"
+    },
+    {
+     "type": "speak",
+     "en": "Could you please clarify your position on the new regulation?",
+     "es": "¿Podría aclarar su posición sobre la nueva regulación?"
+    },
+    {
+     "type": "speak",
+     "en": "We acknowledge the shortcomings in our previous report.",
+     "es": "Reconocemos las deficiencias en nuestro informe anterior."
+    },
+    {
+     "type": "speak",
+     "en": "It is essential to mitigate any potential risks before proceeding.",
+     "es": "Es esencial mitigar cualquier riesgo potencial antes de continuar."
+    },
+    {
+     "type": "speak",
+     "en": "We seek to facilitate a constructive dialogue among stakeholders.",
+     "es": "Buscamos facilitar un diálogo constructivo entre las partes interesadas."
+    },
+    {
+     "type": "speak",
+     "en": "Please let us know if you need further clarification.",
+     "es": "Por favor, háganos saber si necesita más aclaraciones."
+    },
+    {
+     "type": "dictation",
+     "en": "We regret any inconvenience caused.",
+     "es": "Lamentamos cualquier inconveniente causado."
+    },
+    {
+     "type": "dictation",
+     "en": "Your concerns have been duly noted.",
+     "es": "Sus preocupaciones han sido debidamente anotadas."
+    },
+    {
+     "type": "translate",
+     "es": "Agradecemos su paciencia mientras resolvemos el asunto.",
+     "accepted": [
+      "We appreciate your patience while we resolve the matter",
+      "We thank you for your patience as we sort out the issue",
+      "We are grateful for your patience as we address the situation",
+      "We value your patience while we handle the case"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Cliente",
+       "en": "I’m not satisfied with the delivery timeline."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "We understand your concerns and will review the schedule."
+      }
+     ],
+     "you_es": "Entiendo su preocupación y revisaré el cronograma.",
+     "accepted": [
+      "Entiendo su preocupación y revisaré el cronograma",
+      "Comprendo su inquietud y verificaré la agenda",
+      "Entiendo su queja y ajustaré los plazos",
+      "Comprendo su molestia y revisaremos la fecha"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Colega",
+       "en": "The budget cuts were unexpected."
+      },
+      {
+       "who": "Profe Arepa",
+       "en": "We acknowledge the challenges and will explore alternatives."
+      }
+     ],
+     "you_es": "Reconocemos los desafíos y buscaremos alternativas.",
+     "accepted": [
+      "Reconocemos los desafíos y buscaremos alternativas",
+      "Entendemos los retos y consideraremos otras opciones",
+      "Aceptamos la situación y evaluaremos soluciones",
+      "Reconocemos la dificultad y proponemos alternativas"
+     ]
+    }
+   ]
+  },
+  {
    "id": "C2-3",
    "stage": 0,
    "title": "Vocabulario de prensa, leyes y ciencia",
@@ -1007,6 +1431,471 @@
       "President to visit Japan.",
       "President to visit Japan next week."
      ]
+    }
+   ]
+  },
+  {
+   "id": "C2-x-ingles-de-la-medicina-y-la-ciencia",
+   "stage": 1,
+   "title": "Inglés de la medicina y la ciencia",
+   "tip_es": "En esta unidad se profundiza en el uso de términos técnicos y estructuras complejas propias de la medicina y la ciencia. Se practican collocations como \"clinical trial\", \"side effects\" y estructuras pasivas avanzadas (e.g., \"The sample was analysed using...\"), además de expresiones de certeza y probabilidad (e.g., \"is likely to\", \"appears to have\"). Se incluyen también modismos científicos y verbos frasales específicos del ámbito (e.g., \"to rule out\", \"to screen for\"). Practica la precisión léxica y la fluidez al describir estudios, diagnósticos y tratamientos.",
+   "vocab": [
+    {
+     "en": "to administer",
+     "es": "administrar"
+    },
+    {
+     "en": "placebo-controlled",
+     "es": "controlado con placebo"
+    },
+    {
+     "en": "double-blind",
+     "es": "doble ciego"
+    },
+    {
+     "en": "to diagnose",
+     "es": "diagnosticar"
+    },
+    {
+     "en": "symptomatology",
+     "es": "sintomatología"
+    },
+    {
+     "en": "to prescribe",
+     "es": "prescribir"
+    },
+    {
+     "en": "adverse reaction",
+     "es": "reacción adversa"
+    },
+    {
+     "en": "clinical efficacy",
+     "es": "eficacia clínica"
+    },
+    {
+     "en": "to monitor",
+     "es": "monitorear"
+    },
+    {
+     "en": "biomarker",
+     "es": "biomarcador"
+    },
+    {
+     "en": "to mitigate",
+     "es": "mitigar"
+    },
+    {
+     "en": "pathogenesis",
+     "es": "patogénesis"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Recent advances in gene editing, particularly CRISPR-Cas9, have revolutionised therapeutic strategies for hereditary diseases. Researchers aim to correct mutations at the embryonic stage, potentially eradicating conditions like cystic fibrosis. However, ethical concerns arise regarding off‑target effects and long‑term implications for the genome. The scientific community stresses rigorous clinical trials and transparent peer review to ensure safety and efficacy before widespread application.",
+     "q": "What is the main ethical concern mentioned?",
+     "options": [
+      "Lack of funding",
+      "Patient consent",
+      "Cost of treatment",
+      "Off‑target effects"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "The patient exhibited mild adverse reactions after the dosage was increased.",
+     "options_es": [
+      "El paciente mostró reacciones adversas leves tras aumentar la dosis",
+      "El paciente mostró reacciones adversas leves después de la dosis aumentada",
+      "El paciente tuvo reacciones graves después de la dosis",
+      "El paciente no mostró reacciones"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Please explain the difference between a placebo-controlled and a double‑blind study.",
+     "es": "Por favor explica la diferencia entre un estudio controlado con placebo y un estudio doble ciego."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Doctor",
+       "en": "We need to rule out any underlying infection before proceeding."
+      },
+      {
+       "who": "Nurse",
+       "en": "I'll order the necessary blood tests."
+      }
+     ],
+     "you_es": "¿Qué pruebas debo solicitar?",
+     "accepted": [
+      "¿Qué pruebas debo solicitar?",
+      "¿Qué exámenes debo pedir?",
+      "¿Qué análisis debo ordenar?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Researcher",
+       "en": "Our latest trial showed significant clinical efficacy with minimal side effects."
+      },
+      {
+       "who": "Colleague",
+       "en": "That's promising, but we must monitor long‑term outcomes."
+      }
+     ],
+     "you_es": "¿Cuál es el próximo paso?",
+     "accepted": [
+      "¿Cuál es el próximo paso?",
+      "¿Qué sigue ahora?",
+      "¿Qué debemos hacer después?"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "El biomarcador indica una progresión rápida de la enfermedad.",
+     "accepted": [
+      "The biomarker indicates a rapid progression of the disease.",
+      "The biomarker shows a rapid disease progression.",
+      "The biomarker points to a fast progression of the illness."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The doctor ___ the medication twice daily.",
+     "es": "El doctor ___ la medicación dos veces al día.",
+     "options": [
+      "administers",
+      "prescribes",
+      "monitors",
+      "adjusts"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "monitoring patient vital signs regularly",
+     "es": "monitorear regularmente los signos vitales del paciente"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la traducción correcta de \"adverse reaction\"?",
+     "options": [
+      "efecto secundario",
+      "respuesta inmune",
+      "reacción adversa",
+      "reacción positiva"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa \"to mitigate\" en contexto médico?",
+     "options": [
+      "aumentar",
+      "prescribir",
+      "reducir",
+      "diagnosticar"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Describe how a double‑blind study eliminates bias.",
+     "es": "Describe cómo un estudio doble ciego elimina el sesgo."
+    },
+    {
+     "type": "dictation",
+     "en": "The sample was analysed using mass spectrometry.",
+     "es": "La muestra fue analizada usando espectrometría de masas."
+    },
+    {
+     "type": "translate",
+     "es": "Necesitamos descartar cualquier infección subyacente antes de continuar.",
+     "accepted": [
+      "We need to rule out any underlying infection before proceeding.",
+      "We must rule out any underlying infection before moving forward."
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "Researchers aim to ___ the mutation at the embryonic stage.",
+     "es": "Los investigadores buscan ___ la mutación en la etapa embrionaria.",
+     "options": [
+      "monitor",
+      "eliminate",
+      "diagnose",
+      "correct"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "The trial was double‑blind and placebo‑controlled to ensure unbiased results.",
+     "options_es": [
+      "El estudio fue doble ciego y con placebo para asegurar resultados sin sesgo",
+      "El ensayo fue doble ciego y controlado con placebo para asegurar resultados imparciales",
+      "El experimento fue simple y sin control",
+      "El ensayo fue abierto y sin control"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Patient",
+       "en": "I'm experiencing occasional headaches after the new medication."
+      },
+      {
+       "who": "Doctor",
+       "en": "Let's adjust the dosage and monitor your symptoms."
+      }
+     ],
+     "you_es": "¿Qué harás con la dosis?",
+     "accepted": [
+      "Ajustaré la dosis",
+      "Reduciré la dosis",
+      "Cambiaré la dosis",
+      "Modificaré la dosis"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Summarise the ethical considerations of gene editing in embryos.",
+     "es": "Resume las consideraciones éticas de la edición genética en embriones."
+    },
+    {
+     "type": "read",
+     "text": "The pathogenesis of Alzheimer's disease involves the accumulation of amyloid‑beta plaques and tau protein tangles, leading to neuronal death and cognitive decline. Current therapies target symptom management, but emerging research focuses on halting plaque formation through immunotherapy.",
+     "q": "What is the primary focus of emerging research?",
+     "options": [
+      "Improving memory",
+      "Halting plaque formation",
+      "Symptom management",
+      "Increasing tau production"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "C2-x-ironia-sarcasmo-y-lo-que-no-se-dice",
+   "stage": 1,
+   "title": "Ironía, sarcasmo y lo que no se dice",
+   "tip_es": "En inglés, la ironía y el sarcasmo se expresan con un tono que contradice el sentido literal de la frase. La clave está en la entonación y en el contexto; a menudo se usan adverbios como \"obviously\" o \"clearly\" de forma irónica. También aparecen expresiones como \"yeah, right\" o \"as if\" para mostrar escepticismo. Practica detectando la diferencia entre una afirmación sincera y una irónica, y usa recursos como la exageración sutil o la inversión de expectativas para crear sarcasmo sin ofender.",
+   "vocab": [
+    {
+     "en": "to be dripping with sarcasm",
+     "es": "estar cargado de sarcasmo"
+    },
+    {
+     "en": "to understate",
+     "es": "subestimar"
+    },
+    {
+     "en": "to overstate",
+     "es": "exagerar"
+    },
+    {
+     "en": "to flip the script",
+     "es": "dar la vuelta a la situación"
+    },
+    {
+     "en": "to read between the lines",
+     "es": "leer entre líneas"
+    },
+    {
+     "en": "to drop a hint",
+     "es": "dar una pista"
+    },
+    {
+     "en": "to veil meaning",
+     "es": "ocultar el significado"
+    },
+    {
+     "en": "dry humor",
+     "es": "humor seco"
+    },
+    {
+     "en": "deadpan delivery",
+     "es": "entrega sin expresión"
+    },
+    {
+     "en": "to make a wry comment",
+     "es": "hacer un comentario irónico"
+    },
+    {
+     "en": "to poke fun at",
+     "es": "burlarse de"
+    },
+    {
+     "en": "to imply without saying",
+     "es": "insinuar sin decir"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "When the tech startup announced its \"groundbreaking\" app that simply displays the weather, the investors rolled their eyes. \"Finally,\" they said, \"a product that tells us it's raining when it actually is.\" The CEO smiled, dripping with sarcasm, and added, \"We’re really revolutionizing the obvious.\"",
+     "q": "What does the CEO’s tone suggest?",
+     "options": [
+      "Confusion",
+      "Indifference",
+      "Genuine excitement",
+      "Sarcastic mockery"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "Oh great, another meeting that could have been an email.",
+     "options_es": [
+      "¡Qué suerte, otra reunión innecesaria.",
+      "¡Genial, otra reunión que podría haberse hecho por chat.",
+      "¡Qué bien, otra reunión que podría haber sido un correo.",
+      "¡Fantástico, otra reunión que no necesitaba"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de estas frases es una forma típica de sarcasmo en inglés?",
+     "options": [
+      "That was a brilliant idea",
+      "I really appreciate your help",
+      "Sure, because that makes sense",
+      "I love waiting in line"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "She said she was ___ thrilled about the traffic jam.",
+     "es": "Ella dijo que estaba ___ emocionada por el atasco.",
+     "options": [
+      "absolutely",
+      "totally",
+      "somewhat",
+      "barely"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "sarcasm often relies on tone and context",
+     "es": "El sarcasmo a menudo depende del tono y el contexto"
+    },
+    {
+     "type": "speak",
+     "en": "I couldn't be more excited about this deadline.",
+     "es": "No podría estar más emocionado con esta fecha límite."
+    },
+    {
+     "type": "dictation",
+     "en": "That's just what we needed, another surprise audit.",
+     "es": "Eso es justo lo que necesitábamos, otra auditoría sorpresa."
+    },
+    {
+     "type": "translate",
+     "es": "¡Claro, como si fuera tan fácil!",
+     "accepted": [
+      "Sure, as if it were that easy!",
+      "Yeah, right, as if it’s that simple!",
+      "Obviously, like that’s easy!",
+      "Sure, like it’s that simple!"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Friend",
+       "en": "Did you hear the new album? It's totally original."
+      },
+      {
+       "who": "You",
+       "en": "___"
+      }
+     ],
+     "you_es": "¿Qué debería responder para ser sarcástico?",
+     "accepted": [
+      "Oh, absolutely, never heard anything like it before.",
+      "Yeah, totally groundbreaking, never seen that before.",
+      "Sure, it's the most original thing ever."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Barista",
+       "en": "Your coffee is ready, extra hot as usual."
+      },
+      {
+       "who": "You",
+       "en": "___"
+      }
+     ],
+     "you_es": "Respuesta sarcástica",
+     "accepted": [
+      "Great, just what I needed, a burn on my tongue.",
+      "Perfect, I love licking my lips on fire."
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Fantastic, another software update that fixes nothing.",
+     "options_es": [
+      "Fantástico, otra actualización que arregla todo.",
+      "Maravilloso, otra actualización que arregla nada",
+      "Genial, otra actualización que no arregla nada.",
+      "Estupendo, otra actualización que arregla nada."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es una señal de que alguien está usando ironía?",
+     "options": [
+      "Habla sin pausas",
+      "Sonríe mientras dice lo contrario",
+      "Habla muy bajo",
+      "Usa palabras largas"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "He claimed the project was a ___ success.",
+     "es": "Él afirmó que el proyecto fue un ___ éxito.",
+     "options": [
+      "partial",
+      "massive",
+      "moderate",
+      "dubious"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "the punchline lands when expectations are subverted",
+     "es": "El remate llega cuando se subvierten las expectativas"
+    },
+    {
+     "type": "speak",
+     "en": "I love how my phone dies right before an important call.",
+     "es": "Me encanta cómo mi móvil se apaga justo antes de una llamada importante."
+    },
+    {
+     "type": "dictation",
+     "en": "Well, that's just perfect timing, isn't it?",
+     "es": "Bueno, eso es justo el momento perfecto, ¿no?"
     }
    ]
   },
@@ -1226,6 +2115,469 @@
      "type": "dictation",
      "en": "The burden of proof is on you.",
      "es": "La carga de la prueba la tienes tú."
+    }
+   ]
+  },
+  {
+   "id": "C2-x-moderar-un-panel-o-una-discusion",
+   "stage": 1,
+   "title": "Moderar un panel o una discusión",
+   "tip_es": "En esta unidad aprenderás a moderar un panel o una discusión usando estructuras avanzadas de control, conectores de discurso y expresiones de cortesía. Practicarás cómo intervenir, redirigir el debate, resumir aportes y cerrar la sesión con claridad, manteniendo un tono profesional y neutral. Usa \"to steer the conversation\", \"to bring us back to the point\" y \"to wrap up\" para guiar el intercambio sin imponer tu opinión.",
+   "vocab": [
+    {
+     "en": "to steer the conversation",
+     "es": "dirigir la conversación"
+    },
+    {
+     "en": "to bring us back to the point",
+     "es": "volver al punto"
+    },
+    {
+     "en": "to wrap up",
+     "es": "concluir"
+    },
+    {
+     "en": "to keep on track",
+     "es": "mantener el rumbo"
+    },
+    {
+     "en": "to manage time effectively",
+     "es": "gestionar el tiempo eficazmente"
+    },
+    {
+     "en": "to give the floor to",
+     "es": "dar la palabra a"
+    },
+    {
+     "en": "to interject politely",
+     "es": "intervenir cortésmente"
+    },
+    {
+     "en": "to summarize key arguments",
+     "es": "resumir los argumentos clave"
+    },
+    {
+     "en": "to address a side issue",
+     "es": "tratar un tema secundario"
+    },
+    {
+     "en": "to transition smoothly",
+     "es": "hacer una transición fluida"
+    },
+    {
+     "en": "to acknowledge a contribution",
+     "es": "reconocer una aportación"
+    },
+    {
+     "en": "to close the session",
+     "es": "cerrar la sesión"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "speak",
+     "en": "Welcome everyone, let’s get started with today’s panel.",
+     "es": "Bienvenidos, vamos a comenzar con el panel de hoy."
+    },
+    {
+     "type": "speak",
+     "en": "I’d like to steer the conversation back to the impact of AI on gaming.",
+     "es": "Me gustaría dirigir la conversación de nuevo al impacto de la IA en los videojuegos."
+    },
+    {
+     "type": "speak",
+     "en": "Could you please wrap up your point in under a minute?",
+     "es": "¿Podrías concluir tu idea en menos de un minuto?"
+    },
+    {
+     "type": "speak",
+     "en": "Let’s keep on track and move to the next question.",
+     "es": "Mantengamos el rumbo y pasemos a la siguiente pregunta."
+    },
+    {
+     "type": "speak",
+     "en": "We’ll give the floor to Maria now.",
+     "es": "Ahora le damos la palabra a María."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Moderator",
+       "en": "Thank you, Alex. Could you elaborate on your last point?"
+      },
+      {
+       "who": "Alex",
+       "en": "Sure, I think the main challenge is..."
+      }
+     ],
+     "you_es": "Podrías pedirle a Alex que aclare su argumento.",
+     "accepted": [
+      "Could you clarify your argument?",
+      "Can you elaborate on that?",
+      "Would you mind expanding on your point?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Moderator",
+       "en": "We’re running out of time, so I’ll need to wrap up soon."
+      },
+      {
+       "who": "Panelist",
+       "en": "Understood, I’ll finish quickly."
+      }
+     ],
+     "you_es": "Indica al panelista que concluya rápido.",
+     "accepted": [
+      "Please finish quickly.",
+      "Wrap it up, please.",
+      "Give us a brief conclusion."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Moderator",
+       "en": "Let’s transition smoothly to the next topic: virtual concerts."
+      },
+      {
+       "who": "Panelist",
+       "en": "That sounds exciting!"
+      }
+     ],
+     "you_es": "Anuncia el nuevo tema.",
+     "accepted": [
+      "Now we’ll discuss virtual concerts.",
+      "Moving on to virtual concerts.",
+      "Next up: virtual concerts."
+     ]
+    },
+    {
+     "type": "order",
+     "en": "We need to manage time effectively and keep on track",
+     "es": "Necesitamos gestionar el tiempo eficazmente y mantener el rumbo"
+    },
+    {
+     "type": "order",
+     "en": "Please give the floor to the next speaker",
+     "es": "Por favor, da la palabra al siguiente ponente"
+    },
+    {
+     "type": "fill",
+     "en_blank": "I’d like to ___ the conversation back to the main issue",
+     "es": "Me gustaría volver la conversación al tema principal",
+     "options": [
+      "bring",
+      "steer",
+      "shift",
+      "turn"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Can you ___ a brief summary of the arguments?",
+     "es": "¿Puedes hacer un breve resumen de los argumentos?",
+     "options": [
+      "make",
+      "give",
+      "provide",
+      "offer"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la expresión más adecuada para cerrar una discusión?",
+     "options": [
+      "to wrap up",
+      "to steer the conversation",
+      "to bring us back to the point",
+      "to keep on track"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Si el panel se desvía, ¿qué debería decir el moderador?",
+     "options": [
+      "Let’s transition smoothly",
+      "Could you clarify?",
+      "I’d like to steer the conversation",
+      "Please wrap up"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "We’ll need to manage time effectively to cover all topics.",
+     "options_es": [
+      "Tenemos que controlar el tiempo para los temas",
+      "Necesitaremos gestionar el tiempo eficazmente para cubrir todos los temas",
+      "Se requiere tiempo para los temas",
+      "Debemos administrar el tiempo para cubrir los temas"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "Could you give the floor to the next participant?",
+     "options_es": [
+      "¿Podrías dar la palabra al siguiente participante?",
+      "¿Te gustaría intervenir?",
+      "¿Puedes pasar la palabra?",
+      "¿Quieres que hable el siguiente?"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "Please keep on track and avoid side discussions.",
+     "es": "Por favor, mantengan el rumbo y eviten discusiones secundarias."
+    },
+    {
+     "type": "dictation",
+     "en": "Let’s wrap up with a quick recap of the key points.",
+     "es": "Concluyamos con un breve repaso de los puntos clave."
+    }
+   ]
+  },
+  {
+   "id": "C2-x-variedades-del-ingles-india-australia-ca",
+   "stage": 1,
+   "title": "Variedades del inglés: India, Australia, Caribe",
+   "tip_es": "En esta unidad se estudian las principales variedades del inglés que se hablan en India, Australia y el Caribe. Cada región tiene particularidades fonéticas, léxicas y culturales que influyen en la forma de expresarse. Observa cómo se usan los modismos locales, la entonación y ciertos giros idiomáticos que no aparecen en el inglés estándar. Practica reconociendo y reproduciendo estos rasgos para comunicarte con naturalidad y comprender mejor a hablantes de distintas procedencias.",
+   "vocab": [
+    {
+     "en": "to queue",
+     "es": "hacer fila"
+    },
+    {
+     "en": "bloke",
+     "es": "tipo, hombre (AU)"
+    },
+    {
+     "en": "brolly",
+     "es": "paraguas (AU)"
+    },
+    {
+     "en": "cheers",
+     "es": "gracias, salud (AU)"
+    },
+    {
+     "en": "gupshup",
+     "es": "charla informal (IND)"
+    },
+    {
+     "en": "jugaad",
+     "es": "solución improvisada (IND)"
+    },
+    {
+     "en": "pukka",
+     "es": "auténtico, de calidad (IND)"
+    },
+    {
+     "en": "liming",
+     "es": "relajarse, pasar el rato (CAR)"
+    },
+    {
+     "en": "irie",
+     "es": "tranquilo, genial (CAR)"
+    },
+    {
+     "en": "pickney",
+     "es": "niño (CAR)"
+    },
+    {
+     "en": "tuk tuk",
+     "es": "vehículo de tres ruedas (IND)"
+    },
+    {
+     "en": "bogan",
+     "es": "persona de clase trabajadora con gustos vulgares (AU)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "In India, English often incorporates words from Hindi and regional languages, creating a vibrant hybrid known as Hinglish. Australians, on the other hand, love their slang, turning everyday terms like \"barbecue\" into \"barbie\" and \"afternoon\" into \"arvo.\" Caribbean English blends African rhythms with British roots, giving rise to expressions such as \"irie\" for feeling good and \"liming\" for hanging out. Understanding these nuances helps you sound more authentic when traveling or conversing with native speakers from these regions.",
+     "q": "Which word means \"to hang out\" in Caribbean English?",
+     "options": [
+      "bogan",
+      "brolly",
+      "liming",
+      "jugaad"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Hey, have you tried the new Indian restaurant downtown?"
+      },
+      {
+       "who": "Student",
+       "en": "Not yet, but I heard they serve amazing biryani."
+      }
+     ],
+     "you_es": "¿Qué plato típico indio me recomiendas?",
+     "accepted": [
+      "What Indian dish do you recommend?",
+      "Which Indian dish would you suggest?",
+      "What’s a must‑try Indian dish?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "We’re heading to the beach this arvo, you coming?"
+      },
+      {
+       "who": "Student",
+       "en": "Sure, I’ll bring some snacks."
+      }
+     ],
+     "you_es": "¿Qué significa \"arvo\"?",
+     "accepted": [
+      "It means afternoon.",
+      "It’s short for afternoon.",
+      "It refers to the late afternoon."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "The concert was absolutely irie, wasn’t it?"
+      },
+      {
+       "who": "Student",
+       "en": "Yeah, the vibe was perfect."
+      }
+     ],
+     "you_es": "Explica \"irie\" en una frase corta.",
+     "accepted": [
+      "It means feeling good or great.",
+      "It describes a relaxed, positive mood."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Did you see that bloke over there with the massive surfboard?"
+      },
+      {
+       "who": "Student",
+       "en": "Yeah, he looked ready for a big wave."
+      }
+     ],
+     "you_es": "¿Qué significa \"bloke\"?",
+     "accepted": [
+      "It means a man or guy.",
+      "It’s a colloquial term for a male person."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I love queuing for coffee, it’s part of the Australian morning ritual.",
+     "es": "Me encanta hacer fila para el café, es parte del ritual matutino australiano."
+    },
+    {
+     "type": "speak",
+     "en": "The Caribbean vibe is always irie, especially during sunset.",
+     "es": "El ambiente caribeño siempre es irie, especialmente al atardecer."
+    },
+    {
+     "type": "speak",
+     "en": "In India, we often say \"let’s have some gupshup\" after work.",
+     "es": "En la India, solemos decir \"vamos a charlar\" después del trabajo."
+    },
+    {
+     "type": "speak",
+     "en": "My friend from Sydney called me a bogan for loving fast food.",
+     "es": "Mi amigo de Sídney me llamó bogan por amar la comida rápida."
+    },
+    {
+     "type": "speak",
+     "en": "She bought a brolly because the forecast predicted rain.",
+     "es": "Ella compró un paraguas porque el pronóstico anunciaba lluvia."
+    },
+    {
+     "type": "dictation",
+     "en": "The Aussie slang for afternoon is \"arvo\".",
+     "es": "El slang australiano para la tarde es \"arvo\"."
+    },
+    {
+     "type": "dictation",
+     "en": "Caribbean speakers often say \"liming\" when they want to relax.",
+     "es": "Los hablantes caribeños suelen decir \"liming\" cuando quieren relajarse."
+    },
+    {
+     "type": "dictation",
+     "en": "In India, \"jugaad\" refers to an inventive hack.",
+     "es": "En la India, \"jugaad\" se refiere a un truco ingenioso."
+    },
+    {
+     "type": "fill",
+     "en_blank": "He gave me a ___ when I asked for directions.",
+     "es": "Me dio un paraguas cuando pregunté por direcciones.",
+     "options": [
+      "brolly",
+      "bloke",
+      "bogan",
+      "jugaad"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "We spent the evening ___ on the beach.",
+     "es": "Pasamos la noche ___ en la playa.",
+     "options": [
+      "liming",
+      "pukka",
+      "gupshup",
+      "arvo"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de estas palabras es típica del inglés indio?",
+     "options": [
+      "bogan",
+      "bloke",
+      "arvo",
+      "pukka"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión australiana significa “tarde”?",
+     "options": [
+      "bloke",
+      "brolly",
+      "arvo",
+      "jugaad"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "the weather is perfect today",
+     "es": "El clima está perfecto hoy"
     }
    ]
   },
@@ -1450,6 +2802,471 @@
    ]
   },
   {
+   "id": "C2-x-ingles-de-la-politica-y-la-diplomacia",
+   "stage": 1,
+   "title": "Inglés de la política y la diplomacia",
+   "tip_es": "En este nivel se profundiza en estructuras complejas propias de la diplomacia, como las cláusulas condicionales mixtas, los modales de obligación en contextos internacionales y los giros de voz pasiva para enfatizar la acción sobre el sujeto. Se usan conectores de matiz (e.g. \"provided that\", \"insofar as\") y vocabulario específico de política. Practica reconocer cuándo usar \"shall\" en documentos formales versus \"must\" en declaraciones públicas, y cómo alternar entre estilo directo y diplomático sin perder claridad.",
+   "vocab": [
+    {
+     "en": "bilateral",
+     "es": "bilateral"
+    },
+    {
+     "en": "multilateral",
+     "es": "multilateral"
+    },
+    {
+     "en": "sanction",
+     "es": "sanción"
+    },
+    {
+     "en": "embargo",
+     "es": "embargo"
+    },
+    {
+     "en": "diplomatic immunity",
+     "es": "inmunidad diplomática"
+    },
+    {
+     "en": "protocol",
+     "es": "protocolo"
+    },
+    {
+     "en": "summit",
+     "es": "cumbre"
+    },
+    {
+     "en": "caucus",
+     "es": "caucus"
+    },
+    {
+     "en": "ratify",
+     "es": "ratificar"
+    },
+    {
+     "en": "veto",
+     "es": "veto"
+    },
+    {
+     "en": "soft power",
+     "es": "poder blando"
+    },
+    {
+     "en": "hard power",
+     "es": "poder duro"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "During the recent summit in Bogotá, leaders from both sides emphasized the need for a bilateral agreement that would foster trade while respecting each country's sovereign rights. The proposal, however, faced criticism from multilateral organizations concerned about potential embargoes and the broader impact on regional stability. In response, diplomats highlighted the importance of diplomatic immunity and adherence to established protocol, assuring that any ratified treaty would include safeguards against unilateral vetoes and promote soft power initiatives over hard power confrontations.",
+     "q": "What main concern did multilateral organizations express?",
+     "options": [
+      "The risk of increased tariffs",
+      "The absence of a summit venue",
+      "The lack of diplomatic immunity",
+      "Potential embargoes and regional instability"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Good morning, how can I assist you with the upcoming diplomatic meeting?"
+      },
+      {
+       "who": "Student",
+       "en": "I need advice on how to phrase a proposal without sounding aggressive."
+      }
+     ],
+     "you_es": "Quisiera saber cómo formular una propuesta que sea firme pero diplomática.",
+     "accepted": [
+      "I would like to know how to phrase a proposal that is firm yet diplomatic.",
+      "Could you help me craft a proposal that sounds firm but diplomatic?",
+      "I need guidance on making a firm yet diplomatic proposal."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Remember, using the passive voice can shift focus from the actor to the action."
+      },
+      {
+       "who": "Student",
+       "en": "Can you give me an example?"
+      }
+     ],
+     "you_es": "Sí, por favor, dame un ejemplo con \"the treaty was ratified\".",
+     "accepted": [
+      "Sure, for example: \"The treaty was ratified by the parliament last week.\"",
+      "Of course, e.g., \"The treaty was ratified after extensive negotiations.\"",
+      "Certainly, like: \"The treaty was ratified following the summit.\""
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "We must ensure that the embargo is lifted promptly.",
+     "es": "Debemos asegurarnos de que el embargo se levante pronto."
+    },
+    {
+     "type": "speak",
+     "en": "The protocol requires unanimous consent before any veto can be exercised.",
+     "es": "El protocolo requiere consenso unánime antes de que se pueda ejercer cualquier veto."
+    },
+    {
+     "type": "speak",
+     "en": "Soft power can be more effective than hard power in building alliances.",
+     "es": "El poder blando puede ser más efectivo que el poder duro para construir alianzas."
+    },
+    {
+     "type": "speak",
+     "en": "Our bilateral trade agreement hinges on mutual respect of sovereign rights.",
+     "es": "Nuestro acuerdo comercial bilateral depende del respeto mutuo a los derechos soberanos."
+    },
+    {
+     "type": "speak",
+     "en": "The summit will address both economic and security concerns.",
+     "es": "La cumbre abordará tanto preocupaciones económicas como de seguridad."
+    },
+    {
+     "type": "dictation",
+     "en": "The ratified treaty includes clauses on environmental protection.",
+     "es": "El tratado ratificado incluye cláusulas sobre protección ambiental."
+    },
+    {
+     "type": "dictation",
+     "en": "Diplomatic immunity safeguards officials from legal prosecution abroad.",
+     "es": "La inmunidad diplomática protege a los funcionarios de procesos legales en el extranjero."
+    },
+    {
+     "type": "dictation",
+     "en": "A veto can stall legislation unless overridden by a supermajority.",
+     "es": "Un veto puede bloquear la legislación a menos que sea anulado por una supermayoría."
+    },
+    {
+     "type": "listen",
+     "en": "The multilateral organization expressed concerns about potential embargoes.",
+     "options_es": [
+      "La organización multilateral expresó preocupaciones sobre posibles sanciones",
+      "La organización multilateral pidió un mayor poder duro",
+      "La organización multilateral expresó dudas sobre la inmunidad diplomática",
+      "La organización multilateral elogió los acuerdos bilaterales"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "Soft power relies on cultural influence rather than military force.",
+     "options_es": [
+      "El poder blando se basa en sanciones económicas",
+      "El poder blando es sinónimo de poder duro",
+      "El poder blando depende de la influencia cultural más que de la fuerza militar",
+      "El poder blando se refiere a la diplomacia secreta"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la traducción correcta de \"veto\" en contexto diplomático?",
+     "options": [
+      "Aprobación",
+      "Negociación",
+      "Consentimiento",
+      "Rechazo definitivo"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa \"ratify\"?",
+     "options": [
+      "Negociar",
+      "Rechazar",
+      "Aprobar formalmente",
+      "Posponer"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The summit ___ (to take place) next month in Medellín.",
+     "es": "La cumbre ___ (tener lugar) el próximo mes en Medellín.",
+     "options": [
+      "is taking place",
+      "takes place",
+      "took place",
+      "will take place"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "Diplomats ___ (to emphasize) the need for cooperation.",
+     "es": "Los diplomáticos ___ (enfatizar) la necesidad de cooperación.",
+     "options": [
+      "emphasize",
+      "emphasised",
+      "emphasizes",
+      "emphasising"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "we must respect sovereign rights",
+     "es": "debemos respetar los derechos soberanos"
+    }
+   ]
+  },
+  {
+   "id": "C2-x-contar-chistes-y-entender-memes",
+   "stage": 1,
+   "title": "Contar chistes y entender memes",
+   "tip_es": "En esta unidad aprenderás a usar expresiones idiomáticas, juegos de palabras y referencias culturales propias de memes y chistes en inglés. Se trata de reconocer dobles sentidos, ironías visuales y el humor basado en la cultura pop, además de producirlos con naturalidad. Practicarás la entonación, el ritmo y la pausa que acompañan a los chistes, y cómo adaptar el humor a distintos contextos sin perder la claridad. Ej.: \"That joke was dead‑pan\" → \"Ese chiste fue sin expresión\"; \"He’s pulling my leg\" → \"Me está tomando el pelo\"; \"That meme is low‑key relatable\" → \"Ese meme es sutilmente identificable\".",
+   "vocab": [
+    {
+     "en": "dead‑pan",
+     "es": "sin expresión"
+    },
+    {
+     "en": "punchline",
+     "es": "remate"
+    },
+    {
+     "en": "to memeify",
+     "es": "convertir en meme"
+    },
+    {
+     "en": "to roast",
+     "es": "tirar un insulto humorístico"
+    },
+    {
+     "en": "to troll",
+     "es": "molestar en línea con humor"
+    },
+    {
+     "en": "self‑deprecating",
+     "es": "autocrítico"
+    },
+    {
+     "en": "to riff on",
+     "es": "improvisar sobre"
+    },
+    {
+     "en": "to drop a meme",
+     "es": "soltar un meme"
+    },
+    {
+     "en": "to go viral",
+     "es": "volverse viral"
+    },
+    {
+     "en": "to cringe",
+     "es": "dar vergüenza ajena"
+    },
+    {
+     "en": "to banter",
+     "es": "charlar de forma jocosa"
+    },
+    {
+     "en": "to flex (humorously)",
+     "es": "presumir en broma"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Ever noticed how memes turn everyday frustrations into instant comedy? A simple screenshot of a cat refusing to work can become a global joke, especially when you add a clever caption. In Colombia, we love to meme‑ify traffic jams, turning \"¡Otra vez atascado!\" into a punchline about our patience. Understanding the cultural reference behind the image is key to getting the joke. So, next time you scroll, ask yourself: what’s the underlying irony?",
+     "q": "What does the author suggest is essential to understand a meme?",
+     "options": [
+      "The cultural reference",
+      "The font used",
+      "The image quality",
+      "The creator’s name"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "That meme really cracked me up!",
+     "options_es": [
+      "Me dejó sin palabras",
+      "Me hizo reír mucho",
+      "Me hizo llorar",
+      "Me confundió"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "Explain why that joke is funny in two sentences.",
+     "es": "Explica por qué ese chiste es gracioso en dos frases."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Did you see the latest meme about the football match?"
+      },
+      {
+       "who": "Student",
+       "en": "No, what’s it about?"
+      }
+     ],
+     "you_es": "¿De qué trata?",
+     "accepted": [
+      "¿De qué trata?",
+      "¿De qué va?",
+      "¿Qué muestra?"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Why did the gamer quit the game? Because he ran out of lives!"
+      },
+      {
+       "who": "Student",
+       "en": "Haha, that’s classic."
+      }
+     ],
+     "you_es": "¿Cuál es el juego de palabras?",
+     "accepted": [
+      "El juego de palabras es entre \"lives\" (vidas) y \"lives\" (vive)",
+      "El doble sentido de \"lives\"",
+      "El chiste está en la palabra lives"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Ese meme es tan sutil que solo los fans lo entienden.",
+     "accepted": [
+      "That meme is so subtle that only fans get it",
+      "That meme is so subtle that only fans understand it",
+      "That meme is so subtle only fans get it",
+      "That meme is so subtle, only fans get it"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ the joke and everyone laughed",
+     "es": "Él ___ el chiste y todos se rieron",
+     "options": [
+      "ignored",
+      "misunderstood",
+      "delivered",
+      "repeated"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "viral go meme become",
+     "es": "El meme se vuelve viral",
+     "ordered_en": "The meme goes viral"
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa \"to roast\" en contexto de humor?",
+     "options": [
+      "Insultar de forma divertida",
+      "Grabar un video",
+      "Tostar pan",
+      "Cocinar a la parrilla"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dictation",
+     "en": "That was a low‑key savage comeback!",
+     "es": "¡Ese fue un regreso sutilmente salvaje!"
+    },
+    {
+     "type": "speak",
+     "en": "Tell a short joke about Colombian coffee",
+     "es": "Cuenta un chiste corto sobre el café colombiano"
+    },
+    {
+     "type": "listen",
+     "en": "I’m not lazy, I’m on energy‑saving mode.",
+     "options_es": [
+      "No soy perezoso, estoy ahorrando energía",
+      "No soy perezoso, estoy en modo ahorro de energía",
+      "Estoy cansado, estoy en modo ahorro",
+      "No estoy perezoso, estoy ahorrando"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "¿Qué opinas del meme de la serie que todos comparten?",
+     "accepted": [
+      "What do you think about the series meme everyone shares?",
+      "What’s your take on the series meme everyone shares?",
+      "What’s your opinion on the series meme everyone shares?",
+      "What do you think of the series meme everyone shares?"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "She ___ the meme and it went viral overnight",
+     "es": "Ella ___ el meme y se volvió viral de la noche a la mañana",
+     "options": [
+      "posted",
+      "shared",
+      "ignored",
+      "deleted"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Can you give me a punchline for a tech joke?"
+      },
+      {
+       "who": "Student",
+       "en": "Sure, here it goes..."
+      }
+     ],
+     "you_es": "¿Cuál sería el remate?",
+     "accepted": [
+      "Why did the computer go to therapy? It had too many bytes!"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué indica “to go viral” en internet?",
+     "options": [
+      "Desaparecer",
+      "Ser eliminado",
+      "Caer enfermo",
+      "Volverse popular rápidamente"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Explain the difference between \"dead‑pan\" and \"dry humor\" in one sentence.",
+     "es": "Explica la diferencia entre \"dead‑pan\" y \"dry humor\" en una frase"
+    },
+    {
+     "type": "dictation",
+     "en": "That joke was a total cringe fest.",
+     "es": "Ese chiste fue una verdadera vergüenza ajena."
+    }
+   ]
+  },
+  {
    "id": "C2-6",
    "stage": 1,
    "title": "Juegos de palabras y referencias culturales",
@@ -1666,6 +3483,454 @@
    ]
   },
   {
+   "id": "C2-x-poesia-canciones-y-letras-con-doble-sent",
+   "stage": 1,
+   "title": "Poesía, canciones y letras con doble sentido",
+   "tip_es": "En esta unidad trabajaremos el doble sentido, los juegos de palabras y la ambigüedad léxica que aparecen en poesía, canciones y letras. Se trata de identificar cuándo una palabra o frase tiene más de una interpretación y cómo el contexto, la entonación y la puntuación influyen en el significado. Practica reconocer metáforas, dobles lecturas y sarcasmo implícito, y aprende a usar expresiones con doble sentido de forma natural. I love → yo adoro; He’ll hit the road → Él se irá; She’s a real catch → Ella es una verdadera captura (también “pareja”).",
+   "vocab": [
+    {
+     "en": "double entendre",
+     "es": "doble sentido"
+    },
+    {
+     "en": "innuendo",
+     "es": "insinuación"
+    },
+    {
+     "en": "pun",
+     "es": "juego de palabras"
+    },
+    {
+     "en": "metaphor",
+     "es": "metáfora"
+    },
+    {
+     "en": "allusion",
+     "es": "alusión"
+    },
+    {
+     "en": "sarcasm",
+     "es": "sarcasmo"
+    },
+    {
+     "en": "irony",
+     "es": "ironía"
+    },
+    {
+     "en": "wordplay",
+     "es": "juego de palabras"
+    },
+    {
+     "en": "lyric",
+     "es": "letra"
+    },
+    {
+     "en": "verse",
+     "es": "verso"
+    },
+    {
+     "en": "rhyme scheme",
+     "es": "esquema de rima"
+    },
+    {
+     "en": "ambiguous",
+     "es": "ambiguo"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The lyrics of the new hit song play with a double entendre, turning a simple love story into a commentary on fame and consumerism, while the chorus rhymes with a subtle nod to classic poetry. The verses weave metaphors about digital screens and the fleeting nature of viral trends, making listeners question what’s truly being sung.",
+     "q": "What literary device is primarily used in the chorus?",
+     "options": [
+      "Hyperbole",
+      "Onomatopoeia",
+      "Alliteration",
+      "Double entendre"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "She’s a real catch.",
+     "options_es": [
+      "Es una captura real",
+      "Es una gran oportunidad romántica",
+      "Es una pieza de ropa",
+      "Es una pescadora experta"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa \"to drop a beat\" en una canción?",
+     "options": [
+      "Terminar la canción",
+      "Interrumpir la canción",
+      "Dejar caer una pista de baile",
+      "Comenzar el ritmo principal"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "His lyrics are ___, leaving listeners to read between the ___",
+     "es": "Sus letras son ___, dejando a los oyentes leer entre las ___",
+     "options": [
+      "simple, words",
+      "clear, verses",
+      "literal, chords",
+      "ambiguous, lines"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "the crowd roared with cheers",
+     "es": "la multitud rugió con vítores",
+     "answer": [
+      "the",
+      "crowd",
+      "roared",
+      "with",
+      "cheers"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Can you repeat that line with the double meaning?",
+     "es": "¿Puedes repetir esa línea con el doble sentido?"
+    },
+    {
+     "type": "dictation",
+     "en": "She sang about a broken heart in a broken city.",
+     "es": "Ella cantó sobre un corazón roto en una ciudad rota."
+    },
+    {
+     "type": "translate",
+     "es": "Ese verso tiene una connotación irónica que solo los fans entienden.",
+     "accepted": [
+      "That verse has an ironic connotation that only fans understand.",
+      "That line carries an ironic nuance that only fans get.",
+      "That lyric holds an ironic meaning that only fans grasp."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Did you notice the pun in the chorus?"
+      },
+      {
+       "who": "Student",
+       "en": "No, what is it?"
+      }
+     ],
+     "you_es": "¿Cuál es el juego de palabras?",
+     "accepted": [
+      "It’s a double meaning about ‘beat’ and ‘heart’",
+      "The word ‘beat’ refers both to rhythm and to being beaten",
+      "It plays with ‘beat’ as a musical term and as a verb"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "He’s a real player in the game of love.",
+     "options_es": [
+      "Él es un músico famoso",
+      "Él es un jugador de fútbol",
+      "Él es un verdadero jugador en el juego del amor",
+      "Él es un actor de teatro"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué recurso literario describe \"a city that never sleeps\"?",
+     "options": [
+      "Aliteración",
+      "Hipérbole",
+      "Personificación",
+      "Metáfora"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The poet uses ___ to hint at political critique without stating it outright",
+     "es": "El poeta usa ___ para insinuar una crítica política sin declararla directamente",
+     "options": [
+      "allusion, ambiguity",
+      "metaphor, sarcasm",
+      "hyperbole, literalism",
+      "euphemism, irony"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "the lyrics hide a secret meaning",
+     "es": "las letras esconden un significado secreto",
+     "answer": [
+      "the",
+      "lyrics",
+      "hide",
+      "a",
+      "secret",
+      "meaning"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Explain the double meaning of \"running out of time\" in this song.",
+     "es": "Explica el doble sentido de \"running out of time\" en esta canción."
+    },
+    {
+     "type": "dictation",
+     "en": "His verses echo the rhythm of the street, yet whisper a hidden protest.",
+     "es": "Sus versos hacen eco del ritmo de la calle, pero susurran una protesta oculta."
+    },
+    {
+     "type": "translate",
+     "es": "El estribillo juega con la idea de 'cobrar' tanto en dinero como en emociones.",
+     "accepted": [
+      "The chorus plays with the idea of ‘cobrar’ both in money and in emotions.",
+      "The hook plays on the word ‘cobrar’ meaning to collect money and to feel emotions.",
+      "The refrain toys with ‘cobrar’, meaning to earn cash and to receive feelings."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-x-registro-de-lo-coloquial-a-lo-solemne",
+   "stage": 1,
+   "title": "Registro: de lo coloquial a lo solemne",
+   "tip_es": "En inglés, el registro indica el nivel de formalidad del discurso. Pasar de lo coloquial a lo solemne implica cambiar vocabulario, estructuras y tono. En contextos informales se usan contracciones, phrasal verbs y expresiones cotidianas; en contextos formales se prefieren construcciones completas, vocabulario preciso y evitar jerga. Observa la diferencia en la elección de palabras y en la ausencia de abreviaciones. Por ejemplo, \"I'm gonna\" (informal) se transforma en \"I intend to\" (formal).",
+   "vocab": [
+    {
+     "en": "to commence",
+     "es": "comenzar"
+    },
+    {
+     "en": "thereupon",
+     "es": "entonces"
+    },
+    {
+     "en": "hitherto",
+     "es": "hasta ahora"
+    },
+    {
+     "en": "subsequently",
+     "es": "posteriormente"
+    },
+    {
+     "en": "in lieu of",
+     "es": "en lugar de"
+    },
+    {
+     "en": "pertinent",
+     "es": "pertinente"
+    },
+    {
+     "en": "concur",
+     "es": "concuerdo"
+    },
+    {
+     "en": "endeavor",
+     "es": "esforzarse"
+    },
+    {
+     "en": "exemplify",
+     "es": "ejemplificar"
+    },
+    {
+     "en": "notwithstanding",
+     "es": "a pesar de"
+    },
+    {
+     "en": "ascertain",
+     "es": "averiguar"
+    },
+    {
+     "en": "substantiate",
+     "es": "substantivar"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Hey, did you catch the new gaming livestream?"
+      },
+      {
+       "who": "Alumno",
+       "en": "No, I missed it."
+      }
+     ],
+     "you_es": "¿Lo viste?",
+     "accepted": [
+      "Sí, lo vi anoche",
+      "No, lo vi después",
+      "No, lo perdí"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "We need to wrap up the project soon."
+      },
+      {
+       "who": "Alumno",
+       "en": "Got it, I'll finish the report."
+      }
+     ],
+     "you_es": "¿Qué sugieres?",
+     "accepted": [
+      "Deberíamos concluirlo pronto",
+      "Propongo terminarlo antes de la fecha límite",
+      "Vamos a finalizarlo rápidamente"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "That movie was lit!"
+      },
+      {
+       "who": "Alumno",
+       "en": "Totally!"
+      }
+     ],
+     "you_es": "Exprésalo de forma formal",
+     "accepted": [
+      "The film was outstanding",
+      "The motion picture was exemplary",
+      "The cinematic work was remarkable"
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "I intend to commence the presentation forthwith",
+     "es": "Tengo la intención de iniciar la presentación de inmediato"
+    },
+    {
+     "type": "speak",
+     "en": "Subsequently, we shall evaluate the outcomes",
+     "es": "Posteriormente, evaluaremos los resultados"
+    },
+    {
+     "type": "speak",
+     "en": "Notwithstanding the challenges, the team persevered",
+     "es": "A pesar de los desafíos, el equipo perseveró"
+    },
+    {
+     "type": "speak",
+     "en": "Please ascertain the accuracy of the data",
+     "es": "Por favor, averigua la exactitud de los datos"
+    },
+    {
+     "type": "speak",
+     "en": "We concur that the proposal is viable",
+     "es": "Concordamos en que la propuesta es viable"
+    },
+    {
+     "type": "dictation",
+     "en": "The committee will convene tomorrow at nine a.m.",
+     "es": "El comité se reunirá mañana a las nueve de la mañana"
+    },
+    {
+     "type": "dictation",
+     "en": "Her contributions were pivotal to the project's success",
+     "es": "Sus contribuciones fueron fundamentales para el éxito del proyecto"
+    },
+    {
+     "type": "dictation",
+     "en": "In lieu of the original plan, we adopted a new strategy",
+     "es": "En lugar del plan original, adoptamos una nueva estrategia"
+    },
+    {
+     "type": "dictation",
+     "en": "He endeavored to substantiate his claims with evidence",
+     "es": "Él se esforzó por sustentar sus afirmaciones con evidencia"
+    },
+    {
+     "type": "listen",
+     "en": "She remarked that the findings were hitherto unknown",
+     "options_es": [
+      "Ella comentó que los hallazgos eran sorprendentes",
+      "Ella comentó que los hallazgos eran irrelevantes",
+      "Ella comentó que los hallazgos eran conocidos previamente",
+      "Ella comentó que los hallazgos eran desconocidos hasta ahora"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "The results, notwithstanding the initial doubts, were impressive",
+     "options_es": [
+      "Los resultados, pese a las dudas, fueron insignificantes",
+      "Los resultados, a pesar de las dudas iniciales, fueron impresionantes",
+      "Los resultados, sin dudas iniciales, fueron mediocres",
+      "Los resultados, sin dudas, fueron sobresalientes"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la forma más formal de decir “I’m going to…”?",
+     "options": [
+      "I’m about to…",
+      "I’m gonna…",
+      "I will be…",
+      "I intend to…"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué expresión equivale a “notwithstanding” en español?",
+     "options": [
+      "aunque",
+      "a pesar de",
+      "sin embargo",
+      "por lo tanto"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "We must ___ the facts before drawing conclusions",
+     "es": "Debemos ___ los hechos antes de sacar conclusiones",
+     "options": [
+      "determine",
+      "verify",
+      "ascertain",
+      "confirm"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The committee will ___ the proposal next week",
+     "es": "El comité ___ la propuesta la próxima semana",
+     "options": [
+      "concur",
+      "review",
+      "evaluate",
+      "substantiate"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
    "id": "C2-7",
    "stage": 2,
    "title": "Estilo literario y figuras retóricas",
@@ -1856,6 +4121,475 @@
      "task_es": "Escribe un párrafo descriptivo (mínimo 120 palabras) sobre una ciudad colombiana de noche. Usa al menos una metáfora, un símil, una personificación y una hipérbole.",
      "min_words": 120,
      "model": "At night, Medellín stops pretending to be a city and becomes a constellation. Thousands of lights climb the mountains like fireflies that refuse to go to sleep, and the valley breathes slowly, exhaling the warm smell of arepas and diesel. The metro slides through the darkness, a silver snake carrying tired workers home. On every corner, music spills out of tiny bars, each one louder than the last, until it feels as if a million speakers are arguing about which song is best. Old men play dominoes as seriously as generals planning a war, while teenagers laugh at their phones. Above it all, the mountains stand guard, silent and patient, watching over a city that has learned, after so many difficult years, to dance through the night."
+    }
+   ]
+  },
+  {
+   "id": "C2-x-analizar-un-discurso-famoso",
+   "stage": 2,
+   "title": "Analizar un discurso famoso",
+   "tip_es": "En esta unidad aprenderás a desmenuzar discursos famosos usando estructuras avanzadas de análisis retórico. Practicarás identificar la tesis, los argumentos de apoyo, las evidencias y los recursos estilísticos, y a expresar tu valoración con matices críticos. Usa conectores como \"moreover\", \"nevertheless\" y \"in light of\" para articular tus ideas. Ejemplo: \"The speaker asserts that climate change is urgent → El orador sostiene que el cambio climático es urgente\"; \"She juxtaposes personal anecdotes with statistical data → Ella yuxtapone anécdotas personales con datos estadísticos\"; \"Consequently, the audience is compelled to act → En consecuencia, la audiencia se ve impulsada a actuar\".",
+   "vocab": [
+    {
+     "en": "juxtapose",
+     "es": "yuxtapuesto"
+    },
+    {
+     "en": "extrapolate",
+     "es": "extrapolar"
+    },
+    {
+     "en": "cogent",
+     "es": "convincente"
+    },
+    {
+     "en": "nuance",
+     "es": "matiz"
+    },
+    {
+     "en": "substantiate",
+     "es": "sustanciar"
+    },
+    {
+     "en": "implication",
+     "es": "implicación"
+    },
+    {
+     "en": "rhetorical device",
+     "es": "recurso retórico"
+    },
+    {
+     "en": "counterargument",
+     "es": "contraargumento"
+    },
+    {
+     "en": "dichotomy",
+     "es": "dicotomía"
+    },
+    {
+     "en": "paradigm",
+     "es": "paradigma"
+    },
+    {
+     "en": "elucidate",
+     "es": "elucidar"
+    },
+    {
+     "en": "reframe",
+     "es": "reformular"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "In his iconic speech at the United Nations, the former president masterfully juxtaposed personal anecdotes with stark statistical evidence, thereby illuminating the stark dichotomy between wealth and poverty. He extrapolated from historical trends to argue that the current paradigm must shift, urging nations to adopt more cogent policies. Moreover, he acknowledged counterarguments, yet he substantiated his claims with unequivocal data, leaving the audience with a nuanced understanding of the stakes involved.",
+     "q": "What rhetorical device does the speaker primarily use when he places personal stories beside statistics?",
+     "options": [
+      "juxtaposition",
+      "hyperbole",
+      "metaphor",
+      "alliteration"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "en": "The speaker's tone shifts from hopeful to urgent, underscoring the gravity of the issue.",
+     "options_es": [
+      "El tono del orador pasa de esperanzado a urgente, subrayando la gravedad del tema",
+      "El tono del orador pasa de neutral a confuso, subrayando la ambigüedad del tema",
+      "El tono del orador pasa de agresivo a calmado, subrayando la serenidad del tema",
+      "El tono del orador pasa de triste a alegre, subrayando la ligereza del tema"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "He ___ the audience to reconsider their assumptions.",
+     "es": "Él ___ a la audiencia a reconsiderar sus suposiciones",
+     "options": [
+      "urged",
+      "doubted",
+      "challenged",
+      "persuaded"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Can you summarize the main argument of the speech in two sentences?",
+     "es": "¿Puedes resumir el argumento principal del discurso en dos frases?"
+    },
+    {
+     "type": "dictation",
+     "en": "The implications of his proposal extend beyond economics.",
+     "es": "Las implicaciones de su propuesta van más allá de la economía."
+    },
+    {
+     "type": "translate",
+     "es": "El orador reencuadra el problema como una oportunidad para la innovación.",
+     "accepted": [
+      "The speaker reframes the problem as an opportunity for innovation.",
+      "The speaker re-frames the problem as an opportunity for innovation.",
+      "The speaker reframes the issue as an opportunity for innovation.",
+      "The speaker re‑frames the issue as an opportunity for innovation."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "What do you think is the most persuasive rhetorical device in this speech?"
+      },
+      {
+       "who": "Alumno",
+       "en": "I think the use of juxtaposition is most persuasive because..."
+      }
+     ],
+     "you_es": "Creo que la yuxtaposición es la más persuasiva porque...",
+     "accepted": [
+      "Creo que la yuxtaposición es la más persuasiva porque permite contrastar datos y emociones",
+      "Pienso que la yuxtaposición resulta más persuasiva pues contrasta datos con historias personales",
+      "Me parece que la yuxtaposición es la más convincente al combinar evidencia y anécdotas"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes palabras mejor describe la estructura del discurso?",
+     "options": [
+      "incoherente",
+      "fragmentada",
+      "confusa",
+      "coherente"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "During the climax of the address, the speaker employed a tricolon—\"we will act, we will invest, we will succeed\"—to galvanize the listeners. This rhetorical question, \"Are we ready to change?\", served as a catalyst for collective commitment, reinforcing the speech's overarching theme of responsibility.",
+     "q": "What is a tricolon?",
+     "options": [
+      "A type of metaphorical irony",
+      "A metaphor involving three objects",
+      "A three‑part list that creates rhythm",
+      "A rhetorical question with three answers"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Identify and explain one counterargument presented in the speech.",
+     "es": "Identifica y explica un contraargumento presentado en el discurso."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The speaker ___ his point by citing recent research.",
+     "es": "El orador ___ su punto citando investigaciones recientes",
+     "options": [
+      "diminished",
+      "ignored",
+      "bolstered",
+      "contradicted"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "listen",
+     "en": "Notice how the speaker uses a rhetorical question to engage the audience.",
+     "options_es": [
+      "Observa cómo el orador usa un dato estadístico para aburrir a la audiencia",
+      "Observa cómo el orador usa una pregunta retórica para involucrar a la audiencia",
+      "Observa cómo el orador usa una metáfora para confundir a la audiencia",
+      "Observa cómo el orador usa una anécdota personal para distraer a la audiencia"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Su argumento se sustenta en datos inequívocos que el público no puede ignorar.",
+     "accepted": [
+      "His argument is underpinned by unequivocal data that the audience cannot ignore.",
+      "His argument is underpinned by unequivocal data that the audience cannot disregard.",
+      "His argument rests on unequivocal data that the audience cannot ignore.",
+      "His argument rests on unequivocal data that the audience cannot disregard."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "How would you reframe the speaker's call to action for a younger audience?"
+      },
+      {
+       "who": "Alumno",
+       "en": "I would emphasize the role of technology and social media..."
+      }
+     ],
+     "you_es": "Enfatizaría el papel de la tecnología y las redes sociales...",
+     "accepted": [
+      "Enfatizaría el papel de la tecnología y las redes sociales para movilizar a los jóvenes",
+      "Yo resaltaría la tecnología y las redes sociales como motores de cambio entre los jóvenes",
+      "Pondría énfasis en la tecnología y las redes sociales para inspirar a la audiencia joven"
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué recurso retórico se usa en \"we will act, we will invest, we will succeed\"?",
+     "options": [
+      "Anáfora",
+      "Aliteración",
+      "Tricolon",
+      "Hipérbole"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Explain why the speaker's use of nuance is important for persuasive impact.",
+     "es": "Explica por qué el uso del matiz por parte del orador es importante para el impacto persuasivo."
+    },
+    {
+     "type": "read",
+     "text": "The concluding segment of the speech employed a powerful epilogue, reminding listeners that \"history will judge us by the choices we make today.\" This appeal to ethos and pathos reinforced the moral urgency of the proposed reforms, leaving a resonant echo in the minds of the audience.",
+     "q": "Which appeal does the final sentence primarily use?",
+     "options": [
+      "Pathos",
+      "Ethos",
+      "Logos",
+      "Kairos"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "C2-x-arte-diseno-y-critica",
+   "stage": 2,
+   "title": "Arte, diseño y crítica",
+   "tip_es": "En esta unidad se profundiza el uso de los \"gerundios\" y \"participios\" como sustantivos y adjetivos, y la diferencia entre \"noun clauses\" y \"relative clauses\". Aprende a transformar frases con \"the fact that...\" en cláusulas nominales y a emplear \"which\" o \"that\" según el antecedente. Practica la concordancia de tiempos en oraciones complejas y la colocación de modificadores para evitar ambigüedad. Ej.: \"Seeing the exhibit impressed me\" → \"Ver la exposición me impresionó\"; \"The painting, which was stolen, resurfaced\" → \"La pintura, que había sido robada, reapareció\".",
+   "vocab": [
+    {
+     "en": "aesthetic",
+     "es": "estético"
+    },
+    {
+     "en": "critique",
+     "es": "crítica"
+    },
+    {
+     "en": "curatorial",
+     "es": "curatorial"
+    },
+    {
+     "en": "avant‑garde",
+     "es": "vanguardia"
+    },
+    {
+     "en": "iconography",
+     "es": "iconografía"
+    },
+    {
+     "en": "palette",
+     "es": "paleta"
+    },
+    {
+     "en": "motif",
+     "es": "motivo"
+    },
+    {
+     "en": "juxtaposition",
+     "es": "yuxtaposición"
+    },
+    {
+     "en": "subversive",
+     "es": "subversivo"
+    },
+    {
+     "en": "ephemeral",
+     "es": "efímero"
+    },
+    {
+     "en": "catharsis",
+     "es": "catarsis"
+    },
+    {
+     "en": "sublime",
+     "es": "sublime"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The contemporary art scene in Bogotá has undergone a radical transformation, with galleries embracing avant‑garde installations that challenge traditional aesthetics. Critics argue that this shift reflects a broader cultural renaissance, where the interplay of technology and heritage creates a new visual language. How does this evolution affect the perception of Colombian identity on the global stage?",
+     "q": "What is the main effect of the art scene's transformation?",
+     "options": [
+      "It creates a new visual language",
+      "It reinforces stereotypes",
+      "It isolates local artists",
+      "It diminishes cultural value"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Describe a recent exhibition you visited and its impact on your perception of modern art.",
+     "es": "Describe una exposición reciente que visitaste y su impacto en tu percepción del arte moderno."
+    },
+    {
+     "type": "dictation",
+     "en": "The curator's commentary was both insightful and provocative.",
+     "es": "El comentario del curador fue tanto perspicaz como provocador."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The artist's use of ___ colors evokes a sense of nostalgia.",
+     "es": "El uso de colores ___ por el artista evoca una sensación de nostalgia.",
+     "options": [
+      "muted",
+      "monochrome",
+      "neon",
+      "vivid"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes palabras describe mejor una obra que dura solo unos minutos?",
+     "options": [
+      "ephemeral",
+      "sublime",
+      "iconic",
+      "static"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "translate",
+     "es": "La crítica subversiva de la exposición provocó un debate intenso entre los asistentes.",
+     "accepted": [
+      "The subversive critique of the exhibition sparked an intense debate among attendees",
+      "The exhibition's subversive critique sparked an intense debate among the attendees",
+      "The subversive criticism of the exhibition provoked an intense debate among attendees",
+      "The exhibition's subversive criticism provoked an intense debate among the attendees"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "What did you think of the installation's palette?"
+      },
+      {
+       "who": "Student",
+       "en": "I found the palette quite muted, yet emotionally resonant."
+      }
+     ],
+     "you_es": "Me pareció una paleta bastante tenue, pero emocionalmente resonante.",
+     "accepted": [
+      "Me pareció una paleta bastante tenue, pero emocionalmente resonante",
+      "La paleta me pareció tenue pero con mucha carga emocional",
+      "Creo que la paleta es tenue y muy emotiva",
+      "Pienso que la paleta es sutil y emotiva"
+     ]
+    },
+    {
+     "type": "order",
+     "en": "the critic praised the work for its boldness",
+     "es": "El crítico elogió la obra por su audacia"
+    },
+    {
+     "type": "listen",
+     "en": "The exhibition juxtaposes traditional motifs with digital media",
+     "options_es": [
+      "La exposición mezcla motivos tradicionales y digitales",
+      "La exposición fusiona motivos tradicionales con tecnología",
+      "La exposición yuxtapone motivos tradicionales con medios digitales",
+      "La exposición combina motivos tradicionales con medios digitales"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Explain how juxtaposition can create new meanings in visual art.",
+     "es": "Explica cómo la yuxtaposición puede crear nuevos significados en el arte visual."
+    },
+    {
+     "type": "fill",
+     "en_blank": "She felt a sense of ___ after viewing the immersive installation.",
+     "es": "Sintió una sensación de ___ después de ver la instalación inmersiva.",
+     "options": [
+      "catharsis",
+      "apathy",
+      "euphoria",
+      "confusion"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "In recent years, Colombian video game designers have incorporated local folklore into their narratives, blending mythic creatures with futuristic settings. This hybridization not only entertains but also educates players about cultural heritage, fostering a sense of pride and curiosity. Critics note that such games serve as interactive museums, preserving stories for future generations.",
+     "q": "What dual purpose do these games serve?",
+     "options": [
+      "Education and entertainment",
+      "Marketing and profit",
+      "Only entertainment",
+      "Historical documentation"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Discuss the role of iconography in contemporary Colombian fashion shows.",
+     "es": "Discute el papel de la iconografía en los desfiles de moda contemporáneos de Colombia."
+    },
+    {
+     "type": "dictation",
+     "en": "The fleeting nature of street art adds to its allure.",
+     "es": "La naturaleza efímera del arte callejero aumenta su atractivo."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué término se usa para describir una obra que provoca una purga emocional?",
+     "options": [
+      "iconic",
+      "ephemeral",
+      "sublime",
+      "catharsis"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "translate",
+     "es": "La paleta de colores del artista refleja la diversidad de los paisajes colombianos.",
+     "accepted": [
+      "The artist's color palette reflects the diversity of Colombian landscapes",
+      "The artist's palette of colors reflects the diversity of Colombian landscapes",
+      "The colour palette of the artist reflects the diversity of Colombian landscapes",
+      "The colour palette of the artist reflects the diversity of Colombia's landscapes"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "How does the concept of the sublime differ from the beautiful?"
+      },
+      {
+       "who": "Student",
+       "en": "The sublime evokes awe and a sense of overwhelm, while the beautiful is more harmonious."
+      }
+     ],
+     "you_es": "El sublime provoca asombro y una sensación de sobrecogimiento, mientras que lo bello es más armonioso.",
+     "accepted": [
+      "El sublime provoca asombro y una sensación de sobrecogimiento, mientras que lo bello es más armonioso",
+      "El sublime genera asombro y sobrecogimiento, mientras que lo bello es más equilibrado",
+      "El concepto de lo sublime evoca asombro y sobrecogimiento, a diferencia de lo bello, que es más armonioso",
+      "El sublime causa asombro y sobrecogimiento, mientras que lo bello es más sereno"
+     ]
     }
    ]
   },

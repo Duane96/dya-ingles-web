@@ -190,7 +190,428 @@
       "I'm Sofia. Nice to meet you too."
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "Hello, I am Carlos and I am from Medellín",
+      "es": "Hola, soy Carlos y soy de Medellín"
+     },
+     {
+      "type": "speak",
+      "en": "She is happy because she is a football fan",
+      "es": "Ella está feliz porque es fanática del fútbol"
+     },
+     {
+      "type": "speak",
+      "en": "We are ready to play the new video game tonight",
+      "es": "Estamos listos para jugar el nuevo videojuego esta noche"
+     },
+     {
+      "type": "speak",
+      "en": "Are you excited about the concert tomorrow?",
+      "es": "¿Estás emocionado por el concierto mañana?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Hi! Are you from Colombia?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, I am from Bogotá"
+       }
+      ],
+      "you_es": "Sí, soy de Bogotá",
+      "accepted": [
+       "Sí, soy de Bogotá",
+       "Sí, soy de Bogota",
+       "Claro, soy de Bogotá",
+       "Claro, soy de Bogota"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Teacher",
+        "en": "Good morning! How are you today?"
+       },
+       {
+        "who": "You",
+        "en": "I am fine, thank you"
+       }
+      ],
+      "you_es": "Estoy bien, gracias",
+      "accepted": [
+       "Estoy bien, gracias",
+       "Muy bien, gracias",
+       "Bien, gracias"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Coach",
+        "en": "Are you ready for the match?"
+       },
+       {
+        "who": "You",
+        "en": "I am not ready yet"
+       }
+      ],
+      "you_es": "No estoy listo todavía",
+      "accepted": [
+       "No estoy listo todavía",
+       "No, no estoy listo",
+       "Aún no estoy listo"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice \"Él está cansado\"?",
+      "options": [
+       "He be tired",
+       "He am tired",
+       "He are tired",
+       "He is tired"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta de preguntar \"¿Eres de Colombia?\"?",
+      "options": [
+       "Am you from Colombia?",
+       "Are you from Colombia?",
+       "Is you from Colombia?",
+       "Are you be from Colombia?"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "Selecciona la frase correcta con contracción",
+      "options": [
+       "I'm happy",
+       "I amn't happy",
+       "I am not happy",
+       "I am happy"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "¿Cómo estás?",
+      "accepted": [
+       "How are you?",
+       "How're you?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Nosotros somos amigos",
+      "accepted": [
+       "We are friends",
+       "We're friends",
+       "We are mates"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Ella no está cansada",
+      "accepted": [
+       "She is not tired",
+       "She's not tired",
+       "She isn't tired"
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "She is from Cartagena",
+      "options_es": [
+       "Ella está Cartagena",
+       "Ella está de Cartagena",
+       "Ella es de Cartagena",
+       "Ella es Cartagena"
+      ],
+      "answer": 2
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "Hello, I am Carlos and I am from Medellín",
+      "es": "Hola, soy Carlos y soy de Medellín"
+     },
+     {
+      "type": "speak",
+      "en": "Nice to meet you, I am Maria and I'm happy to be here",
+      "es": "Mucho gusto, soy María y estoy feliz de estar aquí"
+     },
+     {
+      "type": "speak",
+      "en": "I'm not tired, I am ready to play video games",
+      "es": "No estoy cansado, estoy listo para jugar videojuegos"
+     },
+     {
+      "type": "speak",
+      "en": "We are friends and we love soccer",
+      "es": "Somos amigos y nos encanta el fútbol"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Hi! What's your name?"
+       },
+       {
+        "who": "Student",
+        "en": "My name is ___"
+       }
+      ],
+      "you_es": "Mi nombre es ___",
+      "accepted": [
+       "Mi nombre es Carlos",
+       "Mi nombre es Juan",
+       "Mi nombre es Luis",
+       "Mi nombre es Andrés"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Are you from Colombia?"
+       },
+       {
+        "who": "Student",
+        "en": "Yes, I ___ from Colombia"
+       }
+      ],
+      "you_es": "Sí, ___ de Colombia",
+      "accepted": [
+       "soy"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "How are you today?"
+       },
+       {
+        "who": "Student",
+        "en": "I ___ not tired"
+       }
+      ],
+      "you_es": "Yo ___ cansado",
+      "accepted": [
+       "am"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para decir \"Él está feliz\"?",
+      "options": [
+       "He am happy",
+       "He be happy",
+       "He is happy",
+       "He are happy"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice \"Nosotros no somos amigos\"?",
+      "options": [
+       "We not are friends",
+       "We aren't friend",
+       "We aren't friends",
+       "We not be friends"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "Yo soy de Cartagena y estoy feliz",
+      "accepted": [
+       "I am from Cartagena and I am happy",
+       "I'm from Cartagena and I'm happy",
+       "I am from Cartagena and I'm happy",
+       "I'm from Cartagena and I am happy"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Eres tú mi amigo?",
+      "accepted": [
+       "Are you my friend?",
+       "Are you a friend of mine?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "No estamos cansados después del partido",
+      "accepted": [
+       "We are not tired after the match",
+       "We're not tired after the match",
+       "We aren't tired after the match",
+       "We are not tired after the match"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Ella es una jugadora de fútbol",
+      "accepted": [
+       "She is a football player",
+       "She's a football player"
+      ]
+     },
+     {
+      "type": "fill",
+      "en_blank": "___ you from Bogotá?",
+      "es": "¿Eres de Bogotá?",
+      "options": [
+       "Am",
+       "Be",
+       "Is",
+       "Are"
+      ],
+      "answer": 3
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo presentarme y usar \"to be\" en preguntas y respuestas simples",
+   "listening": {
+    "title_es": "Encuentro en la cafetería",
+    "lines": [
+     {
+      "who": "Carlos",
+      "en": "Hi, I'm Carlos. I'm from Medellín and I love video games."
+     },
+     {
+      "who": "Laura",
+      "en": "Hello Carlos! I'm Laura. I'm happy to meet you, I'm a fan of football."
+     },
+     {
+      "who": "Carlos",
+      "en": "Are you from Colombia too?"
+     },
+     {
+      "who": "Laura",
+      "en": "Yes, I'm from Bogotá. I'm not tired, let's grab a coffee."
+     },
+     {
+      "who": "Carlos",
+      "en": "Great! See you later, friend."
+     },
+     {
+      "who": "Laura",
+      "en": "Bye, see you later!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿De dónde es Carlos?",
+      "options": [
+       "I'm from Medellín",
+       "I'm from Bogotá",
+       "I'm from Cali",
+       "I'm from Cartagena"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué le gusta a Laura?",
+      "options": [
+       "video games",
+       "football",
+       "travel",
+       "music"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Laura está cansada?",
+      "options": [
+       "She is tired",
+       "She is sad",
+       "She is happy",
+       "She is not tired"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué van a hacer al final?",
+      "options": [
+       "Play football",
+       "Watch a series",
+       "Go to a concert",
+       "Grab a coffee"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What do you like to do in your free time?",
+     "q_es": "¿Qué te gusta hacer en tu tiempo libre?",
+     "keywords": [
+      "like",
+      "free time",
+      "play",
+      "watch",
+      "listen"
+     ],
+     "model_en": "I like to play video games and watch series in my free time."
+    },
+    {
+     "q_en": "Where are you from and what is your favorite Colombian food?",
+     "q_es": "¿De dónde eres y cuál es tu comida colombiana favorita?",
+     "keywords": [
+      "from",
+      "favorite",
+      "food",
+      "arepa",
+      "bandeja"
+     ],
+     "model_en": "I am from Medellín and my favorite food is arepa with cheese."
+    },
+    {
+     "q_en": "How do you feel when you meet new friends?",
+     "q_es": "¿Cómo te sientes cuando conoces nuevos amigos?",
+     "keywords": [
+      "feel",
+      "happy",
+      "nervous",
+      "welcome",
+      "talk"
+     ],
+     "model_en": "I feel happy and a bit nervous, but I try to welcome them and talk."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a un amigo contándole que vas a viajar a Cartagena el próximo fin de semana y que estás emocionado.",
+    "min_words": 30,
+    "keywords": [
+     "travel",
+     "Cartagena",
+     "weekend",
+     "excited",
+     "see"
+    ],
+    "model": "Hi! I'm traveling to Cartagena this weekend. I'm really excited and can't wait to see you there."
+   }
   },
   {
    "id": "A1-x-el-alfabeto-deletrear-tu-nombre-y-tu-cor",
@@ -394,7 +815,431 @@
      ],
      "answer": 1
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "My first name is Carlos",
+      "es": "Mi nombre es Carlos"
+     },
+     {
+      "type": "speak",
+      "en": "My last name is García",
+      "es": "Mi apellido es García"
+     },
+     {
+      "type": "speak",
+      "en": "My email is carlos_at_gmail_dot_com",
+      "es": "Mi correo es carlos arroba gmail punto com"
+     },
+     {
+      "type": "speak",
+      "en": "Can you repeat, please?",
+      "es": "¿Puedes repetir, por favor?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Receptionist",
+        "en": "Welcome! May I have your name, please?"
+       },
+       {
+        "who": "You",
+        "en": "Sure, it's Ana María Torres"
+       }
+      ],
+      "you_es": "Mi nombre es Ana María Torres, let me spell it: A - N - A space M - A - R - I - A space T - O - R - R - E - S",
+      "accepted": [
+       "Mi nombre es Ana María Torres, let me spell it: A N A space M A R I A space T O R R E S",
+       "Mi nombre es Ana María Torres, A N A M A R I A T O R R E S"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Airline Agent",
+        "en": "Could you spell your email address?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, it is juan_at_outlook_dot_com"
+       }
+      ],
+      "you_es": "Mi correo es juan arroba outlook punto com, juan_at_outlook_dot_com",
+      "accepted": [
+       "Mi correo es juan arroba outlook punto com, juan_at_outlook_dot_com",
+       "Mi correo es juan @ outlook . com"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Hotel Clerk",
+        "en": "Do you need a quiet room?"
+       },
+       {
+        "who": "You",
+        "en": "No, thank you"
+       }
+      ],
+      "you_es": "No, thank you, I prefer a room with a view",
+      "accepted": [
+       "No, thank you, I prefer a room with a view",
+       "No, thank you, I want a view"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice el símbolo '_' en inglés?",
+      "options": [
+       "at",
+       "hyphen",
+       "dot",
+       "underscore"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta de pedir que repitan despacio?",
+      "options": [
+       "Say it again!",
+       "Please speak fast",
+       "Can you repeat, please?",
+       "Repeat now!"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué palabra usas para el símbolo '.' en un email?",
+      "options": [
+       "period",
+       "dot",
+       "full stop",
+       "point"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "translate",
+      "es": "Mi correo es laura_at_yahoo_dot_co dot uk",
+      "accepted": [
+       "My email is laura at yahoo dot co dot uk",
+       "My email is laura at yahoo dot co.uk",
+       "My email is laura @ yahoo . co . uk"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Puedes deletrear tu nombre, por favor?",
+      "accepted": [
+       "Can you spell your name, please?",
+       "Could you spell your name, please?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Necesito escribir mi apellido en mayúsculas",
+      "accepted": [
+       "I need to write my last name in capital letters",
+       "I have to write my last name in capital letters"
+      ]
+     },
+     {
+      "type": "fill",
+      "en_blank": "Please ___ your email address slowly",
+      "es": "Por favor, escribe tu correo electrónico despacio",
+      "options": [
+       "say",
+       "write",
+       "type",
+       "spell"
+      ],
+      "answer": 3
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "How do you spell your first name?",
+      "es": "¿Cómo se deletrea tu nombre?"
+     },
+     {
+      "type": "speak",
+      "en": "Please spell your email address slowly.",
+      "es": "Por favor, deletrea tu correo electrónico despacio."
+     },
+     {
+      "type": "speak",
+      "en": "Can you repeat your last name, please?",
+      "es": "¿Puedes repetir tu apellido, por favor?"
+     },
+     {
+      "type": "speak",
+      "en": "Spell the word \"football\" using capital letters.",
+      "es": "Deletrea la palabra \"football\" usando letras mayúsculas."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Receptionist",
+        "en": "Welcome! How can I help you?"
+       },
+       {
+        "who": "You",
+        "en": "I need to give my name and email."
+       }
+      ],
+      "you_es": "Mi nombre es Carlos Pérez y mi correo es carlos_perez at gmail dot com",
+      "accepted": [
+       "Mi nombre es Carlos Pérez y mi correo es carlos_perez at gmail dot com",
+       "Mi nombre es Carlos Pérez, mi email es carlos_perez at gmail dot com",
+       "Mi nombre es Carlos Pérez, correo: carlos_perez at gmail dot com"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Send me your Discord tag."
+       },
+       {
+        "who": "You",
+        "en": "Sure, here it is."
+       }
+      ],
+      "you_es": "myname#1234",
+      "accepted": [
+       "myname#1234",
+       "myname #1234",
+       "myname # 1234"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Airline Agent",
+        "en": "May I have your name for the boarding pass?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, please."
+       }
+      ],
+      "you_es": "Juan Torres, my email is juan.torres at avianca dot com",
+      "accepted": [
+       "Juan Torres, my email is juan.torres at avianca dot com",
+       "Juan Torres, email: juan.torres at avianca dot com",
+       "Juan Torres, mi correo es juan.torres at avianca dot com"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta de decir el símbolo \"@\" en inglés?",
+      "options": [
+       "percent",
+       "ampersand",
+       "hash",
+       "at"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice el punto \".\" en una dirección de correo?",
+      "options": [
+       "comma",
+       "dot",
+       "point",
+       "full stop"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál de estas palabras NO se usa para describir un carácter en una dirección de email?",
+      "options": [
+       "underscore",
+       "dot",
+       "asterisk",
+       "hyphen"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "¿Cómo se dice \"Mi correo es juan at yahoo dot com\" en inglés?",
+      "accepted": [
+       "My email is juan at yahoo dot com",
+       "My email is juan @ yahoo dot com"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Deletrea \"Maria\" en inglés usando letras mayúsculas y minúsculas.",
+      "accepted": [
+       "M-A-R-I-A",
+       "M a r i a",
+       "M A R I A",
+       "M a r i a"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Cómo se dice \"Por favor, repite lentamente\" en inglés?",
+      "accepted": [
+       "Can you repeat, please?",
+       "Please repeat slowly",
+       "Could you repeat, please?",
+       "Repeat, please, slowly"
+      ]
+     },
+     {
+      "type": "dictation",
+      "en": "Please spell my name: L-U-C-A S at outlook dot com",
+      "es": "Por favor, deletrea mi nombre: L-U-C-A S at outlook dot com"
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo dar mi nombre y correo electrónico deletreando en inglés",
+   "listening": {
+    "title_es": "En el aeropuerto",
+    "lines": [
+     {
+      "who": "Ana",
+      "en": "Hi, I need to check in. My name is Ana Torres."
+     },
+     {
+      "who": "Agent",
+      "en": "Sure, Ana. How do you spell your last name?"
+     },
+     {
+      "who": "Ana",
+      "en": "T-O-R-R-E-S, that's Torres."
+     },
+     {
+      "who": "Agent",
+      "en": "And your email?"
+     },
+     {
+      "who": "Ana",
+      "en": "It's a-n-a dot t-o-r-r-e-s at gmail dot com."
+     },
+     {
+      "who": "Agent",
+      "en": "Got it. Please speak slowly if you need to repeat."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Cómo se deletrea el apellido de Ana?",
+      "options": [
+       "T-O-R-R-E",
+       "T-O-R-R-E-S",
+       "T-O-R-R-E-S-S",
+       "T-O-R-R-E-Z"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué dice Ana para su correo?",
+      "options": [
+       "a-n-a dot t-o-r-r-e-s at gmail dot com",
+       "a-n-a at yahoo dot com",
+       "a-n-a at gmail dot com",
+       "a-n-a dot t-o-r-r-e-s at yahoo dot com"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué palabra usa el agente para pedir que hable más despacio?",
+      "options": [
+       "slow",
+       "please",
+       "repeat",
+       "slowly"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuál es el nombre del agente?",
+      "options": [
+       "No se menciona",
+       "Agent",
+       "Mike",
+       "John"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "How do you spell your first name and tell us a little about yourself?",
+     "q_es": "¿Cómo se deletrea tu nombre y cuéntanos un poco sobre ti?",
+     "keywords": [
+      "spell",
+      "first name",
+      "capital letter",
+      "slowly",
+      "I am",
+      "from",
+      "I like"
+     ],
+     "model_en": "My name is Carlos. I spell it C-A-R-L-O-S, capital C. I am from Bogotá, I like music and video games."
+    },
+    {
+     "q_en": "Can you spell the email you use for online shopping and explain why you chose it?",
+     "q_es": "¿Puedes deletrear el correo que usas para compras en línea y explicar por qué lo elegiste?",
+     "keywords": [
+      "email",
+      "at",
+      "dot",
+      "underscore",
+      "I chose",
+      "because",
+      "easy"
+     ],
+     "model_en": "I use carlos_shop at gmail dot com. I chose it because it is simple and has my name and the word shop."
+    },
+    {
+     "q_en": "What symbols do you need to spell when you give your phone number abroad and how do you say them?",
+     "q_es": "¿Qué símbolos necesitas decir al dar tu número de teléfono en el extranjero y cómo los dices?",
+     "keywords": [
+      "plus",
+      "country code",
+      "dash",
+      "space",
+      "spell",
+      "I say"
+     ],
+     "model_en": "When I give my number abroad I say plus, then the country code, then dash. For example, plus five dash one two three four five six seven eight nine."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a un amigo invitándolo a una partida de fútbol, incluye tu correo para que confirme la hora.",
+    "min_words": 30,
+    "keywords": [
+     "invite",
+     "football",
+     "date",
+     "time",
+     "email",
+     "at",
+     "dot",
+     "see you"
+    ],
+    "model": "Hey Juan, want to play football on Saturday at 4 pm? Reply to my email carlos at gmail dot com to confirm. See you!"
+   }
   },
   {
    "id": "A1-x-paises-nacionalidades-e-idiomas",
@@ -595,7 +1440,470 @@
      ],
      "answer": 1
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I am from Brazil and I speak Portuguese",
+      "es": "Soy de Brasil y hablo portugués"
+     },
+     {
+      "type": "speak",
+      "en": "She is Canadian and she speaks English very well",
+      "es": "Ella es canadiense y habla inglés muy bien"
+     },
+     {
+      "type": "speak",
+      "en": "We are Japanese tourists who love video games",
+      "es": "Somos turistas japoneses que amamos los videojuegos"
+     },
+     {
+      "type": "speak",
+      "en": "My friends are Colombian and they love soccer",
+      "es": "Mis amigos son colombianos y les encanta el fútbol"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Hello! Where are you from?"
+       },
+       {
+        "who": "Student",
+        "en": "I am from Colombia."
+       },
+       {
+        "who": "Profe Arepa",
+        "en": "Great! What language do you speak?"
+       },
+       {
+        "who": "Student",
+        "en": "I speak Spanish."
+       }
+      ],
+      "you_es": "Responde con tu nacionalidad y el idioma que hablas",
+      "accepted": [
+       "Soy colombiano y hablo español",
+       "Soy colombiana y hablo español",
+       "Soy de Colombia y hablo español"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Do you know any Canadian players?"
+       },
+       {
+        "who": "Student",
+        "en": "No, but I know some Canadian singers."
+       },
+       {
+        "who": "Profe Arepa",
+        "en": "What language do they sing in?"
+       }
+      ],
+      "you_es": "Responde indicando la nacionalidad y el idioma",
+      "accepted": [
+       "They are Canadian and they sing in English",
+       "Son canadienses y cantan en inglés"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Which country does your friend visit next?"
+       },
+       {
+        "who": "Student",
+        "en": "He will travel to Japan."
+       },
+       {
+        "who": "Profe Arepa",
+        "en": "What will he say when he arrives?"
+       }
+      ],
+      "you_es": "Responde con la frase completa en inglés",
+      "accepted": [
+       "He will say 'I am Japanese'",
+       "Él dirá 'I am Japanese'"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice 'Soy canadiense' en inglés?",
+      "options": [
+       "I am Canadian",
+       "I am from Canada",
+       "I am a Canadian",
+       "I am Canada"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para hablar del idioma que estudias?",
+      "options": [
+       "I speak the English",
+       "I speak English",
+       "I am speaking English",
+       "I am speak English"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál de estas frases es correcta?",
+      "options": [
+       "She from Brazil and she is Brazilian",
+       "She is Brazil and she speak Portuguese",
+       "She is Brazilian and she speaks Portuguese",
+       "She is from Brazil and she speak Portuguese"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "Ellos son japoneses y hablan inglés",
+      "accepted": [
+       "They are Japanese and they speak English",
+       "They are Japanese and speak English",
+       "They’re Japanese and they speak English"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Yo soy de Canadá y hablo inglés",
+      "accepted": [
+       "I am from Canada and I speak English",
+       "I’m from Canada and I speak English",
+       "I’m from Canada, I speak English"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Mi hermana es colombiana y estudia español",
+      "accepted": [
+       "My sister is Colombian and she studies Spanish",
+       "My sister’s Colombian and she studies Spanish",
+       "My sister is Colombian and studies Spanish"
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "I am Brazilian and I love football",
+      "options_es": [
+       "Yo soy de Brasil y me gusta el fútbol",
+       "Soy brasileño y amo el fútbol",
+       "Yo soy brasileño y adoro el fútbol",
+       "Yo soy de Brasil y amo fútbol"
+      ],
+      "answer": 0
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "I am from Brazil and I speak Portuguese",
+      "es": "Soy de Brasil y hablo portugués"
+     },
+     {
+      "type": "speak",
+      "en": "She is Japanese but she lives in Canada",
+      "es": "Ella es japonesa pero vive en Canadá"
+     },
+     {
+      "type": "speak",
+      "en": "We are Colombian friends who love football",
+      "es": "Somos amigos colombianos que amamos el fútbol"
+     },
+     {
+      "type": "speak",
+      "en": "Do you speak English or Spanish?",
+      "es": "¿Hablas inglés o español?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Mike",
+        "en": "Hi! Where are you from?"
+       },
+       {
+        "who": "You",
+        "en": "I am Colombian."
+       },
+       {
+        "who": "Mike",
+        "en": "What language do you speak?"
+       },
+       {
+        "who": "You",
+        "en": "I speak Spanish."
+       }
+      ],
+      "you_es": "Responde en inglés indicando tu nacionalidad y el idioma que hablas",
+      "accepted": [
+       "I am Colombian and I speak Spanish",
+       "I'm Colombian and I speak Spanish"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Anna",
+        "en": "Are you Canadian?"
+       },
+       {
+        "who": "You",
+        "en": "No, I am Japanese."
+       },
+       {
+        "who": "Anna",
+        "en": "What language do you speak?"
+       },
+       {
+        "who": "You",
+        "en": "I speak Japanese."
+       }
+      ],
+      "you_es": "Responde en inglés con tu nacionalidad y el idioma que hablas",
+      "accepted": [
+       "I am Japanese and I speak Japanese",
+       "I'm Japanese and I speak Japanese"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Luis",
+        "en": "Do you work in technology?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, I am a developer."
+       },
+       {
+        "who": "Luis",
+        "en": "Which country do you work in?"
+       },
+       {
+        "who": "You",
+        "en": "I work in Canada."
+       }
+      ],
+      "you_es": "Responde en inglés indicando el país donde trabajas",
+      "accepted": [
+       "I work in Canada",
+       "I work in Canada as a developer"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para decir tu nacionalidad?",
+      "options": [
+       "I am from Colombia",
+       "I am Colombia",
+       "I am Colombian",
+       "I am from Colombian"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice \"Ella habla español\"?",
+      "options": [
+       "She speak Spanish",
+       "She is speaking Spanish",
+       "She is speak Spanish",
+       "She speaks Spanish"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la frase correcta para preguntar el idioma?",
+      "options": [
+       "What language you speak?",
+       "What language is you speak?",
+       "What language does you speak?",
+       "What language do you speak?"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "translate",
+      "es": "Soy de Canadá y hablo inglés",
+      "accepted": [
+       "I am from Canada and I speak English",
+       "I'm from Canada and I speak English",
+       "I am Canadian and I speak English"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Ellos son japoneses y hablan japonés",
+      "accepted": [
+       "They are Japanese and they speak Japanese",
+       "They are Japanese and they speak Japanese",
+       "They are Japanese, they speak Japanese"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Hablas portugués?",
+      "accepted": [
+       "Do you speak Portuguese?",
+       "Do you speak Portuguese?",
+       "Do you speak Portuguese?"
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "She is Brazilian and she speaks Portuguese",
+      "options_es": [
+       "Ella es brasileña y habla inglés",
+       "Ella es brasileña y habla portugués",
+       "Ella es brasileña y habla francés",
+       "Ella es brasileña y habla español"
+      ],
+      "answer": 1
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo describir mi país, nacionalidad e idioma con frases completas",
+   "listening": {
+    "title_es": "Charla sobre viajes",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Hi, I'm Mike from Canada."
+     },
+     {
+      "who": "Ana",
+      "en": "Hi Mike, I'm Ana, I'm Colombian."
+     },
+     {
+      "who": "Mike",
+      "en": "Do you speak English?"
+     },
+     {
+      "who": "Ana",
+      "en": "Yes, I speak English and Spanish."
+     },
+     {
+      "who": "Mike",
+      "en": "Cool! I love soccer, do you watch football?"
+     },
+     {
+      "who": "Ana",
+      "en": "Yes, I watch football and also video games."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿De dónde es Mike?",
+      "options": [
+       "I am Colombian",
+       "I am from Canada",
+       "I am from Colombia",
+       "I am Canadian"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué nacionalidad tiene Ana?",
+      "options": [
+       "Canadian",
+       "Colombian",
+       "Japanese",
+       "Brazilian"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué idiomas habla Ana?",
+      "options": [
+       "Japanese and Spanish",
+       "English and Spanish",
+       "Portuguese and Spanish",
+       "English and Portuguese"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué le gusta ver a Mike?",
+      "options": [
+       "Music",
+       "Football",
+       "Series",
+       "Travel"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What country are you from and what language do you speak?",
+     "q_es": "¿De qué país eres y qué idioma hablas?",
+     "keywords": [
+      "I am from",
+      "I speak",
+      "country",
+      "language",
+      "..."
+     ],
+     "model_en": "I am from Colombia and I speak Spanish."
+    },
+    {
+     "q_en": "Which country would you like to visit and why?",
+     "q_es": "¿Qué país te gustaría visitar y por qué?",
+     "keywords": [
+      "I would like to visit",
+      "because",
+      "culture",
+      "food",
+      "..."
+     ],
+     "model_en": "I would like to visit Japan because I love its culture and food."
+    },
+    {
+     "q_en": "Do you think learning English is useful for your work? Explain.",
+     "q_es": "¿Crees que aprender inglés es útil para tu trabajo? Explica.",
+     "keywords": [
+      "Yes",
+      "because",
+      "communication",
+      "clients",
+      "..."
+     ],
+     "model_en": "Yes, because English helps me communicate with clients from many countries."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un breve mensaje a un amigo invitándolo a practicar inglés y mencionar tu nacionalidad y el idioma que estudias. Usa unas 30 palabras.",
+    "min_words": 30,
+    "keywords": [
+     "Hi",
+     "friend",
+     "let's",
+     "practice",
+     "English",
+     "I am",
+     "Colombian",
+     "studying"
+    ],
+    "model": "Hi Juan, let's practice English together. I am Colombian and I am studying English. It will be fun and helpful for both of us."
+   }
   },
   {
    "id": "A1-2",
@@ -786,7 +2094,475 @@
       "It is half past three."
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I am thirty two years old and I love football",
+      "es": "Tengo treinta y dos años y me encanta el fútbol"
+     },
+     {
+      "type": "speak",
+      "en": "It is half past nine in the evening",
+      "es": "Son las nueve y media de la noche"
+     },
+     {
+      "type": "speak",
+      "en": "My birthday is on the twenty fifth of December",
+      "es": "Mi cumpleaños es el veinticinco de diciembre"
+     },
+     {
+      "type": "speak",
+      "en": "We will travel to Colombia in July next year",
+      "es": "Viajaremos a Colombia en julio del próximo año"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "What time is the match tomorrow?"
+       },
+       {
+        "who": "Student",
+        "en": "It starts at eight o'clock"
+       }
+      ],
+      "you_es": "¿A qué hora empieza el partido mañana?",
+      "accepted": [
+       "It starts at eight o'clock",
+       "It starts at 8:00",
+       "It starts at eight"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "When is your birthday?"
+       },
+       {
+        "who": "Student",
+        "en": "My birthday is on March third"
+       }
+      ],
+      "you_es": "¿Cuándo es tu cumpleaños?",
+      "accepted": [
+       "My birthday is on March third",
+       "My birthday is on the third of March",
+       "My birthday is on March the third"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "How old are you?"
+       },
+       {
+        "who": "Student",
+        "en": "I am twenty five"
+       }
+      ],
+      "you_es": "¿Cuántos años tienes?",
+      "accepted": [
+       "I am twenty five",
+       "I'm twenty five",
+       "I’m twenty five"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para decir la hora?",
+      "options": [
+       "It is ten past three",
+       "It is three ten minutes",
+       "It is three ten",
+       "It is ten minutes past three"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice 'el 15 de mayo' en inglés?",
+      "options": [
+       "the fifteenth of May",
+       "May fifteenth",
+       "the fifteenth May",
+       "the May fifteenth"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la preposición correcta para meses?",
+      "options": [
+       "at July",
+       "in July",
+       "by July",
+       "on July"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "translate",
+      "es": "Tengo veinte años y juego videojuegos",
+      "accepted": [
+       "I am twenty years old and I play video games",
+       "I'm twenty and I play video games",
+       "I’m twenty years old and I play video games",
+       "I am 20 years old and I play video games"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Son las seis y media de la tarde",
+      "accepted": [
+       "It is half past six in the afternoon",
+       "It’s half past six PM",
+       "It is half past six PM",
+       "It’s half past six in the afternoon"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Mi cumpleaños es el primero de enero",
+      "accepted": [
+       "My birthday is on the first of January",
+       "My birthday is on January first",
+       "My birthday is on January the first",
+       "My birthday is on the first January"
+      ]
+     },
+     {
+      "type": "dictation",
+      "en": "She is fifteen years old and loves music",
+      "es": "Ella tiene quince años y ama la música"
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "What time is it now?",
+      "es": "¿Qué hora es ahora?"
+     },
+     {
+      "type": "speak",
+      "en": "I am twenty two years old.",
+      "es": "Tengo veintidós años."
+     },
+     {
+      "type": "speak",
+      "en": "My birthday is on the first of June.",
+      "es": "Mi cumpleaños es el primero de junio."
+     },
+     {
+      "type": "speak",
+      "en": "I will travel to Bogotá in July.",
+      "es": "Viajaré a Bogotá en julio."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Hey, do you want to meet on Saturday at eight?"
+       },
+       {
+        "who": "You",
+        "en": "Sure, see you at eight on Saturday."
+       }
+      ],
+      "you_es": "¿Qué hora es?",
+      "accepted": [
+       "What time is it?",
+       "What's the time?",
+       "Can you tell me the time?",
+       "Do you know the time?"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Colleague",
+        "en": "We have a meeting on Monday at nine o'clock."
+       },
+       {
+        "who": "You",
+        "en": "Okay, I will be there at nine."
+       }
+      ],
+      "you_es": "¿En qué día y a qué hora?",
+      "accepted": [
+       "On Monday at nine o'clock",
+       "Monday at nine",
+       "At nine on Monday",
+       "9:00 on Monday"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Barista",
+        "en": "Your coffee will be ready in five minutes."
+       },
+       {
+        "who": "You",
+        "en": "Great, thank you!"
+       }
+      ],
+      "you_es": "¿Cuánto tiempo falta?",
+      "accepted": [
+       "In five minutes",
+       "Five minutes",
+       "It will be ready in five minutes",
+       "Five minutes left"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice \"tres\" en inglés?",
+      "options": [
+       "three",
+       "threw",
+       "thirty",
+       "tree"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para decir la hora 7:30?",
+      "options": [
+       "seven thirty",
+       "half past seven",
+       "seventy minutes",
+       "seven and a half"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la preposición correcta para hablar de un mes?",
+      "options": [
+       "at July",
+       "by July",
+       "on July",
+       "in July"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "translate",
+      "es": "Tengo treinta años.",
+      "accepted": [
+       "I am thirty years old",
+       "I'm thirty years old",
+       "I am thirty",
+       "I'm thirty"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Mi cumpleaños es el 15 de agosto.",
+      "accepted": [
+       "My birthday is on the fifteenth of August",
+       "My birthday is on August fifteenth",
+       "My birthday is on the 15th of August",
+       "My birthday is on August 15"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Qué hora es?",
+      "accepted": [
+       "What time is it?",
+       "What's the time?",
+       "What time is it now?",
+       "Can you tell me the time?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Voy a llegar a las ocho en punto.",
+      "accepted": [
+       "I will arrive at eight o'clock",
+       "I'll arrive at eight o'clock",
+       "I will be there at eight o'clock",
+       "I'll be there at eight"
+      ]
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo decir mi edad, la hora y fechas en conversaciones simples",
+   "listening": {
+    "title_es": "Conversación en la cafetería",
+    "lines": [
+     {
+      "who": "Carlos",
+      "en": "Hi, Arepa! What time is it?"
+     },
+     {
+      "who": "Arepa",
+      "en": "It's half past seven. I'm twenty-five years old."
+     },
+     {
+      "who": "María",
+      "en": "I have a meeting at eight o'clock on Monday."
+     },
+     {
+      "who": "Carlos",
+      "en": "Great! My birthday is on May third, and I love video games."
+     },
+     {
+      "who": "Arepa",
+      "en": "Happy early birthday! We'll play after coffee."
+     },
+     {
+      "who": "María",
+      "en": "Don't be late, or you'll miss the football match!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hora es?",
+      "options": [
+       "It is ten minutes past seven",
+       "It is seven o'clock",
+       "It is eight o'clock",
+       "It is half past seven"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Cuántos años tiene Arepa?",
+      "options": [
+       "Twenty",
+       "Thirty",
+       "Thirty‑five",
+       "Twenty‑five"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Cuándo es el cumpleaños de Carlos?",
+      "options": [
+       "June third",
+       "May second",
+       "June second",
+       "May third"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Con qué actividad planean reunirse después del café?",
+      "options": [
+       "Ver una serie",
+       "Jugar videojuegos",
+       "Viajar",
+       "Ir al fútbol"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "reading": {
+    "title": "Chat about a birthday plan",
+    "text": "Hey Arepa, are you free at half past seven on Monday? I want to celebrate my birthday on May third. We can play video games and then watch the football match at eight. Let me know!",
+    "questions": [
+     {
+      "q": "When is the birthday celebration?",
+      "options": [
+       "At half past seven on Monday",
+       "On May third",
+       "At eight o'clock on Monday",
+       "At seven o'clock on Monday"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What will they do after the video games?",
+      "options": [
+       "Play more games",
+       "Go traveling",
+       "Eat pizza",
+       "Watch a football match"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Which preposition is used with the time?",
+      "options": [
+       "on",
+       "at",
+       "by",
+       "in"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "How old are you and when is your birthday?",
+     "q_es": "¿Cuántos años tienes y cuándo es tu cumpleaños?",
+     "keywords": [
+      "I'm",
+      "years old",
+      "birthday",
+      "on",
+      "May",
+      "third"
+     ],
+     "model_en": "I'm 27 years old and my birthday is on May third."
+    },
+    {
+     "q_en": "What time do you usually play video games?",
+     "q_es": "¿A qué hora sueles jugar videojuegos?",
+     "keywords": [
+      "I usually",
+      "play video games",
+      "at",
+      "seven",
+      "half past",
+      "seven"
+     ],
+     "model_en": "I usually play video games at half past seven."
+    },
+    {
+     "q_en": "Which day of the week do you watch your favorite series?",
+     "q_es": "¿Qué día de la semana ves tu serie favorita?",
+     "keywords": [
+      "I watch",
+      "my favorite series",
+      "on",
+      "Saturday",
+      "in the evening"
+     ],
+     "model_en": "I watch my favorite series on Saturday in the evening."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a un amigo contándole cuándo y dónde te encontrarás para jugar fútbol este fin de semana.",
+    "min_words": 30,
+    "keywords": [
+     "Hi",
+     "friend",
+     "I'll be",
+     "at",
+     "on",
+     "Saturday",
+     "at",
+     "four o'clock"
+    ],
+    "model": "Hi John, I'll be at the park on Saturday at four o'clock to play football. See you then!"
+   }
   },
   {
    "id": "A1-x-colores-ropa-y-lo-que-llevas-puesto",
@@ -986,7 +2762,465 @@
      ],
      "answer": 1
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I have on a green jacket and white sneakers",
+      "es": "Tengo puesta una chaqueta verde y tenis blancos"
+     },
+     {
+      "type": "speak",
+      "en": "She wears a red dress and black shoes",
+      "es": "Ella lleva un vestido rojo y zapatos negros"
+     },
+     {
+      "type": "speak",
+      "en": "We are putting on blue shirts for the game",
+      "es": "Nos estamos poniendo camisas azules para el partido"
+     },
+     {
+      "type": "speak",
+      "en": "He has on a black t‑shirt and grey pants",
+      "es": "Él tiene puesta una camiseta negra y pantalones grises"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "What are you wearing today?"
+       },
+       {
+        "who": "You",
+        "en": "I have on a blue shirt and black shoes."
+       }
+      ],
+      "you_es": "Responde con la ropa que llevas",
+      "accepted": [
+       "I have on a blue shirt and black shoes",
+       "I’m wearing a blue shirt and black shoes",
+       "I have a blue shirt and black shoes on"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Ana",
+        "en": "Do you like my new sneakers?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, they are white and look great!"
+       }
+      ],
+      "you_es": "Responde afirmando y comentando",
+      "accepted": [
+       "Yes, they are white and look great",
+       "Yes, they’re white and look great",
+       "Sure, they’re white and look great"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Luis",
+        "en": "I need a jacket for the cold weather."
+       },
+       {
+        "who": "You",
+        "en": "You could wear a black jacket."
+       }
+      ],
+      "you_es": "Sugiere una prenda y color",
+      "accepted": [
+       "You could wear a black jacket",
+       "Maybe a black jacket would be good",
+       "Try a black jacket"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál frase es correcta?",
+      "options": [
+       "She have a red shirt on",
+       "She has on a red shirt",
+       "She have on a red shirt",
+       "She has a red shirt on"
+      ],
+      "answer": 3,
+      "explanation_es": "La forma correcta es \"She has a red shirt on\" (o \"She has on a red shirt\"). La opción 1 es gramaticalmente correcta y la única que no usa una construcción extraña."
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice 'Yo me pongo una camisa azul'?",
+      "options": [
+       "I am put on a blue shirt",
+       "I puts on a blue shirt",
+       "I putting on a blue shirt",
+       "I put on a blue shirt"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué opción describe mejor la ropa de un futbolista?",
+      "options": [
+       "He wear a green jersey and black shorts",
+       "He wears a green jersey and black shorts",
+       "He wearing a green jersey and black shorts",
+       "He wears green jersey and black shorts"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "translate",
+      "es": "Tengo puestos pantalones negros y una camiseta blanca",
+      "accepted": [
+       "I have on black pants and a white t‑shirt",
+       "I’m wearing black pants and a white t‑shirt",
+       "I have black pants and a white t‑shirt on"
+      ],
+      "explanation_es": "Se eliminaron las formas no naturales como \"I’m having…\" que no se usan para describir ropa."
+     },
+     {
+      "type": "translate",
+      "es": "Él se puso una chaqueta roja antes del concierto",
+      "accepted": [
+       "He put on a red jacket before the concert"
+      ],
+      "explanation_es": "Solo la forma pasada simple \"He put on…\" es correcta para expresar una acción completada en el pasado."
+     },
+     {
+      "type": "translate",
+      "es": "¿Qué llevas puesto para la fiesta?",
+      "accepted": [
+       "What are you wearing for the party?",
+       "What do you have on for the party?",
+       "What are you having on for the party?",
+       "What are you wearing to the party?"
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "She has on a white dress and red shoes",
+      "options_es": [
+       "Ella lleva un vestido blanco y zapatos rojos",
+       "Ella lleva una vestido blanco y zapatos rojos",
+       "Ella tiene una vestido blanco y zapatos rojos",
+       "Ella tiene puesta un vestido blanco y zapatos rojos"
+      ],
+      "answer": 0,
+      "explanation_es": "La opción más natural y correcta es \"Ella lleva un vestido blanco y zapatos rojos\"."
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "I have on a green dress today.",
+      "es": "Tengo puesto un vestido verde hoy."
+     },
+     {
+      "type": "speak",
+      "en": "She puts on black shoes before the match.",
+      "es": "Ella se pone zapatos negros antes del partido."
+     },
+     {
+      "type": "speak",
+      "en": "We are wearing red t‑shirts at the concert.",
+      "es": "Nosotros llevamos camisetas rojas en el concierto."
+     },
+     {
+      "type": "speak",
+      "en": "Do you have a blue jacket on?",
+      "es": "¿Tienes puesta una chaqueta azul?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "Hey, what are you wearing for the video call?"
+       },
+       {
+        "who": "You",
+        "en": "I have on a white shirt and black pants."
+       }
+      ],
+      "you_es": "Responde en español indicando la ropa que llevas puesta.",
+      "accepted": [
+       "Tengo puesta una camisa blanca y pantalones negros.",
+       "Llevo una camisa blanca y pantalones negros.",
+       "Estoy usando una camisa blanca y pantalones negros."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "María",
+        "en": "I need a new pair of sneakers for the game."
+       },
+       {
+        "who": "You",
+        "en": "You can buy red sneakers online."
+       }
+      ],
+      "you_es": "Sugiere un color y tipo de calzado en español.",
+      "accepted": [
+       "Puedes comprar tenis rojos.",
+       "Te recomiendo tenis rojos.",
+       "Compra tenis rojos."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Luis",
+        "en": "Did you put on your jacket?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, I put on a blue jacket."
+       }
+      ],
+      "you_es": "Confirma en español que ya te pusiste la chaqueta.",
+      "accepted": [
+       "Sí, me puse una chaqueta azul.",
+       "Sí, ya me puse la chaqueta azul.",
+       "Claro, ya llevo puesta la chaqueta azul."
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo dices 'Tengo puestos zapatos blancos'?",
+      "options": [
+       "I put on white shoes",
+       "I wear white shoes",
+       "I have on white shoes",
+       "I am wearing white shoes"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta?",
+      "options": [
+       "He has on a red shirt",
+       "He have a red shirt on",
+       "He has a red shirt on",
+       "He have on a red shirt"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "Selecciona la frase correcta para describir tu outfit de viaje:",
+      "options": [
+       "I have on a black jacket and green sneakers",
+       "I have on a black dress and green sneakers",
+       "I have on a black jacket and green shoes",
+       "I have on a black dress and green shoes"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "¿Qué llevas puesto para la fiesta?",
+      "accepted": [
+       "What are you wearing for the party?",
+       "What do you have on for the party?",
+       "What are you having on for the party?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Él se puso una camiseta azul antes del concierto.",
+      "accepted": [
+       "He put on a blue t‑shirt before the concert."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Necesito una chaqueta roja para el viaje.",
+      "accepted": [
+       "I need a red jacket for the trip.",
+       "I need a red jacket for traveling."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Puedes ponerte los pantalones verdes?",
+      "accepted": [
+       "Can you put on the green pants?",
+       "Can you put on green pants?"
+      ]
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo describir ropa y colores que llevo puesto",
+   "listening": {
+    "title_es": "¿Qué llevas puesto hoy?",
+    "lines": [
+     {
+      "who": "Juan",
+      "en": "Hey, María, what are you wearing today?"
+     },
+     {
+      "who": "María",
+      "en": "I have on a red shirt and black jeans, and blue sneakers."
+     },
+     {
+      "who": "Juan",
+      "en": "Cool! I put on a green jacket and white shoes."
+     },
+     {
+      "who": "Pedro",
+      "en": "Guys, I just bought a new black t‑shirt, but I haven't put it on yet."
+     },
+     {
+      "who": "María",
+      "en": "You should wear it with those red shoes you have!"
+     },
+     {
+      "who": "Juan",
+      "en": "Yes, and we can go watch the football match together."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué lleva puesto María?",
+      "options": [
+       "I have on a red shirt and black jeans, and blue sneakers.",
+       "I just bought a new black t‑shirt.",
+       "I wear a blue dress.",
+       "I put on a green jacket and white shoes."
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué color de chaqueta lleva Juan?",
+      "options": [
+       "black",
+       "blue",
+       "green",
+       "red"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué sugiere María a Pedro?",
+      "options": [
+       "Go to the stadium.",
+       "Wear the black t‑shirt with red shoes.",
+       "Buy new shoes.",
+       "Play video games."
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuál es la actividad que planean hacer juntos?",
+      "options": [
+       "ver el partido de fútbol",
+       "cocinar juntos",
+       "ir al cine",
+       "jugar fútbol"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "reading": {
+    "title": "Chat about today's outfit",
+    "text": "Luis: Hey team, I have on a white shirt and black pants today. \nAna: Nice! I put on a blue dress and red shoes. \nCarlos: I just bought green sneakers, but I will wear them tomorrow. \nAna: Great, let's meet at the coffee shop at 5pm.",
+    "questions": [
+     {
+      "q": "What color is Luis's shirt?",
+      "options": [
+       "blue",
+       "black",
+       "red",
+       "white"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Which item does Carlos plan to wear tomorrow?",
+      "options": [
+       "red shoes",
+       "blue t‑shirt",
+       "green sneakers",
+       "black jacket"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "At what time will they meet?",
+      "options": [
+       "7pm",
+       "6pm",
+       "4pm",
+       "5pm"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What colour clothes are you wearing today and why did you choose them?",
+     "q_es": "¿Qué colores de ropa llevas hoy y por qué los elegiste?",
+     "keywords": [
+      "have on",
+      "wear",
+      "colour",
+      "today",
+      "reason"
+     ],
+     "model_en": "I have on a blue shirt and black jeans because I like the calm colour and they are comfortable."
+    },
+    {
+     "q_en": "Can you describe a favourite outfit you wore for a special event?",
+     "q_es": "¿Puedes describir un conjunto favorito que llevaste en un evento especial?",
+     "keywords": [
+      "put on",
+      "dress",
+      "red",
+      "shoes",
+      "feeling"
+     ],
+     "model_en": "I put on a red dress and white shoes for my friend’s birthday, and I felt very happy."
+    },
+    {
+     "q_en": "How does the colour of your clothes affect your mood during a football match?",
+     "q_es": "¿Cómo afecta el color de tu ropa a tu ánimo durante un partido de fútbol?",
+     "keywords": [
+      "green",
+      "black",
+      "team",
+      "support",
+      "energy"
+     ],
+     "model_en": "I wear a green t‑shirt and black sneakers when I watch my team, it gives me energy and shows my support."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a un amigo invitándolo a una salida, describiendo qué ropa llevarás y por qué te gusta ese color.",
+    "min_words": 30,
+    "keywords": [
+     "have on",
+     "blue",
+     "jacket",
+     "comfortable",
+     "invite"
+    ],
+    "model": "Hey Juan, I have on a blue jacket tomorrow because it’s comfortable and I like the colour. Want to join me for coffee?"
+   }
   },
   {
    "id": "A1-x-objetos-del-dia-a-dia-a-an-y-plurales",
@@ -1187,7 +3421,454 @@
      ],
      "answer": 3
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I have a new phone and two old phones",
+      "es": "Tengo un celular nuevo y dos celulares viejos"
+     },
+     {
+      "type": "speak",
+      "en": "She bought an umbrella and three umbrellas for the trip",
+      "es": "Ella compró un paraguas y tres paraguas para el viaje"
+     },
+     {
+      "type": "speak",
+      "en": "We need a watch for the match and several watches for the team",
+      "es": "Necesitamos un reloj para el partido y varios relojes para el equipo"
+     },
+     {
+      "type": "speak",
+      "en": "He found a key and many keys in his bag",
+      "es": "Él encontró una llave y muchas llaves en su bolsa"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Do you have a notebook or many notebooks?"
+       },
+       {
+        "who": "Student",
+        "en": "Yes, I have ___"
+       }
+      ],
+      "you_es": "un cuaderno",
+      "accepted": [
+       "a notebook",
+       "one notebook",
+       "a notebook (un cuaderno)"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "How many pens do you need for the class?"
+       },
+       {
+        "who": "Student",
+        "en": "I need ___"
+       }
+      ],
+      "you_es": "three pens",
+      "accepted": [
+       "three pens",
+       "3 pens",
+       "three pens"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Is there an apple on the table?"
+       },
+       {
+        "who": "Student",
+        "en": "No, there are ___"
+       }
+      ],
+      "you_es": "no apples",
+      "accepted": [
+       "no apples",
+       "there are no apples",
+       "no apples on the table"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para hablar de varios relojes?",
+      "options": [
+       "several watches",
+       "a watches",
+       "many watch",
+       "watchs"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "Selecciona la frase correcta con 'a' y plural",
+      "options": [
+       "She bought a bag",
+       "They own an apples",
+       "He needs a keys",
+       "I have a pens"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál de estas oraciones usa correctamente 'an' antes de vocal?",
+      "options": [
+       "We need an umbrellas",
+       "She ate an orange",
+       "I saw an book",
+       "He has an watch"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "fill",
+      "en_blank": "She has ___ (plural) in her bag",
+      "es": "Ella tiene varios objetos en su bolsa",
+      "options": [
+       "a book",
+       "books",
+       "a books",
+       "bookses"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "listen",
+      "en": "I need a new key and three keys for my house",
+      "options_es": [
+       "Necesito una llave y tres llaves para mi casa",
+       "Necesito una llave nueva y tres llaves para mi casa",
+       "Necesito una llave nueva y tres llaves de mi casa",
+       "Necesito una llave y tres llaves nuevas para mi casa"
+      ],
+      "answer": 1
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "I have a book and a pen in my bag",
+      "es": "Tengo un libro y un bolígrafo en mi mochila"
+     },
+     {
+      "type": "speak",
+      "en": "She needs an umbrella because it is raining",
+      "es": "Ella necesita un paraguas porque está lloviendo"
+     },
+     {
+      "type": "speak",
+      "en": "We bought two watches yesterday",
+      "es": "Compramos dos relojes ayer"
+     },
+     {
+      "type": "speak",
+      "en": "Do you have any apples in the fridge?",
+      "es": "¿Tienes manzanas en la nevera?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Hey, I lost my keys. Can you help me find them?"
+       },
+       {
+        "who": "You",
+        "en": "Sure, where did you last see them?"
+       }
+      ],
+      "you_es": "¿Dónde los viste por última vez?",
+      "accepted": [
+       "I last saw them on the table",
+       "I think I left them on the table",
+       "I saw them on the table"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Colleague",
+        "en": "I need a new notebook for the meeting."
+       },
+       {
+        "who": "You",
+        "en": "Do you want a spiral notebook or a plain one?"
+       }
+      ],
+      "you_es": "¿Quieres uno con espiral o uno liso?",
+      "accepted": [
+       "I want a spiral notebook",
+       "I prefer a spiral notebook",
+       "Give me a spiral notebook"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Customer",
+        "en": "Can I have an apple and a phone charger, please?"
+       },
+       {
+        "who": "You",
+        "en": "Sure, that will be $15."
+       }
+      ],
+      "you_es": "Claro, son quince dólares",
+      "accepted": [
+       "That is fine",
+       "Okay, thank you",
+       "Thanks"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Necesito una caja grande para los regalos",
+      "accepted": [
+       "I need a big box for the gifts",
+       "I need a large box for the presents",
+       "I need a big box for the presents"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Ellos compraron tres bolsos nuevos",
+      "accepted": [
+       "They bought three new bags",
+       "They bought three new bags",
+       "They bought three new bags"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Tienes una llave extra?",
+      "accepted": [
+       "Do you have an extra key?",
+       "Do you have an extra key?",
+       "Do you have a spare key?"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para el plural de \"watch\"?",
+      "options": [
+       "watches",
+       "watch",
+       "watchies",
+       "watchs"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál frase usa correctamente \"a\"?",
+      "options": [
+       "I have an book",
+       "I have a apple",
+       "I have a book",
+       "I have an apples"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la traducción correcta de \"two pens\"?",
+      "options": [
+       "dos bolígrafos",
+       "dos libros",
+       "dos libro",
+       "dos bolígrafo"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "She bought ___ new ___ for school",
+      "es": "Ella compró dos cuadernos nuevos para la escuela",
+      "options": [
+       "two notebooks",
+       "two pens",
+       "two books",
+       "two bags"
+      ],
+      "answer": 0
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo describir objetos cotidianos usando a/an y plurales correctamente",
+   "listening": {
+    "title_es": "Una charla sobre objetos cotidianos",
+    "lines": [
+     {
+      "who": "Carlos",
+      "en": "Hey, did you see my new watch? It's a really cool one!"
+     },
+     {
+      "who": "María",
+      "en": "Yes, I love it. And I have an apple and a notebook on the table."
+     },
+     {
+      "who": "Carlos",
+      "en": "Great, I need a pen and a bag for my trip to Cartagena."
+     },
+     {
+      "who": "María",
+      "en": "Sure, I have two pens and a bag, but no more watches."
+     },
+     {
+      "who": "Carlos",
+      "en": "No problem, I’ll buy a new watch later."
+     },
+     {
+      "who": "María",
+      "en": "Just don’t forget the umbrella, it’s raining in Bogotá!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué objeto tiene Carlos que es 'cool'?",
+      "options": [
+       "a watch",
+       "a pen",
+       "an apple",
+       "a bag"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Cuántos bolígrafos tiene María?",
+      "options": [
+       "three",
+       "two",
+       "one",
+       "four"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué necesita Carlos para su viaje?",
+      "options": [
+       "a key",
+       "glasses",
+       "a pen and a bag",
+       "a phone"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Qué clima se menciona al final?",
+      "options": [
+       "snowy",
+       "sunny",
+       "rainy",
+       "windy"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "reading": {
+    "title": "Chat about daily objects",
+    "text": "Juan: Hey, I need a new phone and a wallet. Maria: I have an extra phone, but no wallet. Juan: No worries, I’ll buy a bag and a key later. Maria: Cool, I also need an umbrella for the rain.",
+    "questions": [
+     {
+      "q": "What does Juan need first?",
+      "options": [
+       "a bag",
+       "glasses",
+       "a key",
+       "a phone"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "What does Maria not have?",
+      "options": [
+       "a bag",
+       "an apple",
+       "a phone",
+       "a wallet"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "What will Juan buy later?",
+      "options": [
+       "a phone and a wallet",
+       "glasses and an umbrella",
+       "a bag and a key",
+       "a watch and a pen"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What everyday objects do you carry in your bag and why?",
+     "q_es": "¿Qué objetos cotidianos llevas en tu bolso y por qué?",
+     "keywords": [
+      "a book",
+      "a pen",
+      "a phone",
+      "a wallet",
+      "a key"
+     ],
+     "model_en": "I usually have a book, a pen, a phone, a wallet and a key in my bag because I need them for work and travel."
+    },
+    {
+     "q_en": "Can you describe a time when you lost an important item and how you felt?",
+     "q_es": "¿Puedes describir una vez que perdiste un objeto importante y cómo te sentiste?",
+     "keywords": [
+      "lost",
+      "my watch",
+      "an umbrella",
+      "sad",
+      "found"
+     ],
+     "model_en": "I once lost my watch during a trip, I felt sad, but later I found an umbrella and remembered I had a backup watch."
+    },
+    {
+     "q_en": "Do you think having many gadgets makes life easier or more complicated?",
+     "q_es": "¿Crees que tener muchos gadgets hace la vida más fácil o más complicada?",
+     "keywords": [
+      "makes life easier",
+      "makes life complicated",
+      "a phone",
+      "a tablet",
+      "a laptop"
+     ],
+     "model_en": "I think having a phone, a tablet and a laptop makes life easier because I can do many things, but it can also be complicated if they break."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a un amigo invitándolo a usar una aplicación para organizar sus objetos diarios, usando alrededor de 30 palabras.",
+    "min_words": 30,
+    "keywords": [
+     "a app",
+     "a notebook",
+     "a phone",
+     "a watch",
+     "a bag"
+    ],
+    "model": "Hey Juan, check out this app! You can list a book, a pen, a phone, a watch and a bag so you never forget anything. It's super easy!"
+   }
   },
   {
    "id": "A1-3",
@@ -1377,7 +4058,437 @@
       "It's my mom. Her name is Rosa."
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "This is my sister's new phone",
+      "es": "Este es el nuevo teléfono de mi hermana"
+     },
+     {
+      "type": "speak",
+      "en": "Those are his cousins playing football",
+      "es": "Esos son sus primos jugando fútbol"
+     },
+     {
+      "type": "speak",
+      "en": "My grandmother lives near my house",
+      "es": "Mi abuela vive cerca de mi casa"
+     },
+     {
+      "type": "speak",
+      "en": "That car belongs to my uncle in Medellín",
+      "es": "Ese carro pertenece a mi tío en Medellín"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Hi! Do you see this picture of my family?"
+       },
+       {
+        "who": "Student",
+        "en": "Yes, I see it."
+       }
+      ],
+      "you_es": "¿Quién está en la foto?",
+      "accepted": [
+       "Mi madre y mi padre",
+       "Mi mamá y mi papá",
+       "Mi madre y papá"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Look at those people over there."
+       },
+       {
+        "who": "Student",
+        "en": "They are far away."
+       }
+      ],
+      "you_es": "¿De quién es la camiseta?",
+      "accepted": [
+       "Es de mi hermano",
+       "Es de él"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Can you point to this laptop?"
+       },
+       {
+        "who": "Student",
+        "en": "Sure, it's on the table."
+       }
+      ],
+      "you_es": "¿De quién es el portátil?",
+      "accepted": [
+       "Es mío",
+       "Es de mí"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para referirse a varios objetos cercanos?",
+      "options": [
+       "those",
+       "these",
+       "that",
+       "this"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice “el coche de ella”?",
+      "options": [
+       "your car",
+       "her car",
+       "my car",
+       "his car"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la traducción de “Those are my cousins” al español?",
+      "options": [
+       "Ese es mi primo",
+       "Aquellos son mis primos",
+       "Esos son mis primos",
+       "Este es mi primo"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "Este es el hermano de mi amigo",
+      "accepted": [
+       "This is my friend's brother",
+       "This is the brother of my friend",
+       "This is my friend's brother"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Aquellas son sus hijas",
+      "accepted": [
+       "Those are her daughters",
+       "Those are his daughters"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Es esa la madre de tu esposa?",
+      "accepted": [
+       "Is that your wife's mother?",
+       "Is that the mother of your wife?",
+       "Is that your wife's mom?"
+      ]
+     },
+     {
+      "type": "fill",
+      "en_blank": "___ is my father's sister",
+      "es": "Esta es la hermana de mi padre",
+      "options": [
+       "These",
+       "That",
+       "This",
+       "Those"
+      ],
+      "answer": 2
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "This is my brother's car.",
+      "es": "Este es el carro de mi hermano."
+     },
+     {
+      "type": "speak",
+      "en": "Those are her cousins in the photo.",
+      "es": "Esos son sus primos en la foto."
+     },
+     {
+      "type": "speak",
+      "en": "Can you show me your mother's phone?",
+      "es": "¿Puedes mostrarme el teléfono de tu mamá?"
+     },
+     {
+      "type": "speak",
+      "en": "That is his new video game console.",
+      "es": "Ese es su nueva consola de videojuegos."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Ana",
+        "en": "Hi! This is my uncle's house."
+       },
+       {
+        "who": "You",
+        "en": "______"
+       }
+      ],
+      "you_es": "¿Cómo se dice en inglés?",
+      "accepted": [
+       "This is my uncle's house.",
+       "It is my uncle's house."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "Look at those pictures of my sister."
+       },
+       {
+        "who": "You",
+        "en": "______"
+       }
+      ],
+      "you_es": "Responde en inglés.",
+      "accepted": [
+       "Those are pictures of my sister.",
+       "Those are my sister's pictures."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Laura",
+        "en": "Can I borrow your father's laptop?"
+       },
+       {
+        "who": "You",
+        "en": "______"
+       }
+      ],
+      "you_es": "Responde en inglés.",
+      "accepted": [
+       "Sure, this is my father's laptop.",
+       "Yes, here is my father's laptop."
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la traducción correcta de \"These are my grandparents\"?",
+      "options": [
+       "Aquellos son mis abuelos",
+       "Estos son mis abuelos",
+       "Ese es mi abuelo",
+       "Esos son mis abuelos"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se dice \"Ese es su coche\" (hablando de él)?",
+      "options": [
+       "These are his car",
+       "This is his car",
+       "That is his car",
+       "Those are his cars"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "Selecciona la frase correcta:",
+      "options": [
+       "Her mother is a teacher",
+       "My mother are a teacher",
+       "Your mother are a teacher",
+       "His mother are a teacher"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "______ is my sister's husband.",
+      "es": "Él es el esposo de mi hermana.",
+      "options": [
+       "It",
+       "They",
+       "She",
+       "He"
+      ],
+      "answer": 3
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo describir mi familia usando posesivos y this/that",
+   "listening": {
+    "title_es": "Charla en la casa de Arepa",
+    "lines": [
+     {
+      "who": "Arepa",
+      "en": "Hey Carlos, is this your new video game?"
+     },
+     {
+      "who": "Carlos",
+      "en": "Yes, it's my favorite game, I play it every night."
+     },
+     {
+      "who": "Arepa",
+      "en": "Cool! My sister says that game is too hard for her."
+     },
+     {
+      "who": "Carlos",
+      "en": "Well, my brother thinks it's easy, he finished the first level already."
+     },
+     {
+      "who": "Arepa",
+      "en": "That is his car on the wall, right? He always shows it off."
+     },
+     {
+      "who": "Carlos",
+      "en": "Exactly, that car belongs to his dad, not to him."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿De quién es el coche que está en la pared?",
+      "options": [
+       "It is my car",
+       "It is their car",
+       "It is Arepa's car",
+       "It is his dad's car"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué dice la hermana de Arepa sobre el videojuego?",
+      "options": [
+       "She loves it",
+       "She says it's too hard",
+       "She says it's too easy",
+       "She hasn't played it"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Quién terminó el primer nivel del juego?",
+      "options": [
+       "Carlos' sister",
+       "Arepa",
+       "Carlos",
+       "Carlos' brother"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Cuál de los siguientes es un posesivo correcto en la conversación?",
+      "options": [
+       "his sister",
+       "my sister",
+       "your sister",
+       "her sister"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "reading": {
+    "title": "Family Chat on WhatsApp",
+    "text": "Hey team, this is my mom sending a photo of her new cat. That cat belongs to my brother, but my sister loves it. These are the toys my dad bought for us, and those are the gifts from our aunt.",
+    "questions": [
+     {
+      "q": "Which family member owns the cat?",
+      "options": [
+       "my mom",
+       "my dad",
+       "my sister",
+       "my brother"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "What does the speaker say about the toys?",
+      "options": [
+       "They are old",
+       "They are from the aunt",
+       "They belong to my dad",
+       "They are new"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Identify the correct use of 'those' in the text.",
+      "options": [
+       "those are the gifts from our aunt",
+       "those are the toys my dad bought",
+       "those is the cat",
+       "those is my mom"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What do you like most about your family gatherings?",
+     "q_es": "¿Qué es lo que más te gusta de tus reuniones familiares?",
+     "keywords": [
+      "my family",
+      "my mom",
+      "my brother",
+      "my cousin",
+      "my aunt"
+     ],
+     "model_en": "I love my family gatherings because my mom cooks, my brother tells jokes, and my cousin brings music."
+    },
+    {
+     "q_en": "How do you decide who brings food to a family celebration?",
+     "q_es": "¿Cómo decides quién lleva comida a una celebración familiar?",
+     "keywords": [
+      "my sister",
+      "my dad",
+      "my wife",
+      "my son",
+      "my grandmother"
+     ],
+     "model_en": "Usually my sister brings the dessert, my dad brings the meat, and my wife helps with the salad."
+    },
+    {
+     "q_en": "Which family member do you think is the most supportive and why?",
+     "q_es": "¿Qué miembro de tu familia crees que es el más apoyador y por qué?",
+     "keywords": [
+      "my brother",
+      "my mother",
+      "my uncle",
+      "my friend",
+      "my cousin"
+     ],
+     "model_en": "I think my mother is the most supportive because she always helps me with my studies and listens to my problems."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a tu hermano invitándolo a cenar en casa este fin de semana, usando posesivos y \"this/that\".",
+    "min_words": 30,
+    "keywords": [
+     "my brother",
+     "my house",
+     "this weekend",
+     "this dinner",
+     "that time"
+    ],
+    "model": "Hey brother, I'm having this dinner at my house this weekend. I hope you can come and bring that special sauce you love."
+   }
   },
   {
    "id": "A1-x-preguntas-basicas-what-where-who-how-old",
@@ -1585,7 +4696,467 @@
       "Where's the concert?"
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "What is your favorite song?",
+      "es": "¿Cuál es tu canción favorita?"
+     },
+     {
+      "type": "speak",
+      "en": "Where is the stadium of your favorite team?",
+      "es": "¿Dónde está el estadio de tu equipo favorito?"
+     },
+     {
+      "type": "speak",
+      "en": "Who is the singer of the new video game soundtrack?",
+      "es": "¿Quién es el cantante de la banda sonora del nuevo videojuego?"
+     },
+     {
+      "type": "speak",
+      "en": "How old are the players in the national football team?",
+      "es": "¿Cuántos años tienen los jugadores de la selección nacional?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Coach",
+        "en": "Where is the next match?"
+       },
+       {
+        "who": "You",
+        "en": "It is at the downtown stadium."
+       }
+      ],
+      "you_es": "¿Dónde es el próximo partido?",
+      "accepted": [
+       "It is at the downtown stadium.",
+       "It's at the downtown stadium."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Who is your favorite actor in the new series?"
+       },
+       {
+        "who": "You",
+        "en": "It is the Colombian star, Juan Pérez."
+       }
+      ],
+      "you_es": "¿Quién es tu actor favorito en la nueva serie?",
+      "accepted": [
+       "It is the Colombian star, Juan Pérez.",
+       "The actor is Juan Pérez."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Tourist",
+        "en": "How old are you?"
+       },
+       {
+        "who": "You",
+        "en": "I am twenty three."
+       }
+      ],
+      "you_es": "¿Cuántos años tienes?",
+      "accepted": [
+       "I am twenty three.",
+       "I'm twenty three."
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde está la oficina del jefe?",
+      "options": [
+       "The boss is at the office",
+       "The boss is in the office",
+       "The boss are at the office",
+       "The boss are in the office"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Quién canta la canción del videojuego?",
+      "options": [
+       "The singer sings the song",
+       "The singer sing the song",
+       "The player sings the song",
+       "The player sing the song"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuántos años tiene tu entrenador?",
+      "options": [
+       "How old is you?",
+       "How old is your coach?",
+       "How old are you?",
+       "How old are your coach?"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "translate",
+      "es": "¿Qué canción escuchas en el coche?",
+      "accepted": [
+       "What song are you listening to in the car?",
+       "What song do you listen to in the car?",
+       "What song are you hearing in the car?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Dónde está el concierto de tu cantante favorito?",
+      "accepted": [
+       "Where is the concert of your favorite singer?",
+       "Where is your favorite singer's concert?",
+       "Where's the concert of your favorite singer?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Cuántos años tiene el jugador de fútbol?",
+      "accepted": [
+       "How old is the football player?",
+       "How old is the footballer?",
+       "What's the age of the football player?"
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "Where is the new gaming store?",
+      "options_es": [
+       "¿Dónde está la nueva tienda de juegos?",
+       "¿Dónde está la nueva tienda de gaming?",
+       "¿Dónde está la nueva tienda de videojuegos?",
+       "¿Dónde está la nueva tienda de consolas?"
+      ],
+      "answer": 2
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "Where is the stadium?",
+      "es": "¿Dónde está el estadio?"
+     },
+     {
+      "type": "speak",
+      "en": "What is your favorite song?",
+      "es": "¿Cuál es tu canción favorita?"
+     },
+     {
+      "type": "speak",
+      "en": "Who is the boss of the office?",
+      "es": "¿Quién es el jefe de la oficina?"
+     },
+     {
+      "type": "speak",
+      "en": "How old are you?",
+      "es": "¿Cuántos años tienes?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Coach",
+        "en": "Hey, where is the next match?"
+       },
+       {
+        "who": "You",
+        "en": "It is at the stadium."
+       }
+      ],
+      "you_es": "En la cancha del estadio",
+      "accepted": [
+       "It is at the stadium",
+       "It’s at the stadium",
+       "It’s in the stadium"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Who is your favorite singer?"
+       },
+       {
+        "who": "You",
+        "en": "My favorite singer is Shakira."
+       }
+      ],
+      "you_es": "Mi cantante favorita es Shakira",
+      "accepted": [
+       "My favorite singer is Shakira",
+       "My favourite singer is Shakira",
+       "Shakira is my favorite singer"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Colleague",
+        "en": "How old are you?"
+       },
+       {
+        "who": "You",
+        "en": "I am twenty five."
+       }
+      ],
+      "you_es": "Tengo veinticinco años",
+      "accepted": [
+       "I am twenty five",
+       "I’m twenty five",
+       "I’m 25"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde está la oficina?",
+      "options": [
+       "The office is at the stadium",
+       "The office is on the song",
+       "The office is under the boss",
+       "The office is in the city"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Quién es el jugador?",
+      "options": [
+       "The player is how old",
+       "The player is John",
+       "The player is where",
+       "The player is a song"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué canción te gusta?",
+      "options": [
+       "My favorite song is where",
+       "My favorite song is the boss",
+       "My favorite song is \"Shape of You\"",
+       "My favorite song is how old"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "¿Quién es tu entrenador?",
+      "accepted": [
+       "Who is your coach?",
+       "Who’s your coach?",
+       "Who is your trainer?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Dónde está el concierto?",
+      "accepted": [
+       "Where is the concert?",
+       "Where’s the concert?",
+       "Where is the gig?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Cuántos años tienes?",
+      "accepted": [
+       "How old are you?",
+       "How old are you?",
+       "What’s your age?"
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "How old is the player?",
+      "options_es": [
+       "¿Cuántos años tiene el jugador?",
+       "¿Quién es el jugador?",
+       "¿Qué edad tiene el jugador?",
+       "¿Dónde está el jugador?"
+      ],
+      "answer": 0
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo preguntar y responder con \"what, where, who, how old\" en contextos reales",
+   "listening": {
+    "title_es": "Charla en la oficina",
+    "lines": [
+     {
+      "who": "Carlos",
+      "en": "Hey, where is the new stadium?"
+     },
+     {
+      "who": "María",
+      "en": "It is near the office, next to the coffee shop."
+     },
+     {
+      "who": "Luis",
+      "en": "Who is the singer performing there?"
+     },
+     {
+      "who": "María",
+      "en": "The boss said it is a famous player turned singer."
+     },
+     {
+      "who": "Carlos",
+      "en": "What song will they play?"
+     },
+     {
+      "who": "Luis",
+      "en": "I think it is the favorite song of the team."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde está el nuevo estadio?",
+      "options": [
+       "It is in the city center.",
+       "It is far from the office.",
+       "It is in the stadium.",
+       "It is near the office, next to the coffee shop."
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Quién será el cantante?",
+      "options": [
+       "A local band",
+       "The coach",
+       "The boss",
+       "A famous player turned singer"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué canción tocarán?",
+      "options": [
+       "No song",
+       "A classical piece",
+       "The favorite song of the team",
+       "A new hit"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cuántos años tiene Luis?",
+      "options": [
+       "How old is the song?",
+       "How old is Luis?",
+       "How old is the stadium?",
+       "How old are you?"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "reading": {
+    "title": "Email about a concert",
+    "text": "Hi team, the concert is next Friday at the stadium. Who is the singer? It is a famous player who sings his favorite song. What song will be played? Let me know if you are coming. Thanks!",
+    "questions": [
+     {
+      "q": "Where is the concert?",
+      "options": [
+       "At home",
+       "At the coffee shop",
+       "At the office",
+       "At the stadium"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Who is the singer?",
+      "options": [
+       "The boss",
+       "A teacher",
+       "A famous player",
+       "A coach"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What will be played?",
+      "options": [
+       "The favorite song of the team",
+       "A classic hit",
+       "A new album",
+       "No music"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What do you like to do in your free time?",
+     "q_es": "¿Qué te gusta hacer en tu tiempo libre?",
+     "keywords": [
+      "like",
+      "free time",
+      "play video games",
+      "listen music",
+      "watch series"
+     ],
+     "model_en": "I like to play video games and listen to music in my free time."
+    },
+    {
+     "q_en": "Where is your favorite place to eat in Colombia?",
+     "q_es": "¿Dónde está tu lugar favorito para comer en Colombia?",
+     "keywords": [
+      "favorite",
+      "place",
+      "eat",
+      "arepa",
+      "restaurant",
+      "city"
+     ],
+     "model_en": "My favorite place to eat is a small restaurant in Medellín that serves the best arepas."
+    },
+    {
+     "q_en": "How old were you when you first watched a football match live?",
+     "q_es": "¿Cuántos años tenías cuando viste tu primer partido de fútbol en vivo?",
+     "keywords": [
+      "how old",
+      "first",
+      "watch",
+      "live",
+      "football",
+      "stadium"
+     ],
+     "model_en": "I was twelve years old when I watched my first football match live at the stadium."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a tu amigo invitándolo a una canción que te gusta y preguntándole si la ha escuchado.",
+    "min_words": 30,
+    "keywords": [
+     "invite",
+     "song",
+     "listen",
+     "favorite",
+     "what do you think"
+    ],
+    "model": "Hey! I just found a new song I love. Have you listened to it? Let me know what you think!"
+   }
   },
   {
    "id": "A1-x-los-dias-los-meses-y-el-clima",
@@ -1788,7 +5359,469 @@
      ],
      "answer": 2
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "It’s sunny on Saturday in July",
+      "es": "Hace sol el sábado de julio"
+     },
+     {
+      "type": "speak",
+      "en": "It’s rainy on Friday in December",
+      "es": "Está lluvioso el viernes de diciembre"
+     },
+     {
+      "type": "speak",
+      "en": "It’s cold on Sunday in July",
+      "es": "Hace frío el domingo de julio"
+     },
+     {
+      "type": "speak",
+      "en": "It’s windy on Saturday in December",
+      "es": "Hay viento el sábado de diciembre"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "What’s the weather like on Friday?"
+       },
+       {
+        "who": "You",
+        "en": "It’s cloudy"
+       }
+      ],
+      "you_es": "Está nublado",
+      "accepted": [
+       "It’s cloudy",
+       "It’s cloudy today",
+       "It’s cloudy now"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "How do you feel about the weather in July?"
+       },
+       {
+        "who": "You",
+        "en": "It’s hot"
+       }
+      ],
+      "you_es": "Hace calor",
+      "accepted": [
+       "It’s hot",
+       "It’s hot in July",
+       "It’s hot today"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Do you like rainy days in December?"
+       },
+       {
+        "who": "You",
+        "en": "It’s rainy"
+       }
+      ],
+      "you_es": "Está lluvioso",
+      "accepted": [
+       "It’s rainy",
+       "It’s rainy today",
+       "It’s rainy now"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para hablar del clima en un domingo?",
+      "options": [
+       "It’s sunny in Sunday",
+       "It’s sunny on Sunday",
+       "It’s sunny at Sunday",
+       "It’s sunny for Sunday"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo decimos que hace frío en julio?",
+      "options": [
+       "It’s cold on July",
+       "It’s cold in July",
+       "It’s cold at July",
+       "It’s cold for July"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la preposición correcta para los meses?",
+      "options": [
+       "on",
+       "for",
+       "in",
+       "at"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "Mañana será soleado en diciembre",
+      "accepted": [
+       "It’s sunny tomorrow in December",
+       "It’ll be sunny tomorrow in December",
+       "Tomorrow it’s sunny in December"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "El viernes está nublado",
+      "accepted": [
+       "It’s cloudy on Friday",
+       "It’s cloudy this Friday",
+       "Friday is cloudy"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Hace viento el sábado de julio",
+      "accepted": [
+       "It’s windy on Saturday in July",
+       "It’s windy this Saturday in July",
+       "Saturday is windy in July"
+      ]
+     },
+     {
+      "type": "fill",
+      "en_blank": "It’s ___ on Sunday in July",
+      "es": "Está ___ el domingo de julio",
+      "options": [
+       "cold",
+       "windy",
+       "rainy",
+       "sunny"
+      ],
+      "answer": 3
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "What's the weather like on Saturday?",
+      "es": "¿Cómo está el clima el sábado?"
+     },
+     {
+      "type": "speak",
+      "en": "It’s sunny in July, isn’t it?",
+      "es": "Está soleado en julio, ¿no?"
+     },
+     {
+      "type": "speak",
+      "en": "Tell me the date of your next trip in December.",
+      "es": "Dime la fecha de tu próximo viaje en diciembre."
+     },
+     {
+      "type": "speak",
+      "en": "How do you feel when it’s cold and windy?",
+      "es": "¿Cómo te sientes cuando hace frío y viento?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Friend",
+        "en": "Hey, are you free on Friday?"
+       },
+       {
+        "who": "You",
+        "en": "Yes, I am. What’s the plan?"
+       }
+      ],
+      "you_es": "¿Qué planes tienes?",
+      "accepted": [
+       "What are we doing?",
+       "What’s the plan?",
+       "What do you want to do?"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Colleague",
+        "en": "The meeting is on Monday, but the weather will be rainy."
+       },
+       {
+        "who": "You",
+        "en": "Okay, I’ll bring an umbrella."
+       }
+      ],
+      "you_es": "¿Qué más necesitas?",
+      "accepted": [
+       "Anything else?",
+       "Do you need anything else?",
+       "Is there anything else?"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Tourist",
+        "en": "I love the sunny weather in July!"
+       },
+       {
+        "who": "You",
+        "en": "Me too, it’s perfect for the beach."
+       }
+      ],
+      "you_es": "¿Te gusta la playa?",
+      "accepted": [
+       "Do you like the beach?",
+       "Do you enjoy the beach?",
+       "Do you want to go to the beach?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Hace frío el viernes.",
+      "accepted": [
+       "It’s cold on Friday.",
+       "It is cold on Friday."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "El clima será lluvioso en diciembre.",
+      "accepted": [
+       "The weather will be rainy in December.",
+       "It will be rainy in December.",
+       "It’s going to be rainy in December."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Está soleado el domingo?",
+      "accepted": [
+       "Is it sunny on Sunday?",
+       "Is it sunny this Sunday?"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la preposición correcta para hablar de un día?",
+      "options": [
+       "in",
+       "on",
+       "by",
+       "at"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la preposición correcta para hablar de un mes?",
+      "options": [
+       "in",
+       "by",
+       "on",
+       "at"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "It ___ rainy on Friday.",
+      "es": "Está lluvioso el viernes.",
+      "options": [
+       "is",
+       "are",
+       "be",
+       "was"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "order",
+      "en": "It is windy in July",
+      "es": "Hace viento en julio"
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo hablar de fechas y clima usando on, in y It’s",
+   "listening": {
+    "title_es": "Clima y planes",
+    "lines": [
+     {
+      "who": "Carlos",
+      "en": "Hey, Maria! What are you doing on Saturday?"
+     },
+     {
+      "who": "Maria",
+      "en": "I’m going to the beach on Saturday, but I hope it’s sunny."
+     },
+     {
+      "who": "Carlos",
+      "en": "It’s July now, so it’s usually hot, but the forecast says it might be rainy."
+     },
+     {
+      "who": "Luis",
+      "en": "If it’s rainy, we can play video games at my house instead."
+     },
+     {
+      "who": "Maria",
+      "en": "Good idea! It’s cold inside my apartment, though."
+     },
+     {
+      "who": "Carlos",
+      "en": "Then we’ll bring some blankets. It’ll be fun either way!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿En qué día planea ir al beach Maria?",
+      "options": [
+       "Saturday",
+       "July",
+       "Sunday",
+       "Friday"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué clima espera Carlos para el sábado?",
+      "options": [
+       "rainy",
+       "sunny",
+       "windy",
+       "cold"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué hará el grupo si llueve?",
+      "options": [
+       "ver una serie",
+       "viajar a Colombia",
+       "ir al parque",
+       "jugar videojuegos"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué temperatura tiene el apartamento de Maria?",
+      "options": [
+       "hot",
+       "cloudy",
+       "sunny",
+       "cold"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "reading": {
+    "title": "Weather Chat",
+    "text": "Hey team, just a reminder: the match on Friday is in December, so expect cold weather. Bring a warm jacket! If it’s cloudy, we’ll still play. See you all on Friday!",
+    "questions": [
+     {
+      "q": "When is the match?",
+      "options": [
+       "Friday",
+       "Saturday",
+       "Sunday",
+       "July"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What weather should players expect?",
+      "options": [
+       "hot",
+       "windy",
+       "rainy",
+       "cold"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "What should they bring?",
+      "options": [
+       "sunglasses",
+       "a video game console",
+       "a warm jacket",
+       "a beach towel"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What do you usually do on a sunny Saturday?",
+     "q_es": "¿Qué sueles hacer en un sábado soleado?",
+     "keywords": [
+      "sunny",
+      "Saturday",
+      "go",
+      "park",
+      "friends",
+      "play"
+     ],
+     "model_en": "On a sunny Saturday I usually go to the park with friends and we play soccer."
+    },
+    {
+     "q_en": "How does the weather in July affect your travel plans?",
+     "q_es": "¿Cómo afecta el clima de julio a tus planes de viaje?",
+     "keywords": [
+      "July",
+      "weather",
+      "hot",
+      "travel",
+      "beach",
+      "stay",
+      "cool"
+     ],
+     "model_en": "In July the weather is hot, so I prefer to travel to the beach and stay cool in the water."
+    },
+    {
+     "q_en": "Do you like rainy days? Why or why not?",
+     "q_es": "¿Te gustan los días lluviosos? ¿Por qué o por qué no?",
+     "keywords": [
+      "rainy",
+      "day",
+      "like",
+      "stay",
+      "home",
+      "read",
+      "music"
+     ],
+     "model_en": "I like rainy days because I can stay home, read a book and listen to music."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto a un amigo invitándolo a salir el próximo viernes porque hará buen tiempo.",
+    "min_words": 30,
+    "keywords": [
+     "Friday",
+     "weather",
+     "sunny",
+     "meet",
+     "park",
+     "time",
+     "bring"
+    ],
+    "model": "Hey! The weather will be sunny on Friday. Let's meet at the park at 5 pm. Bring your soccer ball!"
+   }
   },
   {
    "id": "A1-4",
@@ -2004,7 +6037,485 @@
      ],
      "answer": 1
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I usually get up at six and have breakfast before work",
+      "es": "Normalmente me levanto a las seis y desayuno antes del trabajo"
+     },
+     {
+      "type": "speak",
+      "en": "After work I often watch a football match on TV",
+      "es": "Después del trabajo a menudo veo un partido de fútbol en la tele"
+     },
+     {
+      "type": "speak",
+      "en": "I never forget to take a shower before I go to the office",
+      "es": "Nunca olvido ducharme antes de ir a la oficina"
+     },
+     {
+      "type": "speak",
+      "en": "On weekends I usually play video games until midnight",
+      "es": "Los fines de semana usualmente juego videojuegos hasta la medianoche"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "What do you do after you get up?"
+       },
+       {
+        "who": "Student",
+        "en": "I ___"
+       }
+      ],
+      "you_es": "me ducho y desayuno",
+      "accepted": [
+       "I take a shower and have breakfast",
+       "I have a shower and eat breakfast",
+       "I take a shower then have breakfast"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Do you always go to work by car?"
+       },
+       {
+        "who": "Student",
+        "en": "No, I ___"
+       }
+      ],
+      "you_es": "usually take the bus",
+      "accepted": [
+       "I usually take the bus",
+       "I usually take a bus",
+       "I usually go by bus"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "How often do you watch series in the evening?"
+       },
+       {
+        "who": "Student",
+        "en": "I ___"
+       }
+      ],
+      "you_es": "always watch a series after dinner",
+      "accepted": [
+       "I always watch a series after dinner",
+       "I always watch series after dinner",
+       "I always watch a series after my dinner"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Yo nunca llego tarde al trabajo",
+      "accepted": [
+       "I never arrive late to work",
+       "I never get late to work",
+       "I never arrive at work late",
+       "I never am late to work"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Después de cenar, me gusta escuchar música",
+      "accepted": [
+       "After dinner I like to listen to music",
+       "After dinner I like listening to music",
+       "I like to listen to music after dinner",
+       "I like listening to music after dinner"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Generalmente, estudio inglés antes de dormir",
+      "accepted": [
+       "I usually study English before going to bed",
+       "I usually study English before bed",
+       "I usually study English before I sleep",
+       "I usually study English before sleeping"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál frase es correcta?",
+      "options": [
+       "She go to work every day",
+       "She goes to work every day",
+       "She go to works every day",
+       "She goes to works every day"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cómo se niega en presente simple?",
+      "options": [
+       "He not like coffee",
+       "He doesn't likes coffee",
+       "He doesn't like coffee",
+       "He don't like coffee"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta de preguntar?",
+      "options": [
+       "Do you like music?",
+       "Does you likes music?",
+       "Do you likes music?",
+       "Does you like music?"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "She ___ (watch) a movie after dinner",
+      "es": "Ella ve una película después de cenar",
+      "options": [
+       "watches",
+       "watching",
+       "watched",
+       "watch"
+      ],
+      "answer": 0
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "I get up at six o'clock every day",
+      "es": "Me levanto a las seis todos los días"
+     },
+     {
+      "type": "speak",
+      "en": "She never drinks coffee before work",
+      "es": "Ella nunca toma café antes del trabajo"
+     },
+     {
+      "type": "speak",
+      "en": "We usually watch a series after dinner",
+      "es": "Usualmente vemos una serie después de cenar"
+     },
+     {
+      "type": "speak",
+      "en": "Do you play video games on weekends?",
+      "es": "¿Juegas videojuegos los fines de semana?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Hi! How was your weekend?"
+       },
+       {
+        "who": "You",
+        "en": "It was great, I ___ a football match."
+       }
+      ],
+      "you_es": "jugé",
+      "accepted": [
+       "I played",
+       "I played a football match",
+       "I played football"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Do you usually take a shower in the morning?"
+       },
+       {
+        "who": "You",
+        "en": "No, I ___ a shower in the evening."
+       }
+      ],
+      "you_es": "take",
+      "accepted": [
+       "I take",
+       "I take a shower",
+       "I take showers"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "What time do you go to work?"
+       },
+       {
+        "who": "You",
+        "en": "I ___ at eight o'clock."
+       }
+      ],
+      "you_es": "start",
+      "accepted": [
+       "I start",
+       "I start work",
+       "I start at eight"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta para negar la rutina de él?",
+      "options": [
+       "He don't watch TV",
+       "He not watch TV",
+       "He doesn't watch TV",
+       "He doesn't watches TV"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál frase usa la forma correcta de pregunta en presente simple?",
+      "options": [
+       "Did you like coffee?",
+       "Do you likes coffee?",
+       "Do you like coffee?",
+       "Does you like coffee?"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué opción completa la rutina diaria?",
+      "options": [
+       "She gets up at 7am's",
+       "She gets up at 7am",
+       "She get up at 7am's",
+       "She get up at 7am"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "translate",
+      "es": "Yo nunca viajo en avión después del trabajo",
+      "accepted": [
+       "I never travel by plane after work",
+       "I never travel on a plane after work",
+       "I never travel by airplane after work",
+       "I never fly after work"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Ellos siempre comen pizza después de la clase",
+      "accepted": [
+       "They always eat pizza after class",
+       "They always eat pizza after the class",
+       "They always have pizza after class",
+       "They always have pizza after the class"
+      ]
+     },
+     {
+      "type": "fill",
+      "en_blank": "She ___ (watch) a movie every night",
+      "es": "Ella ve una película cada noche",
+      "options": [
+       "watching",
+       "watch",
+       "watched",
+       "watches"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "fill",
+      "en_blank": "We ___ (not/like) to get up early",
+      "es": "No nos gusta levantarnos temprano",
+      "options": [
+       "not like",
+       "doesn't like",
+       "doesn't likes",
+       "don't like"
+      ],
+      "answer": 3
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo describir mi rutina diaria en inglés usando presente simple",
+   "listening": {
+    "title_es": "Rutina de la mañana de Juan",
+    "lines": [
+     {
+      "who": "Juan",
+      "en": "Good morning, Ana! I get up at six every day."
+     },
+     {
+      "who": "Ana",
+      "en": "Hey Juan, I get up at seven. I take a shower before work."
+     },
+     {
+      "who": "Juan",
+      "en": "I always have breakfast with coffee. Do you drink coffee?"
+     },
+     {
+      "who": "Ana",
+      "en": "No, I prefer juice. I go to work after breakfast."
+     },
+     {
+      "who": "Juan",
+      "en": "I go to work at nine. I usually walk, but sometimes I take the bus."
+     },
+     {
+      "who": "Ana",
+      "en": "I go to bed at ten after a long day. What about you?"
+     },
+     {
+      "who": "Juan",
+      "en": "I go to bed at eleven, but I never sleep early!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿A qué hora se levanta Juan?",
+      "options": [
+       "At eleven",
+       "At six",
+       "At nine",
+       "At seven"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué hace Ana antes de ir al trabajo?",
+      "options": [
+       "Takes a shower",
+       "Has breakfast",
+       "Gets up",
+       "Says hello"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué bebida prefiere Juan?",
+      "options": [
+       "Water",
+       "Coffee",
+       "Juice",
+       "Tea"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿A qué hora se va a la cama Ana?",
+      "options": [
+       "At eleven",
+       "At nine",
+       "At twelve",
+       "At ten"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "reading": {
+    "title": "Morning Routine in Colombia",
+    "text": "Every morning, Carlos gets up at six, takes a shower, and has breakfast with arepa and coffee. He goes to work at nine and usually walks. After work, he plays video games until ten, then goes to bed at eleven.",
+    "questions": [
+     {
+      "q": "What does Carlos do after work?",
+      "options": [
+       "He plays video games",
+       "He eats arepa",
+       "He goes to the gym",
+       "He goes to bed"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "At what time does Carlos get up?",
+      "options": [
+       "At six",
+       "At five",
+       "At eight",
+       "At seven"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Which activity does Carlos do at nine?",
+      "options": [
+       "Walks to work",
+       "Watches TV",
+       "Cooks dinner",
+       "Sleeps"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What time do you usually get up on weekdays?",
+     "q_es": "¿A qué hora sueles levantarte los días de semana?",
+     "keywords": [
+      "get up",
+      "usually",
+      "weekdays",
+      "time",
+      "wake up"
+     ],
+     "model_en": "I usually get up at six a.m. on weekdays because I have to go to work."
+    },
+    {
+     "q_en": "Describe your morning routine before you go to work.",
+     "q_es": "Describe tu rutina matutina antes de ir al trabajo.",
+     "keywords": [
+      "have breakfast",
+      "take a shower",
+      "go to work",
+      "every day",
+      "usually"
+     ],
+     "model_en": "I have breakfast at seven, take a shower, and then go to work at eight."
+    },
+    {
+     "q_en": "Do you ever skip breakfast? Why or why not?",
+     "q_es": "¿Alguna vez te saltas el desayuno? ¿Por qué o por qué no?",
+     "keywords": [
+      "skip breakfast",
+      "always",
+      "never",
+      "health",
+      "energy"
+     ],
+     "model_en": "I never skip breakfast because it gives me energy for the day."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje de 30 palabras sobre tu rutina diaria usando el presente simple.",
+    "min_words": 30,
+    "keywords": [
+     "get up",
+     "have breakfast",
+     "take a shower",
+     "go to work",
+     "every day",
+     "usually",
+     "always",
+     "never"
+    ],
+    "model": "I get up at six every day. I have breakfast at seven, take a shower, and go to work at eight. I always finish my day at nine."
+   }
   },
   {
    "id": "A1-x-adverbios-de-frecuencia-always-usually-n",
@@ -2210,7 +6721,462 @@
      ],
      "answer": 3
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I always watch soccer matches on Friday nights",
+      "es": "Yo siempre veo partidos de fútbol los viernes por la noche"
+     },
+     {
+      "type": "speak",
+      "en": "She usually listens to music while studying",
+      "es": "Ella suele escuchar música mientras estudia"
+     },
+     {
+      "type": "speak",
+      "en": "They never play video games after dinner",
+      "es": "Ellos nunca juegan videojuegos después de la cena"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Juan",
+        "en": "Do you go to the cinema on weekends?"
+       },
+       {
+        "who": "Maria",
+        "en": "No, I always stay home and watch series."
+       }
+      ],
+      "you_es": "No, siempre me quedo en casa y veo series",
+      "accepted": [
+       "No, siempre me quedo en casa y veo series",
+       "No, siempre me quedo en casa y veo series",
+       "No, siempre me quedo en casa y veo series"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "Do you travel to Medellín often?"
+       },
+       {
+        "who": "Ana",
+        "en": "Yes, I usually go there every month."
+       }
+      ],
+      "you_es": "Sí, suelo ir allí cada mes",
+      "accepted": [
+       "Sí, suelo ir allí cada mes",
+       "Sí, suelo ir allí cada mes",
+       "Sí, suelo ir allí cada mes"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Luis",
+        "en": "Are you going to the concert tonight?"
+       },
+       {
+        "who": "Sofia",
+        "en": "No, I never attend live shows."
+       }
+      ],
+      "you_es": "No, nunca asisto a conciertos en vivo",
+      "accepted": [
+       "No, nunca asisto a conciertos en vivo",
+       "No, nunca asisto a conciertos en vivo",
+       "No, nunca asisto a conciertos en vivo"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la traducción correcta?",
+      "options": [
+       "I always play soccer",
+       "I always play football",
+       "I always play futbol",
+       "I always play fútbol"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la traducción correcta?",
+      "options": [
+       "She usually drinks tinto",
+       "She usually eats tinto",
+       "She usually drinks coffee",
+       "She usually eats coffee"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "translate",
+      "es": "Yo nunca compro comida en la esquina",
+      "accepted": [
+       "I never buy food on the corner",
+       "I never buy food at the corner",
+       "I never buy food in the corner",
+       "I never buy food on the corner"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Ella siempre viaja en avión",
+      "accepted": [
+       "She always travels by plane",
+       "She always travels by plane",
+       "She always travels by plane",
+       "She always travels by plane"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Nosotros usualmente escuchamos música en el coche",
+      "accepted": [
+       "We usually listen to music in the car",
+       "We usually listen to music in the car",
+       "We usually listen to music in the car",
+       "We usually listen to music in the car"
+      ]
+     },
+     {
+      "type": "dictation",
+      "en": "They always eat breakfast at seven",
+      "es": "Ellos siempre desayunan a las siete"
+     },
+     {
+      "type": "fill",
+      "en_blank": "She ___ listen to music while studying",
+      "es": "Ella suele escuchar música mientras estudia",
+      "options": [
+       "usually",
+       "always",
+       "often",
+       "never"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "order",
+      "en": "She usually listens to music while studying",
+      "es": "Ella suele escuchar música mientras estudia"
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "I always listen to music on my phone",
+      "es": "Yo siempre escucho música en mi teléfono"
+     },
+     {
+      "type": "speak",
+      "en": "She never travels alone",
+      "es": "Ella nunca viaja sola"
+     },
+     {
+      "type": "speak",
+      "en": "They usually play video games after school",
+      "es": "Ellos suelen jugar videojuegos después de la escuela"
+     },
+     {
+      "type": "speak",
+      "en": "We sometimes drink coffee at the office",
+      "es": "Nosotros a veces tomamos café en la oficina"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Juan",
+        "en": "Hey, do you want to go to the concert tonight?"
+       },
+       {
+        "who": "Ana",
+        "en": "Sure, but I usually finish work early."
+       }
+      ],
+      "you_es": "Sí, me gusta ir a conciertos, pero siempre termino tarde",
+      "accepted": [
+       "Sí, me gusta ir a conciertos, pero siempre termino tarde",
+       "Sí, me gusta ir a conciertos, pero siempre termino tarde."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Luis",
+        "en": "Are you going to the game tomorrow?"
+       },
+       {
+        "who": "María",
+        "en": "No, I never watch sports on Sundays."
+       }
+      ],
+      "you_es": "No, nunca veo deportes los domingos",
+      "accepted": [
+       "No, nunca veo deportes los domingos",
+       "No, nunca veo deportes los domingos."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "What time do you usually leave for the airport?"
+       },
+       {
+        "who": "Sofía",
+        "en": "I always leave early to avoid traffic."
+       }
+      ],
+      "you_es": "Yo siempre salgo temprano para evitar el tráfico",
+      "accepted": [
+       "Yo siempre salgo temprano para evitar el tráfico",
+       "Yo siempre salgo temprano para evitar el tráfico."
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la opción correcta para la frase: \"I ___ go to the gym on weekends.\"",
+      "options": [
+       "sometimes",
+       "always",
+       "usually",
+       "never"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué frase es correcta?",
+      "options": [
+       "She usually goes to the beach.",
+       "She usually go to the beach.",
+       "She usually going to the beach.",
+       "She usually goes to the beaches."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "I ___ play video games after dinner.",
+      "es": "Yo ___ juego videojuegos después de cenar",
+      "options": [
+       "sometimes",
+       "never",
+       "always",
+       "usually"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "fill",
+      "en_blank": "They ___ listen to podcasts on the bus.",
+      "es": "Ellos ___ escuchan podcasts en el autobús",
+      "options": [
+       "always",
+       "never",
+       "sometimes",
+       "usually"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "dictation",
+      "en": "We usually go to the beach on Sundays.",
+      "es": "Nosotros solemos ir a la playa los domingos"
+     },
+     {
+      "type": "translate",
+      "es": "Voy al cine a veces.",
+      "accepted": [
+       "I go to the cinema sometimes",
+       "I go to the cinema sometimes."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Siempre compro café en la tienda.",
+      "accepted": [
+       "I always buy coffee at the store",
+       "I always buy coffee at the store."
+      ]
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo usar adverbios de frecuencia antes del verbo principal en frases sencillas",
+   "listening": {
+    "title_es": "La rutina de Arepa",
+    "lines": [
+     {
+      "who": "Arepa",
+      "en": "Arepa: Hey, Carlos, I always drink coffee before playing video games."
+     },
+     {
+      "who": "Carlos",
+      "en": "Carlos: Really? I usually listen to music and then play."
+     },
+     {
+      "who": "Arepa",
+      "en": "Arepa: But I never play games when I'm early for class."
+     },
+     {
+      "who": "Carlos",
+      "en": "Carlos: Funny, because I never arrive late to the football match."
+     },
+     {
+      "who": "Arepa",
+      "en": "Arepa: So, we both drink coffee, but we have different schedules!"
+     },
+     {
+      "who": "Carlos",
+      "en": "Carlos: Exactly! And I always finish my homework before the show."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué hace Arepa antes de jugar videojuegos?",
+      "options": [
+       "She plays football",
+       "She listens to music",
+       "She drinks coffee",
+       "She goes to class"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Carlos suele escuchar música?",
+      "options": [
+       "Maybe",
+       "No",
+       "Yes",
+       "Sometimes"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Quién llega tarde al partido de fútbol?",
+      "options": [
+       "None",
+       "Both",
+       "Arepa",
+       "Carlos"
+      ],
+      "answer": 3
+     },
+     {
+      "q_es": "¿Qué hace Carlos antes de terminar su tarea?",
+      "options": [
+       "Listens to music",
+       "Plays video games",
+       "Drinks coffee",
+       "Finishes homework"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "reading": {
+    "title": "Coffee and Games",
+    "text": "Arepa always drinks coffee before playing video games. Carlos usually listens to music and then plays. They never play games when they are early for class. Both are early for football, but they never arrive late.",
+    "questions": [
+     {
+      "q": "Who drinks coffee before gaming?",
+      "options": [
+       "Carlos",
+       "Arepa",
+       "Both",
+       "None"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does Carlos usually do before playing?",
+      "options": [
+       "Go to class",
+       "Drink coffee",
+       "Listen to music",
+       "Play football"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Do they ever arrive late to the football match?",
+      "options": [
+       "Sometimes",
+       "Yes",
+       "No",
+       "Never"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What do you usually do on weekends?",
+     "q_es": "¿Qué sueles hacer los fines de semana?",
+     "keywords": [
+      "usually",
+      "weekends",
+      "activities",
+      "sports",
+      "relax"
+     ],
+     "model_en": "I usually go to the park with my friends and play soccer. After that, I sometimes watch a movie or listen to music."
+    },
+    {
+     "q_en": "How often do you drink coffee?",
+     "q_es": "¿Con qué frecuencia tomas café?",
+     "keywords": [
+      "always",
+      "coffee",
+      "daily",
+      "morning",
+      "breakfast"
+     ],
+     "model_en": "I always drink coffee in the morning before work. It helps me wake up and stay focused."
+    },
+    {
+     "q_en": "Do you ever skip your favorite music?",
+     "q_es": "¿Alguna vez te saltas tu música favorita?",
+     "keywords": [
+      "never",
+      "music",
+      "listen",
+      "favorite",
+      "playlist"
+     ],
+     "model_en": "I never skip my favorite music. I always play it when I am driving or studying."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto (≈30 palabras) a un amigo invitándolo a una salida de fútbol y explicándole por qué te gusta ir a ver partidos en vivo.",
+    "min_words": 30,
+    "keywords": [
+     "football",
+     "match",
+     "live",
+     "friends",
+     "excited",
+     "schedule",
+     "team",
+     "colombia"
+    ],
+    "model": "Hey, guys! I’m going to watch the Colombia vs. Brazil match live this Saturday at the stadium. I love the energy and the fans. Let’s go together!"
+   }
   },
   {
    "id": "A1-x-gustos-like-love-hate-ing",
@@ -2432,7 +7398,438 @@
       "No, I hate doing shopping."
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "I love playing video games",
+      "es": "Me encanta jugar videojuegos"
+     },
+     {
+      "type": "speak",
+      "en": "She hates cleaning the house",
+      "es": "A ella le detesta limpiar la casa"
+     },
+     {
+      "type": "speak",
+      "en": "They like traveling to Colombia",
+      "es": "Les gusta viajar a Colombia"
+     },
+     {
+      "type": "speak",
+      "en": "We love listening to music while cooking",
+      "es": "Nos encanta escuchar música mientras cocinamos"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Juan",
+        "en": "What do you love doing on weekends?"
+       },
+       {
+        "who": "Profe Arepa",
+        "en": "I love watching soccer matches and cooking"
+       }
+      ],
+      "you_es": "Me gusta ver partidos de fútbol y cocinar",
+      "accepted": [
+       "Me gusta ver partidos de fútbol y cocinar",
+       "Me gusta ver fútbol y cocinar",
+       "Me gusta ver partidos de fútbol y cocinar"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "María",
+        "en": "Do you hate doing your homework?"
+       },
+       {
+        "who": "Profe Arepa",
+        "en": "No, I love doing my homework after a break"
+       }
+      ],
+      "you_es": "No, me encanta hacer mi tarea después de un descanso",
+      "accepted": [
+       "No, me encanta hacer mi tarea después de un descanso",
+       "No, me encanta hacer mi tarea después de un descanso"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "What do you like doing on your free time?"
+       },
+       {
+        "who": "Profe Arepa",
+        "en": "I love reading books about technology"
+       }
+      ],
+      "you_es": "Me gusta leer libros sobre tecnología",
+      "accepted": [
+       "Me gusta leer libros sobre tecnología",
+       "Me gusta leer libros sobre tecnología"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué frase es correcta?",
+      "options": [
+       "She hates cleaning the house.",
+       "She hates cleaning the houses",
+       "She hates cleaning the house",
+       "She hates cleaning house"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta?",
+      "options": [
+       "They like traveling to Colombia",
+       "They like travel to Colombia",
+       "They like traveling to Colombia.",
+       "They like traveling Colombia"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "Me encanta bailar salsa",
+      "accepted": [
+       "I love salsa dancing",
+       "I love salsa dancing."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "A ella le detesta correr al amanecer",
+      "accepted": [
+       "She hates running at dawn",
+       "She hates running at dawn."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "Nos gusta leer libros sobre viajes",
+      "accepted": [
+       "We like reading books about travel",
+       "We like reading books about travel."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "listen",
+      "en": "I love listening to music while cooking",
+      "options_es": [
+       "Me encanta escuchar música mientras cocino.",
+       "Me gusta escuchar música mientras cocino",
+       "Me gusta escuchar música mientras cocino.",
+       "Me encanta escuchar música mientras cocino"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "fill",
+      "en_blank": "I ___ dancing",
+      "es": "Me encanta bailar",
+      "options": [
+       "love",
+       "enjoy",
+       "hate",
+       "like"
+      ],
+      "answer": 0
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "I love playing football with my friends.",
+      "es": "Me encanta jugar fútbol con mis amigos."
+     },
+     {
+      "type": "speak",
+      "en": "She hates cleaning her room every Saturday.",
+      "es": "A ella le detesta limpiar su cuarto cada sábado."
+     },
+     {
+      "type": "speak",
+      "en": "We like listening to music while studying.",
+      "es": "Nos gusta escuchar música mientras estudiamos."
+     },
+     {
+      "type": "speak",
+      "en": "He loves traveling to new countries.",
+      "es": "A él le encanta viajar a nuevos países."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Juan",
+        "en": "What do you like doing on weekends?"
+       },
+       {
+        "who": "Marta",
+        "en": "I love dancing and reading books. What about you?"
+       }
+      ],
+      "you_es": "Me gusta mucho bailar y leer. Y tú, ¿qué te gusta hacer?",
+      "accepted": [
+       "Me gusta mucho bailar y leer. Y tú, ¿qué te gusta hacer?",
+       "Me gusta mucho bailar y leer. Y tú, ¿qué te gusta hacer?",
+       "Me gusta mucho bailar y leer. Y tú, ¿qué te gusta hacer?"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Carlos",
+        "en": "Do you like video games?"
+       },
+       {
+        "who": "Ana",
+        "en": "I love playing video games, but I also hate spending too much money on them."
+       }
+      ],
+      "you_es": "¡Sí! Me encanta jugar videojuegos, pero también detesto gastar demasiado dinero en ellos.",
+      "accepted": [
+       "¡Sí! Me encanta jugar videojuegos, pero también detesto gastar demasiado dinero en ellos.",
+       "¡Sí! Me encanta jugar videojuegos, pero también detesto gastar demasiado dinero en ellos.",
+       "¡Sí! Me encanta jugar videojuegos, pero también detesto gastar demasiado dinero en ellos."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Me encanta cocinar comida colombiana.",
+      "accepted": [
+       "I love cooking Colombian food.",
+       "I love cooking Colombian food.",
+       "I love cooking Colombian food."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "No me gusta escuchar música alta en la calle.",
+      "accepted": [
+       "I don't like listening to loud music on the street.",
+       "I don't like listening to loud music on the street.",
+       "I don't like listening to loud music on the street."
+      ]
+     },
+     {
+      "type": "listen",
+      "en": "I hate watching movies in the dark.",
+      "options_es": [
+       "Odio ver películas en la oscuridad",
+       "Me gusta ver películas en la oscuridad",
+       "Me detesto ver películas en la oscuridad",
+       "Me encanta ver películas en la oscuridad"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Cuál es la forma correcta en inglés?",
+      "options": [
+       "I love dance",
+       "I love to dancing",
+       "I love dancing",
+       "I love to dance"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "order",
+      "en": "She loves playing guitar in the park",
+      "es": "A ella le encanta tocar la guitarra en el parque"
+     },
+     {
+      "type": "dictation",
+      "en": "We love traveling to new places.",
+      "es": "Nos encanta viajar a nuevos lugares."
+     }
+    ]
+   ],
+   "can_do_es": "Puedo usar like, love y hate con -ing para hablar de actividades que me gustan o detesto.",
+   "listening": {
+    "title_es": "La gran elección de la tarde",
+    "lines": [
+     {
+      "who": "Juan",
+      "en": "Hey, Ana, I love playing video games, but I hate cleaning the house."
+     },
+     {
+      "who": "Ana",
+      "en": "Really? I love dancing and I hate running. Maybe we can watch a soccer match instead."
+     },
+     {
+      "who": "Juan",
+      "en": "Good idea! I love watching soccer and I love music too. Let's order pizza."
+     },
+     {
+      "who": "Ana",
+      "en": "Sure, but I love cooking. I hate ordering pizza."
+     },
+     {
+      "who": "Juan",
+      "en": "So we will cook? I love cooking, but I hate washing dishes."
+     },
+     {
+      "who": "Ana",
+      "en": "Deal! We'll dance while we cook, and after that we can read a comic."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Qué le gusta a Juan?",
+      "options": [
+       "Watching soccer",
+       "Playing video games",
+       "Reading comics",
+       "Cleaning the house"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué detesta Ana?",
+      "options": [
+       "Running",
+       "Watching soccer",
+       "Cooking",
+       "Dancing"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué harán después de cocinar?",
+      "options": [
+       "Cantar karaoke",
+       "Leer un cómic",
+       "Ir al cine",
+       "Jugar videojuegos"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Cuál es el plan final?",
+      "options": [
+       "Cocinar y leer",
+       "Cocinar y ver fútbol",
+       "Cocinar y comer pizza",
+       "Cocinar y bailar"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   "reading": {
+    "title": "A Quick Trip to Bogotá",
+    "text": "I love traveling and I love Bogotá. I hate waiting in traffic, so I take the metro. I love reading about Colombian history, but I hate the long lines at the museum. I love dancing salsa in the evenings, and I love the street food. I hate the cold weather in December.",
+    "questions": [
+     {
+      "q": "What does the narrator hate about traveling to Bogotá?",
+      "options": [
+       "The traffic",
+       "The food",
+       "The museum lines",
+       "The metro"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Which activity does the narrator enjoy in the evenings?",
+      "options": [
+       "Reading",
+       "Dancing salsa",
+       "Shopping",
+       "Cooking"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What is the narrator’s opinion of the museum lines?",
+      "options": [
+       "They are long",
+       "They are free",
+       "They are short",
+       "They are fun"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What is your favorite hobby and why do you like it?",
+     "q_es": "¿Cuál es tu pasatiempo favorito y por qué te gusta?",
+     "keywords": [
+      "hobby",
+      "favorite",
+      "why",
+      "like",
+      "because",
+      "enjoy",
+      "fun"
+     ],
+     "model_en": "My favorite hobby is playing video games because I enjoy the challenge and the fun graphics. It helps me relax after school."
+    },
+    {
+     "q_en": "Describe a sport you love to watch or play. What makes it special to you?",
+     "q_es": "Describe un deporte que te encanta ver o practicar. ¿Qué lo hace especial para ti?",
+     "keywords": [
+      "sport",
+      "love",
+      "watch",
+      "play",
+      "special",
+      "exciting",
+      "team",
+      "personal"
+     ],
+     "model_en": "I love watching soccer because it is exciting and the teamwork feels great. I also play it on weekends with friends, which makes it even more fun."
+    },
+    {
+     "q_en": "Tell us about a dish from Colombia that you love to eat. What makes it delicious?",
+     "q_es": "Cuéntanos sobre un plato de Colombia que te encanta comer. ¿Qué lo hace delicioso?",
+     "keywords": [
+      "dish",
+      "Colombia",
+      "love",
+      "eat",
+      "delicious",
+      "tasty",
+      "spicy",
+      "flavor"
+     ],
+     "model_en": "I love arepas because they are tasty, soft, and can be filled with cheese or beans. The spicy salsa adds a great flavor that makes every bite special."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje breve (≈30 palabras) a un amigo invitándolo a una actividad que te gusta mucho. Usa verbos de preferencia con -ing y menciona al menos dos razones.",
+    "min_words": 30,
+    "keywords": [
+     "invite",
+     "friend",
+     "activity",
+     "love",
+     "like",
+     "because",
+     "fun",
+     "relax"
+    ],
+    "model": "Hey Carlos! I love hiking and I think you would enjoy it too. Let’s go this Saturday; it’s fun and a great way to relax."
+   }
   },
   {
    "id": "A1-5",
@@ -2648,7 +8045,430 @@
      ],
      "answer": 2
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "There's a new bakery next to my school.",
+      "es": "Hay una nueva panadería al lado de mi escuela."
+     },
+     {
+      "type": "speak",
+      "en": "There are three parks across from the library.",
+      "es": "Hay tres parques frente a la biblioteca."
+     },
+     {
+      "type": "speak",
+      "en": "There isn't a gym near my apartment.",
+      "es": "No hay un gimnasio cerca de mi apartamento."
+     },
+     {
+      "type": "speak",
+      "en": "There's a football field next to the high school.",
+      "es": "Hay un campo de fútbol al lado de la escuela secundaria."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profesor",
+        "en": "Is there a café near your house?"
+       },
+       {
+        "who": "Alumno",
+        "en": "Yes, there's one across from the park."
+       }
+      ],
+      "you_es": "Sí, hay uno enfrente del parque.",
+      "accepted": [
+       "Sí, hay uno enfrente del parque.",
+       "Sí, hay uno al lado del parque."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profesor",
+        "en": "Are there any restaurants in your neighborhood?"
+       },
+       {
+        "who": "Alumno",
+        "en": "Yes, there are two restaurants next to the supermarket."
+       }
+      ],
+      "you_es": "Sí, hay dos restaurantes al lado del supermercado.",
+      "accepted": [
+       "Sí, hay dos restaurantes al lado del supermercado.",
+       "Sí, hay dos restaurantes cerca del supermercado."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Hay una piscina en el edificio.",
+      "accepted": [
+       "There's a pool in the building.",
+       "There's a pool in the building."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "No hay un parque cerca de mi casa.",
+      "accepted": [
+       "There isn't a park near my house.",
+       "There isn't a park near my house."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "Hay una biblioteca en el barrio.",
+      "accepted": [
+       "There is a library in the neighborhood.",
+       "There is a library in the neighborhood."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "translate",
+      "es": "No hay una panadería al lado de la escuela.",
+      "accepted": [
+       "There isn't a bakery next to the school.",
+       "There isn't a bakery next to the school."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "listen",
+      "en": "There are two supermarkets across from the cinema.",
+      "options_es": [
+       "Hay dos supermercados al lado del cine.",
+       "Hay dos supermercados dentro del cine.",
+       "Hay dos supermercados enfrente del cine.",
+       "Hay dos supermercados cerca del cine."
+      ],
+      "answer": 2
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde está la biblioteca?",
+      "options": [
+       "On the street.",
+       "In the kitchen.",
+       "In the bedroom.",
+       "On the floor."
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "There's ___ bakery next to ___ school.",
+      "es": "Hay ___ panadería al lado de ___ escuela.",
+      "options": [
+       "a",
+       "the"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "There ___ a gym ___ my house.",
+      "es": "Hay ___ gimnasio ___ mi casa.",
+      "options": [
+       "is",
+       "near"
+      ],
+      "answer": 0
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "Is there a football stadium near your house?",
+      "es": "¿Hay un estadio de fútbol cerca de tu casa?"
+     },
+     {
+      "type": "speak",
+      "en": "Are there any cafés next to the library?",
+      "es": "¿Hay cafés al lado de la biblioteca?"
+     },
+     {
+      "type": "speak",
+      "en": "There's a new video game store across from the park.",
+      "es": "Hay una nueva tienda de videojuegos frente al parque."
+     },
+     {
+      "type": "speak",
+      "en": "There aren't any restaurants in this neighborhood.",
+      "es": "No hay restaurantes en este barrio."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profesor",
+        "en": "Good morning, class!"
+       },
+       {
+        "who": "Alumno",
+        "en": "Good morning, Professor!"
+       }
+      ],
+      "you_es": "¿Hay una biblioteca cerca de la escuela?",
+      "accepted": [
+       "Yes, there is a library near the school.",
+       "Sí, hay una biblioteca cerca de la escuela.",
+       "Yes, there's a library near the school.",
+       "Sí, hay una biblioteca cerca de la escuela.",
+       "Yes, there's a library nearby."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Amigo",
+        "en": "Hey, are there any good restaurants next to the mall?"
+       }
+      ],
+      "you_es": "Sí, hay varios restaurantes al lado del centro comercial.",
+      "accepted": [
+       "Yes, there are several restaurants next to the mall.",
+       "Sí, hay varios restaurantes al lado del centro comercial.",
+       "Yes, there are many restaurants next to the mall.",
+       "Sí, hay muchos restaurantes al lado del centro comercial.",
+       "Yes, there are a lot of restaurants next to the mall."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Turista",
+        "en": "Is there a museum across from the main square?"
+       }
+      ],
+      "you_es": "No, no hay un museo allí.",
+      "accepted": [
+       "No, there isn't a museum there.",
+       "No, no hay un museo allí.",
+       "No, there's no museum across from the main square.",
+       "No, no hay museo frente a la plaza principal.",
+       "No, there is not a museum there."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "¿Hay una panadería cerca de tu casa?",
+      "accepted": [
+       "Is there a bakery near your house?",
+       "Is there a bakery near your home?",
+       "Is there a bakery near your house?",
+       "Is there a bakery near your home?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "No hay una piscina en este barrio.",
+      "accepted": [
+       "There isn't a pool in this neighborhood.",
+       "There is no pool in this neighborhood.",
+       "There isn't a pool in this neighborhood.",
+       "There is not a pool in this neighborhood."
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué frase es correcta?",
+      "options": [
+       "There is cinemas next to the supermarket.",
+       "There's a cinema next to the supermarket.",
+       "There is a cinema next to the supermarket.",
+       "There are a cinema next to the supermarket."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "listen",
+      "en": "There is a library next to the school.",
+      "options_es": [
+       "Hay una biblioteca frente a la escuela",
+       "Hay una biblioteca al lado de la escuela",
+       "Hay una biblioteca cerca de la escuela",
+       "Hay una biblioteca en la escuela"
+      ],
+      "answer": 1
+     },
+     {
+      "type": "dictation",
+      "en": "There are many parks across from the stadium.",
+      "es": "Hay muchos parques frente al estadio."
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo usar there is/there are con vocabulario de la casa y el barrio en situaciones reales",
+   "listening": {
+    "title_es": "La visita del vecino",
+    "lines": [
+     {
+      "who": "Juan",
+      "en": "Hey, Ana! I just moved in next to the bakery."
+     },
+     {
+      "who": "Ana",
+      "en": "¡Qué buena noticia! ¿Hay algún parque cerca?"
+     },
+     {
+      "who": "Juan",
+      "en": "Sí, there is a park near my house, and there's a soccer field across from it."
+     },
+     {
+      "who": "Ana",
+      "en": "Perfecto, I love fútbol. Is there a café in the neighborhood?"
+     },
+     {
+      "who": "Juan",
+      "en": "There are two cafés, one next to the bakery and another on the corner."
+     },
+     {
+      "who": "Ana",
+      "en": "Great! I’ll visit them tomorrow. Thanks for the tips!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde se mudó Juan?",
+      "options": [
+       "next to the bakery",
+       "across from the park",
+       "in the kitchen"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Qué hay cerca de la casa de Juan?",
+      "options": [
+       "a school",
+       "a gym",
+       "a park"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Cuántos cafés hay?",
+      "options": [
+       "one",
+       "two",
+       "three"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué actividad le gusta a Ana?",
+      "options": [
+       "leer",
+       "fútbol",
+       "nadar"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "reading": {
+    "title": "A Quick Neighborhood Guide",
+    "text": "Welcome to the new neighborhood! There is a bakery on the corner, and next to it, there is a small park. Across from the bakery, you’ll find a soccer field. There are two cafés: one near the park and another on the main street. Enjoy your stay!",
+    "questions": [
+     {
+      "q": "What is located next to the bakery?",
+      "options": [
+       "a small park",
+       "a school",
+       "a soccer field"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "How many cafés are mentioned?",
+      "options": [
+       "one",
+       "three",
+       "two"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Which activity is likely to be popular in this area?",
+      "options": [
+       "fútbol",
+       "cooking",
+       "reading"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "Describe your favorite place in your neighborhood.",
+     "q_es": "Describe tu lugar favorito en tu barrio.",
+     "keywords": [
+      "favorite place",
+      "neighborhood",
+      "near",
+      "next to",
+      "across from",
+      "there is",
+      "there are"
+     ],
+     "model_en": "I love the park near my house. There is a playground and a big tree. It is a great place to walk with friends."
+    },
+    {
+     "q_en": "What is the most interesting thing you see in your home?",
+     "q_es": "¿Cuál es la cosa más interesante que ves en tu casa?",
+     "keywords": [
+      "interesting thing",
+      "home",
+      "there is",
+      "there are",
+      "next to",
+      "near",
+      "in my house"
+     ],
+     "model_en": "The most interesting thing in my home is the bookshelf. There are many books about football and music. It is next to the kitchen."
+    },
+    {
+     "q_en": "Tell me about a recent event in your neighborhood.",
+     "q_es": "Cuéntame sobre un evento reciente en tu barrio.",
+     "keywords": [
+      "recent event",
+      "neighborhood",
+      "there are",
+      "there is",
+      "near",
+      "across from",
+      "next to"
+     ],
+     "model_en": "Last week, there were a football match in the park near my house. There is a new snack stall across from the bakery. Many people came to watch."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje corto (≈30 palabras) a un amigo invitándolo a visitar tu casa y mostrando tu barrio.",
+    "min_words": 30,
+    "keywords": [
+     "invite",
+     "friend",
+     "visit",
+     "home",
+     "neighborhood",
+     "there is",
+     "there are",
+     "near"
+    ],
+    "model": "Hey! I’d love for you to visit my house. There is a nice living room and a big kitchen. Next to my house is a park near the bakery. Let’s go!"
+   }
   },
   {
    "id": "A1-x-preposiciones-de-lugar-in-on-under-next",
@@ -2854,7 +8674,439 @@
       "The mobile is next to the laptop."
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "The headphones are ___ the table.",
+      "es": "Los auriculares están ___ la mesa."
+     },
+     {
+      "type": "speak",
+      "en": "The laptop is ___ the backpack.",
+      "es": "El portátil está ___ la mochila."
+     },
+     {
+      "type": "speak",
+      "en": "The remote control is ___ the sofa.",
+      "es": "El control remoto está ___ el sofá."
+     },
+     {
+      "type": "speak",
+      "en": "The bed is ___ the window.",
+      "es": "La cama está ___ la ventana."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profesor",
+        "en": "Where is the remote control?"
+       },
+       {
+        "who": "Alumno",
+        "en": "It is ___ the sofa."
+       }
+      ],
+      "you_es": "El control remoto está ___ el sofá.",
+      "accepted": [
+       "El control remoto está sobre el sofá"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profesor",
+        "en": "Where is the backpack?"
+       },
+       {
+        "who": "Alumno",
+        "en": "It is ___ the desk."
+       }
+      ],
+      "you_es": "La mochila está ___ el escritorio.",
+      "accepted": [
+       "La mochila está sobre el escritorio"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profesor",
+        "en": "Where is the laptop?"
+       },
+       {
+        "who": "Alumno",
+        "en": "It is ___ the chair."
+       }
+      ],
+      "you_es": "El portátil está ___ la silla.",
+      "accepted": [
+       "El portátil está sobre la silla"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde está el teléfono móvil?",
+      "options": [
+       "in the bag",
+       "on the table",
+       "next to the chair",
+       "under the bed"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde está la taza?",
+      "options": [
+       "on the counter",
+       "next to the stove",
+       "in the cupboard",
+       "under the fridge"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "The headphones are ___ the table.",
+      "es": "Los auriculares están ___ la mesa.",
+      "options": [
+       "on",
+       "in",
+       "under",
+       "next to"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "order",
+      "en": "The remote control is under the sofa",
+      "es": "El control remoto está bajo el sofá"
+     },
+     {
+      "type": "listen",
+      "en": "The laptop is next to the chair",
+      "options_es": [
+       "El portátil está al lado de la silla",
+       "El portátil está bajo la silla",
+       "El portátil está sobre la silla",
+       "El portátil está en la silla"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "dictation",
+      "en": "The backpack is under the bed",
+      "es": "La mochila está debajo de la cama"
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "The remote control is ___ the couch.",
+      "es": "El control remoto está ___ el sofá."
+     },
+     {
+      "type": "speak",
+      "en": "My backpack is ___ the desk.",
+      "es": "Mi mochila está ___ el escritorio."
+     },
+     {
+      "type": "speak",
+      "en": "The headphones are ___ the table.",
+      "es": "Los auriculares están ___ la mesa."
+     },
+     {
+      "type": "speak",
+      "en": "The laptop is ___ the bed.",
+      "es": "El portátil está ___ la cama."
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Where is the remote control?"
+       },
+       {
+        "who": "Estudiante",
+        "en": "It is ___ the couch."
+       }
+      ],
+      "you_es": "¿Dónde está el control remoto?",
+      "accepted": [
+       "El control remoto está en el sofá",
+       "El control remoto está sobre el sofá"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Where are the headphones?"
+       },
+       {
+        "who": "Estudiante",
+        "en": "They are ___ the table."
+       }
+      ],
+      "you_es": "¿Dónde están los auriculares?",
+      "accepted": [
+       "Los auriculares están sobre la mesa",
+       "Los auriculares están en la mesa"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Profe Arepa",
+        "en": "Where is my backpack?"
+       },
+       {
+        "who": "Estudiante",
+        "en": "It is ___ the desk."
+       }
+      ],
+      "you_es": "¿Dónde está mi mochila?",
+      "accepted": [
+       "Mi mochila está en el escritorio",
+       "Mi mochila está sobre el escritorio"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "La laptop está debajo de la cama.",
+      "accepted": [
+       "The laptop is under the bed",
+       "The laptop is beneath the bed",
+       "The laptop is below the bed"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "El control remoto está al lado de la mesa.",
+      "accepted": [
+       "The remote control is next to the table",
+       "The remote control is beside the table",
+       "The remote control is beside the table"
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde está el portátil?",
+      "options": [
+       "on the desk",
+       "next to the chair",
+       "in the backpack",
+       "under the bed"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde están las audífonos?",
+      "options": [
+       "on the table",
+       "next to the laptop",
+       "under the couch",
+       "in the backpack"
+      ],
+      "answer": 0
+     },
+     {
+      "type": "fill",
+      "en_blank": "The headphones are ___ the table.",
+      "es": "Los auriculares están ___ la mesa",
+      "options": [
+       "in",
+       "under",
+       "on",
+       "next to"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "listen",
+      "en": "The remote control is ___ the couch.",
+      "options_es": [
+       "bajo el sofá",
+       "en el sofá",
+       "sobre el sofá"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "dictation",
+      "en": "My backpack is on the desk",
+      "es": "Mi mochila está sobre el escritorio"
+     }
+    ]
+   ],
+   "can_do_es": "Ya puedo indicar con precisión dónde están objetos usando in, on, under y next to.",
+   "listening": {
+    "title_es": "La búsqueda de la mochila",
+    "lines": [
+     {
+      "who": "Juan",
+      "en": "Hey, Maria, have you seen my backpack? It was on the desk yesterday."
+     },
+     {
+      "who": "Maria",
+      "en": "No, Juan, but I saw it in the bag of the teacher, next to the laptop."
+     },
+     {
+      "who": "Juan",
+      "en": "Wait, in the teacher's bag? That’s weird. I thought it was under the sofa."
+     },
+     {
+      "who": "Maria",
+      "en": "No, it’s on the table, right next to the headphones."
+     },
+     {
+      "who": "Juan",
+      "en": "Oh, I got it! I was looking under the bed by mistake."
+     },
+     {
+      "who": "Maria",
+      "en": "Haha, don’t worry. The backpack is on the table, so you can grab it."
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde estaba la mochila al principio?",
+      "options": [
+       "under the sofa",
+       "on the desk",
+       "in the teacher's bag",
+       "on the table"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué objeto estaba al lado de la mochila?",
+      "options": [
+       "the headphones",
+       "the laptop",
+       "the remote control",
+       "the chair"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Dónde se encontraba la mochila cuando Juan la buscó?",
+      "options": [
+       "in the bag of the teacher",
+       "next to the sofa",
+       "on the table",
+       "under the bed"
+      ],
+      "answer": 0
+     },
+     {
+      "q_es": "¿Quién encontró la mochila?",
+      "options": [
+       "Juan",
+       "the remote control",
+       "Maria",
+       "the teacher"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "reading": {
+    "title": "Mochila Perdida",
+    "text": "Juan was playing video games when he realized his backpack was missing. He asked his friend Maria, who was reading a news article about Colombian football. Maria said the backpack was on the table next to the headphones. Juan thanked her and found the backpack on the table.",
+    "questions": [
+     {
+      "q": "What was Juan doing before he realized his backpack was missing?",
+      "options": [
+       "reading a news article",
+       "listening to music",
+       "watching a football match",
+       "playing video games"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Where did Maria find the backpack?",
+      "options": [
+       "in the teacher's bag",
+       "under the sofa",
+       "on the table",
+       "next to the remote control"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Who helped Juan find his backpack?",
+      "options": [
+       "Maria",
+       "the teacher",
+       "the remote control",
+       "the laptop"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "Where do you usually keep your phone when you watch TV?",
+     "q_es": "¿Dónde sueles guardar tu teléfono cuando ves la tele?",
+     "keywords": [
+      "phone",
+      "watch TV",
+      "on the sofa",
+      "under the table",
+      "next to the remote"
+     ],
+     "model_en": "I usually keep my phone on the coffee table next to the remote. Sometimes I put it under the sofa if I want it out of sight."
+    },
+    {
+     "q_en": "What is the best place to study when you have a lot of noise?",
+     "q_es": "¿Cuál es el mejor lugar para estudiar cuando hay mucho ruido?",
+     "keywords": [
+      "study",
+      "noise",
+      "quiet room",
+      "under the desk",
+      "next to the window"
+     ],
+     "model_en": "The best place for me is a quiet room. I sit under the desk and use headphones to block the noise."
+    },
+    {
+     "q_en": "Describe the location of the best football stadium in your city.",
+     "q_es": "Describe la ubicación del mejor estadio de fútbol en tu ciudad.",
+     "keywords": [
+      "football stadium",
+      "city",
+      "next to the river",
+      "on the hill",
+      "under the lights"
+     ],
+     "model_en": "The best football stadium in my city is on a hill next to the river. It has a big screen under the lights and a lot of seats."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje de 30 palabras a un amigo explicándole dónde está tu nuevo portátil y por qué lo guardas allí.",
+    "min_words": 30,
+    "keywords": [
+     "new laptop",
+     "in the backpack",
+     "on the desk",
+     "under the bed",
+     "next to the headphones"
+    ],
+    "model": "Hey! I just got a new laptop. I keep it in my backpack when I’m traveling, but when I’m home I leave it on the desk next to my headphones. It’s easy to find and safe under the bed when I’m not using it."
+   }
   },
   {
    "id": "A1-x-la-ciudad-lugares-tiendas-y-servicios",
@@ -3076,7 +9328,392 @@
       "The shopping center has a good hotel"
      ]
     }
-   ]
+   ],
+   "practice": [
+    [
+     {
+      "type": "speak",
+      "en": "Excuse me, where is the nearest pharmacy?",
+      "es": "Disculpe, ¿dónde está la farmacia más cercana?"
+     },
+     {
+      "type": "speak",
+      "en": "I need to buy tickets for the concert, where is the ticket office?",
+      "es": "Necesito comprar boletos para el concierto, ¿dónde está la taquilla?"
+     },
+     {
+      "type": "speak",
+      "en": "The bank is closed today, can you tell me another one?",
+      "es": "El banco está cerrado hoy, ¿puedes decirme otro?"
+     },
+     {
+      "type": "speak",
+      "en": "I am looking for a gym that opens at 6 a.m. Where is it?",
+      "es": "Busco un gimnasio que abra a las 6 a.m. ¿Dónde está?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Cliente",
+        "en": "Hi, I would like to buy a ticket for the movie."
+       },
+       {
+        "who": "Cajero",
+        "en": "Sure, which movie do you want?"
+       }
+      ],
+      "you_es": "Quiero ver el estreno de \"El Bosque\".",
+      "accepted": [
+       "Quiero ver el estreno de \"El Bosque\"."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Turista",
+        "en": "Excuse me, is the bus stop near the mall?"
+       }
+      ],
+      "you_es": "Sí, está justo al lado del centro comercial.",
+      "accepted": [
+       "Sí, está justo al lado del centro comercial."
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Vendedor",
+        "en": "Do you need anything else?"
+       }
+      ],
+      "you_es": "No, gracias, solo necesito una botella de agua.",
+      "accepted": [
+       "No, gracias, solo necesito una botella de agua."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Necesito ir al hospital porque me duele la cabeza.",
+      "accepted": [
+       "I need to go to the hospital because I have a headache."
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "El supermercado está abierto hasta las 10 p.m.",
+      "accepted": [
+       "The supermarket is open until 10 p.m."
+      ]
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Dónde se encuentra el hospital más cercano?",
+      "options": [
+       "In the supermarket",
+       "At the mall",
+       "In the bank",
+       "Near the bus stop"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "fill",
+      "en_blank": "The ___ is closed on Sundays.",
+      "es": "El ___ está cerrado los domingos.",
+      "options": [
+       "gym",
+       "bus stop",
+       "bank",
+       "pharmacy"
+      ],
+      "answer": 2
+     },
+     {
+      "type": "order",
+      "en": "the bus stop is near the cinema",
+      "es": "La parada de autobús está cerca del cine"
+     }
+    ],
+    [
+     {
+      "type": "speak",
+      "en": "Where is the nearest bus stop?",
+      "es": "¿Dónde está la parada de autobús más cercana?"
+     },
+     {
+      "type": "speak",
+      "en": "I need to buy a ticket for the cinema.",
+      "es": "Necesito comprar una entrada para el cine."
+     },
+     {
+      "type": "speak",
+      "en": "Is the supermarket open on Sundays?",
+      "es": "¿Está abierto el supermercado los domingos?"
+     },
+     {
+      "type": "speak",
+      "en": "Can you tell me how to get to the gym?",
+      "es": "¿Puedes decirme cómo llegar al gimnasio?"
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Cliente",
+        "en": "Excuse me, where is the pharmacy?"
+       },
+       {
+        "who": "Empleado",
+        "en": "It’s next to the bank, on the left."
+       }
+      ],
+      "you_es": "Gracias, ¿a qué hora cierra?",
+      "accepted": [
+       "Gracias, ¿a qué hora cierra?",
+       "Gracias, ¿cuándo cierra?",
+       "Muchas gracias, ¿a qué hora cierra?",
+       "Gracias, ¿cuándo cierra?"
+      ]
+     },
+     {
+      "type": "dialog",
+      "context": [
+       {
+        "who": "Amigo",
+        "en": "Hey, do you want to go to the mall this afternoon?"
+       },
+       {
+        "who": "Tú",
+        "en": "Sure, but I need to buy some new shoes."
+       }
+      ],
+      "you_es": "¿Qué hora te viene bien?",
+      "accepted": [
+       "¿Qué hora te viene bien?",
+       "¿A qué hora te va bien?",
+       "¿A qué hora te conviene?",
+       "¿A qué hora te sirve?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "Necesito ir al hospital, ¿dónde está?",
+      "accepted": [
+       "I need to go to the hospital, where is it?",
+       "I need to go to the hospital, where is it?"
+      ]
+     },
+     {
+      "type": "translate",
+      "es": "El banco está cerrado hoy.",
+      "accepted": [
+       "The bank is closed today."
+      ]
+     },
+     {
+      "type": "dictation",
+      "en": "The pharmacy is open until 10 p.m.",
+      "es": "La farmacia está abierta hasta las 10 p.m."
+     },
+     {
+      "type": "listen",
+      "en": "The supermarket is big and has a wide variety of products.",
+      "options_es": [
+       "El supermercado es grande pero no tiene variedad.",
+       "El supermercado es grande y tiene una gran variedad de productos.",
+       "El supermercado es pequeño pero tiene variedad.",
+       "El supermercado es pequeño y tiene pocos productos."
+      ],
+      "answer": 1
+     },
+     {
+      "type": "choose",
+      "q_es": "¿Qué frase describe mejor el gimnasio?",
+      "options": [
+       "The gym is open all day.",
+       "The gym is closed on weekends.",
+       "The gym is small and has no equipment.",
+       "The gym is big and has many machines."
+      ],
+      "answer": 3
+     },
+     {
+      "type": "fill",
+      "en_blank": "I need ___ medicine for my cold.",
+      "es": "Necesito ___ medicina para mi resfriado.",
+      "options": [
+       "a",
+       "the",
+       "any",
+       "some"
+      ],
+      "answer": 3
+     },
+     {
+      "type": "order",
+      "en": "the bank is open until nine",
+      "es": "El banco está abierto hasta las nueve"
+     }
+    ]
+   ],
+   "can_do_es": "Puedo preguntar y responder sobre lugares y servicios en la ciudad usando frases sencillas.",
+   "listening": {
+    "title_es": "La compra rápida",
+    "lines": [
+     {
+      "who": "Carlos",
+      "en": "Hey Ana, the supermarket is just around the corner, but it's closed at 8 pm."
+     },
+     {
+      "who": "Ana",
+      "en": "Oh no! I need medicine for my mom. Where's the pharmacy?"
+     },
+     {
+      "who": "Carlos",
+      "en": "The pharmacy is next to the bank, and it's open until 10 pm."
+     },
+     {
+      "who": "Ana",
+      "en": "Thanks! I also want to buy a ticket to the cinema. Do you know where it is?"
+     },
+     {
+      "who": "Carlos",
+      "en": "Sure, the cinema is across the street from the mall. It's open all day."
+     },
+     {
+      "who": "Ana",
+      "en": "Great! I'll head there after the bank. Thanks for the help!"
+     }
+    ],
+    "questions": [
+     {
+      "q_es": "¿Dónde está la farmacia?",
+      "options": [
+       "next to the supermarket",
+       "next to the bank",
+       "next to the cinema"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿A qué hora cierra el supermercado?",
+      "options": [
+       "10 pm",
+       "8 pm",
+       "9 pm"
+      ],
+      "answer": 1
+     },
+     {
+      "q_es": "¿Qué necesita Ana para su mamá?",
+      "options": [
+       "ticket",
+       "money",
+       "medicine"
+      ],
+      "answer": 2
+     },
+     {
+      "q_es": "¿Dónde está el cine?",
+      "options": [
+       "next to the bank",
+       "next to the supermarket",
+       "across the street from the mall"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "reading": {
+    "title": "Quick City Trip",
+    "text": "I walked to the bank, then to the pharmacy. The bank was open, but the pharmacy was closed. I bought a ticket at the cinema. The cinema was open all day. I felt happy in the city!",
+    "questions": [
+     {
+      "q": "What did the narrator buy?",
+      "options": [
+       "a bank",
+       "a ticket",
+       "medicine"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Which place was closed?",
+      "options": [
+       "cinema",
+       "bank",
+       "pharmacy"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "How did the narrator feel?",
+      "options": [
+       "sad",
+       "happy",
+       "angry"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "talk": [
+    {
+     "q_en": "What is your favorite place in the city and why?",
+     "q_es": "¿Cuál es tu lugar favorito en la ciudad y por qué?",
+     "keywords": [
+      "favorite place",
+      "city",
+      "why",
+      "I like",
+      "because"
+     ],
+     "model_en": "My favorite place in the city is the local supermarket because it is close to my home and I can buy fresh fruits and vegetables there."
+    },
+    {
+     "q_en": "How do you usually find your way to a new shop or service?",
+     "q_es": "¿Cómo sueles encontrar tu camino a una nueva tienda o servicio?",
+     "keywords": [
+      "find my way",
+      "new shop",
+      "service",
+      "ask for directions",
+      "use map"
+     ],
+     "model_en": "I usually ask for directions by saying, 'Excuse me, where is the pharmacy?' and then follow the signs."
+    },
+    {
+     "q_en": "What do you do when you need money while traveling?",
+     "q_es": "¿Qué haces cuando necesitas dinero mientras viajas?",
+     "keywords": [
+      "need money",
+      "traveling",
+      "go to bank",
+      "open",
+      "cash"
+     ],
+     "model_en": "When I need money while traveling, I go to a bank that is open and ask for a withdrawal."
+    }
+   ],
+   "write": {
+    "type": "write",
+    "task_es": "Escribe un mensaje de 30 palabras a un amigo pidiéndole que te acompañe a la tienda de la esquina para comprar algo de comida.",
+    "min_words": 30,
+    "keywords": [
+     "message",
+     "friend",
+     "shop",
+     "corner",
+     "buy",
+     "food",
+     "join",
+     "please"
+    ],
+    "model": "Hey! I need to go to the corner shop to buy some snacks. Would you please join me? It would be fun to shop together!"
+   }
   },
   {
    "id": "A1-6",
@@ -6737,6 +13374,463 @@
     "type": "speak",
     "en": "My birthday is on March fifth and I can't wait!",
     "es": "Mi cumpleaños es el 5 de marzo y ¡no puedo esperar!"
+   },
+   {
+    "type": "listen",
+    "en": "Good morning, my name is Ana and I am twenty five years old.",
+    "options_es": [
+     "Hola, soy Ana y tengo veinticinco años",
+     "Saludos, soy Ana y tengo veinticinco años",
+     "Buenos días, me llamo Ana y tengo veinticinco años",
+     "Buenos días, mi nombre es Ana y tengo veinticinco años"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "listen",
+    "en": "Can you tell me what time it is, please?",
+    "options_es": [
+     "¿Me dices la hora, por favor?",
+     "¿Me puedes decir la hora, por favor?",
+     "¿Podrías decirme la hora, por favor?",
+     "¿Puedes decirme qué hora es, por favor?"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "listen",
+    "en": "The blue shirt is on the table next to the red book.",
+    "options_es": [
+     "La camisa azul está en la mesa al lado del libro rojo",
+     "La camisa azul está bajo la mesa al lado del libro rojo",
+     "La camisa azul está sobre la mesa junto al libro rojo",
+     "La camisa azul está encima de la mesa junto al libro rojo"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "read",
+    "text": "My brother works in a bank and he likes to play football on weekends.",
+    "q": "What does the brother do?",
+    "options": [
+     "He works in a bank",
+     "He likes football",
+     "He works in a bank and likes football",
+     "He works in a hospital"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "read",
+    "text": "Every morning I drink coffee and read the news before going to work.",
+    "q": "What does the person do every morning?",
+    "options": [
+     "Read a book",
+     "Watch TV",
+     "Drink tea",
+     "Drink coffee and read the news"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "She ___ (be) a teacher at the primary school.",
+    "es": "Ella ___ una maestra en la escuela primaria.",
+    "options": [
+     "were",
+     "was",
+     "are",
+     "is"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "There ___ (be) three cats in the garden.",
+    "es": "Hay tres gatos en el jardín.",
+    "options": [
+     "were",
+     "was",
+     "are",
+     "is"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "choose",
+    "q_es": "¿Cuál es la forma correcta para preguntar la edad?",
+    "options": [
+     "How old you are?",
+     "How many old are you?",
+     "How old are you?",
+     "What age are you?"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "choose",
+    "q_es": "¿Cual de estas frases usa correctamente \"some\"?",
+    "options": [
+     "I have some apples.",
+     "I have any apples.",
+     "I have some water?",
+     "I have some milk?."
+    ],
+    "answer": 0
+   },
+   {
+    "type": "translate",
+    "es": "¿Puedes darme una taza de agua, por favor?",
+    "accepted": [
+     "Can you give me a glass of water, please?",
+     "Could you give me a glass of water, please?",
+     "Can I have a glass of water, please?",
+     "Could I have a glass of water, please?"
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "I am from Colombia and I love music.",
+    "es": "Soy de Colombia y me encanta la música."
+   },
+   {
+    "type": "listen",
+    "en": "The blue dress is on the chair next to the window.",
+    "options_es": [
+     "El vestido azul está sobre la silla junto a la ventana.",
+     "El vestido azul está en la silla junto a la ventana.",
+     "El vestido azul está sobre la silla al lado de la ventana.",
+     "El vestido azul está en la silla al lado de la ventana."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "en": "Can I have a coffee, please?",
+    "options_es": [
+     "¿Puedo pedir un café, por favor?",
+     "¿Me das un café, por favor?",
+     "¿Puedo tener un café, por favor?",
+     "¿Me puedes dar un café, por favor?"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "fill",
+    "en_blank": "She ___ a teacher at the primary school.",
+    "es": "Ella ___ una maestra en la escuela primaria.",
+    "options": [
+     "be",
+     "was",
+     "are",
+     "is"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "There ___ three cats in the garden.",
+    "es": "Hay ___ tres gatos en el jardín.",
+    "options": [
+     "were",
+     "was",
+     "is",
+     "are"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "choose",
+    "q_es": "¿Cual es la forma correcta para preguntar la edad?",
+    "options": [
+     "What age are you?",
+     "How many years you have?",
+     "How old are you?",
+     "What is your age?"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "speak",
+    "en": "I always drink coffee in the morning.",
+    "es": "Yo siempre bebo café en la mañana."
+   },
+   {
+    "type": "listen",
+    "en": "Good morning, my name is Luis and I am twenty years old.",
+    "options_es": [
+     "Saludos, soy Luis y tengo veinte años",
+     "Buenos días, mi nombre es Luis y tengo veinte años",
+     "Buenos días, me llamo Luis y tengo veinte años",
+     "Hola, soy Luis y tengo veinte años"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "listen",
+    "en": "The red bus arrives at 8:15 a.m.",
+    "options_es": [
+     "El autobús rojo llega a las ocho y quince minutos",
+     "El autobús rojo llega a las 8:15 a.m.",
+     "El autobús rojo llega a las ocho y quince",
+     "El autobús rojo llega a las ocho y cuarto"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "listen",
+    "en": "Can I have a glass of water, please?",
+    "options_es": [
+     "¿Puedo tener un vaso de agua, por favor?",
+     "¿Quisiera un vaso de agua, por favor?",
+     "¿Podrías darme un vaso de agua, por favor?",
+     "¿Me das un vaso de agua, por favor?"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "read",
+    "text": "My sister lives in Bogotá. She works as a teacher and loves reading books.",
+    "q": "Where does the sister live?",
+    "options": [
+     "Medellín",
+     "Cartagena",
+     "Cali",
+     "Bogotá"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "read",
+    "text": "Every morning I brush my teeth, eat breakfast and go to school at 7:30.",
+    "q": "What does the speaker do first in the morning?",
+    "options": [
+     "Go to school",
+     "Take the bus",
+     "Eat breakfast",
+     "Brush teeth"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "She ___ (be) a doctor in the city hospital.",
+    "es": "Ella ___ (ser) doctora en el hospital de la ciudad.",
+    "options": [
+     "was",
+     "be",
+     "are",
+     "is"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "There ___ (be) three apples on the table.",
+    "es": "Hay ___ (haber) tres manzanas en la mesa.",
+    "options": [
+     "is",
+     "are",
+     "be",
+     "was"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "choose",
+    "q_es": "¿Cuál es la forma correcta para preguntar la hora?",
+    "options": [
+     "Tell me the time, please.",
+     "Can you give me the time?",
+     "What time is it?",
+     "What is the time?"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "translate",
+    "es": "Me gusta escuchar música mientras estudio.",
+    "accepted": [
+     "I like listening to music while I study",
+     "I like to listen to music while I study",
+     "I enjoy listening to music while I study",
+     "I love listening to music while I study"
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "My favorite color is blue and I wear a white shirt today.",
+    "es": "Mi color favorito es azul y llevo una camisa blanca hoy."
+   },
+   {
+    "type": "dictation",
+    "en": "The cat is under the table.",
+    "es": "El gato está debajo de la mesa."
+   },
+   {
+    "type": "read",
+    "text": "My brother works in a bank. He likes to play football on weekends and he always drinks coffee in the morning.",
+    "q": "What does the brother do on weekends?",
+    "options": [
+     "He goes to the cinema.",
+     "He plays football.",
+     "He watches TV.",
+     "He reads books."
+    ],
+    "answer": 1
+   },
+   {
+    "type": "read",
+    "text": "Every day I wake up at six o’clock, brush my teeth, and then I go to school. After school I study English and I eat dinner at seven.",
+    "q": "What time does the speaker eat dinner?",
+    "options": [
+     "Seven o’clock",
+     "Eight o’clock",
+     "Five o’clock",
+     "Six o’clock"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "fill",
+    "en_blank": "She ___ (like) to listen to pop music.",
+    "es": "Ella ___ escuchar música pop.",
+    "options": [
+     "likes",
+     "liked",
+     "liking",
+     "like"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "fill",
+    "en_blank": "There ___ (be) three books on the table.",
+    "es": "Hay tres libros sobre la mesa.",
+    "options": [
+     "were",
+     "is",
+     "was",
+     "are"
+    ],
+    "answer": 3
+   },
+   {
+    "type": "fill",
+    "en_blank": "My friends and I ___ (go) to the park every Sunday.",
+    "es": "Mis amigos y yo ___ al parque cada domingo.",
+    "options": [
+     "going",
+     "goes",
+     "go",
+     "went"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "translate",
+    "es": "¿Puedes darme una taza de té, por favor?",
+    "accepted": [
+     "Can I have a cup of tea, please?",
+     "Could you give me a cup of tea, please?",
+     "May I have a cup of tea, please?"
+    ]
+   },
+   {
+    "type": "speak",
+    "en": "My favorite color is green and I am wearing a red hat.",
+    "es": "Mi color favorito es el verde y llevo puesto un sombrero rojo."
+   },
+   {
+    "type": "listen",
+    "en": "Hello, my name is Carlos and I am twenty years old.",
+    "options_es": [
+     "Hola, me llamo Carlos y soy veinte años.",
+     "Hola, me llamo Carlos y tengo veinte años.",
+     "Hola, mi nombre es Carlos y soy veinte años.",
+     "Hola, mi nombre es Carlos y tengo veinte años."
+    ],
+    "answer": 3
+   },
+   {
+    "type": "listen",
+    "en": "Can you spell your email address, please?",
+    "options_es": [
+     "¿Puedes deletrear tu email, por favor?",
+     "¿Puedes deletrear tu dirección de email, por favor?",
+     "¿Puedes deletrear tu correo electrónico, por favor?",
+     "¿Puedes deletrear tu dirección de correo, por favor?"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "read",
+    "text": "I have a blue shirt and a black hat. The shirt is on the table.",
+    "q": "Where is the blue shirt?",
+    "options": [
+     "On the table",
+     "In the bag",
+     "Under the bed",
+     "On the chair"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "read",
+    "text": "My family lives in a small house near the park. My mother works as a teacher.",
+    "q": "What does the mother do?",
+    "options": [
+     "She is a doctor",
+     "She is a student",
+     "She is a teacher",
+     "She is a nurse"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "choose",
+    "q_es": "¿Cómo se pregunta la edad en inglés?",
+    "options": [
+     "What age are you?",
+     "How old are you?",
+     "What is your age?",
+     "How many years you have?"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "She ___ (like) to play football on weekends.",
+    "es": "A ella le gusta jugar al fútbol los fines de semana.",
+    "options": [
+     "liking",
+     "likes",
+     "like",
+     "liked"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "fill",
+    "en_blank": "There ___ (be) two cats under the chair.",
+    "es": "Hay dos gatos bajo la silla.",
+    "options": [
+     "are",
+     "was",
+     "is",
+     "were"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "order",
+    "en": "I always drink coffee in the morning",
+    "es": "Yo siempre bebo café por la mañana"
+   },
+   {
+    "type": "speak",
+    "en": "I am a student and I study English every day.",
+    "es": "Soy estudiante y estudio inglés todos los días"
    }
   ]
  }
