@@ -1,6 +1,6 @@
 /* DyA Inglés service worker: the whole course works offline.
    App shell + content are cached on install; recorded audio is cached the first time it plays. */
-const VERSION='dya-ingles-v9';
+const VERSION='dya-ingles-v10';
 const SHELL=['./','index.html','shim.js','ml.js','roasts.js','sync.js', 'news.js', 'chismes.js', 'mapa.js', 'config.js', 'gaccount.js', 'avisos.js', 'avisos.json', 'voz/voz.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png',
  'fonts/Poppins-Regular.ttf','fonts/Poppins-Medium.ttf','fonts/Poppins-SemiBold.ttf','fonts/Poppins-Bold.ttf',
  'content/A1.json','content/A2.json','content/B1.json','content/B2.json','content/C1.json','content/C2.json','content/roleplays.json','content/pronunciacion.json'];

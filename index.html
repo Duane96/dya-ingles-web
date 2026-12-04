@@ -50,6 +50,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .btn.alt{background:var(--card);color:var(--ink);box-shadow:0 5px 0 var(--edge)}
 .btn.mint{background:linear-gradient(180deg,#E4C47E,#CBA35A);color:var(--on-gold);box-shadow:0 5px 0 #9E7B3B}
 .btn.sm{padding:9px 16px;font-size:15px}
+.row>input[type=text]{min-width:0;flex:1 1 auto}.row>.btn{flex:none;white-space:nowrap}
 .link{background:none;border:0;color:var(--plum);font-weight:800;text-decoration:underline;padding:4px}
 main{padding-block:10px 60px}
 .screen[hidden]{display:none}
@@ -963,6 +964,7 @@ async function trGo(text,from){text=String(text||'').trim();if(!text||TRB)return
   await speak(t,to)}
  catch(e){$('trOut').innerHTML='<div class="blob" style="margin-top:12px"><p>No pude traducir eso. Intenta otra vez, con una frase más corta.</p></div>'}
  finally{TRB=false}}
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const STANDALONE=!!(window.navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches));
 function trMic(from){if(!DIC){toast('Aquí no funciona el micrófono. Escribe el texto.');return}const b=$(from==='es'?'trMicEs':'trMicEn');b.disabled=true;$('trHeard').textContent=from==='es'?'Te escucho…':'Listening…';
  micStart(t=>{$('trHeard').textContent=t},(t,err)=>{b.disabled=false;$('trHeard').textContent=t||(err==='not_granted'?'Necesito permiso para usar el micrófono.':'No te escuché. Toca otra vez y habla.');if(t)trGo(t,from)},from==='es'?'es-CO':'en-US')}
 let EXAM_ITEMS=null;
@@ -1038,7 +1040,7 @@ if(S.level==null)onb();else home();
  const [tts,dic,smp]=await Promise.all(['tts','dictation','sample'].map(use));const db=null,user=null;if(window.__voicesReady)await window.__voicesReady;
  TTS=tts;DIC=dic;SAMPLE=smp;if(DIC)initDic();
  if(!TTS)$('bubbleSay').hidden=true;
- if(!TTS||!DIC){$('capNote').hidden=false;$('capNote').textContent=(!TTS&&!DIC?'Aquí no funcionan ni la voz ni el micrófono':!TTS?'Aquí no funciona la voz del profe':'Aquí no funciona el micrófono')+(window.DyaNative?'. Revisa en Ajustes del celular que tengas «Texto a voz» y el «Reconocimiento de voz» de Google.':'. Usa Chrome o Edge en el PC, o Chrome en Android.')}
+ if(!TTS||!DIC){$('capNote').hidden=false;$('capNote').textContent=(!TTS&&!DIC?'Aquí no funcionan ni la voz ni el micrófono':!TTS?'Aquí no funciona la voz del profe':'Aquí no funciona el micrófono')+(window.DyaNative?'. Revisa en Ajustes del celular que tengas «Texto a voz» y el «Reconocimiento de voz» de Google.':IOS?(STANDALONE?'. En la app de la pantalla de inicio el iPhone no deja usar el micrófono: ábrela desde Safari para hablar (o escribe la respuesta).':'. En el iPhone: abre la app en Safari y activa «Dictado» en Ajustes › General › Teclado.'):'. Usa Chrome o Edge en el PC, o Chrome en Android.')}
  if(db&&user){try{const id=await user.id();if(id){docRef=db.doc('data/users/'+id+'/arepa');const snap=await docRef.get();if(snap.exists){const v=snap.data();if(v&&(v.xp||0)>=(S.xp||0)){S=Object.assign(S,v);fixS();S.level==null?onb():(document.getElementById('s-home').hidden?0:home())}}else save()}}catch(e){}}
 })();
 syncNow();
