@@ -4789,6 +4789,436 @@
    ]
   },
   {
+   "id": "C2-x-filosofia-y-etica-argumentar-ideas-abstr",
+   "stage": 2,
+   "title": "Filosofía y ética: argumentar ideas abstractas",
+   "tip_es": "En esta unidad trabajaremos la construcción de argumentos abstractos usando estructuras condicionales y conectores de alta complejidad. Practica el uso de \"were it not for...\", \"had ... been...\", \"it follows that...\" y los contrastes \"whereas\" / \"while\". También incorpora expresiones de matiz como \"to a certain extent\", \"in principle\" y \"arguably\". Con estos recursos podrás presentar ideas filosóficas con precisión y fluidez, como en: \"Were it not for the illusion of free will, morality would collapse\" → \"Si no fuera por la ilusión del libre albedrío, la moralidad colapsaría\"; \"It follows that consciousness is emergent\" → \"Se deduce que la consciencia es emergente\".",
+   "vocab": [
+    {
+     "en": "were it not for",
+     "es": "si no fuera por"
+    },
+    {
+     "en": "had ... been",
+     "es": "hubiera ... sido"
+    },
+    {
+     "en": "it follows that",
+     "es": "se deduce que"
+    },
+    {
+     "en": "to a certain extent",
+     "es": "hasta cierto punto"
+    },
+    {
+     "en": "in principle",
+     "es": "en principio"
+    },
+    {
+     "en": "arguably",
+     "es": "discutiblemente"
+    },
+    {
+     "en": "whereas",
+     "es": "mientras que"
+    },
+    {
+     "en": "while",
+     "es": "aunque"
+    },
+    {
+     "en": "emergent",
+     "es": "emergente"
+    },
+    {
+     "en": "illusion",
+     "es": "ilusión"
+    },
+    {
+     "en": "collapse",
+     "es": "colapso"
+    },
+    {
+     "en": "deduce",
+     "es": "deducir"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The debate surrounding artificial intelligence often hinges on the premise that consciousness is emergent rather than pre‑programmed. Proponents argue that, were it not for the complex interplay of neural networks, any semblance of self‑awareness would be impossible. Critics, however, maintain that such emergent properties are merely sophisticated simulations, thereby questioning the moral obligations we owe to machines. It follows that our legal frameworks must adapt, balancing innovation with ethical safeguards. In principle, the goal is to ensure that technology serves humanity without compromising fundamental values, even if, to a certain extent, the future remains unpredictable.",
+     "q": "Which statement best captures the author's main claim?",
+     "options": [
+      "AI consciousness is a myth",
+      "Emergent properties of AI challenge existing ethics",
+      "Technology should be halted",
+      "Legal frameworks are irrelevant"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes frases usa correctamente \"were it not for\"?",
+     "options": [
+      "Were it not for the rain, we would go out",
+      "If it were not for the rain, we go out",
+      "Were it not for the rain, we will go out",
+      "Were it not for the rain, we go out"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "___ it were not for his generosity, the project would have failed.",
+     "es": "Si no fuera por su generosidad, el proyecto habría fracasado",
+     "options": [
+      "Were",
+      "If",
+      "Had",
+      "Should"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "Emergent consciousness is still widely debated",
+     "es": "la consciencia emergente sigue siendo ampliamente debatida"
+    },
+    {
+     "type": "speak",
+     "en": "Arguably, the notion of free will is an illusion.",
+     "es": "Discutiblemente, la noción de libre albedrío es una ilusión."
+    },
+    {
+     "type": "dictation",
+     "en": "In principle, we must respect autonomy.",
+     "es": "En principio, debemos respetar la autonomía."
+    },
+    {
+     "type": "translate",
+     "es": "Si no fuera por la presión social, la ética sería diferente",
+     "accepted": [
+      "Were it not for social pressure, ethics would be different",
+      "If it were not for social pressure, ethics would be different",
+      "Were it not for social pressure, ethics would differ"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Prof. Arepa",
+       "en": "What do you think about the claim that morality collapses without free will?"
+      },
+      {
+       "who": "Student",
+       "en": "I believe that"
+      }
+     ],
+     "you_es": "Creo que la moralidad no colapsa necesariamente",
+     "accepted": [
+      "I think morality doesn't necessarily collapse",
+      "I believe morality doesn't necessarily collapse",
+      "In my view morality doesn't necessarily collapse"
+     ]
+    },
+    {
+     "type": "listen",
+     "en": "Had the government been more transparent, public trust might have increased.",
+     "options_es": [
+      "Si el gobierno hubiera sido más transparente, la confianza pública podría haber aumentado",
+      "Si el gobierno hubiera sido más transparente, la confianza pública aumentó",
+      "Si el gobierno hubiera sido más transparente, la confianza pública habría aumentado",
+      "Si el gobierno hubiera sido más transparente, la confianza pública disminuyó"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "Select the correct use of \"to a certain extent\".",
+     "options": [
+      "To a certain extent, I agree with the premise",
+      "To a certain extent I agree the premise",
+      "To a certain extent, I agree the premise",
+      "To a certain extent I agree with the premise"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "It ___ that consciousness cannot be reduced to mere computation.",
+     "es": "Se deduce que la consciencia no puede reducirse a mera computación",
+     "options": [
+      "follows",
+      "deduces",
+      "implies",
+      "suggests"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "order",
+     "en": "while technology advances ethics must keep pace",
+     "es": "mientras la tecnología avanza, la ética debe seguir el ritmo"
+    },
+    {
+     "type": "speak",
+     "en": "In principle, we should prioritize human dignity above profit.",
+     "es": "En principio, deberíamos priorizar la dignidad humana sobre el lucro."
+    },
+    {
+     "type": "dictation",
+     "en": "Arguably, virtue ethics offers a robust framework.",
+     "es": "Discutiblemente, la ética de la virtud ofrece un marco sólido."
+    },
+    {
+     "type": "translate",
+     "es": "Aunque la inteligencia artificial avanza, la responsabilidad humana sigue siendo esencial",
+     "accepted": [
+      "While artificial intelligence advances, human responsibility remains essential",
+      "Although AI advances, human responsibility remains essential",
+      "Even though AI advances, human responsibility remains essential"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Prof. Arepa",
+       "en": "How would you rebut the claim that AI cannot possess consciousness?"
+      },
+      {
+       "who": "Student",
+       "en": "I would argue that"
+      }
+     ],
+     "you_es": "Yo argumentaría que la conciencia emergente podría surgir",
+     "accepted": [
+      "I would argue that emergent consciousness could arise",
+      "I would argue that consciousness could emerge",
+      "I would argue that emergent consciousness may arise"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-x-traduccion-fina-lo-que-no-se-traduce-lit",
+   "stage": 2,
+   "title": "Traducción fina: lo que no se traduce literal",
+   "tip_es": "En inglés avanzado, muchas expresiones no se traducen palabra por palabra porque su sentido depende del contexto cultural o de usos idiomáticos. En estos casos, se busca una equivalencia funcional que conserve la intención y el tono. Por ejemplo, \"to pull someone's leg\" no significa literalmente \"tirar de la pierna de alguien\", sino \"bromear\". Identificar cuándo aplicar una traducción libre evita malentendidos y suena más natural.",
+   "vocab": [
+    {
+     "en": "to pull someone's leg",
+     "es": "bromear"
+    },
+    {
+     "en": "to spill the beans",
+     "es": "revelar un secreto"
+    },
+    {
+     "en": "to beat around the bush",
+     "es": "dar rodeos"
+    },
+    {
+     "en": "to bite the dust",
+     "es": "fracasarse"
+    },
+    {
+     "en": "to cut to the chase",
+     "es": "ir al grano"
+    },
+    {
+     "en": "to go the extra mile",
+     "es": "hacer un esfuerzo adicional"
+    },
+    {
+     "en": "to hit the sack",
+     "es": "irse a dormir"
+    },
+    {
+     "en": "to keep one's fingers crossed",
+     "es": "cruzar los dedos"
+    },
+    {
+     "en": "to let the cat out of the bag",
+     "es": "delatar un secreto"
+    },
+    {
+     "en": "to make a mountain out of a molehill",
+     "es": "exagerar un problema"
+    },
+    {
+     "en": "to play it by ear",
+     "es": "improvisar"
+    },
+    {
+     "en": "to turn a blind eye",
+     "es": "hacerse el desentendido"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "When the tech giant announced its new AI assistant, the buzz was palpable. Critics were quick to point out that the hype might be overblown, but early adopters were already pulling their hair out over the buggy beta. Still, the company promised to cut to the chase and deliver real value soon, urging users not to beat around the bush when reporting issues.",
+     "q": "What does \"pulling their hair out\" imply?",
+     "options": [
+      "C) Feeling confused",
+      "D) Losing patience",
+      "B) Being excited",
+      "A) Getting angry"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "listen",
+     "en": "She decided to bite the dust after the startup failed.",
+     "options_es": [
+      "se mudó",
+      "renunció",
+      "fracasó",
+      "se retiró"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa \"to spill the beans\"?",
+     "options": [
+      "Derramar agua",
+      "Hablar en público",
+      "Revelar un secreto",
+      "Comer frijoles"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "If you don't want to waste time, just ___ to the chase.",
+     "es": "Si no quieres perder tiempo, simplemente ve al grano.",
+     "options": [
+      "jump",
+      "rush",
+      "skip",
+      "cut"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "order",
+     "en": "keep fingers crossed hope",
+     "es": "cruzar los dedos y esperar",
+     "correct_order": "keep fingers crossed"
+    },
+    {
+     "type": "speak",
+     "en": "I’m going to turn a blind eye to the rumors.",
+     "es": "Voy a hacerme el desentendido con los rumores."
+    },
+    {
+     "type": "dictation",
+     "en": "The movie turned out to be a real mountain out of a molehill.",
+     "es": "La película resultó ser una exageración total."
+    },
+    {
+     "type": "translate",
+     "es": "No le cuentes nada a nadie, que se va a salir del grupo.",
+     "accepted": [
+      "Don't tell anyone, he's going to leave the group",
+      "Keep it to yourself, he's about to quit the group",
+      "Don't let anyone know, he's leaving the group"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Did you hear about the new game release?"
+      },
+      {
+       "who": "Alumno",
+       "en": "No, what happened?"
+      }
+     ],
+     "you_es": "¿Qué tal? Cuéntame los detalles.",
+     "accepted": [
+      "Sure, it's a massive open‑world RPG with stunning graphics",
+      "Absolutely, it's an open‑world RPG with amazing visuals"
+     ]
+    },
+    {
+     "type": "read",
+     "text": "The influencer's latest vlog was a masterclass in hype; she managed to turn a simple product launch into a cultural moment, making fans keep their fingers crossed for the next drop.",
+     "q": "What does \"keep their fingers crossed\" convey here?",
+     "options": [
+      "C) Indifference",
+      "D) Anger",
+      "B) Skepticism",
+      "A) Hopeful anticipation"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "He decided to play it by ear during the live stream.",
+     "options_es": [
+      "improvisar",
+      "bailar",
+      "cantar",
+      "planear"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es la traducción más natural de \"to cut to the chase\"?",
+     "options": [
+      "Cortar la persecución",
+      "Ir a la caza",
+      "Cortar el pastel",
+      "Ir directamente al punto"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "She always ___ when the boss walks in, hoping to avoid trouble.",
+     "es": "Ella siempre se hace la desentendida cuando entra el jefe, esperando evitar problemas.",
+     "options": [
+      "raise a flag",
+      "turn a blind eye",
+      "make a scene",
+      "call out"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "bought the new console last night",
+     "es": "compró la nueva consola anoche"
+    },
+    {
+     "type": "speak",
+     "en": "I’m going to spill the beans about the surprise party.",
+     "es": "Voy a revelar el secreto de la fiesta sorpresa."
+    },
+    {
+     "type": "dictation",
+     "en": "They decided to go the extra mile and fund the whole project themselves.",
+     "es": "Decidieron hacer un esfuerzo adicional y financiar todo el proyecto por su cuenta."
+    },
+    {
+     "type": "translate",
+     "es": "No le des la vuelta al tema, dime la verdad.",
+     "accepted": [
+      "Stop beating around the bush and tell me the truth",
+      "Don't beat around the bush, just tell me the truth",
+      "Cut the crap and give me the truth"
+     ]
+    }
+   ]
+  },
+  {
    "id": "C2-9",
    "stage": 2,
    "title": "Escritura persuasiva de alto nivel",
@@ -4980,6 +5410,1099 @@
      "task_es": "Escribe un texto persuasivo (mínimo 150 palabras) para convencer a tu ciudad de construir más ciclorrutas o de hacer otro cambio que te importe. Incluye una pregunta retórica, un tricolon, una objeción anticipada con su refutación y un llamado a la acción.",
      "min_words": 150,
      "model": "Imagine crossing your city in twenty minutes, breathing clean air, without spending a single peso on petrol. That city is not a fantasy; it is a choice. Today I am asking our council to build a network of protected bike lanes connecting every neighbourhood to the centre. Why? Because bike lanes are cheaper than highways, healthier than traffic jams and fairer to those who cannot afford a car. Some will argue that cyclists will steal space from drivers and hurt local shops. Yet cities from Bogotá to Paris have shown that when people cycle, they stop more often, buy locally and keep commercial streets alive. Fewer cars also mean fewer accidents, less noise and faster journeys for the buses that so many of us depend on. How many more hours are we willing to lose sitting in traffic? The cost of acting is modest; the cost of doing nothing is enormous. So sign the petition, attend the next public hearing and tell your representatives that you want a city built for people. The road to a better city is already drawn. All we have to do is ride it."
+    }
+   ]
+  },
+  {
+   "id": "C2-x-escribir-para-internet-titulares-y-ganch",
+   "stage": 2,
+   "title": "Escribir para internet: titulares y ganchos",
+   "tip_es": "En el copywriting digital de nivel C2, redactar ganchos ('hooks') y titulares exige dominar la concisión, la ambigüedad calculada y la voz activa contundente. Evita el clickbait burdo y emplea técnicas retóricas como 'curiosity gap' (brecha de curiosidad), estructuras paralelísticas y 'front-loading' (poner las palabras clave al inicio para capturar el scroll). Por ejemplo: 'Why Bogotá’s fintech boom is quietly outpacing São Paulo' (atracción analítica), 'Stop pitching like an amateur' (imperativo disruptivo) o 'The hidden cost of microtransactions' (revelación de alto impacto).",
+   "vocab": [
+    {
+     "en": "clickbait",
+     "es": "cebo de clics (titular sensacionalista engañoso)"
+    },
+    {
+     "en": "curiosity gap",
+     "es": "brecha de curiosidad"
+    },
+    {
+     "en": "hook",
+     "es": "gancho (frase inicial que atrapa)"
+    },
+    {
+     "en": "front-loading",
+     "es": "adelantar las palabras clave al inicio"
+    },
+    {
+     "en": "scannable",
+     "es": "fácil de leer en diagonal o escanear"
+    },
+    {
+     "en": "compelling",
+     "es": "convincente, cautivador"
+    },
+    {
+     "en": "click-through rate",
+     "es": "tasa de clics (CTR)"
+    },
+    {
+     "en": "skimmable",
+     "es": "fácil de ojear rápidamente"
+    },
+    {
+     "en": "headline",
+     "es": "titular principal"
+    },
+    {
+     "en": "scroll-stopping",
+     "es": "que detiene el desplazamiento en pantalla"
+    },
+    {
+     "en": "subdeck",
+     "es": "bajada o subtítulo de apoyo"
+    },
+    {
+     "en": "open loop",
+     "es": "bucle abierto (pregunta o tensión sin resolver al inicio)"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "In modern online media, the craft of headline writing sits at the uneasy intersection between editorial integrity and the unforgiving mechanics of algorithmic distribution. Digital copywriters no longer have the luxury of slow-burn storytelling; the average user decides whether to engage with an article within milliseconds of scrolling past a feed. Consequently, high-level internet writing relies heavily on the 'curiosity gap'—the delicate cognitive space between what readers know and what they want to discover. Unlike vulgar clickbait, which promises explosive revelations only to deliver banal platitudes, an elite hook offers substantive value while withholding just enough context to entice the reader into the narrative flow. Effective digital hooks also employ front-loading, strategically positioning strong action verbs and high-impact nouns at the very beginning of the sentence to capture fleeting attention. Furthermore, sophisticated subdecks act as narrative shock absorbers, contextualizing the initial provocative claim before reader skepticism turns into outright dismissal. As mobile consumption dominates global web traffic, text must remain scannable, relying on clean typography, bullet points, and punchy syntax without sacrificing intellectual depth or nuanced analysis. Striking this equilibrium is precisely what separates enduring digital thought leadership from ephemeral internet noise.",
+     "q": "According to the passage, what distinguishes a sophisticated hook from cheap clickbait?",
+     "options": [
+      "It completely satisfies curiosity right in the title so reading further is unnecessary.",
+      "It promises shocking secrets but hides the sources entirely.",
+      "It relies exclusively on passive constructions and complex academic jargon.",
+      "It balances substantive value with controlled intrigue without resorting to deception."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "Digital audiences are chronically overwhelmed by content saturated with superficial hype. In response, modern creators have embraced the concept of the 'open loop'—a narrative device borrowed from screenwriting that deliberately introduces an unresolved tension early in the text. When a hook opens a loop, the human brain inherently craves cognitive closure, compelling the user to read through the introductory paragraphs to bridge the gap. In competitive sectors like consumer fintech or competitive gaming journalism, an open loop might challenge prevailing dogma: 'Everyone assumes low transaction fees drive user loyalty, yet our churn metrics reveal the opposite.' Here, the hook avoids hyperbolic exclamation marks or empty suspense; instead, it juxtaposes a broadly accepted premise with an unexpected empirical contradiction. Writing such copy requires surgical precision. If the open loop feels manipulative, audience distrust spikes immediately, driving up bounce rates and damaging the brand's algorithmic authority. Conversely, if the tension is resolved too quickly, the reader disengages before exploring the core argument. Mastery of this balance allows online essayists to command sustained engagement in an era defined by fractured focus and aggressive social timelines.",
+     "q": "What is the primary psychological function of an 'open loop' in digital copy?",
+     "options": [
+      "To trigger an innate desire for closure by presenting an unresolved contradiction.",
+      "To replace factual analysis with whimsical fictional anecdotes.",
+      "To induce confusion so readers purchase additional premium subscriptions.",
+      "To artificially manipulate search engine crawlers with keyword stuffing."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Crafting scroll-stopping copy for social networks requires an intimate grasp of cognitive friction. When digital users browse feeds on platforms like LinkedIn or X, their default cognitive state is semi-passive scanning. A conventional headline barely registers because the brain has been conditioned to filter out predictable structural patterns. To interrupt this automatic behavior, top-tier copywriters deliberately inject disruptive lexical choices or counterintuitive framing into their opening lines. For instance, rather than publishing a bland summary like 'Strategies to improve remote team productivity in Latin America,' an experienced digital strategist writes: 'Why asynchronous work is quietly destroying your top performers—and how to fix it.' This approach front-loads high-stakes emotional triggers ('destroying your top performers') while immediately promising a practical resolution. However, maximizing the click-through rate without backing it up with rigorous, actionable insights produces reader fatigue. If your content repeatedly fails to deliver on the implicit editorial contract established by the headline, audience attrition becomes inevitable. In the creator economy, retention and credibility always outweigh transient spikes in initial reach.",
+     "q": "Why does the author advocate for disruptive framing in digital headlines?",
+     "options": [
+      "Because passive users filter out predictable patterns unless cognitive friction interrupts them.",
+      "Because search engines downrank articles with conventional grammatical structures.",
+      "Because longer sentences automatically guarantee higher conversion metrics across platforms.",
+      "Because readers only respect articles that express outright negativity toward remote work."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Front-loading strong verbs makes your digital headline instantly scroll-stopping.",
+     "es": "Adelantar verbos fuertes hace que tu titular digital detenga el scroll al instante."
+    },
+    {
+     "type": "speak",
+     "en": "An open loop creates irresistible tension without turning into cheap clickbait.",
+     "es": "Un bucle abierto crea una tensión irresistible sin convertirse en cebo barato de clics."
+    },
+    {
+     "type": "speak",
+     "en": "Our new fintech landing page generated an unprecedented click-through rate.",
+     "es": "Nuestra nueva página de aterrizaje de fintech generó una tasa de clics sin precedentes."
+    },
+    {
+     "type": "speak",
+     "en": "Crafting a compelling hook requires cutting every single unnecessary adjective.",
+     "es": "Redactar un gancho convincente requiere eliminar hasta el último adjetivo innecesario."
+    },
+    {
+     "type": "speak",
+     "en": "Ensure your introductory paragraphs remain skimmable on mobile devices.",
+     "es": "Asegúrate de que tus párrafos introductorios sigan siendo fáciles de ojear en dispositivos móviles."
+    },
+    {
+     "type": "dictation",
+     "en": "A scannable subdeck clarifies the provocative claim made in your headline.",
+     "es": "Una bajada fácil de escanear aclara la afirmación provocadora de tu titular."
+    },
+    {
+     "type": "dictation",
+     "en": "Leveraging the curiosity gap boosted engagement across all digital platforms.",
+     "es": "Aprovechar la brecha de curiosidad impulsó la interacción en todas las plataformas digitales."
+    },
+    {
+     "type": "fill",
+     "en_blank": "Cheap ___ might bring initial traffic, but it irreparably damages brand credibility.",
+     "es": "El cebo de clics barato puede atraer tráfico inicial, pero daña irreparablemente la credibilidad de la marca.",
+     "options": [
+      "clickbait",
+      "front-loading",
+      "skimmable",
+      "subdeck"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Her essay opened with an intriguing ___ that immediately seized the reader's curiosity.",
+     "es": "Su ensayo abrió con un gancho intrigante que de inmediato capturó la curiosidad del lector.",
+     "options": [
+      "subdeck",
+      "hook",
+      "click-through rate",
+      "scannable"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "translate",
+     "es": "Debemos redactar un titular convincente para aumentar nuestra tasa de clics.",
+     "accepted": [
+      "We must write a compelling headline to boost our click-through rate.",
+      "We need to write a compelling headline to increase our click-through rate.",
+      "We have to craft a compelling headline to improve our click-through rate.",
+      "We must draft a compelling headline to raise our click-through rate."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Editor",
+       "en": "Our digital essay about Colombian specialty coffee feels too academic. How can we reframe the hook?"
+      }
+     ],
+     "you_es": "Deberíamos aprovechar la brecha de curiosidad con un titular scroll-stopping.",
+     "accepted": [
+      "We should leverage the curiosity gap with a scroll-stopping headline.",
+      "We should use the curiosity gap with a scroll-stopping headline.",
+      "We ought to leverage the curiosity gap with a scroll-stopping headline.",
+      "We should tap into the curiosity gap with a scroll-stopping headline."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Marketing Lead",
+       "en": "The mobile bounce rate is alarming. Readers leave after three seconds."
+      }
+     ],
+     "you_es": "Hagamos el contenido más fácil de escanear y agreguemos una bajada clara.",
+     "accepted": [
+      "Let's make the content more scannable and add a clear subdeck.",
+      "Let us make the content more scannable and add a clear subdeck.",
+      "Let's make the content more skimmable and include a clear subdeck.",
+      "Let's make the text more scannable and add a concise subdeck."
+     ]
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué técnica consiste en colocar las palabras clave e impactantes al comienzo exacto del titular?",
+     "options": [
+      "Open loop",
+      "Clickbait",
+      "Front-loading",
+      "Subdecking"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "C2-x-historia-y-cultura-anglosajona",
+   "stage": 2,
+   "title": "Historia y cultura anglosajona",
+   "tip_es": "En el nivel C2, dominar la historia anglosajona exige entender cómo sus raíces germánicas y medievales moldearon conceptos modernos como la ley común y el individualismo. Usamos términos historiográficos y préstamos lingüísticos para describir instituciones ('common law', 'hegemony', 'zeitgeist'). Además, empleamos estructuras de inversión enfática tras adverbiales negativos o restrictivos para dar un tono culto y solemne: 'Hardly had the Anglo-Saxons settled when Danish invasions began' → 'Apenas se habían asentado los anglosajones cuando empezaron las invasiones danesas'. 'Seldom does history see such upheaval' → 'Rara vez ve la historia tal conmoción'.",
+   "vocab": [
+    {
+     "en": "hegemony",
+     "es": "hegemonía"
+    },
+    {
+     "en": "common law",
+     "es": "derecho consuetudinario / ley común"
+    },
+    {
+     "en": "zeitgeist",
+     "es": "espíritu de la época"
+    },
+    {
+     "en": "feudalism",
+     "es": "feudalismo"
+    },
+    {
+     "en": "chivalry",
+     "es": "caballerosidad / código de caballería"
+    },
+    {
+     "en": "commonwealth",
+     "es": "mancomunidad"
+    },
+    {
+     "en": "vassal",
+     "es": "vasallo"
+    },
+    {
+     "en": "antiquity",
+     "es": "antigüedad"
+    },
+    {
+     "en": "sovereignty",
+     "es": "soberanía"
+    },
+    {
+     "en": "lineage",
+     "es": "linaje"
+    },
+    {
+     "en": "watershed moment",
+     "es": "momento decisivo / punto de inflexión"
+    },
+    {
+     "en": "legacy",
+     "es": "legado"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The Norman Conquest of 1066 stands as an undisputed watershed moment in the annals of English history. Prior to William the Conqueror's triumphant campaign at Hastings, the British Isles were an intricate mosaic of Anglo-Saxon and Norse kingdoms, bound together by tribal allegiances and regional assemblies known as the Witenagemot. Following the decisive battle, however, the preexisting aristocratic lineage was swiftly dismantled and supplanted by an Anglo-Norman elite.\n\nThis cataclysmic political transition thoroughly transformed the cultural and linguistic fabric of the realm. Old English, predominantly Germanic in syntax and lexicon, was relegated to the vernacular spoken by peasant vassals, while Anglo-Norman French established undeniable hegemony within administrative and royal spheres. Over three centuries, these linguistic currents intermingled, yielding Middle English—a remarkably syntactically supple and lexical hybrid tongue.\n\nBeyond linguistics, William initiated an unprecedented bureaucratic endeavor: the compilation of the Domesday Book in 1086. This monumental survey of landholdings and resources solidified central sovereignty, laying the operational foundations for feudalism and the English common law tradition. Far from a mere change of monarchy, the conquest fundamentally reoriented England away from Scandinavian spheres of influence, embedding its diplomatic and economic destiny firmly within continental European politics.",
+     "q": "What primary transformation did the Norman Conquest bring to the governance and language of England?",
+     "options": [
+      "It eradicated all Germanic linguistic roots in favor of pure continental Latin.",
+      "It immediately replaced feudal institutions with democratic parliamentary assemblies.",
+      "It marginalized Old English to rural classes and instituted centralized administrative records.",
+      "It reestablished complete Scandinavian rule while abolishing French administrative terms."
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "The signing of Magna Carta in 1215 curbed royal sovereignty and laid foundational precedents for modern constitutional law.",
+     "es": "La firma de la Carta Magna en 1215 frenó la soberanía real y sentó precedentes fundamentales para el derecho constitucional moderno."
+    },
+    {
+     "type": "dictation",
+     "en": "Their enduring legacy reshaped the cultural zeitgeist across the British archipelago.",
+     "es": "Su perdurable legado transformó el espíritu de la época en todo el archipiélago británico."
+    },
+    {
+     "type": "translate",
+     "es": "Rara vez los historiadores pasan por alto el impacto del derecho consuetudinario en las democracias modernas.",
+     "accepted": [
+      "Seldom do historians overlook the impact of common law on modern democracies.",
+      "Rarely do historians overlook the impact of common law on modern democracies.",
+      "Hardly ever do historians overlook the impact of common law on modern democracies."
+     ]
+    },
+    {
+     "type": "read",
+     "text": "The evolution of the Anglo-Saxon common law system represents a fascinating counterpoint to the Roman-derived civil codes prevalent across continental Europe and Latin America, including Colombia. While civil law jurisdictions rely primarily upon codified statutes meticulously drafted by legislative bodies, common law is inherently organic, anchored in the principle of stare decisis—adherence to judicial precedent.\n\nHistorically, medieval judges traveled across English circuits, resolving property disputes and criminal grievances by synthesizing unwritten local customs into a unified jurisprudence common to the entire realm. Over centuries, this iterative mechanism fostered exceptional flexibility, enabling legal doctrines to evolve gradually in response to shifting economic realities and cultural sensibilities, rather than awaiting comprehensive statutory overhauls.\n\nNevertheless, this reliance on precedent has drawn criticism for potential conservatism and opacity. Detractors argue that discerning doctrine from voluminous case law demands formidable interpretive labor, occasionally entrenching outdated social norms. Conversely, advocates maintain that common law provides unparalleled commercial predictability and checks against state overreach. Today, this tradition underpins legal systems worldwide, shaping the international financial frameworks and corporate contracts that govern global trade.",
+     "q": "According to the passage, what is the defining operational characteristic of common law?",
+     "options": [
+      "An organic reliance on judicial precedents and evolving local customs.",
+      "Complete rejection of precedent to allow sudden legislative changes.",
+      "A direct borrowing of ancient Scandinavian criminal statutes without modification.",
+      "Strict adherence to comprehensive legislative codifications rather than judges' decisions."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "speak",
+     "en": "Chivalric romance literature glorified feudal loyalty while obscuring the harsh daily realities endured by medieval serfs.",
+     "es": "La literatura romántica caballeresca glorificaba la lealtad feudal mientras ocultaba las duras realidades cotidianas soportadas por los siervos medievales."
+    },
+    {
+     "type": "fill",
+     "en_blank": "The British Empire leveraged commercial networks and naval prowess to establish global ___ throughout the nineteenth century.",
+     "es": "El Imperio británico aprovechó las redes comerciales y la destreza naval para establecer una hegemonía global a lo largo del siglo XIX.",
+     "options": [
+      "hegemony",
+      "antiquity",
+      "vassal",
+      "lineage"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Camila",
+       "en": "I'm writing a paper on British constitutional history. Why is the concept of unwritten custom so central to their governance?"
+      }
+     ],
+     "you_es": "Porque el derecho consuetudinario depende de precedentes judiciales en lugar de una única constitución codificada.",
+     "accepted": [
+      "Because common law relies on judicial precedents rather than a single codified constitution.",
+      "Because common law depends on judicial precedents rather than a single codified constitution.",
+      "Because common law relies on court precedents instead of a single codified constitution."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Anglo-Saxon poetry relied heavily on alliteration and evocative compound metaphors known as kennings.",
+     "es": "La poesía anglosajona dependía en gran medida de la aliteración y de evocadoras metáforas compuestas conocidas como 'kennings'."
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál término designa el espíritu intelectual o cultural característico de una época histórica?",
+     "options": [
+      "antiquity",
+      "zeitgeist",
+      "vassal",
+      "lineage"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "The dissolution of the British Empire during the mid-twentieth century prompted an unprecedented reimagining of diplomatic alliances and geopolitical identity. Decolonization dismantled centuries of imperial hegemony across Africa, Asia, and the Caribbean, yielding independent sovereign nations that nevertheless shared institutional, legal, and linguistic ties forged under British rule. Out of this transformative deconstruction emerged the modern Commonwealth of Nations.\n\nUnlike traditional political blocs bound by binding multilateral treaties or collective defense pacts, the Commonwealth operates primarily as a voluntary association of independent states. Member nations commit to shared core values, such as democracy, human rights, and sustainable economic development, while collaborating on scientific, educational, and cultural initiatives. The absence of a formal hierarchy or enforcement mechanism underscores its modern diplomatic ethos.\n\nCritics contend that the Commonwealth remains a symbolic relic of imperial power, occasionally struggling to enforce its democratic charters against recalcitrant member regimes. Yet, proponents highlight its role as an invaluable diplomatic forum where small island developing states engage on equal footing with major global economies. In navigating this tension between historical legacy and contemporary relevance, the organization embodies the complex aftershocks of Anglo-Saxon expansion.",
+     "q": "What primarily distinguishes the modern Commonwealth from traditional diplomatic alliances?",
+     "options": [
+      "It requires member states to adopt a uniform civil law legal code.",
+      "It restricts its membership strictly to neighboring European nations.",
+      "It imposes binding military interventions on all member states during crises.",
+      "It functions as a voluntary association without formal enforcement mechanisms."
+     ],
+     "answer": 3
+    },
+    {
+     "type": "speak",
+     "en": "Every feudal lord demanded military allegiance and taxes from his obedient vassal.",
+     "es": "Cada señor feudal exigía lealtad militar e impuestos de su obediente vasallo."
+    },
+    {
+     "type": "dictation",
+     "en": "The Industrial Revolution marked a watershed moment in economic history.",
+     "es": "La Revolución Industrial marcó un punto de inflexión en la historia económica."
+    },
+    {
+     "type": "translate",
+     "es": "El linaje de la monarquía británica se remonta a reyes de la antigüedad medieval.",
+     "accepted": [
+      "The lineage of the British monarchy traces back to kings of medieval antiquity.",
+      "The lineage of the British monarchy dates back to kings of medieval antiquity.",
+      "The lineage of the British monarchy goes back to kings of medieval antiquity.",
+      "The British monarchy's lineage traces back to kings of medieval antiquity.",
+      "The British monarchy's lineage dates back to kings of medieval antiquity.",
+      "The lineage of the British monarchy traces back to medieval antiquity.",
+      "The lineage of the British monarchy dates back to medieval antiquity."
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Julian",
+       "en": "Do you think the cultural impact of the Anglo-Saxon era is still felt today?"
+      }
+     ],
+     "you_es": "Sin duda, su legado perdura en nuestro idioma y en los principios de soberanía parlamentaria.",
+     "accepted": [
+      "Undoubtedly, their legacy endures in our language and in the principles of parliamentary sovereignty.",
+      "Without a doubt, their legacy endures in our language and in the principles of parliamentary sovereignty.",
+      "Certainly, their legacy lives on in our language and in the principles of parliamentary sovereignty."
+     ]
+    },
+    {
+     "type": "speak",
+     "en": "Scholars scrutinize classical antiquity to trace the origins of modern political philosophy.",
+     "es": "Los académicos examinan minuciosamente la antigüedad clásica para rastrear los orígenes de la filosofía política moderna."
+    }
+   ]
+  },
+  {
+   "id": "C2-x-pronunciacion-de-precision-pares-minimos",
+   "stage": 2,
+   "title": "Pronunciación de precisión: pares mínimos difíciles",
+   "tip_es": "En inglés avanzado, la precisión fonética es clave para evitar confusiones entre pares mínimos, palabras que suenan muy parecido pero cambian de significado. Practica la diferencia entre /ɪ/ y /iː/, /æ/ y /eɪ/, y los sonidos /θ/ y /ð/. Por ejemplo, “ship” /ʃɪp/ vs “sheep” /ʃiːp/, “bat” /bæt/ vs “bait” /beɪt/, “thin” /θɪn/ vs “then” /ðɛn/. Escucha, repite y graba para notar la posición de la lengua y la duración de la vocal.",
+   "vocab": [
+    {
+     "en": "ship",
+     "es": "barco"
+    },
+    {
+     "en": "sheep",
+     "es": "oveja"
+    },
+    {
+     "en": "bat",
+     "es": "murciélago"
+    },
+    {
+     "en": "bait",
+     "es": "carnada"
+    },
+    {
+     "en": "thin",
+     "es": "delgado"
+    },
+    {
+     "en": "then",
+     "es": "entonces"
+    },
+    {
+     "en": "beat",
+     "es": "golpear"
+    },
+    {
+     "en": "bit",
+     "es": "poco"
+    },
+    {
+     "en": "seat",
+     "es": "asiento"
+    },
+    {
+     "en": "set",
+     "es": "conjunto"
+    },
+    {
+     "en": "thought",
+     "es": "pensamiento"
+    },
+    {
+     "en": "though",
+     "es": "aunque"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The tech startup’s sleek interface seemed simple, but the underlying algorithm was anything but trivial. Users often mistake the subtle cues for bugs, yet the developers argue that these nuances enhance user experience.",
+     "q": "What does the word “nuances” most closely mean?",
+     "options": [
+      "financial gains",
+      "legal terms",
+      "minor details",
+      "major flaws"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "read",
+     "text": "During the championship match, the striker’s precise footwork allowed him to slip past the defense and score a goal that left the crowd roaring. His timing was impeccable, demonstrating why he’s considered a top talent.",
+     "q": "What does “impeccable” imply about the striker’s timing?",
+     "options": [
+      "late",
+      "flawed",
+      "average",
+      "perfect"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "read",
+     "text": "The new series explores the ethical dilemmas of artificial intelligence, questioning whether machines can truly understand human emotions or merely simulate them. Critics praise its depth, but some argue it oversimplifies complex philosophy.",
+     "q": "Which phrase best describes the series’ main focus?",
+     "options": [
+      "Cooking tips",
+      "Legal battles",
+      "AI ethics",
+      "Travel adventures"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "The subtle difference between “ship” and “sheep” can change the meaning entirely.",
+     "es": "La sutil diferencia entre “ship” y “sheep” puede cambiar el significado por completo."
+    },
+    {
+     "type": "speak",
+     "en": "Notice how the vowel in “bat” is shorter than in “bait.”",
+     "es": "Observa cómo la vocal en “bat” es más corta que en “bait”."
+    },
+    {
+     "type": "speak",
+     "en": "Feel the tongue placement for the /θ/ sound in “thin.”",
+     "es": "Siente la posición de la lengua para el sonido /θ/ en “thin”."
+    },
+    {
+     "type": "speak",
+     "en": "Contrast the voiced /ð/ in “then” with the unvoiced /θ/ in “thin.”",
+     "es": "Contrasta el /ð/ sonoro en “then” con el /θ/ sordo en “thin”."
+    },
+    {
+     "type": "speak",
+     "en": "Repeat the phrase: “Sheep ship silently slipped.”",
+     "es": "Repite la frase: “Sheep ship silently slipped.”"
+    },
+    {
+     "type": "dictation",
+     "en": "Sheep and ship sound alike but differ in meaning.",
+     "es": "Sheep y ship suenan parecido pero difieren en significado."
+    },
+    {
+     "type": "dictation",
+     "en": "He beat the beat of the drum.",
+     "es": "Él golpeó el ritmo del tambor."
+    },
+    {
+     "type": "dictation",
+     "en": "Though the thought was thin, it sparked a big idea.",
+     "es": "Aunque la idea era ligera, provocó una gran idea."
+    },
+    {
+     "type": "fill",
+     "en_blank": "I need to ___ the bait before the fish bite.",
+     "es": "Necesito ___ el cebo antes de que el pez muerda.",
+     "options": [
+      "seat",
+      "sate",
+      "set",
+      "sight"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "fill",
+     "en_blank": "The ___ was too thin to hold the weight.",
+     "es": "El ___ era demasiado delgado para soportar el peso.",
+     "options": [
+      "bait",
+      "beat",
+      "bat",
+      "bit"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes palabras tiene el sonido /iː/ como en “sheep”?",
+     "options": [
+      "bet",
+      "bat",
+      "bit",
+      "beat"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué par muestra la diferencia entre /θ/ y /ð/?",
+     "options": [
+      "ship‑sheep",
+      "bat‑bait",
+      "thin‑then",
+      "seat‑set"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "order",
+     "en": "the algorithm underlying was anything but trivial sleek interface startup’s tech",
+     "es": "el algoritmo subyacente no era nada trivial, la interfaz elegante de la startup tecnológica",
+     "answer": null
+    },
+    {
+     "type": "translate",
+     "es": "El jugador anotó un gol con una precisión impecable.",
+     "accepted": [
+      "The player scored a goal with impeccable precision.",
+      "The player netted a goal with flawless precision.",
+      "He scored a goal with perfect precision."
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Los usuarios confunden a menudo los matices con errores.",
+     "accepted": [
+      "Users often confuse nuances with bugs.",
+      "Learners often mistake nuances for glitches.",
+      "People frequently mix up nuances with mistakes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2-x-improvisar-hablar-2-minutos-de-cualquier",
+   "stage": 2,
+   "title": "Improvisar: hablar 2 minutos de cualquier tema",
+   "tip_es": "En esta unidad trabajaremos la fluidez al improvisar un monólogo de dos minutos. Usa conectores de discurso (firstly, moreover, on the other hand, in conclusion) y variaciones de tiempo para mostrar dominio temporal. Emplea estructuras condicionales avanzadas (had I known…, were we to…) y modales de deducción (must have, might have). Practica la entonación ascendente al introducir ideas y descendente al concluir. Ej.: \"If I were to choose a tech trend, I'd pick AI; it must have changed our daily lives.\"",
+   "vocab": [
+    {
+     "en": "to pivot",
+     "es": "cambiar de dirección o enfoque"
+    },
+    {
+     "en": "to binge-watch",
+     "es": "ver maratón de series"
+    },
+    {
+     "en": "to hype up",
+     "es": "exagerar, promocionar mucho"
+    },
+    {
+     "en": "to monetize",
+     "es": "monetizar"
+    },
+    {
+     "en": "to ghostwrite",
+     "es": "escribir como fantasma"
+    },
+    {
+     "en": "to level up",
+     "es": "subir de nivel"
+    },
+    {
+     "en": "to hustle",
+     "es": "esforzarse intensamente"
+    },
+    {
+     "en": "to spill the tea",
+     "es": "revelar un chisme"
+    },
+    {
+     "en": "to go viral",
+     "es": "volverse viral"
+    },
+    {
+     "en": "to flex",
+     "es": "presumir"
+    },
+    {
+     "en": "to deep dive",
+     "es": "analizar a fondo"
+    },
+    {
+     "en": "to drop a bombshell",
+     "es": "soltar una noticia impactante"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "Technology has become the backbone of modern entertainment, from streaming platforms that let us binge-watch entire seasons in one sitting to AI algorithms that personalize our recommendations. This rapid evolution forces creators to constantly pivot, monetizing content in ways that were unimaginable a decade ago. Meanwhile, gamers level up not only in skill but also in cultural relevance, turning virtual achievements into real-world fame. As we navigate this landscape, it's essential to stay critical, questioning what we consume and why we hype up certain trends.",
+     "q": "What does the author suggest about creators?",
+     "options": [
+      "They should stop creating content",
+      "They must constantly adapt and monetize",
+      "They only focus on traditional media",
+      "They ignore audience preferences"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "speak",
+     "en": "If I had to choose a tech trend to discuss, I'd pick artificial intelligence because it must have reshaped how we interact daily.",
+     "es": "Si tuviera que elegir una tendencia tecnológica para hablar, elegiría la inteligencia artificial porque debe haber remodelado cómo interactuamos a diario."
+    },
+    {
+     "type": "speak",
+     "en": "Imagine you're at a coffee shop and you overhear someone spilling the tea about a new video game release.",
+     "es": "Imagina que estás en una cafetería y escuchas a alguien revelando un chisme sobre el lanzamiento de un nuevo videojuego."
+    },
+    {
+     "type": "speak",
+     "en": "Describe how a Colombian football fan might hype up a World Cup match on social media.",
+     "es": "Describe cómo un aficionado colombiano al fútbol podría exagerar un partido de la Copa del Mundo en redes sociales."
+    },
+    {
+     "type": "speak",
+     "en": "Explain why binge-watching series can be both rewarding and exhausting.",
+     "es": "Explica por qué ver series en maratón puede ser tanto gratificante como agotador."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "What topic would you like to improvise about today?"
+      },
+      {
+       "who": "Student",
+       "en": "I want to talk about the impact of esports in Colombia."
+      }
+     ],
+     "you_es": "Quiero hablar del impacto de los esports en Colombia.",
+     "accepted": [
+      "Quiero hablar del impacto de los esports en Colombia",
+      "Me gustaría discutir el impacto de los esports en Colombia",
+      "Deseo improvisar sobre los esports en Colombia"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "How do you think streaming platforms have changed fan engagement?"
+      },
+      {
+       "who": "Student",
+       "en": "They let fans interact live with creators and share reactions instantly."
+      }
+     ],
+     "you_es": "Permiten a los fans interactuar en vivo con los creadores y compartir reacciones al instante.",
+     "accepted": [
+      "Permiten a los fans interactuar en vivo con los creadores y compartir reacciones al instante",
+      "Los fans pueden interactuar en tiempo real con los creadores y reaccionar al momento",
+      "Las plataformas facilitan la interacción inmediata entre fans y creadores"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Los influencers suelen monetizar sus contenidos mediante patrocinios y ventas de merch.",
+     "accepted": [
+      "Influencers usually monetize their content through sponsorships and merch sales",
+      "Influencers often monetize their content via sponsorships and merchandise",
+      "Influencers typically monetize their content with sponsorship deals and merch"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Si hubiera sabido que el juego se volvería viral, habría invertido más tiempo en practicar.",
+     "accepted": [
+      "If I had known the game would go viral, I would have invested more time practicing",
+      "Had I known the game would become viral, I would have spent more time practicing",
+      "If I knew the game was going to go viral, I would have practiced more"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The streamer ___ (to hype up) the new release, causing a surge in pre‑orders.",
+     "es": "El streamer ___ (exagerar) el nuevo lanzamiento, provocando un aumento en los pedidos anticipados.",
+     "options": [
+      "hyping up",
+      "hyped up",
+      "hyped",
+      "hypes up"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "fill",
+     "en_blank": "Gamers often ___ (to level up) their skills by analyzing pro matches.",
+     "es": "Los gamers a menudo ___ (subir de nivel) sus habilidades analizando partidas profesionales.",
+     "options": [
+      "leveled up",
+      "level up",
+      "leveling up",
+      "levels up"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál es un sinónimo de “to pivot” en contexto empresarial?",
+     "options": [
+      "to shift direction",
+      "to ignore",
+      "to stagnate",
+      "to maintain"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Qué significa “to binge‑watch” en español?",
+     "options": [
+      "ver contenido en vivo",
+      "ver series en maratón",
+      "ver una película una vez",
+      "ver videos cortos"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "order",
+     "en": "must have reshaped how we interact daily",
+     "es": "debe haber remodelado cómo interactuamos a diario"
+    },
+    {
+     "type": "order",
+     "en": "the rapid evolution forces creators to constantly pivot",
+     "es": "la rápida evolución obliga a los creadores a pivotar constantemente"
+    },
+    {
+     "type": "listen",
+     "en": "She might have missed the deadline, but she still delivered the project on time.",
+     "options_es": [
+      "Hubiera perdido la fecha límite, pero entregó el proyecto a tiempo",
+      "Debió haber perdido la fecha límite, pero entregó el proyecto a tiempo",
+      "Puede que haya perdido la fecha límite, pero entregó el proyecto a tiempo",
+      "Podría haber perdido la fecha límite, pero entregó el proyecto a tiempo"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "listen",
+     "en": "If I were you, I'd invest in emerging tech stocks now.",
+     "options_es": [
+      "Si yo fuera tú, invertiría en acciones de tecnología emergente ahora",
+      "Si yo fuera tú, invertiría en acciones emergentes ahora",
+      "Si yo fuera tú, invertiría en acciones de tecnología emergente ya",
+      "Si yo fuera tú, invertiría ahora en acciones de tecnología emergente"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "dictation",
+     "en": "The hype around the new console was undeniable.",
+     "es": "El bombo alrededor de la nueva consola era indiscutible."
+    }
+   ]
+  },
+  {
+   "id": "C2-x-repaso-general-c2-el-gran-debate",
+   "stage": 2,
+   "title": "Repaso general C2: el gran debate",
+   "tip_es": "En esta unidad repasamos estructuras de debate avanzado: uso de conectores de contraste (however, nevertheless), de causa‑efecto (therefore, consequently), de concesión (although, even though) y de matiz (arguably, arguably). También se refuerza el uso del subjuntivo en oraciones hipotéticas de tipo 2 y 3, y los modales de deducción (must have, might have). Practica combinar ideas complejas sin perder claridad. Ej.: \"If the policy were implemented, we would have seen a shift\" → \"Si la política se implementara, habríamos visto un cambio\"; \"She must have missed the deadline\" → \"Seguramente ella perdió la fecha límite\".",
+   "vocab": [
+    {
+     "en": "nevertheless",
+     "es": "sin embargo"
+    },
+    {
+     "en": "consequently",
+     "es": "por consiguiente"
+    },
+    {
+     "en": "arguably",
+     "es": "discutiblemente"
+    },
+    {
+     "en": "hypothetically",
+     "es": "hipotéticamente"
+    },
+    {
+     "en": "deduction",
+     "es": "deducción"
+    },
+    {
+     "en": "counterargument",
+     "es": "contraargumento"
+    },
+    {
+     "en": "rebuttal",
+     "es": "refutación"
+    },
+    {
+     "en": "nuance",
+     "es": "matiz"
+    },
+    {
+     "en": "implication",
+     "es": "implicación"
+    },
+    {
+     "en": "subtlety",
+     "es": "sutileza"
+    },
+    {
+     "en": "articulate",
+     "es": "expresar con claridad"
+    },
+    {
+     "en": "framework",
+     "es": "marco"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "read",
+     "text": "The recent controversy surrounding the integration of AI in professional sports has sparked heated discussions among fans, athletes, and regulators. While some argue that technology enhances performance and safety, others claim it undermines the spirit of competition. This debate forces us to consider not only the ethical implications but also the potential long‑term effects on the market and fan engagement. Consequently, stakeholders must weigh the benefits against possible drawbacks before adopting any widespread changes.",
+     "q": "What is the main concern of the opponents of AI in sports?",
+     "options": [
+      "It undermines competition",
+      "It improves safety",
+      "It reduces costs",
+      "It boosts performance"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "read",
+     "text": "Streaming platforms have revolutionized how we consume series and movies, offering unprecedented access to global content. However, this convenience raises questions about cultural homogenization. Critics argue that local productions are being eclipsed by dominant Anglo‑American narratives, potentially eroding regional identities. Nonetheless, proponents point out that exposure to diverse stories can foster cross‑cultural understanding. Ultimately, the balance between global reach and preserving local flavor remains a contentious issue.",
+     "q": "According to the text, what do critics fear?",
+     "options": [
+      "Better quality content",
+      "Loss of local cultures",
+      "Higher subscription fees",
+      "More choices"
+     ],
+     "answer": 1
+    },
+    {
+     "type": "read",
+     "text": "In recent years, Colombian fintech startups have attracted significant foreign investment, positioning the country as a regional hub for digital payments. Yet, this rapid growth brings regulatory challenges, especially concerning data privacy and consumer protection. While investors see a lucrative market, regulators must ensure that innovation does not compromise user rights. Therefore, a collaborative framework between the private sector and government is essential to sustain trust and promote responsible expansion.",
+     "q": "What solution does the author propose?",
+     "options": [
+      "Reducing digital services",
+      "Stricter taxes",
+      "A collaborative framework",
+      "Limiting foreign investment"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "speak",
+     "en": "Explain, in your own words, why AI in sports is controversial.",
+     "es": "Explica, con tus palabras, por qué la IA en los deportes es controvertida."
+    },
+    {
+     "type": "speak",
+     "en": "Summarize the main arguments for and against streaming platform dominance.",
+     "es": "Resume los argumentos principales a favor y en contra del dominio de las plataformas de streaming."
+    },
+    {
+     "type": "speak",
+     "en": "State your opinion on the impact of fintech growth in Colombia.",
+     "es": "Expresa tu opinión sobre el impacto del crecimiento fintech en Colombia."
+    },
+    {
+     "type": "speak",
+     "en": "Give a rebuttal to someone who says AI will ruin sports authenticity.",
+     "es": "Da una refutación a quien dice que la IA arruinará la autenticidad del deporte."
+    },
+    {
+     "type": "speak",
+     "en": "Present a counterargument to the claim that streaming erodes local cultures.",
+     "es": "Presenta un contraargumento a la afirmación de que el streaming erosiona las culturas locales."
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "What do you think about AI in football?"
+      },
+      {
+       "who": "Student",
+       "en": "I believe it could improve safety, but it might also change the game's spirit."
+      }
+     ],
+     "you_es": "Creo que podría mejorar la seguridad, aunque también cambiaría el espíritu del juego.",
+     "accepted": [
+      "Creo que podría mejorar la seguridad, aunque también cambiaría el espíritu del juego",
+      "Pienso que mejora la seguridad, pero altera la esencia del deporte",
+      "Me parece que ayuda a la seguridad, pero afecta la autenticidad"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "Do streaming services threaten local film industries?"
+      },
+      {
+       "who": "Student",
+       "en": "They provide exposure, yet they can dominate the market."
+      }
+     ],
+     "you_es": "Ofrecen exposición, pero pueden dominar el mercado.",
+     "accepted": [
+      "Ofrecen exposición, pero pueden dominar el mercado",
+      "Dan visibilidad, aunque pueden monopolizar el sector",
+      "Brindan alcance, sin embargo pueden eclipsar lo local"
+     ]
+    },
+    {
+     "type": "dialog",
+     "context": [
+      {
+       "who": "Profe Arepa",
+       "en": "How should regulators respond to fintech expansion?"
+      },
+      {
+       "who": "Student",
+       "en": "By creating a collaborative framework that protects users."
+      }
+     ],
+     "you_es": "Creando un marco colaborativo que proteja a los usuarios.",
+     "accepted": [
+      "Creando un marco colaborativo que proteja a los usuarios",
+      "Estableciendo un marco conjunto para la protección",
+      "Diseñando una normativa colaborativa para los usuarios"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Es probable que la regulación se vuelva más estricta en los próximos años.",
+     "accepted": [
+      "Regulation is likely to become stricter in the coming years",
+      "Regulations will probably get stricter in the next few years",
+      "It's likely that regulation will tighten over the next years"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Aunque muchos lo apoyan, hay quienes lo rechazan rotundamente.",
+     "accepted": [
+      "Although many support it, there are those who reject it outright",
+      "While many back it, some reject it outright",
+      "Even though many are in favour, some reject it completely"
+     ]
+    },
+    {
+     "type": "translate",
+     "es": "Si la política se implementara, habríamos visto un cambio significativo.",
+     "accepted": [
+      "If the policy were implemented, we would have seen a significant change",
+      "Had the policy been implemented, we would have seen a major shift",
+      "If the policy had been put in place, we would have witnessed a notable change"
+     ]
+    },
+    {
+     "type": "fill",
+     "en_blank": "The debate ___ (ignite) after the new law was announced.",
+     "es": "El debate ___ (encender) después de que se anunciara la nueva ley.",
+     "options": [
+      "ignited",
+      "ignites",
+      "ignitedly",
+      "igniting"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "fill",
+     "en_blank": "Stakeholders must ___ (weigh) the pros and cons carefully.",
+     "es": "Los interesados deben ___ (ponderar) los pros y los contras con cuidado.",
+     "options": [
+      "weighs",
+      "weighed",
+      "weighing",
+      "weigh"
+     ],
+     "answer": 3
+    },
+    {
+     "type": "fill",
+     "en_blank": "If the platform ___ (expand) globally, local content could suffer.",
+     "es": "Si la plataforma ___ (expandirse) globalmente, el contenido local podría sufrir.",
+     "options": [
+      "expanded",
+      "expanding",
+      "expands",
+      "will expand"
+     ],
+     "answer": 2
+    },
+    {
+     "type": "choose",
+     "q_es": "¿Cuál de las siguientes frases muestra un contraargumento?",
+     "options": [
+      "Fans love traditional games",
+      "However, AI can also increase safety",
+      "Some argue AI is unfair",
+      "AI improves performance"
+     ],
+     "answer": 1
     }
    ]
   }
